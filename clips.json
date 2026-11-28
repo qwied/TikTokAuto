@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:27:28Z",
+ "updated": "2026-11-28T22:28:58Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,8 +15,8 @@
     "name": "ta_samaya_lera",
     "display": "twitch.tv/ta_samaya_lera",
     "platform": "twitch",
-    "live": true,
-    "viewers": 172,
+    "live": false,
+    "viewers": 0,
     "title": "|!DROPS играю ТУРНИР Golden Coin 2 | !гирап !steam !ТГ |СКРИМЕР Донат-333р./444р./666р./1111р/5555р.|"
    },
    {
@@ -164,7 +164,7 @@
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ta_samaya_lera\", true, \"|!DROPS играю ТУРНИР Golden Coin 2 | !гирап !steam !ТГ |СКРИМЕР Донат-333р./444р./666р./1111р/5555р.|\", 175], [\"t2x2\", true, \"༼ ºل͟º༼ ºل͟º( ͡° ͜ʖ ͡°)ºل͟º ༽ºل͟º ༽ | Тг: t.me/t2xtwitch | донаты и мемы офф\", 8550], [\"zxcursed\", true, \"аккуратно превосходим других\", 6825], [\"lenagol0vach\", false, \"\", 0], [\"5opka\", true, \"FAMILY FRIENDLY GTA VI // !донат !приватка !правила !funpay !тг\", 3550], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 13 | !tg !donate !winline !ggsel\", 3425], [\"stray228\", true, \"Полное погружение в GTA6, это стрим не про игру, это стрим про жизнь! !tg !bb !wow !воппер\", 2675], [\"silvername\", true, \"Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ  // !forever !wowinfo !мета !аддоны !гильдия !тг\", 3800], [\"kopsteep\", true, \"субботний аккуратный раскумар !tg !bot\", 2000], [\"rejiboi\", true, \"давай воровать машинки 6, 11 серия | 91% 5 глава !tg\", 1250], [\"chopperinho\", true, \"ПРЕДСОННЫЕ ТЁМНЫЕ ДУШИ | !bb !tg !yt\", 625], [\"betboom_dota_ru\", true, \"ПОВТОР BLAST SLAM IX | Playoffs Day 3\", 500], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ta_samaya_lera\", false, \"|!DROPS играю ТУРНИР Golden Coin 2 | !гирап !steam !ТГ |СКРИМЕР Донат-333р./444р./666р./1111р/5555р.|\", 0], [\"t2x2\", true, \"༼ ºل͟º༼ ºل͟º( ͡° ͜ʖ ͡°)ºل͟º ༽ºل͟º ༽ | Тг: t.me/t2xtwitch | донаты и мемы офф\", 8550], [\"zxcursed\", true, \"аккуратно превосходим других\", 6825], [\"lenagol0vach\", false, \"\", 0], [\"5opka\", true, \"FAMILY FRIENDLY GTA VI // !донат !приватка !правила !funpay !тг\", 3550], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 13 | !tg !donate !winline !ggsel\", 3425], [\"stray228\", true, \"Полное погружение в GTA6, это стрим не про игру, это стрим про жизнь! !tg !bb !wow !воппер\", 2675], [\"silvername\", true, \"Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ  // !forever !wowinfo !мета !аддоны !гильдия !тг\", 3800], [\"kopsteep\", true, \"субботний аккуратный раскумар !tg !bot\", 2000], [\"rejiboi\", true, \"давай воровать машинки 6, 11 серия | 91% 5 глава !tg\", 1250], [\"chopperinho\", true, \"ПРЕДСОННЫЕ ТЁМНЫЕ ДУШИ | !bb !tg !yt\", 625], [\"betboom_dota_ru\", true, \"ПОВТОР BLAST SLAM IX | Playoffs Day 3\", 500], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0]]"
  },
  "clips": [
   {
