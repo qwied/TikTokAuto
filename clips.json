@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T05:59:19Z",
+ "updated": "2026-11-29T05:59:33Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -23,20 +23,20 @@
     "name": "strogo",
     "display": "twitch.tv/strogo",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5888,
+    "title": "🔴 100 Thieves vs Nemiga | PGL Major Singapore 2026 Stage 2 | @m3wsu  !бот"
    },
    {
     "name": "dmitry_lixxx",
     "display": "twitch.tv/dmitry_lixxx",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 879,
+    "title": "[MAJOR] 100T vs Nemiga | BO1 | PGL Major Singapore 2026 Stage 2  | !tg !winline !ЯО !ВТБ !avan"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 14 | !tg !donate !winline !ggsel\", 1575], [\"strogo\", false, \"\", 0], [\"dmitry_lixxx\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 14 | !tg !donate !winline !ggsel\", 1575], [\"strogo\", true, \"🔴 100 Thieves vs Nemiga | PGL Major Singapore 2026 Stage 2 | @m3wsu  !бот\", 5900], [\"dmitry_lixxx\", true, \"[MAJOR] 100T vs Nemiga | BO1 | PGL Major Singapore 2026 Stage 2  | !tg !winline !ЯО !ВТБ !avan\", 875]]"
  },
  "clips": [
   {
