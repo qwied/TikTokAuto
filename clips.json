@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T09:05:50Z",
+ "updated": "2026-11-29T09:06:18Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -151,33 +151,33 @@
     "name": "br1gk_",
     "display": "twitch.tv/br1gk_",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Играю в кс2"
    },
    {
     "name": "enzzai",
     "display": "twitch.tv/enzzai",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "☀️ДУБАЙ / СЁРФИНГ / ДЕНЬ 2 W/ @WHYLOLLYCRY / !GGSEL"
    },
    {
     "name": "stariy_bog",
     "display": "twitch.tv/stariy_bog",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ПАТЧ, НАШЕЛ ИМБУ, 16000 ММР, УСТАЛ, ПОДНИМАЮ РЕЙТИНГ, ПОД КЛАССИЧЕСКОЕ МУЗЫКАЛЬНОЕ СОПРОВОЖДЕНИЕ"
    },
    {
     "name": "tpabomah",
     "display": "twitch.tv/tpabomah",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ФИНАЛ ПРОТИВ ММА🔥 !ищунарезчика !розыгрыш !тг"
    },
    {
     "name": "tixerok",
@@ -204,7 +204,7 @@
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴 G2 1:0 1w | PGL Major Singapore 2026 Stage 2 | @m3wsu !бот\", 26475], [\"bysl4m\", true, \"G2 [1:0] The One | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 2 | @bySL4M @WorldEdit @jerry256cs2\", 10450], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | G2 Esports [1:0] The One | PGL Major Singapore 2026: Stage 2 | BO3 | @yarushkin1, @Lampaaa & @cybercracken\", 5350], [\"dmitry_lixxx\", true, \"[MAJOR] G2 [1:0] 1W | PGL Major Singapore 2026 Stage 2 | !tg !winline !ЯО !ВТБ !avan\", 3150], [\"vovapain\", true, \"🔴 НЮХАО 👃 | !tg !bb !бк !лига\", 1825], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 14 | !tg !donate !winline !ggsel\", 2000], [\"keliencs\", true, \"Eternal Fire [1:0] Lynn Vision | PGL Major Singapore 2026 Stage 2 | @quefix_ !tg !fonbet\", 800], [\"blindzonexgod\", true, \"Самая чистая грязнулька на 7к авераге 🤗🤗 | !tg !мерч !bb\", 1650], [\"firiondhistory\", true, \"PROMO FIRI ! РОЗЫГРЫШ 6К! СЛИВ ГТА 6!ЧЕК ОПИСАНИЕ !6000 !промо !тг !донат\", 400], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", true, \"🔴 LIVE! - GTA 6 mit 6 Sternen überleben!\", 0], [\"alohadancetv\", true, \"на керри к топ1 рангу - доброта 10/10  !судимости !tg\", 725], [\"br1gk_\", false, \"\", 0], [\"enzzai\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"tpabomah\", false, \"\", 0], [\"tixerok\", false, \"\", 0], [\"daxak\", false, \"\", 0], [\"sh0kerix\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴 G2 1:0 1w | PGL Major Singapore 2026 Stage 2 | @m3wsu !бот\", 26475], [\"bysl4m\", true, \"G2 [1:0] The One | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 2 | @bySL4M @WorldEdit @jerry256cs2\", 10450], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | G2 Esports [1:0] The One | PGL Major Singapore 2026: Stage 2 | BO3 | @yarushkin1, @Lampaaa & @cybercracken\", 5350], [\"dmitry_lixxx\", true, \"[MAJOR] G2 [1:0] 1W | PGL Major Singapore 2026 Stage 2 | !tg !winline !ЯО !ВТБ !avan\", 3150], [\"vovapain\", true, \"🔴 НЮХАО 👃 | !tg !bb !бк !лига\", 1825], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 14 | !tg !donate !winline !ggsel\", 2000], [\"keliencs\", true, \"Eternal Fire [1:0] Lynn Vision | PGL Major Singapore 2026 Stage 2 | @quefix_ !tg !fonbet\", 800], [\"blindzonexgod\", true, \"Самая чистая грязнулька на 7к авераге 🤗🤗 | !tg !мерч !bb\", 1650], [\"firiondhistory\", true, \"PROMO FIRI ! РОЗЫГРЫШ 6К! СЛИВ ГТА 6!ЧЕК ОПИСАНИЕ !6000 !промо !тг !донат\", 400], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", true, \"🔴 LIVE! - GTA 6 mit 6 Sternen überleben!\", 0], [\"alohadancetv\", true, \"на керри к топ1 рангу - доброта 10/10  !судимости !tg\", 725], [\"br1gk_\", true, \"Играю в кс2\", 0], [\"enzzai\", true, \"☀️ДУБАЙ / СЁРФИНГ / ДЕНЬ 2 W/ @WHYLOLLYCRY / !GGSEL\", 0], [\"stariy_bog\", true, \"ПАТЧ, НАШЕЛ ИМБУ, 16000 ММР, УСТАЛ, ПОДНИМАЮ РЕЙТИНГ, ПОД КЛАССИЧЕСКОЕ МУЗЫКАЛЬНОЕ СОПРОВОЖДЕНИЕ\", 0], [\"tpabomah\", true, \"ФИНАЛ ПРОТИВ ММА🔥 !ищунарезчика !розыгрыш !тг\", 0], [\"tixerok\", false, \"\", 0], [\"daxak\", false, \"\", 0], [\"sh0kerix\", false, \"\", 0]]"
  },
  "clips": [
   {
