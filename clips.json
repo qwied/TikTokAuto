@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:47:49Z",
+ "updated": "2026-11-29T21:52:38Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -159,6 +159,49 @@
   "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"nix\", true, \"Team Yandex vs Team Liquid bo5 2:2 BLAST SLAM IX Grand Final w/ Alagon\", 0], [\"solo\", true, \"🔴Team Yandex [2:2] Team Liquid | BLAST SLAM IX: Grand Final w/ @icebergdoto @kyzko_doto @vtunedota !tg !BETBOOM !розыгрыш\", 0], [\"deepins02\", false, \"\", 0], [\"betboom_dota_ru\", true, \"Team Liquid [2] vs [2] Team Yandex | Bo5 | Grand Final | BLAST SLAM IX | cast: @BLACKARHANGEL & @sheyl311 !предикты\", 0], [\"bratishkinoff\", true, \"🔴 БАГАЮ БАГАНУЮ ГТА 🔴 ГЛАВА III 🔴 ДЕНЬ: я уже забыл какой 🔴\", 0], [\"leb1ga\", false, \"\", 0], [\"leva2k\", true, \"АУК НА ЕДУ | ИЗОЛЯЦИЯ ДЕНЬ 15 | !tg !donate !winline !ggsel\", 0], [\"stray228\", true, \"Team Yandex [2:2] Team Liquid | BLAST SLAM IX: Grand Final !tg !bb !wow !воппер\", 0], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг\", 0], [\"dyrachyo\", true, \"Team Liquid [2:2] Team Yandex bo5 BLAST SLAM IX Grand Final /w @gpkdota21 @Stray228 | !bb !tg\", 0], [\"kopsteep\", true, \"игра где мы любим маму (никаких осков мам мамулечек)  !tg !bot\", 0], [\"dawgonosik\", true, \"Фрэндслоп\", 0], [\"silvername\", true, \"Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ  // !forever !wowinfo !мета !аддоны !гильдия !тг\", 0], [\"rejiboi\", true, \"давай воровать машинки 6, 12 серия | фармим 1.5кк и финал !tg\", 0], [\"blackrabbit342\", true, \"liquid yandex 2 0 финал BLAST и потом долгий гринд... !bb\", 0], [\"znat51\", true, \"пока все хайпят на гта , мы играем на фасике - !тг !vip !дс !донат !музыка\", 0], [\"mainfinitytv\", false, \"\", 0], [\"mantaq\", true, \"Liquids x Yandex | Grand-Finale | BLAST SLAM IX | !tg !bb | Единственный ученик додепса на твиче\", 0]]"
  },
  "clips": [
+  {
+   "id": "2026-11-29_21-47-51_dawgonosik",
+   "file": "2026-11-29_21-47-51_dawgonosik.mp4",
+   "url": "https://github.com/qwied/TikTokAuto/releases/download/clips-2026-11-29/2026-11-29_21-47-51_dawgonosik.mp4",
+   "preview": "https://qwied.github.io/TikTokAuto/preview/2026-11-29_21-47-51_dawgonosik.mp4",
+   "thumb": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAgAAAQABAAD//gAQTGF2YzYyLjExLjEwMAD/2wBDAAgODhAOEBMTExMTExYVFhcXFxYWFhYXFxcZGRkdHR0ZGRkXFxkZHBwdHSAhIB4eHR4hISMjIyoqKCgxMTI8PEj/xACXAAEBAAIDAQAAAAAAAAAAAAAAAQUGAgMEBwEBAQEBAQEBAQAAAAAAAAAAAAECAwQFBgcQAAIBAwIDBgMGBAUEAwEAAAABAgMRBBIhBTETUUEUYZEiBnFSMiNCgbEVoVOSwXKz8DND4dE1shZ0omIRAQACAQMEAgICAwEBAAAAAAABAhEDIVExFBIEE0GRIjJhcRUFctH/wAARCAHgAQ4DASIAAhEAAxEA/9oADAMBAAIRAxEAPwDTYwuSULHqg7HGo7nQYpnQ0eiSOs6REOM5eSULnjlTZmDpk0TDGZYvpnLpns1I5akZMy8XSHTPfqRx1IuDMvD0y9I9upHPUhgzLGumdegyMpI89yLmXg02Zk6aPDJ7mQpMw6w9ljsOBzRW3M5HGxysUcigtgIQpUgOSOYscrBEMdVkeybsjBVZNgeSTudRysxZmVcQcrMlmBxBysSwG+KDI4My0EiTSNjCOmdLpGYSR1ySCMI6Zj5wZsDPBURDDC6WctDMhFI7JJGTDFaWXSekAw82kWZ6QDDy6TjpPWQGHnjR1MzFPGZ2UEjZKaR9PR0Yu+J7PsTpzsxCxjsWOZ2yOSSPf21Xyu+uwfhzl0DNOxwuh21TvbsT0C9Ayt0W6HbVXvbsT0Dl0DNRsd9ka7WrE+/ePpgOgXoGeshZF7SrP+wvw1eeO2Y14bZvFok0xHaVO/vw0XwT7C+CfYbzpiNMR2lV7+/DRfBMeCZvWmI0xHaVP9hfhovgmPBPsN60xGmI7Sp39+GmLKt3h5V+81HWxrZ+fw/Y5bT4lHF5CfeaxrY1suDLYnXR5pVbmG1MmpkwZZHqFdW5jLi5MLlkNY1mPuLlwmWR1jWY67FxgyyGsazH3JcYMs1CtpMrDLsajc5amd63mvR5dTRrqdW6+MXacvGLtNJ1sa2d/ns8vaUbt4tdpPFrtNK1sa2T57L2lG6+LXaPFrtNK1smtj5rHa0bysxHPxq7TRNbGtl+eydpp8N78au063m+ZpGtk1sfPc7PT4bv47zHjjSNTGpj57HZ6fDd/HDxxpGpjUx89js9Phu/jh47zNI1smpj57p2em3jx3mTx3maRrY1MfPc7PT4dYAPG+opCkAHI4lApAAAAAAACkAAFIAKAQCkAAEKQAAAKAAKCAAAAAIAAAAAAAAABSACggAoIAKQAAAABSACggAoIAAAAAACggAoIAKCAAAAAAAAACggApTiUCggApAAIAAKAQCgEAoBAKAQCgAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAKAICgCAoAgKAICgCAoAgKAICgCApAAAAAoAgKAICgCAoAgKAICkAoIUAAAAAAAAAAAAAAAAAAAAAAEKQAUgA5AgAAAAAAAAAAAAAAIAAKAAAAAAAAAAAAAAAAAAAAAEKQAAAKAQAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAAAAAAABCkAAAACgCAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAAAAAAACnEpAABQICgCAoAgKAIClA4goAgKAIAAKAAAAAAAAAAAAAAAAAAAAAEKQAAAKCACggAoIAKCACggAoIAAAAoAAAAAAAAAAAAAAAAAAAAAQpAAAAApAAAAAAAAAAAAAAAAAKAQKoIUACACggAoIUACACgEAoIAKQpAgAAKQAAAAAAAAAAAAKCAAAAKQoCoCgCAoAEKAIUACFAApACCAoKBCkCAAAAAAAAAAAAAAAAKCAAAAKAAKQACkAAAAAAAAAAAAAAABCkAAACkKQAAAAAAAAAAAAAAAAClIUAQoAgKQAAAAAAAAAAAAAAEKQAAAAKQAAAAAAAAAAAAAAAACgFAgAAAAAAAAAAAAAAAAAAEKQAAAKQAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAAAAAAABCkAAAAUgI0thYgAthYgKKCAgFBQiEORxKAACKUgAoIAKQAAAAAAAAAAAAAAAEKQAAAAAAA9+JRVevTpu9m/dbnpW7M7k1kpaacVCMdko+Xb2/mYm2G4jLUwe6vTkmpuLtLe9tr95wpY1atJRhTlK/lZer2NZR5AblR4HUb+9qRiuyO79XZfqZD9hpfzp+kTHlC+MvnoPoP7DT/AJ0/6UclwCn/ADqn9MR5QvjL54DdKvAa0X93UjPyknF+u6/Qxk+D58P+FyXbGUX/AHNeUcs4lrx640b82o+XM5zpTxt6kXGXcn3eZ4oybMTbhqKsrVw5UqKqqSknLS7J7dhijdsNxq49ak99VN2+aV1/E0pFrOUtGEBQdGEBQBAUgAAAAAAAAAAACFIAAAAAAbRg6KONVrX+8cumvJWT2+ZhabqVKto7tsY8XNyjfa1/Q2Wh0cRa5W1foeW38nojo2nHi6MFq9D2yyHa90fNcjik6krRe3keWGVNS58+e5zxLeYfTqWS580ZBNMwuI6ckrzh+co/9zYkqT2U4N9ilG/6kadEqkIx5GKnnRpuzekyOTGnFbyin5ySfoz5Xk2cpPUue26LEZR9Qhmwa3kmv4nYqqkm4N2Z8bhWnD3RlyfK5v2NlRnFe5J9l0XBlM6nGrtPl+jNBq0XS8z6tXpRyabSdpdx81rxe8G1eLtzQhJenhtRqUv8L3MAXVZWT2+fMl12nprWYee05ARtLvKdGAAAAAAAAAAAAAAAAAhSAAAAAO+lDqTUfX5d4HfCfQpudt3y/wBfM+pLA4dwbDp5PEafisirb2NakpNX0Qg2o2ivtSkfNc+yjFRVrf2PredQj8TcPx62LUgqtJ3cJPZOUUpwla7i7r2u1mfkv+lqTFtCLWtp6NrzGraszE9P1iZjeIl7qRtP3MRsx9PC4R8Q0KvhaHg8in2RUWm/suUYvRKDtZ96MNwh8NUMfGyeHOdaVaVCVeUYODqa5bN6r7Lbl3G0cJwP/j9LIy86rTi5RjHTF3SjHeybtqnJ8kjQcGu6ubh32lUz+u49muTdv4nzNKsase1Wmpq30NOPLSv52/n4zmsW6zX+mp28dozPXb6bxxGHCMOrLGXC+rUdHqXpQhaKd4pu8k9mjDS4fjr4eoZFLGjLItSlrhFuo/vt+W/I6/iWs6HFYvlfEiv/ANzNkp5tbh3w1QyKSi5wp07a03H3VbPk13PtPPi+n63palLXtfV1aTMW1LYtO+39RP211teJxiIn6Yuvh0cTBVXKoU8jiGbP7uNRatEpLaPlCjHeXnsThmJw2jwRZeTiU67p9VzelOUrVXHa7SMrmS/dMHH4piq9XHTcqfNuH/NS+a+1Hy+ZeF1qNL4c6tal1aS60p07L3J13tvsctTUvb1ombany29uK6tYtNZjrild9ox0XEeX1jx2/wDrHU+H8J45iVqmJjvErUrpPlaVtS1JSlCUZd/ejH4HCqOX8PSqQxoVMqSqaJ2WtyVXazb7kdOR8QwpY88bAwlia7qUnoWnUrNqMOcrcm3sbLwank1PhxQxm41n1VTknps+s/xd2x01u50NLNpvpVn2dP466up5TWuJz52if45+spGJnn9ZziGk1VxHCp66+LXpwS3ntKMfNuDdvzMhXwcSPw1SyVQp9Zqk3Ut73etZ7+a2N4w1mYPDsmXFq0Zq0rapqb0OFtDlZanJ8o7mt5Cv8J0PlR/zztb3NTXtpRmv6+1SnnpTbw1ImJ6Z4PHGf/M7T9Mjw2PBeJ1Z0o8MjSlCCm+pCO6bttpkzTeI1OG5c/A4WD0cl5MaUaumKjeM9L3Um7d/LkbF8MwlHiOTF81jw/zD514jwnFZ5DV1Szak5Lv0qo7287Hp0vXx7nsVrbVn4tOt9Os6lpjzmM777xn6YtP6x03nE7Po+RR4J8Pxp062O8yvNam5RjOTXJy970wjfaKW51VeH8M4hh/uOBQipUW5Tx5JqFTQrzpTgn7Zad4ygz3cZ4RPjMqObg1aVROmoNSlaLjdtNNJ2avaUXY5Qpw+G+D1oVqkJV6+tqEfxTnHSoxT3cYreUrHzKasfHo309fVt7dtSIvpza2+/wC1Zp0iIh0xvMTERXG0spjY3w5lcMq8Rjw61Kkp6oO+v2c7feW+W6NZ4XR4LxjjChRwXToRw5uVOpdXqKpG01pqS/C7cz38JVvhDN+WT+iMD8Ff+Wl/9Sf/AL0z+i8vntxoYPA8zPrYH7TVpun1F1/eqb0O11JTur/hNNwvhyGZxnLxFVk8XEktU01rlq+zS1crp3Unb8LPr9Jcf/c5OpLG8DrnZbdTp76OSvq5XuzUeH8R4bw/j+dj05Qp0cnpWmmukq8U9UFLktWp+WpWIrFPJ+Eo1/B+CejV03kaXo1Xt/udTqWv+K1vyMTmfD1Lh/GsCi71sTJq+2M3urfapyatdK6afOx7pfBGU8ppV6PhXPVr93V0OV9Om2nV3X1W7zNcU4nQy+PcKxqElUWPX984u8dcrLQn36VHfzdio1viXw/Cvx6GFh01QpOhTqVXG9oR1S1S3b9z2S8z2/FnCMDhuJiyxqEaUnXUHJOTbj05c7t83ubj8UcVp8IozVBJZmVBR1L7UKcLrW+y12of/wBNvuNa+K7/ALNwr/FR/wAhjgfEwAehgAAAhSAACgWx66Ptbl2K3qeQ5XtF/Mxbo1HV35EtaRjadWrQlqpVJ0pfVCTi/VNHPUdDR5cRO07uzOKpUrQdWtUqVpL7LqTlO3y1NmJcpJqacotO6km00+1NbmYpL7qxkoRpVafuW6LERjERERxjb8DUZ1KlWalUnOo7WvOTk7dl23sdsqlZ01T6tV0/5euThtv9m9uZk54937eR208dW9xfGNto26bRt/hHgoeKSaozrQTd2oTlFN9tk0bZh4V6XTqzraf5aqzUOd7OKdt2dFOrTpLTDdvvMuqmiPPczNa8R+IahqOYrV5/M8kKtaktMK1aEfpjUnFK/knY9OTPVUkzHEmInrET/mMq7pSnVa6k6lW3LXOU7erMtRg5U1GVSq4J7U+pLRs7r23tzMTCXcZWlJ93cTxjbaNum0bDMvTKpGWurCTSi5U6koNq97PSzBZ2K8Ws1u4z98ZNtt353b5u/MyvUjKUXY2biOOsnA1r7VJa/wAvxL03/I6VxFs4jf7+2ZjZ80pVa1C/RrVaN+fTqShf52ZwlKVSWuc51JfVOTlL1bZwB6PCsT5eNc84jP5cMy5XkouKnNRfOKnJRd+e17EV4u8ZSi7WvGTi7dmxAaxA7HUqSVnVqtdjqTa/U6NKta2xzAR3dato6fWraOWjqz0/03sdCWm1rxtumnZp+TRQMQErzbcnKTateTcnbsuytykkpTnJR5KUpNL5JuxAAABQAAAhSAAABQ/ssHLtMW6S3HV5oo4nF3B5nVmqcvadDbvzOxWUEeCdQKy9LIUU9W53zrRqLbY1PWzlGbTNsthpQbnsZavK1tzHYrTTm5Wt3d7Oc/emzm2w83dnXewOlu5UeiBmaNnd+RgYnsVR22AyNOS1WXafRMeqklF/ZlGzXk1Y+bUpX3Nso1PYm+ZFaLUh05yj9MmvRnUZHMVq8/N6vXcx57HmlAUFRAUAQFAEBSAAAAAAAhSACkKBSAhJ6LDy3T5kOqREeZ2ZFSurHmlE5QMtGhJxV4vcy0wegmk2GNJWdzFVFZs0yyOJjVKzit7NmUyIaKjgvw7GW4TJ9K9vs/xMXkK8pS722yNNdqqzPIeqe7OMYb7GR1XsVdpko49+fz/IxMpbu3I0jIR3Nroq9JbmnU2bbjv7rcisLmq1RecV/cxZls37cf8AD/cxJ6q9IcLdQFIaZAAAAAAAAAAAAAAhSACkKABSAeB7nSd7OrmeV2emHcb3G0dFNyW8U16Gi0/to3Vw6lCFXm6bs7dhzmMutZwyCwdUHfnzR448MupN7vuXmd1PJk4XV212l8TOV1Z37kjW67M1wx06MZU5Lf8Aga3mqzlbtZnJx6NO3Jy9035mrZdT2/MmMJMsTGm5NGcpwp0VqnaPm/7GrdeUXsdM6kqjvJtmmGVyszq+2G0f4swyIckVHspm00/9s1WHM2KlPuMrDpyYXp6u+LXo/wDrYwhudLTKWmSupJxfyZqM46Jyj9La9DvSXO0OoAHVzAAAAAAAAAAAAAAhSACkKAOL5M5HGXJmZ6SsdXhZEcGDzur0U3aRsVHNdG6tqjLmjVT0JkVukMnGtycfI4SzYwlemt+1moajnrsGmxPInWd5y5dxhK9XqSOrq3VjzBHFgWOQZDkcSlHoTsZOnIxCPXCRFbFCelpnkzofedRcp/qcIy2OyrLVj27JJ/LmartKzvDDAgPS84AAAAAAAAAAAAAEKQAUhQKdM9lY7zwzd2c7Ts3DzgEOTbnYXsS5CBcrZxBRTnc6ykHbc43BwIB2o6QUd9zuujxHbEDKwk7WPZTnvaXJ7MxEZWPRCQVynHRJr/VjrPbV3jF/keI9ETmHKeoADTIAAAAAAAAAABCkAA7dE/pl6Mmif0y9GXEpmOYddzHyPY3zPHLmeWerv9OsAAAAAAAApABSAAAUtgOJzRxsAPUjmdCO1MgylKSmtL7zytWdjqhKzuetrXuufYdKykugHZon9MvRjRP6ZejO+J4ccxzDrB2aJ/TL0Y0T+mXoxieJMxzDrB2aJ/TL0Y0T+mXoxieJMxzDrB2aJ/TL0ZenN/hl6MYniTMcw6gd/SqfRP8ApY6VT6J/0svjPE/hPKOY/MOgh3dOf0y9GTRP6ZejJieJMxzH5f/Z",
+   "size": 7485402,
+   "duration": 46.5,
+   "channel": "dawgonosik",
+   "display": "twitch.tv/dawgonosik",
+   "platform": "twitch",
+   "title": "Фрэндслоп",
+   "score": 49.0,
+   "hashtags": [
+    "#dawgonosik",
+    "#twitch",
+    "#рек",
+    "#рекомендации",
+    "#fyp",
+    "#foryou",
+    "#viral",
+    "#прикол",
+    "#смешно",
+    "#хайп",
+    "#стрим",
+    "#клипы",
+    "#стример"
+   ],
+   "caption": "«Так, ран -фарм открыто, твои ставки теперь растят курицу, а она каждый день несет» — twitch.tv/dawgonosik",
+   "subs": {
+    "lang": "ru",
+    "words": 58,
+    "aligned": true,
+    "speech_pct": 60,
+    "ok": true,
+    "hook": "Так, ран -фарм открыто, твои ставки теперь растят курицу, а она каждый день несет",
+    "peakcut": true
+   },
+   "src": "",
+   "start": 0,
+   "created": 1795989139,
+   "gh": true
+  },
   {
    "id": "2026-11-29_21-44-20_leva2k",
    "file": "2026-11-29_21-44-20_leva2k.mp4",
