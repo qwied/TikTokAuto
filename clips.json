@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T15:03:37Z",
+ "updated": "2026-11-29T15:13:53Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -188,63 +188,23 @@
     "title": "дропс + тарков голден коинс"
    },
    {
-    "name": "welovegames",
-    "display": "youtube.com/@welovegames",
-    "platform": "youtube",
+    "name": "renatko",
+    "display": "twitch.tv/renatko",
+    "platform": "twitch",
     "live": false,
     "viewers": 0,
     "title": ""
    },
    {
-    "name": "bratishkinoff",
-    "display": "youtube.com/@bratishkinoff",
-    "platform": "youtube",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "KuplinovPlay",
-    "display": "youtube.com/@KuplinovPlay",
-    "platform": "youtube",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "5opka",
-    "display": "youtube.com/@5opka",
-    "platform": "youtube",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "stariy_bog",
-    "display": "youtube.com/@stariy_bog",
-    "platform": "youtube",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "AlinaRin",
-    "display": "youtube.com/@AlinaRin",
-    "platform": "youtube",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "Okisebi",
-    "display": "youtube.com/@Okisebi",
-    "platform": "youtube",
+    "name": "keliencs",
+    "display": "twitch.tv/keliencs",
+    "platform": "twitch",
     "live": false,
     "viewers": 0,
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"nix\", false, \"\", 0], [\"shadowkekw\", true, \"БИТВА/КУЛИНАРОВ @sasavot @ivansport_ 👉 !тг !betboom !торнадо !РО !yota\", 0], [\"leb1ga\", true, \"⚡️РОЗПАКОВКА ПОДАРУНКІВ НА ДН!!!!\", 0], [\"solo\", true, \"🔴Турбо перед Грандфиналом | BLAST SLAM w/ @геннадий @kyzko_doto @alberkaaaa !tg !BETBOOM !розыгрыш\", 0], [\"ravshann\", true, \"🔴ПОКУПАЮ BENTLEY В PUBG MOBILE И СТАЛ ГОДЗИЛЛОЙ  @darknessa666 @dimasabadun @coh_tv !пабг !бб !yota\", 0], [\"betboom_dota_ru\", true, \"Team Liquid [0] vs [0] Team Yandex | Bo5 | Grand Final | BLAST SLAM IX | cast: @BLACKARHANGEL & @sheyl311 !предикты\", 0], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг\", 0], [\"blackufa\", true, \"ВВХ! Вечер Всратых Хорроров! С печеньками\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 14 | !tg !donate !winline !ggsel\", 0], [\"stintik\", true, \"бубубу\", 0], [\"deko\", true, \"prem w/ @tankzor | !bb\", 0], [\"morphe_ya\", true, \"ВПЕРВИЕ ХОЛОУ НАЙТ (без гайдов!) ДЕНЬ ТРИ | !tg !winline !мышки !wb\", 0], [\"daxak\", true, \"коч сессия с вичблейдом     !фонбет !бусти !заказ!розыгрыш\", 0], [\"chopperinho\", true, \"ОБСУЖДАЕМ МАЖОР --> ДЕМКА ПЕРФОМАНСА ДЕВАЙСА | !bb !tg !yt\", 0], [\"blindzonexgod\", false, \"Yandex [2:1] 1w w/ @avice @iseedeadp3ople | Bo3 | BLAST SLAM IX | !tg !мерч !bb\", 0], [\"dyrachyo\", true, \"Паблик до финала!!! BLAST SLAM IX Final day | !bb !tg\", 0], [\"ghostik\", true, \"🧐 Паблоси з @dendi (1-3) 🧐\", 0], [\"raythis\", true, \"БАН Трейда за ЭНЧАНТ! Элем Шаман WoW Forever 60 ЛвЛ! 2 День Пуш Р14! Новый WoW ● РЭЙВИС\", 0], [\"blackrabbit342\", true, \"финал BLAST и потом долгий гринд... !bb\", 0], [\"bezp\", true, \"[EXCLUSIVE DROPS] Вотчпати турика !funpay\", 0], [\"mainfinitytv\", true, \"Почти  BIS PVE + 8  ранг, чил стрим, отвечаю на ваши вопросы по WOW.\", 0], [\"exigent_wires\", true, \"дропс + тарков голден коинс\", 0], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"nix\", false, \"\", 0], [\"shadowkekw\", true, \"БИТВА/КУЛИНАРОВ @sasavot @ivansport_ 👉 !тг !betboom !торнадо !РО !yota\", 0], [\"leb1ga\", true, \"⚡️РОЗПАКОВКА ПОДАРУНКІВ НА ДН!!!!\", 0], [\"solo\", true, \"🔴Турбо перед Грандфиналом | BLAST SLAM w/ @геннадий @kyzko_doto @alberkaaaa !tg !BETBOOM !розыгрыш\", 0], [\"ravshann\", true, \"🔴ПОКУПАЮ BENTLEY В PUBG MOBILE И СТАЛ ГОДЗИЛЛОЙ  @darknessa666 @dimasabadun @coh_tv !пабг !бб !yota\", 0], [\"betboom_dota_ru\", true, \"Team Liquid [0] vs [0] Team Yandex | Bo5 | Grand Final | BLAST SLAM IX | cast: @BLACKARHANGEL & @sheyl311 !предикты\", 0], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг\", 0], [\"blackufa\", true, \"ВВХ! Вечер Всратых Хорроров! С печеньками\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 14 | !tg !donate !winline !ggsel\", 0], [\"stintik\", true, \"бубубу\", 0], [\"deko\", true, \"prem w/ @tankzor | !bb\", 0], [\"morphe_ya\", true, \"ВПЕРВИЕ ХОЛОУ НАЙТ (без гайдов!) ДЕНЬ ТРИ | !tg !winline !мышки !wb\", 0], [\"daxak\", true, \"коч сессия с вичблейдом     !фонбет !бусти !заказ!розыгрыш\", 0], [\"chopperinho\", true, \"ОБСУЖДАЕМ МАЖОР --> ДЕМКА ПЕРФОМАНСА ДЕВАЙСА | !bb !tg !yt\", 0], [\"blindzonexgod\", false, \"Yandex [2:1] 1w w/ @avice @iseedeadp3ople | Bo3 | BLAST SLAM IX | !tg !мерч !bb\", 0], [\"dyrachyo\", true, \"Паблик до финала!!! BLAST SLAM IX Final day | !bb !tg\", 0], [\"ghostik\", true, \"🧐 Паблоси з @dendi (1-3) 🧐\", 0], [\"raythis\", true, \"БАН Трейда за ЭНЧАНТ! Элем Шаман WoW Forever 60 ЛвЛ! 2 День Пуш Р14! Новый WoW ● РЭЙВИС\", 0], [\"blackrabbit342\", true, \"финал BLAST и потом долгий гринд... !bb\", 0], [\"bezp\", true, \"[EXCLUSIVE DROPS] Вотчпати турика !funpay\", 0], [\"mainfinitytv\", true, \"Почти  BIS PVE + 8  ранг, чил стрим, отвечаю на ваши вопросы по WOW.\", 0], [\"exigent_wires\", true, \"дропс + тарков голден коинс\", 0], [\"renatko\", false, \"\", 0], [\"keliencs\", false, \"\", 0]]"
  },
  "clips": [
   {
