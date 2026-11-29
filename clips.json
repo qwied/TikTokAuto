@@ -1,19 +1,11 @@
 {
- "updated": "2026-11-29T00:47:38Z",
+ "updated": "2026-11-29T00:47:43Z",
  "meta": {
   "mode": "github",
   "channels": [
    {
     "name": "honeymad",
     "display": "twitch.tv/honeymad",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "t2x2",
-    "display": "twitch.tv/t2x2",
     "platform": "twitch",
     "live": false,
     "viewers": 0,
@@ -28,22 +20,6 @@
     "title": "Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ  // !forever !wowinfo !мета !аддоны !гильдия !тг"
    },
    {
-    "name": "5opka",
-    "display": "twitch.tv/5opka",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "leva2k",
-    "display": "twitch.tv/leva2k",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 1846,
-    "title": "ИЗОЛЯЦИЯ ДЕНЬ 13 | !tg !donate !winline !ggsel"
-   },
-   {
     "name": "stray228",
     "display": "twitch.tv/stray228",
     "platform": "twitch",
@@ -52,12 +28,20 @@
     "title": "Полное погружение в GTA6, это стрим не про игру, это стрим про жизнь! !tg !bb !wow !воппер"
    },
    {
-    "name": "kopsteep",
-    "display": "twitch.tv/kopsteep",
+    "name": "5opka",
+    "display": "twitch.tv/5opka",
     "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": ""
+    "title": "FAMILY FRIENDLY GTA VI // !донат !приватка !правила !funpay !тг"
+   },
+   {
+    "name": "leva2k",
+    "display": "twitch.tv/leva2k",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 1846,
+    "title": "ИЗОЛЯЦИЯ ДЕНЬ 13 | !tg !donate !winline !ggsel"
    },
    {
     "name": "rejiboi",
@@ -124,7 +108,7 @@
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"t2x2\", false, \"\", 0], [\"silvername\", true, \"Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ  // !forever !wowinfo !мета !аддоны !гильдия !тг\", 2775], [\"5opka\", false, \"\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 13 | !tg !donate !winline !ggsel\", 1850], [\"stray228\", true, \"Полное погружение в GTA6, это стрим не про игру, это стрим про жизнь! !tg !bb !wow !воппер\", 2600], [\"kopsteep\", false, \"\", 0], [\"rejiboi\", true, \"давай воровать машинки 6, 11 серия | 98% 5 глава !tg\", 875], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"silvername\", true, \"Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ  // !forever !wowinfo !мета !аддоны !гильдия !тг\", 2775], [\"stray228\", true, \"Полное погружение в GTA6, это стрим не про игру, это стрим про жизнь! !tg !bb !wow !воппер\", 2600], [\"5opka\", false, \"FAMILY FRIENDLY GTA VI // !донат !приватка !правила !funpay !тг\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 13 | !tg !donate !winline !ggsel\", 1850], [\"rejiboi\", true, \"давай воровать машинки 6, 11 серия | 98% 5 глава !tg\", 875], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0]]"
  },
  "clips": [
   {
