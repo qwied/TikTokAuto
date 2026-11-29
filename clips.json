@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T08:32:18Z",
+ "updated": "2026-11-29T08:33:03Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -16,7 +16,7 @@
     "display": "twitch.tv/strogo",
     "platform": "twitch",
     "live": true,
-    "viewers": 33673,
+    "viewers": 34286,
     "title": "🔴 G2 0:0 1w | PGL Major Singapore 2026 Stage 2 | @m3wsu !бот"
    },
    {
@@ -24,7 +24,7 @@
     "display": "twitch.tv/bysl4m",
     "platform": "twitch",
     "live": true,
-    "viewers": 13971,
+    "viewers": 14310,
     "title": "G2 [0:0] The One | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 2 | @bySL4M @WorldEdit @jerry256cs2"
    },
    {
@@ -56,7 +56,7 @@
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
     "live": true,
-    "viewers": 1938,
+    "viewers": 1820,
     "title": "ИЗОЛЯЦИЯ ДЕНЬ 14 | !tg !donate !winline !ggsel"
    },
    {
@@ -80,7 +80,7 @@
     "display": "twitch.tv/firiondhistory",
     "platform": "twitch",
     "live": true,
-    "viewers": 393,
+    "viewers": 398,
     "title": "PROMO FIRI ! РОЗЫГРЫШ 6К! СЛИВ ГТА 6!ЧЕК ОПИСАНИЕ !6000 !промо !тг !донат"
    },
    {
@@ -148,7 +148,7 @@
     "title": "Позитив ✅ Скилл ✅ Юмор ✅ Скуф ✅ Грязнулька ✅"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴 G2 0:0 1w | PGL Major Singapore 2026 Stage 2 | @m3wsu !бот\", 33675], [\"bysl4m\", true, \"G2 [0:0] The One | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 2 | @bySL4M @WorldEdit @jerry256cs2\", 13975], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | G2 Esports [0:0] The One | PGL Major Singapore 2026: Stage 2 | BO3 | @yarushkin1, @Lampaaa & @cybercracken\", 6775], [\"dmitry_lixxx\", true, \"[MAJOR] G2 [0:0] 1W | PGL Major Singapore 2026 Stage 2 | !tg !winline !ЯО !ВТБ !avan\", 3175], [\"vovapain\", true, \"🔴 НЮХАО 👃 | !tg !bb !бк !лига\", 1600], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 14 | !tg !donate !winline !ggsel\", 1950], [\"keliencs\", true, \"Eternal Fire [0:0] Lynn Vision | PGL Major Singapore 2026 Stage 2 | @quefix_ !tg !fonbet\", 650], [\"blindzonexgod\", true, \"Самая чистая грязнулька на 7к авераге 🤗🤗 | !tg !мерч !bb\", 1375], [\"firiondhistory\", true, \"PROMO FIRI ! РОЗЫГРЫШ 6К! СЛИВ ГТА 6!ЧЕК ОПИСАНИЕ !6000 !промо !тг !донат\", 400], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0], [\"tixerok\", true, \"Позитив ✅ Скилл ✅ Юмор ✅ Скуф ✅ Грязнулька ✅\", 400]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴 G2 0:0 1w | PGL Major Singapore 2026 Stage 2 | @m3wsu !бот\", 34275], [\"bysl4m\", true, \"G2 [0:0] The One | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 2 | @bySL4M @WorldEdit @jerry256cs2\", 14300], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | G2 Esports [0:0] The One | PGL Major Singapore 2026: Stage 2 | BO3 | @yarushkin1, @Lampaaa & @cybercracken\", 6775], [\"dmitry_lixxx\", true, \"[MAJOR] G2 [0:0] 1W | PGL Major Singapore 2026 Stage 2 | !tg !winline !ЯО !ВТБ !avan\", 3175], [\"vovapain\", true, \"🔴 НЮХАО 👃 | !tg !bb !бк !лига\", 1600], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 14 | !tg !donate !winline !ggsel\", 1825], [\"keliencs\", true, \"Eternal Fire [0:0] Lynn Vision | PGL Major Singapore 2026 Stage 2 | @quefix_ !tg !fonbet\", 650], [\"blindzonexgod\", true, \"Самая чистая грязнулька на 7к авераге 🤗🤗 | !tg !мерч !bb\", 1375], [\"firiondhistory\", true, \"PROMO FIRI ! РОЗЫГРЫШ 6К! СЛИВ ГТА 6!ЧЕК ОПИСАНИЕ !6000 !промо !тг !донат\", 400], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0], [\"tixerok\", true, \"Позитив ✅ Скилл ✅ Юмор ✅ Скуф ✅ Грязнулька ✅\", 400]]"
  },
  "clips": [
   {
