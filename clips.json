@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T13:02:54Z",
+ "updated": "2026-11-29T13:03:09Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,65 +15,65 @@
     "name": "nix",
     "display": "twitch.tv/nix",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Team Yandex vs 1w Team bo3 0:1 BLAST SLAM IX Lower Bracket Final"
    },
    {
     "name": "strogo",
     "display": "twitch.tv/strogo",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "🔴 Imperial 1:1 PV | PGL Major Singapore 2026 Stage 2 | @m3wsu !бот"
    },
    {
     "name": "solo",
     "display": "twitch.tv/solo",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "🔴Team Yandex [0:1] 1W Team | BLAST SLAM IX: Playoffs w/ @геннадий @kyzko_doto @alberkaaaa !tg !BETBOOM !розыгрыш"
    },
    {
     "name": "bysl4m",
     "display": "twitch.tv/bysl4m",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Imperial [1:1] PVISION | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 2 | @bySL4M @WorldEdit @jerry256cs2"
    },
    {
     "name": "betboom_dota_ru",
     "display": "twitch.tv/betboom_dota_ru",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Team Yandex [0] vs [1] 1w Team | Bo3 | Final Day | BLAST SLAM IX | cast: @arszeeqq & @adekvat !предикты"
    },
    {
     "name": "cs2_paragon_ru",
     "display": "twitch.tv/cs2_paragon_ru",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "[RU] REDZONE | Imperial Esports [1:1] PVISION | PGL Major Singapore 2026: Stage 2 | BO3 | @little_cs, @siberiancaster & @Roma_roo"
    },
    {
     "name": "lalipinkcheeks",
     "display": "twitch.tv/lalipinkcheeks",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "работа"
    },
    {
     "name": "ravshann",
     "display": "twitch.tv/ravshann",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "🔴ПОКУПАЮ BENTLEY В PUBG MOBILE И СТАЛ ГОДЗИЛЛОЙ в 16:00  @darknessa666 @sabadun_top @coh_tv !пабг !бб !yota"
    },
    {
     "name": "leva2k",
@@ -276,7 +276,7 @@
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"nix\", false, \"\", 0], [\"strogo\", false, \"\", 0], [\"solo\", false, \"\", 0], [\"bysl4m\", false, \"\", 0], [\"betboom_dota_ru\", false, \"\", 0], [\"cs2_paragon_ru\", false, \"\", 0], [\"lalipinkcheeks\", false, \"\", 0], [\"ravshann\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"stintik\", false, \"\", 0], [\"daxak\", false, \"\", 0], [\"rostikfacekid\", false, \"\", 0], [\"blindzonexgod\", false, \"\", 0], [\"dyrachyo\", false, \"\", 0], [\"dmitry_lixxx\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"kerimch1k\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"zloyn\", false, \"\", 0], [\"raythis\", false, \"\", 0], [\"bezp\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"sh0kerix\", false, \"\", 0], [\"chopperinho\", false, \"\", 0], [\"mantaq\", false, \"\", 0], [\"blackufa\", false, \"\", 0], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"nix\", true, \"Team Yandex vs 1w Team bo3 0:1 BLAST SLAM IX Lower Bracket Final\", 0], [\"strogo\", true, \"🔴 Imperial 1:1 PV | PGL Major Singapore 2026 Stage 2 | @m3wsu !бот\", 0], [\"solo\", true, \"🔴Team Yandex [0:1] 1W Team | BLAST SLAM IX: Playoffs w/ @геннадий @kyzko_doto @alberkaaaa !tg !BETBOOM !розыгрыш\", 0], [\"bysl4m\", true, \"Imperial [1:1] PVISION | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 2 | @bySL4M @WorldEdit @jerry256cs2\", 0], [\"betboom_dota_ru\", true, \"Team Yandex [0] vs [1] 1w Team | Bo3 | Final Day | BLAST SLAM IX | cast: @arszeeqq & @adekvat !предикты\", 0], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Imperial Esports [1:1] PVISION | PGL Major Singapore 2026: Stage 2 | BO3 | @little_cs, @siberiancaster & @Roma_roo\", 0], [\"lalipinkcheeks\", true, \"работа\", 0], [\"ravshann\", true, \"🔴ПОКУПАЮ BENTLEY В PUBG MOBILE И СТАЛ ГОДЗИЛЛОЙ в 16:00  @darknessa666 @sabadun_top @coh_tv !пабг !бб !yota\", 0], [\"leva2k\", false, \"\", 0], [\"stintik\", false, \"\", 0], [\"daxak\", false, \"\", 0], [\"rostikfacekid\", false, \"\", 0], [\"blindzonexgod\", false, \"\", 0], [\"dyrachyo\", false, \"\", 0], [\"dmitry_lixxx\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"kerimch1k\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"zloyn\", false, \"\", 0], [\"raythis\", false, \"\", 0], [\"bezp\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"sh0kerix\", false, \"\", 0], [\"chopperinho\", false, \"\", 0], [\"mantaq\", false, \"\", 0], [\"blackufa\", false, \"\", 0], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0]]"
  },
  "clips": [
   {
