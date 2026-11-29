@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:35:00Z",
+ "updated": "2026-11-29T19:35:52Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -223,6 +223,50 @@
   "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"nix\", true, \"Team Yandex vs Team Liquid bo5 1:2 BLAST SLAM IX Grand Final\", 0], [\"deepins02\", true, \"[2021] | !winline !tg\", 0], [\"sasavot\", true, \"БИТВА/КУЛИНАРОВ | @shadowkekw @ivansport_ @narek_cr\", 0], [\"leb1ga\", true, \"⚡️РОЗПАКОВКА ПОДАРУНКІВ НА ДН!!!!\", 0], [\"solo\", true, \"🔴Team Yandex [1:2] Team Liquid | BLAST SLAM IX: Grand Final w/ @геннадий @kyzko_doto @vtunedota @ALOHADANCETV !tg !BETBOOM !розыгрыш\", 0], [\"bratishkinoff\", true, \"🔴 БАГАЮ БАГАНУЮ ГТА 🔴 ГЛАВА III 🔴 ДЕНЬ: я уже забыл какой 🔴\", 0], [\"betboom_dota_ru\", true, \"Team Liquid [2] vs [1] Team Yandex | Bo5 | Grand Final | BLAST SLAM IX | cast: @BLACKARHANGEL & @sheyl311 !предикты\", 0], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 14 @dmitry_lixxx | !tg !donate !winline !ggsel\", 0], [\"dawgonosik\", true, \"Фрэндслоп\", 0], [\"kopsteep\", true, \"игра где мы любим маму (никаких осков мам мамулечек)  !tg !bot\", 0], [\"stray228\", true, \"Team Yandex [0:2] Team Liquid | BLAST SLAM IX: Grand Final !tg !bb !wow !воппер\", 0], [\"dyrachyo\", true, \"Team Liquid [2:1] Team Yandex bo5 BLAST SLAM IX Grand Final /w @gpkdota21 @dkfogas1 @Stray228 | !bb !tg\", 0], [\"silvername\", true, \"Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ  // !forever !wowinfo !мета !аддоны !гильдия !тг\", 0], [\"rejiboi\", true, \"давай воровать машинки 6, 12 серия | фармим 1.5кк и финал !tg\", 0], [\"chopperinho\", true, \"Какой-то день прохождения Дарк Соулс Три  | !bb !tg !yt\", 0], [\"blackrabbit342\", true, \"liquid yandex 2 0 финал BLAST и потом долгий гринд... !bb\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 0. Оцениваем обстановку https://t.me/fakerstream\", 0], [\"mantaq\", true, \"Liquids x Yandex | Grand-Finale | BLAST SLAM IX | !tg !bb | Единственный ученик додепса на твиче\", 0], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", true, \"GTA VI ★★★★★★ РЕЛИЗ (2026) 【#8.5】(ВИТУБ)\", 0], [\"Okisebi\", true, \"🔴 LIVE! - GTA 6 erkunden!\", 0]]"
  },
  "clips": [
+  {
+   "id": "2026-11-29_19-29-26_leva2k",
+   "file": "2026-11-29_19-29-26_leva2k.mp4",
+   "url": "https://github.com/qwied/TikTokAuto/releases/download/clips-2026-11-29/2026-11-29_19-29-26_leva2k.mp4",
+   "preview": "https://qwied.github.io/TikTokAuto/preview/2026-11-29_19-29-26_leva2k.mp4",
+   "thumb": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAgAAAQABAAD//gAQTGF2YzYyLjExLjEwMAD/2wBDAAgODhAOEBMTExMTExYVFhcXFxYWFhYXFxcZGRkdHR0ZGRkXFxkZHBwdHSAhIB4eHR4hISMjIyoqKCgxMTI8PEj/xACSAAADAAMBAQAAAAAAAAAAAAABAAIDBAUGBwEBAQEBAQEAAAAAAAAAAAAAAAECAwQFEAEAAgIABAMEBA0FAAMBAAAAAQIRAyEEEjFBURNxBWGBkSIysRTRYjMVNELhsrOhgnNSo9MGwdLycqIRAQEAAgEEAQQDAQEBAAAAAAABAhESMQNRIUFhcROxIoGRMtLR/8AAEQgB4AEOAwEiAAIRAAMRAP/aAAwDAQACEQMRAD8A+BKSLTKkqCAIKSAgIApC0AMKTCgAwIAoBACYMhAKASCFJUACAgKsJbsdmbdNT21MSGJb6bdmNt8WihaHVyUSQEQERiEkVQQIAQEAEBAFJUkCpCwAiAKASIAQpIqiSCRAQJJAW7Xs0m7Tsxl0bxZAnssJ7OUda5yFz3Q9DziIQIEQERjJIqggUgIKSAgIApIkErSoABSZBZIiFC0CqJIiZEyRSSQFsRbDXUlWemx1h1MIwzpvaZQuUS6OZghCkCICIxgJFUAgAgSBICBMkgAwTACEkyChTClQoZGMFgSgEkZAUiAgVIWAjAFlsyhcoaYTCggQIgIISoAUBICQEEiCgAkgTBIEyJAwtEKVChaRRgkoEBAQiAgRARSIlzbCUqS6MUBSoCICIgBCRRAYAFEkEqAQCCSBJICSQCFohYhAQUJIooAIAJJAiAgJJYbKVA2zUiAiEQERBJFICAKICACAgBJAkQASSALY2QQgIARSoUAEgSSBEFR3AC6VdUTCp1Rh5+cduNc1LJbgxu8cqkQFUIgIgTHFLPeMSwCkBABEBABAgAgICAgAwSQBbGuAEkiAICAEkUiBAjAEHa13rEcTfZXHBxweX8c3t6OfplliZPBjemOFSICqEQINnbDTdK8cHNVISSiiICAEkAEBAQJASSAKhIwCiSIAgQAQEUkkCSQUQLLTJ4MbJCFiVAgKoIQIA6U9nLnu6rm27qzGMFQrpmUaAsnTODFQQMQy4iFIrH0wyelIxC8WQas1mENzjVgsoxElUAYIQCySIBJAkkUkgAkkQSSjTLDGBCpEBaQkQRGza+GrackoujEsvVaRrXxXwhGk5FEkFZVEowzRWQH5Ki0sUxgEVsdXwHorbtmJYuqY78WWLY8Zj+oMNtXSwTSYdfOYY5rjsbTTjhDavTyarbKySIBJAgpIpIgAkkQSukZtEO9+C1xEuOecw6uuOFy6PPF0tuqKudMN43lNs2aQSW2VAIADLWufYu9WSI4Mb26WcboGOVTOGFWVjEZSoB7NrqiIYIjKJlFVM5DCWz3gGBRngUGatsd4bdbRLU4T3TE4kGxdzNkYs6tuMNK1c8PEg1CS6MCAgIKVJFJJUEkoiqziYl6D8IiYiHnXoeSinV9bDyd6TW78PV2t715am2/VLm27vQc70dUdOHAv3dO1/wAxnudaxAIPQ4KAlB1uY1xSYxPyabPaczlqzKNb2mQIoCuIY2enGQZZiIju1MZbVomfYwdMsqDJWU4bmquIm30CsFsNdm8ZYRF5ZK8ZYobNO4NiYzVodpdK2Yc/HFFatvtShlv9pidXMSSIUiQAkiiSQLarfpajPWGMm8WabzaeLFdSLrCsIEtMCSQbdpYFSxstMkK7sLKAMkThihlFZq2jyXPTPwRFcV4pZAw2InEBSuW1NMVRvTnyxs9onLP6U5Ea1Ybda+Kq1bGMQDBsmI8Gjbg3LTDUkRrbPCWFn2doazpHOiIFQkQACSBEBAHpeXvr9LHDPi807vKRXE5efuzcentXWX3c6e8sNm3ux1zhpS6RyvWsZJdHMssQEQz1aZYVYNOMexsdHDLm6tVcRkgIuIjzZYjqliht1t4RCKNuKIhm6WWtcyw3I3OX18XYvy+In2MvKaomYemtoi01rHyhy29cnp4uOStMdWAtTp7w+g31xFYr5Q89t0RM+RKzcdPKzENS8+UO7s0xXxcTZw4OjhY0bXiQrrtstFa8ZtPAzh9B91cpSlI2zib28+1S3Uawx5Vq190aZp03zNsfa8pfONlPT2XpnPTaa59kvte2/pxa8TnprMz8ofEuN7TPjMzM/Mwtu9t97GTWoxi2fSlfou248emmW76I+ibhpoFu+kPpJuGmiW96UNS0YldiG/rtNWg6lcdKWbJdNfZMTPCJ+ZrWJHZLDE4XWg21zDF0y24uM2VGvDYq1hzhpKx1nEvR8rEbKT7XnHY5HZ07Oie1vvYdcb7bl+TmJzHGJa08taO8S9zriJb/AKcY7d3Pb2cJXz2OX4MNdVqz2e//AAWPDBpynnGU2n43lK6OqOze18ri2PN62vK4xj7nSjl4jj4sbamDmcvy0xiHoa0ivaIRH1WTLjXqkYrxEuRtp5OtaXP2zwRnLo8rzExGeLytrcXrN2u2ycQ4vM8t+DU6rYmbdodsffp4svLkUjr21jviX1TXMUrFp4eVXzfladp87Q+nR07Ir+Tx/cdzrrw69nzflyvefMV0cpfMYvtjorHt7zPyfJa4iXrvfu2dm+tYiZisccec/ueMy6Yz08/dy3l9m/F4Z44tCOMBxhrTjt0OyZa0bJZ4vEppVESyp8HNu6M8IaE8WolazcicQy1pEQw3dXNgmcpV0q6Eb1URKw6TgTVSSRkFRmJiYBSo+g8nv9akW8Y4W9r0dZfNvdu309vTPa/D5+D6Prcso+jhluNytm1WYYIqyxDk9G2z1MnVlgiGaKyy6Qr8FxUZq5q05lr24tm0NO2ytfFHKscxWkTMvn/M32c9zMUpx8I8ojxmXZ94c1MVxHjwj4t3kOU/BtfVb85fjP5Mf6fxvVj/AAnL5+Hlv87xnT5an4PGvoiP2cRl2o2zWs47hsjg0cuHV16MHpRszM8Zee5vlYjjEPVapc/m5gxt2xlJp4XpxwSu05mQe189GD0rWqMP1oZ638wTwTS7ZrzExwaENhmpMVnjGYZ0u2HLH0zL0NddLRmGT0qtaXlpx6ac929Gmrd6YgJhdM8q5ltdXLtWc8Id+cIxC6XlXA6beSvTnyd3EDwTRy+jzLapbFbRis9UY4+Hxj4tcGoyyREw9Py/vO2vFdkTaPPx/e4tNlbcLx8/xt2eVtMdUdp7eU+xrUqzK4vf8vz2nZ2tHsnhLqTeI8eD5jr1X7RbHwn/AMbFtuzT9uMx5xmP3OPDxXrnd8vpVdkebZ9SPN86/SsdGJ15nz6nP9W+232LWz2ibzEM/jy8On5Z930y/O6df2r19meLmz7y6/sVmzyFtG+I/Va1+Ocz96615vGIrEfR+NOH2/1n8l+r0d92y/2rdP5McZa8RbvaYiI4zM+Tm11c7E5xXPymf62afVzPMbY5a1ppM94tWKxjxnhPHh2804fWJz+l26vJaY5vbPMWj6lJxrie2Y8fl9700jWtNOuuukYrWMR+P5ocMru/p6cZxn1+WC/FyvGfY6Vp7uZ+ze30MsVi6+muXmea5jqzEeP3BzHM5+rXwcXOZd8Mfl5s8/gYUA5eh5ScpOAJZIggEKIiMlLzSeH0OzW8WjMOE2dV+mfhKjq5Y5k5YZlUSCSoopKDhhhYMtIZ43bKRitpx5eH0MaZUdbl+YttvWk9MZ4ZejnleY6Zj6tomO3V+OHgYmazmOGOMPf8tz9dtYi09N/KfH2G664TF3+S5PRbTWuzVSZiMTOOOfb3YNvuyazM6p6q/wCi3ePZb8bf5K0zl25nDhcrH0ZhLHmaW3aoxeLREcMWjP8AXyY55iue1fueovNprnLn12fWmOmJ+Scp4Yvby8uXHNVjxr9OWC8W5nbpvWts0vEzfpmKxXxjM9/hEPV12U8IiPlCbWym5OkWYX5rVmrFbg2JnEOXs2fFxat01dtp7R3ng5nP766NXp1n68+Hl8XN5rnppfGvv5+Xs+LzE2teZmZzM95l2xxeTLPwlYF6HkE4JBSmPIgrIgoQiSBkpMCupSeqFTWWjS/Q252SqHpkMMU7ZY/UlUbODiWt6kn1JBzRAWWgBQCMEqicTEqmEjT7NyMx6dbR4xE/S7t4iXxrlfeO7lY6YxavlPh7JdOffW21vrUjp8omcuVxtfTx72Oo+i7NlYjprxnxlipNa93mNHO6tkZpEz5xPg6EbJt2jDnqu27lN/DqWvSezX9Tj3RGfCOPmx3+MsOFo7d0Vju8bzXOd4rPH7v3sHPc3Fp6Nc8I7y87l2mLyZZr9osZdnnZAykQORwrCgDCwECIEQRAgAwAii2InMMC6ArAYWWkTg4URHNEiyogJAMIwygKxjgqA0vfTaLVnEvW6fekYjrrj4xxeSBLNukyse9/SumI7zPyef5n3hfdwr9WP6uEDPGRbnaSKm3JKsCQOFAoAIgIVoUoAkEFEkAUlYomohAMuS1uo9cNI2TlrdcHrgGEQBlVkFCEkQSDIRUoZUSCREqgQJFACJVQEBQWAiIkSQJIgSICpZGOFgsUqBztmYtLDxb94zLDhFa3E8W1g4BQEVZMKBQqVYUgRR4+Q8QAcmQEEQJEEiIgkFpABJARKgABSBWSAJlbFIqlIUC1IEESkRQDASsJFYFJUqCKSCznAZMSIyZ4JiYwEzxXMASQAQFIFSFASlYJIkBECAEiAkEzOBQmcMcI7sgKFJyDIEzwAJ48AGvZZxgUUplSZBgFAqixRkcgoUiBUAKiykUFpAAKkkBHKSChSQWQECQIC1LTmWW9scPGUV1Wt2RpA8UdMxOJZIVFcVYUQDDIjKgUSUUUKSDXJBUEUkFlJBZSIihQIqiAiCQIEgQUQEFQKBFWx2tFfaNrRWGnWJ2WRWzqpOy2Zel1a4hr6dcQ7FauOVenHFgty2vb9qOPnHdg/R2vwtZ1oZXLnXfhPDyezk9lPs/Whp+js/0S9tMNe0rO5Wb2o8balq94wfBvcxfqthoPRLuPHlNUSS0yUKY5nAB0yemXsP0n+T/t8v8A8QfpT8n/AGuX/wCJ24/VeGfnD/b/AOXj+mUPd6uarzVopelbVmaxaJ16onFrRXNba6VmLRnMeDx+/X6W29O/Ta1fonDFmmbLjdXXubmvbUEBZCICAkCChSICCQBZSoBIEBMz0xkM4atrZBEzNpdfRrc/TTM5el1Uc7XbGbb2uuIb8RhhrwbOXkte6QqgEzLDqu08HH3X6Yls32Yh5Tdv678O0OmM25Z5agTOZSAvY+YIgVAlrbJ7NiWpfuivR81TVWa9HHPlMY4cPpZJ16fQ6uPV9rGY6vL6HPtSYa72O19fDsch+ej+z+ZRzue/Wd3+W/8AFLo8h+ej+z+ZRzue/Wd3+W/8UuWTln1w+2X7csUi5MKIEFFIgopABEABSkKAQyGWCZyKbTlERNpwnvLtadXT7ZZak22dGrEO1WMMVIw2oeXKvdjNLVnBhhvbDk7M02a178GpbbFYzM4cDdzE7OEcI+90mO3LLPS+Y5jq+rXs5SkvVJp4rdt2JzC2vrbDTmoQEES0J7y3paCK+u/9g1cjG/r5S0YtE9dIia9F4+ExGM+T5zL7f/27TrrfTtiIi14tFvj04xM/Th8St3eqdI9efw6nIfno/s/mUczn/wBZ3f5b/wAUunyH56P7P5lHL5/9Z3f5b/xSxk8ufXD7ZftyhSXJlkKSIspEBBOQBZSoBAMscyBmUF0NGrP1p7eCNK0av2p+Tua4NNfU69dcRDjlXpxjFWotmZxDnXtEPP1eroyzbDibuZivxlrb+YntVx+7vji82efhlte154oKnZ5gTK0CMlPtNxz4nExLpz3BIEFRilptuezURX0b3p7z2+8dvqbMRwxWsdq18o/9l5KXbnkd0/8A02//AAGvu7bae1p9lL/feK1j5y9unqy/qf3P/oe7qTbdH/6pH/8AcWn6IrMvPc1eNm7ZaP2r2n6ZmXpt2/VyeqdeuYtstE1mazmNcT9r637V7dpmOERwh4q05lwyryZWZWa6Sa35SSXMKkkFZABAiSAhkEgUln1a522x9KKrVq65zPZ6ClZnGIZa6oiYjydrXTHgxa6yNGvXXvDcjZlsXxhxpnEvPXpnpk27Yr3nDzOzmeu3DsxcztnZaYjtDnOuOLjnnv0zXnMpQyuzgRAUFIIKhdOJzET8HMb2v7IjImVpkGFgmuGylFf/2Q==",
+   "size": 39440658,
+   "duration": 69.8,
+   "channel": "leva2k",
+   "display": "twitch.tv/leva2k",
+   "platform": "twitch",
+   "title": "ИЗОЛЯЦИЯ ДЕНЬ 14 | !tg !donate !winline !ggsel",
+   "score": 96.0,
+   "hashtags": [
+    "#leva2k",
+    "#twitch",
+    "#рек",
+    "#рекомендации",
+    "#fyp",
+    "#foryou",
+    "#viral",
+    "#прикол",
+    "#смешно",
+    "#хайп",
+    "#стрим",
+    "#клипы",
+    "#стример"
+   ],
+   "caption": "«Кошки надо еще, да? Кошки? Да, Мамура сказал, что купим вот -раз кошки своих.» — twitch.tv/leva2k",
+   "subs": {
+    "lang": "ru",
+    "words": 140,
+    "aligned": true,
+    "lip_gate": false,
+    "speech_pct": 70,
+    "ok": true,
+    "hook": "Кошки надо еще, да? Кошки? Да, Мамура сказал, что купим вот -раз кошки своих.",
+    "peakcut": true
+   },
+   "src": "",
+   "start": 0,
+   "created": 1795980923,
+   "gh": true
+  },
   {
    "id": "2026-11-24_10-08-17_dmitry_lixxx",
    "file": "2026-11-24_10-08-17_dmitry_lixxx.mp4",
