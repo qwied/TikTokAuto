@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T06:34:42Z",
+ "updated": "2026-11-29T06:34:57Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,57 +15,57 @@
     "name": "strogo",
     "display": "twitch.tv/strogo",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 18299,
+    "title": "🔴 100 Thieves vs Nemiga | PGL Major Singapore 2026 Stage 2 | !бот"
    },
    {
     "name": "bysl4m",
     "display": "twitch.tv/bysl4m",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 7367,
+    "title": "100 Thieves vs Nemiga | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 2 | @FANAT_ROCKA @xryst_t"
    },
    {
     "name": "leva2k",
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 1686,
+    "title": "ИЗОЛЯЦИЯ ДЕНЬ 14 | !tg !donate !winline !ggsel"
    },
    {
     "name": "dmitry_lixxx",
     "display": "twitch.tv/dmitry_lixxx",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 1647,
+    "title": "[MAJOR] 100T vs Nemiga | BO1 | PGL Major Singapore 2026 Stage 2  | !tg !winline !ЯО !ВТБ !avan"
    },
    {
     "name": "vovapain",
     "display": "twitch.tv/vovapain",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 993,
+    "title": "🔴 НЮХАО 👃 | !tg !bb !бк !лига"
    },
    {
     "name": "keliencs",
     "display": "twitch.tv/keliencs",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 839,
+    "title": "NIP vs MIBR | BO1 | PGL Major Singapore 2026 Stage 2 | @quefix_ !tg !fonbet"
    },
    {
     "name": "cs2_paragon_ru",
     "display": "twitch.tv/cs2_paragon_ru",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 4294,
+    "title": "[RU] REDZONE | 100 Thieves [0:0] Nemiga Gaming | PGL Major Singapore 2026: Stage 2 | BO1 | @yarushkin1, @Lampaaa & @cybercracken"
    },
    {
     "name": "welovegames",
@@ -124,7 +124,7 @@
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", false, \"\", 0], [\"bysl4m\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"dmitry_lixxx\", false, \"\", 0], [\"vovapain\", false, \"\", 0], [\"keliencs\", false, \"\", 0], [\"cs2_paragon_ru\", false, \"\", 0], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴 100 Thieves vs Nemiga | PGL Major Singapore 2026 Stage 2 | !бот\", 18300], [\"bysl4m\", true, \"100 Thieves vs Nemiga | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 2 | @FANAT_ROCKA @xryst_t\", 7375], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 14 | !tg !donate !winline !ggsel\", 1675], [\"dmitry_lixxx\", true, \"[MAJOR] 100T vs Nemiga | BO1 | PGL Major Singapore 2026 Stage 2  | !tg !winline !ЯО !ВТБ !avan\", 1650], [\"vovapain\", true, \"🔴 НЮХАО 👃 | !tg !bb !бк !лига\", 1000], [\"keliencs\", true, \"NIP vs MIBR | BO1 | PGL Major Singapore 2026 Stage 2 | @quefix_ !tg !fonbet\", 850], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | 100 Thieves [0:0] Nemiga Gaming | PGL Major Singapore 2026: Stage 2 | BO1 | @yarushkin1, @Lampaaa & @cybercracken\", 4300], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0]]"
  },
  "clips": [
   {
