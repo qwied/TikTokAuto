@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T16:37:38Z",
+ "updated": "2026-11-29T16:37:50Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -12,20 +12,20 @@
     "title": ""
    },
    {
-    "name": "nix",
-    "display": "twitch.tv/nix",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "Team Yandex vs Team Liquid bo5 0:1 BLAST SLAM IX Grand Final"
-   },
-   {
     "name": "shadowkekw",
     "display": "twitch.tv/shadowkekw",
     "platform": "twitch",
     "live": true,
     "viewers": 0,
     "title": "БИТВА/КУЛИНАРОВ @sasavot @ivansport_ @Narek_Cr 👉 !тг !betboom !торнадо !РО !yota"
+   },
+   {
+    "name": "nix",
+    "display": "twitch.tv/nix",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 0,
+    "title": "Team Yandex vs Team Liquid bo5 0:1 BLAST SLAM IX Grand Final"
    },
    {
     "name": "leb1ga",
@@ -44,68 +44,52 @@
     "title": "🔴Team Yandex [0:1] Team Liquid | BLAST SLAM IX: Grand Final w/ @геннадий @kyzko_doto @vtunedota !tg !BETBOOM !розыгрыш"
    },
    {
-    "name": "ravshann",
-    "display": "twitch.tv/ravshann",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
     "name": "betboom_dota_ru",
     "display": "twitch.tv/betboom_dota_ru",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Team Liquid [1] vs [0] Team Yandex | Bo5 | Grand Final | BLAST SLAM IX | cast: @BLACKARHANGEL & @sheyl311 !предикты"
    },
    {
     "name": "5opka",
     "display": "twitch.tv/5opka",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг"
+   },
+   {
+    "name": "renatko",
+    "display": "twitch.tv/renatko",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 0,
+    "title": "🔴 ROB RUN w @RavshanN @steel @col4k @tamaev | !бб"
    },
    {
     "name": "blackufa",
     "display": "twitch.tv/blackufa",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ВВХ! Вечер Всратых Хорроров! С печеньками"
    },
    {
     "name": "leva2k",
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ИЗОЛЯЦИЯ ДЕНЬ 14 | !tg !donate !winline !ggsel"
    },
    {
     "name": "stintik",
     "display": "twitch.tv/stintik",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "deko",
-    "display": "twitch.tv/deko",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "morphe_ya",
-    "display": "twitch.tv/morphe_ya",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "title": "детроит, но выбор делает чат 2"
    },
    {
     "name": "daxak",
@@ -113,39 +97,71 @@
     "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": ""
+    "title": "коч сессия с вичблейдом     !фонбет !бусти !заказ!розыгрыш"
    },
    {
-    "name": "chopperinho",
-    "display": "twitch.tv/chopperinho",
+    "name": "morphe_ya",
+    "display": "twitch.tv/morphe_ya",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 0,
+    "title": "ВПЕРВИЕ ХОЛОУ НАЙТ (без гайдов!) ДЕНЬ ТРИ | !tg !winline !мышки !wb"
+   },
+   {
+    "name": "deko",
+    "display": "twitch.tv/deko",
     "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "blindzonexgod",
-    "display": "twitch.tv/blindzonexgod",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "title": "prem w/ @tankzor | !bb"
    },
    {
     "name": "dyrachyo",
     "display": "twitch.tv/dyrachyo",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Team Liquid [1:0] Team Yandex bo5 BLAST SLAM IX Grand Final /w @gpkdota21 @torontotokyo17 | !bb !tg"
    },
    {
-    "name": "ghostik",
-    "display": "twitch.tv/ghostik",
+    "name": "chopperinho",
+    "display": "twitch.tv/chopperinho",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 0,
+    "title": "ОБСУЖДАЕМ МАЖОР --> ДЕМКА ПЕРФОМАНСА ДЕВАЙСА | !bb !tg !yt"
+   },
+   {
+    "name": "keliencs",
+    "display": "twitch.tv/keliencs",
     "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": ""
+    "title": "WW vs VP Academy | BO1 | CyberClash Season 3 Open Qualifier 1 | @strogo @m3wsu @hypetried @ryujincs1 | !tg !fonbet"
+   },
+   {
+    "name": "blackrabbit342",
+    "display": "twitch.tv/blackrabbit342",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 0,
+    "title": "финал BLAST и потом долгий гринд... !bb"
+   },
+   {
+    "name": "melharucos",
+    "display": "twitch.tv/melharucos",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 0,
+    "title": "SRU в GONKU"
+   },
+   {
+    "name": "exigent_wires",
+    "display": "twitch.tv/exigent_wires",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 0,
+    "title": "дропс + тарков голден коинс"
    },
    {
     "name": "raythis",
@@ -153,95 +169,39 @@
     "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": ""
+    "title": "БАН Трейда за ЭНЧАНТ! Элем Шаман WoW Forever 60 ЛвЛ! 2 День Пуш Р14! Новый WoW ● РЭЙВИС"
    },
    {
-    "name": "blackrabbit342",
-    "display": "twitch.tv/blackrabbit342",
+    "name": "ghostik",
+    "display": "twitch.tv/ghostik",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "🧐 Паблоси з @dendi (3-3) 🧐"
    },
    {
     "name": "bezp",
     "display": "twitch.tv/bezp",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "[EXCLUSIVE DROPS] Вотчпати турика !funpay"
    },
    {
     "name": "mainfinitytv",
     "display": "twitch.tv/mainfinitytv",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "exigent_wires",
-    "display": "twitch.tv/exigent_wires",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "deepins02",
-    "display": "twitch.tv/deepins02",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "bratishkinoff",
-    "display": "twitch.tv/bratishkinoff",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "renatko",
-    "display": "twitch.tv/renatko",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "melharucos",
-    "display": "twitch.tv/melharucos",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "dawgonosik",
-    "display": "twitch.tv/dawgonosik",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "stray228",
-    "display": "twitch.tv/stray228",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "title": "Почти  BIS PVE + 8  ранг, чил стрим, отвечаю на ваши вопросы по WOW."
    },
    {
     "name": "mantaq",
     "display": "twitch.tv/mantaq",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Liquids x Yandex | Grand-Finale | BLAST SLAM IX | !tg !bb | Единственный ученик додепса на твиче"
    },
    {
     "name": "welovegames",
@@ -298,9 +258,33 @@
     "live": false,
     "viewers": 0,
     "title": ""
+   },
+   {
+    "name": "stray228",
+    "display": "twitch.tv/stray228",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 0,
+    "title": "Team Yandex [0:0] Team Liquid | BLAST SLAM IX: Grand Final !tg !bb !wow !воппер"
+   },
+   {
+    "name": "bratishkinoff",
+    "display": "twitch.tv/bratishkinoff",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 0,
+    "title": "🔴 БАГАЮ БАГАНУЮ ГТА 🔴 ГЛАВА III 🔴 ДЕНЬ: я уже забыл какой 🔴"
+   },
+   {
+    "name": "dawgonosik",
+    "display": "twitch.tv/dawgonosik",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 0,
+    "title": "Фрэндслоп"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"nix\", true, \"Team Yandex vs Team Liquid bo5 0:1 BLAST SLAM IX Grand Final\", 0], [\"shadowkekw\", true, \"БИТВА/КУЛИНАРОВ @sasavot @ivansport_ @Narek_Cr 👉 !тг !betboom !торнадо !РО !yota\", 0], [\"leb1ga\", true, \"⚡️РОЗПАКОВКА ПОДАРУНКІВ НА ДН!!!!\", 0], [\"solo\", true, \"🔴Team Yandex [0:1] Team Liquid | BLAST SLAM IX: Grand Final w/ @геннадий @kyzko_doto @vtunedota !tg !BETBOOM !розыгрыш\", 0], [\"ravshann\", false, \"\", 0], [\"betboom_dota_ru\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"blackufa\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"stintik\", false, \"\", 0], [\"deko\", false, \"\", 0], [\"morphe_ya\", false, \"\", 0], [\"daxak\", false, \"\", 0], [\"chopperinho\", false, \"\", 0], [\"blindzonexgod\", false, \"\", 0], [\"dyrachyo\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"raythis\", false, \"\", 0], [\"blackrabbit342\", false, \"\", 0], [\"bezp\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"exigent_wires\", false, \"\", 0], [\"deepins02\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"renatko\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"stray228\", false, \"\", 0], [\"mantaq\", false, \"\", 0], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"shadowkekw\", true, \"БИТВА/КУЛИНАРОВ @sasavot @ivansport_ @Narek_Cr 👉 !тг !betboom !торнадо !РО !yota\", 0], [\"nix\", true, \"Team Yandex vs Team Liquid bo5 0:1 BLAST SLAM IX Grand Final\", 0], [\"leb1ga\", true, \"⚡️РОЗПАКОВКА ПОДАРУНКІВ НА ДН!!!!\", 0], [\"solo\", true, \"🔴Team Yandex [0:1] Team Liquid | BLAST SLAM IX: Grand Final w/ @геннадий @kyzko_doto @vtunedota !tg !BETBOOM !розыгрыш\", 0], [\"betboom_dota_ru\", true, \"Team Liquid [1] vs [0] Team Yandex | Bo5 | Grand Final | BLAST SLAM IX | cast: @BLACKARHANGEL & @sheyl311 !предикты\", 0], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг\", 0], [\"renatko\", true, \"🔴 ROB RUN w @RavshanN @steel @col4k @tamaev | !бб\", 0], [\"blackufa\", true, \"ВВХ! Вечер Всратых Хорроров! С печеньками\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 14 | !tg !donate !winline !ggsel\", 0], [\"stintik\", true, \"детроит, но выбор делает чат 2\", 0], [\"daxak\", false, \"коч сессия с вичблейдом     !фонбет !бусти !заказ!розыгрыш\", 0], [\"morphe_ya\", true, \"ВПЕРВИЕ ХОЛОУ НАЙТ (без гайдов!) ДЕНЬ ТРИ | !tg !winline !мышки !wb\", 0], [\"deko\", false, \"prem w/ @tankzor | !bb\", 0], [\"dyrachyo\", true, \"Team Liquid [1:0] Team Yandex bo5 BLAST SLAM IX Grand Final /w @gpkdota21 @torontotokyo17 | !bb !tg\", 0], [\"chopperinho\", true, \"ОБСУЖДАЕМ МАЖОР --> ДЕМКА ПЕРФОМАНСА ДЕВАЙСА | !bb !tg !yt\", 0], [\"keliencs\", false, \"WW vs VP Academy | BO1 | CyberClash Season 3 Open Qualifier 1 | @strogo @m3wsu @hypetried @ryujincs1 | !tg !fonbet\", 0], [\"blackrabbit342\", true, \"финал BLAST и потом долгий гринд... !bb\", 0], [\"melharucos\", true, \"SRU в GONKU\", 0], [\"exigent_wires\", true, \"дропс + тарков голден коинс\", 0], [\"raythis\", false, \"БАН Трейда за ЭНЧАНТ! Элем Шаман WoW Forever 60 ЛвЛ! 2 День Пуш Р14! Новый WoW ● РЭЙВИС\", 0], [\"ghostik\", true, \"🧐 Паблоси з @dendi (3-3) 🧐\", 0], [\"bezp\", true, \"[EXCLUSIVE DROPS] Вотчпати турика !funpay\", 0], [\"mainfinitytv\", true, \"Почти  BIS PVE + 8  ранг, чил стрим, отвечаю на ваши вопросы по WOW.\", 0], [\"mantaq\", true, \"Liquids x Yandex | Grand-Finale | BLAST SLAM IX | !tg !bb | Единственный ученик додепса на твиче\", 0], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0], [\"stray228\", true, \"Team Yandex [0:0] Team Liquid | BLAST SLAM IX: Grand Final !tg !bb !wow !воппер\", 0], [\"bratishkinoff\", true, \"🔴 БАГАЮ БАГАНУЮ ГТА 🔴 ГЛАВА III 🔴 ДЕНЬ: я уже забыл какой 🔴\", 0], [\"dawgonosik\", true, \"Фрэндслоп\", 0]]"
  },
  "clips": [
   {
