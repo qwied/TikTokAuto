@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:49:04Z",
+ "updated": "2026-11-29T07:49:07Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -20,12 +20,20 @@
     "title": "🔴 G2 vs 1w | PGL Major Singapore 2026 Stage 2 | @m3wsu !бот"
    },
    {
-    "name": "leva2k",
-    "display": "twitch.tv/leva2k",
+    "name": "bysl4m",
+    "display": "twitch.tv/bysl4m",
     "platform": "twitch",
     "live": true,
-    "viewers": 1870,
-    "title": "ИЗОЛЯЦИЯ ДЕНЬ 14 | !tg !donate !winline !ggsel"
+    "viewers": 9359,
+    "title": "NAVI vs Liquid | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 2 | @FANAT_ROCKA @xryst_t"
+   },
+   {
+    "name": "cs2_paragon_ru",
+    "display": "twitch.tv/cs2_paragon_ru",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 4990,
+    "title": "[RU] REDZONE | The MongolZ [0:0] FlyQuest | PGL Major Singapore 2026: Stage 2 | BO1 | @yarushkin1, @Lampaaa & @cybercracken"
    },
    {
     "name": "dmitry_lixxx",
@@ -34,6 +42,30 @@
     "live": true,
     "viewers": 2847,
     "title": "[MAJOR] The MongolZ vs FlyQuest | BO1 | PGL Major Singapore 2026 Stage 2 | !tg !winline !ЯО !ВТБ !avan"
+   },
+   {
+    "name": "leva2k",
+    "display": "twitch.tv/leva2k",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 1870,
+    "title": "ИЗОЛЯЦИЯ ДЕНЬ 14 | !tg !donate !winline !ggsel"
+   },
+   {
+    "name": "vovapain",
+    "display": "twitch.tv/vovapain",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 1690,
+    "title": "🔴 НЮХАО 👃 | !tg !bb !бк !лига"
+   },
+   {
+    "name": "keliencs",
+    "display": "twitch.tv/keliencs",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 1174,
+    "title": "The MongolZ vs FlyQuest | BO1 | PGL Major Singapore 2026 Stage 2 | @quefix_ !tg !fonbet"
    },
    {
     "name": "welovegames",
@@ -92,47 +124,15 @@
     "title": ""
    },
    {
-    "name": "bysl4m",
-    "display": "twitch.tv/bysl4m",
+    "name": "firiondhistory",
+    "display": "twitch.tv/firiondhistory",
     "platform": "twitch",
     "live": true,
-    "viewers": 9359,
-    "title": "NAVI vs Liquid | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 2 | @FANAT_ROCKA @xryst_t"
-   },
-   {
-    "name": "cs2_paragon_ru",
-    "display": "twitch.tv/cs2_paragon_ru",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 4990,
-    "title": "[RU] REDZONE | The MongolZ [0:0] FlyQuest | PGL Major Singapore 2026: Stage 2 | BO1 | @yarushkin1, @Lampaaa & @cybercracken"
-   },
-   {
-    "name": "vovapain",
-    "display": "twitch.tv/vovapain",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 1622,
-    "title": "🔴 НЮХАО 👃 | !tg !bb !бк !лига"
-   },
-   {
-    "name": "keliencs",
-    "display": "twitch.tv/keliencs",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 1174,
-    "title": "The MongolZ vs FlyQuest | BO1 | PGL Major Singapore 2026 Stage 2 | @quefix_ !tg !fonbet"
-   },
-   {
-    "name": "tixerok",
-    "display": "twitch.tv/tixerok",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 864,
-    "title": "Позитив ✅ Скилл ✅ Юмор ✅ Скуф ✅ Грязнулька ✅"
+    "viewers": 392,
+    "title": "PROMO FIRI ! РОЗЫГРЫШ 6К! СЛИВ ГТА 6!ЧЕК ОПИСАНИЕ !6000 !промо !тг !донат"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴 G2 vs 1w | PGL Major Singapore 2026 Stage 2 | @m3wsu !бот\", 28425], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 14 | !tg !donate !winline !ggsel\", 1875], [\"dmitry_lixxx\", true, \"[MAJOR] The MongolZ vs FlyQuest | BO1 | PGL Major Singapore 2026 Stage 2 | !tg !winline !ЯО !ВТБ !avan\", 2850], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0], [\"bysl4m\", true, \"NAVI vs Liquid | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 2 | @FANAT_ROCKA @xryst_t\", 9350], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | The MongolZ [0:0] FlyQuest | PGL Major Singapore 2026: Stage 2 | BO1 | @yarushkin1, @Lampaaa & @cybercracken\", 5000], [\"vovapain\", true, \"🔴 НЮХАО 👃 | !tg !bb !бк !лига\", 1625], [\"keliencs\", true, \"The MongolZ vs FlyQuest | BO1 | PGL Major Singapore 2026 Stage 2 | @quefix_ !tg !fonbet\", 1175], [\"tixerok\", true, \"Позитив ✅ Скилл ✅ Юмор ✅ Скуф ✅ Грязнулька ✅\", 875]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴 G2 vs 1w | PGL Major Singapore 2026 Stage 2 | @m3wsu !бот\", 28425], [\"bysl4m\", true, \"NAVI vs Liquid | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 2 | @FANAT_ROCKA @xryst_t\", 9350], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | The MongolZ [0:0] FlyQuest | PGL Major Singapore 2026: Stage 2 | BO1 | @yarushkin1, @Lampaaa & @cybercracken\", 5000], [\"dmitry_lixxx\", true, \"[MAJOR] The MongolZ vs FlyQuest | BO1 | PGL Major Singapore 2026 Stage 2 | !tg !winline !ЯО !ВТБ !avan\", 2850], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 14 | !tg !donate !winline !ggsel\", 1875], [\"vovapain\", true, \"🔴 НЮХАО 👃 | !tg !bb !бк !лига\", 1700], [\"keliencs\", true, \"The MongolZ vs FlyQuest | BO1 | PGL Major Singapore 2026 Stage 2 | @quefix_ !tg !fonbet\", 1175], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0], [\"firiondhistory\", true, \"PROMO FIRI ! РОЗЫГРЫШ 6К! СЛИВ ГТА 6!ЧЕК ОПИСАНИЕ !6000 !промо !тг !донат\", 400]]"
  },
  "clips": [
   {
