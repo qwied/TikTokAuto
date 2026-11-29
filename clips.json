@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T23:02:32Z",
+ "updated": "2026-11-29T23:07:12Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -39,7 +39,7 @@
     "name": "betboom_dota_ru",
     "display": "twitch.tv/betboom_dota_ru",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
     "title": "ПОВТОР BLAST SLAM IX | Final Day"
    },
@@ -188,7 +188,7 @@
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"nix\", true, \"Team Yandex vs Team Liquid bo5 2:3 BLAST SLAM IX Grand Final w/ Alagon, @malr1ne_dota\", 0], [\"solo\", false, \"🔴Team Yandex [2:2] Team Liquid | BLAST SLAM IX: Grand Final w/ @icebergdoto @kyzko_doto @vtunedota !tg !BETBOOM !розыгрыш\", 0], [\"bratishkinoff\", true, \"🔴 БАГАЮ БАГАНУЮ ГТА 🔴 ГЛАВА III 🔴 ДЕНЬ: я уже забыл какой 🔴\", 0], [\"betboom_dota_ru\", true, \"ПОВТОР BLAST SLAM IX | Final Day\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 15 | !tg !donate !winline !ggsel\", 0], [\"stray228\", true, \"УЧУ ИГРАТЬ НА МИДЕ, ТАЩУ КАТКИ В СОЛО НА ХАЙП ПТС !tg !bb !wow !воппер\", 0], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг\", 0], [\"dyrachyo\", false, \"Team Liquid [3:2] Team Yandex bo5 BLAST SLAM IX Grand Final /w @gpkdota21 @Stray228 | !bb !tg\", 0], [\"silvername\", false, \"Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ  // !forever !wowinfo !мета !аддоны !гильдия !тг\", 0], [\"kopsteep\", false, \"\", 0], [\"dawgonosik\", true, \"Фрэндслоп\", 0], [\"rejiboi\", true, \"давай воровать машинки 6, 12 серия | финал 99% !tg\", 0], [\"znat51\", true, \"пока все хайпят на гта , мы играем на фасике - !тг !vip !дс !донат !музыка\", 0], [\"blackrabbit342\", true, \"liquid yandex 2 0 финал BLAST и потом долгий гринд... !bb\", 0], [\"mantaq\", false, \"Liquids x Yandex | Grand-Finale | BLAST SLAM IX | !tg !bb | Единственный ученик додепса на твиче\", 0], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"nix\", true, \"Team Yandex vs Team Liquid bo5 2:3 BLAST SLAM IX Grand Final w/ Alagon, @malr1ne_dota\", 0], [\"solo\", false, \"🔴Team Yandex [2:2] Team Liquid | BLAST SLAM IX: Grand Final w/ @icebergdoto @kyzko_doto @vtunedota !tg !BETBOOM !розыгрыш\", 0], [\"bratishkinoff\", true, \"🔴 БАГАЮ БАГАНУЮ ГТА 🔴 ГЛАВА III 🔴 ДЕНЬ: я уже забыл какой 🔴\", 0], [\"betboom_dota_ru\", false, \"ПОВТОР BLAST SLAM IX | Final Day\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 15 | !tg !donate !winline !ggsel\", 0], [\"stray228\", true, \"УЧУ ИГРАТЬ НА МИДЕ, ТАЩУ КАТКИ В СОЛО НА ХАЙП ПТС !tg !bb !wow !воппер\", 0], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг\", 0], [\"dyrachyo\", false, \"Team Liquid [3:2] Team Yandex bo5 BLAST SLAM IX Grand Final /w @gpkdota21 @Stray228 | !bb !tg\", 0], [\"silvername\", false, \"Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ  // !forever !wowinfo !мета !аддоны !гильдия !тг\", 0], [\"kopsteep\", false, \"\", 0], [\"dawgonosik\", true, \"Фрэндслоп\", 0], [\"rejiboi\", true, \"давай воровать машинки 6, 12 серия | финал 99% !tg\", 0], [\"znat51\", true, \"пока все хайпят на гта , мы играем на фасике - !тг !vip !дс !донат !музыка\", 0], [\"blackrabbit342\", true, \"liquid yandex 2 0 финал BLAST и потом долгий гринд... !bb\", 0], [\"mantaq\", false, \"Liquids x Yandex | Grand-Finale | BLAST SLAM IX | !tg !bb | Единственный ученик додепса на твиче\", 0], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0]]"
  },
  "clips": [
   {
