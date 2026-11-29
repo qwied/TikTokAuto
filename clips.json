@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:50:09Z",
+ "updated": "2026-11-29T07:50:22Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -127,12 +127,12 @@
     "name": "tixerok",
     "display": "twitch.tv/tixerok",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 864,
+    "title": "Позитив ✅ Скилл ✅ Юмор ✅ Скуф ✅ Грязнулька ✅"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴 G2 vs 1w | PGL Major Singapore 2026 Stage 2 | @m3wsu !бот\", 28425], [\"bysl4m\", true, \"G2 [0:0] The One | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 2 | @FANAT_ROCKA @xryst_t\", 9350], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | The MongolZ [0:0] FlyQuest | PGL Major Singapore 2026: Stage 2 | BO1 | @yarushkin1, @Lampaaa & @cybercracken\", 5000], [\"dmitry_lixxx\", true, \"[MAJOR] The MongolZ vs FlyQuest | BO1 | PGL Major Singapore 2026 Stage 2 | !tg !winline !ЯО !ВТБ !avan\", 2850], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 14 | !tg !donate !winline !ggsel\", 1875], [\"vovapain\", true, \"🔴 НЮХАО 👃 | !tg !bb !бк !лига\", 1700], [\"keliencs\", true, \"The MongolZ vs FlyQuest | BO1 | PGL Major Singapore 2026 Stage 2 | @quefix_ !tg !fonbet\", 1175], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0], [\"tixerok\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴 G2 vs 1w | PGL Major Singapore 2026 Stage 2 | @m3wsu !бот\", 28425], [\"bysl4m\", true, \"G2 [0:0] The One | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 2 | @FANAT_ROCKA @xryst_t\", 9350], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | The MongolZ [0:0] FlyQuest | PGL Major Singapore 2026: Stage 2 | BO1 | @yarushkin1, @Lampaaa & @cybercracken\", 5000], [\"dmitry_lixxx\", true, \"[MAJOR] The MongolZ vs FlyQuest | BO1 | PGL Major Singapore 2026 Stage 2 | !tg !winline !ЯО !ВТБ !avan\", 2850], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 14 | !tg !donate !winline !ggsel\", 1875], [\"vovapain\", true, \"🔴 НЮХАО 👃 | !tg !bb !бк !лига\", 1700], [\"keliencs\", true, \"The MongolZ vs FlyQuest | BO1 | PGL Major Singapore 2026 Stage 2 | @quefix_ !tg !fonbet\", 1175], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0], [\"tixerok\", true, \"Позитив ✅ Скилл ✅ Юмор ✅ Скуф ✅ Грязнулька ✅\", 875]]"
  },
  "clips": [
   {
