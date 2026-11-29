@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T06:19:34Z",
+ "updated": "2026-11-29T06:19:48Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -39,28 +39,28 @@
     "name": "bysl4m",
     "display": "twitch.tv/bysl4m",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5977,
+    "title": "100 Thieves vs Nemiga | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 2 | @FANAT_ROCKA @xryst_t"
    },
    {
     "name": "vovapain",
     "display": "twitch.tv/vovapain",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 670,
+    "title": "🔴 НЮХАО 👃 | !tg !bb !бк !лига"
    },
    {
     "name": "keliencs",
     "display": "twitch.tv/keliencs",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 628,
+    "title": "NIP vs MIBR | BO1 | PGL Major Singapore 2026 Stage 2 | @quefix_ !tg !fonbet"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 14 | !tg !donate !winline !ggsel\", 1725], [\"strogo\", true, \"🔴 100 Thieves vs Nemiga | PGL Major Singapore 2026 Stage 2 | !бот\", 15375], [\"dmitry_lixxx\", true, \"[MAJOR] 100T vs Nemiga | BO1 | PGL Major Singapore 2026 Stage 2  | !tg !winline !ЯО !ВТБ !avan\", 1200], [\"bysl4m\", false, \"\", 0], [\"vovapain\", false, \"\", 0], [\"keliencs\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 14 | !tg !donate !winline !ggsel\", 1725], [\"strogo\", true, \"🔴 100 Thieves vs Nemiga | PGL Major Singapore 2026 Stage 2 | !бот\", 15375], [\"dmitry_lixxx\", true, \"[MAJOR] 100T vs Nemiga | BO1 | PGL Major Singapore 2026 Stage 2  | !tg !winline !ЯО !ВТБ !avan\", 1200], [\"bysl4m\", true, \"100 Thieves vs Nemiga | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 2 | @FANAT_ROCKA @xryst_t\", 5975], [\"vovapain\", true, \"🔴 НЮХАО 👃 | !tg !bb !бк !лига\", 675], [\"keliencs\", true, \"NIP vs MIBR | BO1 | PGL Major Singapore 2026 Stage 2 | @quefix_ !tg !fonbet\", 625]]"
  },
  "clips": [
   {
