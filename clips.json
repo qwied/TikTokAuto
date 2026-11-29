@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:30:07Z",
+ "updated": "2026-11-29T07:30:22Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,57 +15,57 @@
     "name": "strogo",
     "display": "twitch.tv/strogo",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 27463,
+    "title": "🔴 NaVi vs Liquid | PGL Major Singapore 2026 Stage 2 | @m3wsu !бот"
    },
    {
     "name": "bysl4m",
     "display": "twitch.tv/bysl4m",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 9459,
+    "title": "NAVI vs Liquid | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 2 | @FANAT_ROCKA @xryst_t"
    },
    {
     "name": "cs2_paragon_ru",
     "display": "twitch.tv/cs2_paragon_ru",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5076,
+    "title": "[RU] REDZONE | Natus Vincere [0:0] Team Liquid | PGL Major Singapore 2026: Stage 2 | BO1 | @yarushkin1, @Lampaaa & @cybercracken"
    },
    {
     "name": "dmitry_lixxx",
     "display": "twitch.tv/dmitry_lixxx",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 2677,
+    "title": "[MAJOR] Natus Vincere vs Liquid | BO1 | PGL Major Singapore 2026 Stage 2 | !tg !winline !ЯО !ВТБ !avan"
    },
    {
     "name": "leva2k",
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 1895,
+    "title": "ИЗОЛЯЦИЯ ДЕНЬ 14 | !tg !donate !winline !ggsel"
    },
    {
     "name": "vovapain",
     "display": "twitch.tv/vovapain",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 1432,
+    "title": "🔴 НЮХАО 👃 | !tg !bb !бк !лига"
    },
    {
     "name": "keliencs",
     "display": "twitch.tv/keliencs",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 1074,
+    "title": "The MongolZ vs FlyQuest | BO1 | PGL Major Singapore 2026 Stage 2 | @quefix_ !tg !fonbet"
    },
    {
     "name": "welovegames",
@@ -127,12 +127,12 @@
     "name": "firiondhistory",
     "display": "twitch.tv/firiondhistory",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 402,
+    "title": "PROMO FIRI ! РОЗЫГРЫШ 6К! СЛИВ ГТА 6!ЧЕК ОПИСАНИЕ !6000 !промо !тг !донат"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", false, \"\", 0], [\"bysl4m\", false, \"\", 0], [\"cs2_paragon_ru\", false, \"\", 0], [\"dmitry_lixxx\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"vovapain\", false, \"\", 0], [\"keliencs\", false, \"\", 0], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0], [\"firiondhistory\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴 NaVi vs Liquid | PGL Major Singapore 2026 Stage 2 | @m3wsu !бот\", 27475], [\"bysl4m\", true, \"NAVI vs Liquid | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 2 | @FANAT_ROCKA @xryst_t\", 9450], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Natus Vincere [0:0] Team Liquid | PGL Major Singapore 2026: Stage 2 | BO1 | @yarushkin1, @Lampaaa & @cybercracken\", 5075], [\"dmitry_lixxx\", true, \"[MAJOR] Natus Vincere vs Liquid | BO1 | PGL Major Singapore 2026 Stage 2 | !tg !winline !ЯО !ВТБ !avan\", 2675], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 14 | !tg !donate !winline !ggsel\", 1900], [\"vovapain\", true, \"🔴 НЮХАО 👃 | !tg !bb !бк !лига\", 1425], [\"keliencs\", true, \"The MongolZ vs FlyQuest | BO1 | PGL Major Singapore 2026 Stage 2 | @quefix_ !tg !fonbet\", 1075], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0], [\"firiondhistory\", true, \"PROMO FIRI ! РОЗЫГРЫШ 6К! СЛИВ ГТА 6!ЧЕК ОПИСАНИЕ !6000 !промо !тг !донат\", 400]]"
  },
  "clips": [
   {
