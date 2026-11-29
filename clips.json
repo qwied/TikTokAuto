@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T10:16:44Z",
+ "updated": "2026-11-29T10:16:59Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -79,89 +79,89 @@
     "name": "daxak",
     "display": "twitch.tv/daxak",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "пытаюсь не сгореть.побеждаю без поражений     !фонбет !бусти !заказ!розыгрыш"
    },
    {
     "name": "leva2k",
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ИЗОЛЯЦИЯ ДЕНЬ 14 | !tg !donate !winline !ggsel"
    },
    {
     "name": "alohadancetv",
     "display": "twitch.tv/alohadancetv",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "на керри к топ1 рангу - доброта 10/10  !судимости !tg"
    },
    {
     "name": "blindzonexgod",
     "display": "twitch.tv/blindzonexgod",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Yandex [0:0] 1w w/ @Reinseele | Bo3 | BLAST SLAM IX | !tg !мерч !bb"
    },
    {
     "name": "vovapain",
     "display": "twitch.tv/vovapain",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "🔴 НЮХАО 👃 | !tg !bb !бк !лига"
    },
    {
     "name": "keliencs",
     "display": "twitch.tv/keliencs",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "FUT [0:0] Astralis | PGL Major Singapore 2026 Stage 2 | @quefix_ !tg !fonbet"
    },
    {
     "name": "sh0kerix",
     "display": "twitch.tv/sh0kerix",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "🏆 WCI DROPS 🏆 WCI 2026 | ГРАНД ФІНАЛ ЧЕМПІОНАТУ СВІТУ З WOT | ДЕНЬ 4"
    },
    {
     "name": "tixerok",
     "display": "twitch.tv/tixerok",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Позитив ✅ Скилл ✅ Юмор ✅ Скуф ✅ Грязнулька ✅"
    },
    {
     "name": "nix",
     "display": "twitch.tv/nix",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Team Yandex vs 1w Team bo3 0:0 BLAST SLAM IX Lower Bracket Final"
    },
    {
     "name": "solo",
     "display": "twitch.tv/solo",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "🔴Team Yandex [0:0] 1W Team | BLAST SLAM IX: Playoffs w/ @геннадий @kyzko_doto !tg !BETBOOM !розыгрыш"
    },
    {
     "name": "dyrachyo",
     "display": "twitch.tv/dyrachyo",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "1W [0:0] Yandex Team bo3 BLAST SLAM IX Final day | !bb !tg"
    },
    {
     "name": "kiryuhaa",
@@ -236,7 +236,7 @@
     "title": "🔴 LIVE! - GTA 6 mit 6 Sternen überleben!"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴 Imperial 0:0 PV | PGL Major Singapore 2026 Stage 2 | @m3wsu !бот\", 0], [\"bysl4m\", true, \"Imperial [0:0] PVISION | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 2 | @bySL4M @WorldEdit @jerry256cs2\", 0], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Imperial Esports [0:0] PVISION | PGL Major Singapore 2026: Stage 2 | BO3 | @little_cs & @Roma_roo\", 0], [\"stariy_bog\", true, \"ПАТЧ, НАШЕЛ ИМБУ, 16000 ММР, УСТАЛ, ПОДНИМАЮ РЕЙТИНГ, ПОД КЛАССИЧЕСКОЕ МУЗЫКАЛЬНОЕ СОПРОВОЖДЕНИЕ\", 0], [\"tpabomah\", true, \"ФИНАЛ ПРОТИВ ММА🔥 !ищунарезчика !розыгрыш !тг\", 0], [\"enzzai\", true, \"☀️ДУБАЙ / СЁРФИНГ / ДЕНЬ 2 W/ @WHYLOLLYCRY / !GGSEL\", 0], [\"dmitry_lixxx\", true, \"[MAJOR] Imperial [0:0] PARIVISION | PGL Major Singapore 2026 Stage 2 | !tg !winline !ЯО !ВТБ !avan\", 0], [\"betboom_dota_ru\", true, \"Team Yandex [0] vs [0] 1w Team | Bo3 | Final Day | BLAST SLAM IX | cast: @arszeeqq & @adekvat !предикты\", 0], [\"daxak\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"alohadancetv\", false, \"\", 0], [\"blindzonexgod\", false, \"\", 0], [\"vovapain\", false, \"\", 0], [\"keliencs\", false, \"\", 0], [\"sh0kerix\", false, \"\", 0], [\"tixerok\", false, \"\", 0], [\"nix\", false, \"\", 0], [\"solo\", false, \"\", 0], [\"dyrachyo\", false, \"\", 0], [\"kiryuhaa\", false, \"\", 0], [\"mantaq\", false, \"\", 0], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", true, \"🔴 LIVE! - GTA 6 mit 6 Sternen überleben!\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴 Imperial 0:0 PV | PGL Major Singapore 2026 Stage 2 | @m3wsu !бот\", 0], [\"bysl4m\", true, \"Imperial [0:0] PVISION | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 2 | @bySL4M @WorldEdit @jerry256cs2\", 0], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Imperial Esports [0:0] PVISION | PGL Major Singapore 2026: Stage 2 | BO3 | @little_cs & @Roma_roo\", 0], [\"stariy_bog\", true, \"ПАТЧ, НАШЕЛ ИМБУ, 16000 ММР, УСТАЛ, ПОДНИМАЮ РЕЙТИНГ, ПОД КЛАССИЧЕСКОЕ МУЗЫКАЛЬНОЕ СОПРОВОЖДЕНИЕ\", 0], [\"tpabomah\", true, \"ФИНАЛ ПРОТИВ ММА🔥 !ищунарезчика !розыгрыш !тг\", 0], [\"enzzai\", true, \"☀️ДУБАЙ / СЁРФИНГ / ДЕНЬ 2 W/ @WHYLOLLYCRY / !GGSEL\", 0], [\"dmitry_lixxx\", true, \"[MAJOR] Imperial [0:0] PARIVISION | PGL Major Singapore 2026 Stage 2 | !tg !winline !ЯО !ВТБ !avan\", 0], [\"betboom_dota_ru\", true, \"Team Yandex [0] vs [0] 1w Team | Bo3 | Final Day | BLAST SLAM IX | cast: @arszeeqq & @adekvat !предикты\", 0], [\"daxak\", true, \"пытаюсь не сгореть.побеждаю без поражений     !фонбет !бусти !заказ!розыгрыш\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 14 | !tg !donate !winline !ggsel\", 0], [\"alohadancetv\", true, \"на керри к топ1 рангу - доброта 10/10  !судимости !tg\", 0], [\"blindzonexgod\", true, \"Yandex [0:0] 1w w/ @Reinseele | Bo3 | BLAST SLAM IX | !tg !мерч !bb\", 0], [\"vovapain\", true, \"🔴 НЮХАО 👃 | !tg !bb !бк !лига\", 0], [\"keliencs\", true, \"FUT [0:0] Astralis | PGL Major Singapore 2026 Stage 2 | @quefix_ !tg !fonbet\", 0], [\"sh0kerix\", true, \"🏆 WCI DROPS 🏆 WCI 2026 | ГРАНД ФІНАЛ ЧЕМПІОНАТУ СВІТУ З WOT | ДЕНЬ 4\", 0], [\"tixerok\", true, \"Позитив ✅ Скилл ✅ Юмор ✅ Скуф ✅ Грязнулька ✅\", 0], [\"nix\", true, \"Team Yandex vs 1w Team bo3 0:0 BLAST SLAM IX Lower Bracket Final\", 0], [\"solo\", true, \"🔴Team Yandex [0:0] 1W Team | BLAST SLAM IX: Playoffs w/ @геннадий @kyzko_doto !tg !BETBOOM !розыгрыш\", 0], [\"dyrachyo\", true, \"1W [0:0] Yandex Team bo3 BLAST SLAM IX Final day | !bb !tg\", 0], [\"kiryuhaa\", false, \"\", 0], [\"mantaq\", false, \"\", 0], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", true, \"🔴 LIVE! - GTA 6 mit 6 Sternen überleben!\", 0]]"
  },
  "clips": [
   {
