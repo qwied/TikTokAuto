@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T06:33:18Z",
+ "updated": "2026-11-29T06:34:42Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -12,55 +12,119 @@
     "title": ""
    },
    {
-    "name": "leva2k",
-    "display": "twitch.tv/leva2k",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 1686,
-    "title": "ИЗОЛЯЦИЯ ДЕНЬ 14 | !tg !donate !winline !ggsel"
-   },
-   {
     "name": "strogo",
     "display": "twitch.tv/strogo",
     "platform": "twitch",
-    "live": true,
-    "viewers": 18299,
-    "title": "🔴 100 Thieves vs Nemiga | PGL Major Singapore 2026 Stage 2 | !бот"
-   },
-   {
-    "name": "dmitry_lixxx",
-    "display": "twitch.tv/dmitry_lixxx",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 1647,
-    "title": "[MAJOR] 100T vs Nemiga | BO1 | PGL Major Singapore 2026 Stage 2  | !tg !winline !ЯО !ВТБ !avan"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "bysl4m",
     "display": "twitch.tv/bysl4m",
     "platform": "twitch",
-    "live": true,
-    "viewers": 7367,
-    "title": "100 Thieves vs Nemiga | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 2 | @FANAT_ROCKA @xryst_t"
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "leva2k",
+    "display": "twitch.tv/leva2k",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "dmitry_lixxx",
+    "display": "twitch.tv/dmitry_lixxx",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "vovapain",
     "display": "twitch.tv/vovapain",
     "platform": "twitch",
-    "live": true,
-    "viewers": 957,
-    "title": "🔴 НЮХАО 👃 | !tg !bb !бк !лига"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "keliencs",
     "display": "twitch.tv/keliencs",
     "platform": "twitch",
-    "live": true,
-    "viewers": 839,
-    "title": "NIP vs MIBR | BO1 | PGL Major Singapore 2026 Stage 2 | @quefix_ !tg !fonbet"
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "cs2_paragon_ru",
+    "display": "twitch.tv/cs2_paragon_ru",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "welovegames",
+    "display": "youtube.com/@welovegames",
+    "platform": "youtube",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "bratishkinoff",
+    "display": "youtube.com/@bratishkinoff",
+    "platform": "youtube",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "KuplinovPlay",
+    "display": "youtube.com/@KuplinovPlay",
+    "platform": "youtube",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "5opka",
+    "display": "youtube.com/@5opka",
+    "platform": "youtube",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "stariy_bog",
+    "display": "youtube.com/@stariy_bog",
+    "platform": "youtube",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "AlinaRin",
+    "display": "youtube.com/@AlinaRin",
+    "platform": "youtube",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "Okisebi",
+    "display": "youtube.com/@Okisebi",
+    "platform": "youtube",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 14 | !tg !donate !winline !ggsel\", 1675], [\"strogo\", true, \"🔴 100 Thieves vs Nemiga | PGL Major Singapore 2026 Stage 2 | !бот\", 18300], [\"dmitry_lixxx\", true, \"[MAJOR] 100T vs Nemiga | BO1 | PGL Major Singapore 2026 Stage 2  | !tg !winline !ЯО !ВТБ !avan\", 1650], [\"bysl4m\", true, \"100 Thieves vs Nemiga | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 2 | @FANAT_ROCKA @xryst_t\", 7375], [\"vovapain\", true, \"🔴 НЮХАО 👃 | !tg !bb !бк !лига\", 950], [\"keliencs\", true, \"NIP vs MIBR | BO1 | PGL Major Singapore 2026 Stage 2 | @quefix_ !tg !fonbet\", 850]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", false, \"\", 0], [\"bysl4m\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"dmitry_lixxx\", false, \"\", 0], [\"vovapain\", false, \"\", 0], [\"keliencs\", false, \"\", 0], [\"cs2_paragon_ru\", false, \"\", 0], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0]]"
  },
  "clips": [
   {
