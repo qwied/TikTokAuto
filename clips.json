@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T17:06:33Z",
+ "updated": "2026-11-29T17:07:54Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -287,6 +287,52 @@
   "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"nix\", true, \"Team Yandex vs Team Liquid bo5 0:1 BLAST SLAM IX Grand Final\", 0], [\"solo\", true, \"🔴Team Yandex [0:1] Team Liquid | BLAST SLAM IX: Grand Final w/ @геннадий @kyzko_doto @vtunedota @ALOHADANCETV !tg !BETBOOM !розыгрыш\", 0], [\"deepins02\", true, \"[2021] | !winline !tg\", 0], [\"shadowkekw\", false, \"\", 0], [\"leb1ga\", true, \"⚡️РОЗПАКОВКА ПОДАРУНКІВ НА ДН!!!!\", 0], [\"betboom_dota_ru\", true, \"Team Liquid [1] vs [0] Team Yandex | Bo5 | Grand Final | BLAST SLAM IX | cast: @BLACKARHANGEL & @sheyl311 !предикты\", 0], [\"bratishkinoff\", true, \"🔴 БАГАЮ БАГАНУЮ ГТА 🔴 ГЛАВА III 🔴 ДЕНЬ: я уже забыл какой 🔴\", 0], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг\", 0], [\"renatko\", true, \"🔴 ROB RUN w @RavshanN @steel @col4k @tamaev | !бб\", 0], [\"blackufa\", true, \"ВВХ! Вечер Всратых Хорроров! С печеньками\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 14 | !tg !donate !winline !ggsel\", 0], [\"dyrachyo\", true, \"Team Liquid [1:0] Team Yandex bo5 BLAST SLAM IX Grand Final /w @gpkdota21 @dkfogas1 | !bb !tg\", 0], [\"morphe_ya\", true, \"ВПЕРВИЕ ХОЛОУ НАЙТ (без гайдов!) ДЕНЬ ТРИ | !tg !winline !мышки !wb\", 0], [\"stintik\", false, \"\", 0], [\"melharucos\", true, \"SRU в GONKU\", 0], [\"chopperinho\", true, \"1X10 с читами против 10LVL @shoke | !bb !tg !yt\", 0], [\"dawgonosik\", true, \"Фрэндслоп\", 0], [\"stray228\", true, \"Team Yandex [0:0] Team Liquid | BLAST SLAM IX: Grand Final !tg !bb !wow !воппер\", 0], [\"blackrabbit342\", true, \"финал BLAST и потом долгий гринд... !bb\", 0], [\"exigent_wires\", true, \"дропс + тарков голден коинс\", 0], [\"bezp\", true, \"[EXCLUSIVE DROPS] Вотчпати турика !funpay\", 0], [\"ghostik\", true, \"🧐 Паблоси з @dendi (3-4) 🧐\", 0], [\"mainfinitytv\", false, \"\", 0], [\"mantaq\", true, \"Liquids x Yandex | Grand-Finale | BLAST SLAM IX | !tg !bb | Единственный ученик додепса на твиче\", 0], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0], [\"sasavot\", true, \"БИТВА/КУЛИНАРОВ | @shadowkekw @ivansport_ @narek_cr\", 0], [\"silvername\", true, \"Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ  // !forever !wowinfo !мета !аддоны !гильдия !тг\", 0], [\"rimer77\", true, \"МЫШЕЛОВКА ЗАХЛОПНУЛАСЬ\", 0]]"
  },
  "clips": [
+  {
+   "id": "2026-11-29_17-02-30_exigent_wires",
+   "file": "2026-11-29_17-02-30_exigent_wires.mp4",
+   "url": "https://github.com/qwied/TikTokAuto/releases/download/clips-2026-11-29/2026-11-29_17-02-30_exigent_wires.mp4",
+   "preview": "https://qwied.github.io/TikTokAuto/preview/2026-11-29_17-02-30_exigent_wires.mp4",
+   "thumb": "data:image/jpeg;base64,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",
+   "size": 22385701,
+   "duration": 48.2,
+   "channel": "exigent",
+   "display": "twitch.tv/exigent_wires",
+   "platform": "twitch",
+   "title": "дропс + тарков голден коинс",
+   "score": 48.3,
+   "hashtags": [
+    "#tarkov",
+    "#тарков",
+    "#exigent",
+    "#twitch",
+    "#рек",
+    "#рекомендации",
+    "#fyp",
+    "#foryou",
+    "#viral",
+    "#прикол",
+    "#смешно",
+    "#хайп",
+    "#стрим",
+    "#клипы"
+   ],
+   "caption": "«Это Трендец. Нормально. Живём, пацаны. Пацаны, живём. живём сомнительно, я вам так» — twitch.tv/exigent_wires",
+   "subs": {
+    "lang": "ru",
+    "words": 12,
+    "aligned": true,
+    "lip_gate": true,
+    "lip_speech_pct": 63,
+    "speech_pct": 34,
+    "ok": true,
+    "hook": "Это Трендец. Нормально. Живём, пацаны. Пацаны, живём. живём сомнительно, я вам так",
+    "peakcut": true
+   },
+   "src": "",
+   "start": 0,
+   "created": 1795972048,
+   "gh": true
+  },
   {
    "id": "2026-11-29_16-55-46_bezp",
    "file": "2026-11-29_16-55-46_bezp.mp4",
