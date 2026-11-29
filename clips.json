@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T06:04:18Z",
+ "updated": "2026-11-29T06:04:45Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -34,9 +34,65 @@
     "live": true,
     "viewers": 942,
     "title": "[MAJOR] 100T vs Nemiga | BO1 | PGL Major Singapore 2026 Stage 2  | !tg !winline !ЯО !ВТБ !avan"
+   },
+   {
+    "name": "welovegames",
+    "display": "youtube.com/@welovegames",
+    "platform": "youtube",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "bratishkinoff",
+    "display": "youtube.com/@bratishkinoff",
+    "platform": "youtube",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "KuplinovPlay",
+    "display": "youtube.com/@KuplinovPlay",
+    "platform": "youtube",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "5opka",
+    "display": "youtube.com/@5opka",
+    "platform": "youtube",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "stariy_bog",
+    "display": "youtube.com/@stariy_bog",
+    "platform": "youtube",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "AlinaRin",
+    "display": "youtube.com/@AlinaRin",
+    "platform": "youtube",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "Okisebi",
+    "display": "youtube.com/@Okisebi",
+    "platform": "youtube",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 14 | !tg !donate !winline !ggsel\", 1625], [\"strogo\", true, \"🔴 100 Thieves vs Nemiga | PGL Major Singapore 2026 Stage 2 | @m3wsu  !бот\", 9725], [\"dmitry_lixxx\", true, \"[MAJOR] 100T vs Nemiga | BO1 | PGL Major Singapore 2026 Stage 2  | !tg !winline !ЯО !ВТБ !avan\", 950]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 14 | !tg !donate !winline !ggsel\", 1625], [\"strogo\", true, \"🔴 100 Thieves vs Nemiga | PGL Major Singapore 2026 Stage 2 | @m3wsu  !бот\", 9725], [\"dmitry_lixxx\", true, \"[MAJOR] 100T vs Nemiga | BO1 | PGL Major Singapore 2026 Stage 2  | !tg !winline !ЯО !ВТБ !avan\", 950], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0]]"
  },
  "clips": [
   {
