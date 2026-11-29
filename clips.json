@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T09:15:29Z",
+ "updated": "2026-11-29T09:21:04Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,73 +15,137 @@
     "name": "strogo",
     "display": "twitch.tv/strogo",
     "platform": "twitch",
-    "live": true,
-    "viewers": 26465,
-    "title": "🔴 G2 1:0 1w | PGL Major Singapore 2026 Stage 2 | @m3wsu !бот"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "bysl4m",
     "display": "twitch.tv/bysl4m",
     "platform": "twitch",
-    "live": true,
-    "viewers": 10447,
-    "title": "G2 [1:0] The One | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 2 | @bySL4M @WorldEdit @jerry256cs2"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "cs2_paragon_ru",
     "display": "twitch.tv/cs2_paragon_ru",
     "platform": "twitch",
-    "live": true,
-    "viewers": 5341,
-    "title": "[RU] REDZONE | G2 Esports [1:0] The One | PGL Major Singapore 2026: Stage 2 | BO3 | @yarushkin1, @Lampaaa & @cybercracken"
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "br1gk_",
+    "display": "twitch.tv/br1gk_",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "enzzai",
+    "display": "twitch.tv/enzzai",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "stariy_bog",
+    "display": "twitch.tv/stariy_bog",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "dmitry_lixxx",
     "display": "twitch.tv/dmitry_lixxx",
     "platform": "twitch",
-    "live": true,
-    "viewers": 3152,
-    "title": "[MAJOR] G2 [1:0] 1W | PGL Major Singapore 2026 Stage 2 | !tg !winline !ЯО !ВТБ !avan"
-   },
-   {
-    "name": "vovapain",
-    "display": "twitch.tv/vovapain",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 1829,
-    "title": "🔴 НЮХАО 👃 | !tg !bb !бк !лига"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "leva2k",
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
-    "live": true,
-    "viewers": 1999,
-    "title": "ИЗОЛЯЦИЯ ДЕНЬ 14 | !tg !donate !winline !ggsel"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
-    "name": "keliencs",
-    "display": "twitch.tv/keliencs",
+    "name": "vovapain",
+    "display": "twitch.tv/vovapain",
     "platform": "twitch",
-    "live": true,
-    "viewers": 796,
-    "title": "Eternal Fire [1:0] Lynn Vision | PGL Major Singapore 2026 Stage 2 | @quefix_ !tg !fonbet"
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "tpabomah",
+    "display": "twitch.tv/tpabomah",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "blindzonexgod",
     "display": "twitch.tv/blindzonexgod",
     "platform": "twitch",
-    "live": true,
-    "viewers": 1659,
-    "title": "Самая чистая грязнулька на 7к авераге 🤗🤗 | !tg !мерч !bb"
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "tixerok",
+    "display": "twitch.tv/tixerok",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "keliencs",
+    "display": "twitch.tv/keliencs",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "alohadancetv",
+    "display": "twitch.tv/alohadancetv",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "daxak",
+    "display": "twitch.tv/daxak",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "sh0kerix",
+    "display": "twitch.tv/sh0kerix",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "firiondhistory",
     "display": "twitch.tv/firiondhistory",
     "platform": "twitch",
-    "live": true,
-    "viewers": 398,
-    "title": "PROMO FIRI ! РОЗЫГРЫШ 6К! СЛИВ ГТА 6!ЧЕК ОПИСАНИЕ !6000 !промо !тг !донат"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "welovegames",
@@ -135,76 +199,12 @@
     "name": "Okisebi",
     "display": "youtube.com/@Okisebi",
     "platform": "youtube",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "🔴 LIVE! - GTA 6 mit 6 Sternen überleben!"
-   },
-   {
-    "name": "alohadancetv",
-    "display": "twitch.tv/alohadancetv",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 715,
-    "title": "на керри к топ1 рангу - доброта 10/10  !судимости !tg"
-   },
-   {
-    "name": "br1gk_",
-    "display": "twitch.tv/br1gk_",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "Играю в кс2"
-   },
-   {
-    "name": "enzzai",
-    "display": "twitch.tv/enzzai",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "☀️ДУБАЙ / СЁРФИНГ / ДЕНЬ 2 W/ @WHYLOLLYCRY / !GGSEL"
-   },
-   {
-    "name": "stariy_bog",
-    "display": "twitch.tv/stariy_bog",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "ПАТЧ, НАШЕЛ ИМБУ, 16000 ММР, УСТАЛ, ПОДНИМАЮ РЕЙТИНГ, ПОД КЛАССИЧЕСКОЕ МУЗЫКАЛЬНОЕ СОПРОВОЖДЕНИЕ"
-   },
-   {
-    "name": "tpabomah",
-    "display": "twitch.tv/tpabomah",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "ФИНАЛ ПРОТИВ ММА🔥 !ищунарезчика !розыгрыш !тг"
-   },
-   {
-    "name": "tixerok",
-    "display": "twitch.tv/tixerok",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "Позитив ✅ Скилл ✅ Юмор ✅ Скуф ✅ Грязнулька ✅"
-   },
-   {
-    "name": "daxak",
-    "display": "twitch.tv/daxak",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "пытаюсь не сгореть.побеждаю без поражений     !фонбет !бусти !заказ!розыгрыш"
-   },
-   {
-    "name": "sh0kerix",
-    "display": "twitch.tv/sh0kerix",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "🏆 WCI DROPS 🏆 WCI 2026 | ГРАНД ФІНАЛ ЧЕМПІОНАТУ СВІТУ З WOT | ДЕНЬ 4"
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴 G2 1:0 1w | PGL Major Singapore 2026 Stage 2 | @m3wsu !бот\", 26475], [\"bysl4m\", true, \"G2 [1:0] The One | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 2 | @bySL4M @WorldEdit @jerry256cs2\", 10450], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | G2 Esports [1:0] The One | PGL Major Singapore 2026: Stage 2 | BO3 | @yarushkin1, @Lampaaa & @cybercracken\", 5350], [\"dmitry_lixxx\", true, \"[MAJOR] G2 [1:0] 1W | PGL Major Singapore 2026 Stage 2 | !tg !winline !ЯО !ВТБ !avan\", 3150], [\"vovapain\", true, \"🔴 НЮХАО 👃 | !tg !bb !бк !лига\", 1825], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 14 | !tg !donate !winline !ggsel\", 2000], [\"keliencs\", true, \"Eternal Fire [1:0] Lynn Vision | PGL Major Singapore 2026 Stage 2 | @quefix_ !tg !fonbet\", 800], [\"blindzonexgod\", true, \"Самая чистая грязнулька на 7к авераге 🤗🤗 | !tg !мерч !bb\", 1650], [\"firiondhistory\", true, \"PROMO FIRI ! РОЗЫГРЫШ 6К! СЛИВ ГТА 6!ЧЕК ОПИСАНИЕ !6000 !промо !тг !донат\", 400], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", true, \"🔴 LIVE! - GTA 6 mit 6 Sternen überleben!\", 0], [\"alohadancetv\", true, \"на керри к топ1 рангу - доброта 10/10  !судимости !tg\", 725], [\"br1gk_\", true, \"Играю в кс2\", 0], [\"enzzai\", true, \"☀️ДУБАЙ / СЁРФИНГ / ДЕНЬ 2 W/ @WHYLOLLYCRY / !GGSEL\", 0], [\"stariy_bog\", true, \"ПАТЧ, НАШЕЛ ИМБУ, 16000 ММР, УСТАЛ, ПОДНИМАЮ РЕЙТИНГ, ПОД КЛАССИЧЕСКОЕ МУЗЫКАЛЬНОЕ СОПРОВОЖДЕНИЕ\", 0], [\"tpabomah\", true, \"ФИНАЛ ПРОТИВ ММА🔥 !ищунарезчика !розыгрыш !тг\", 0], [\"tixerok\", true, \"Позитив ✅ Скилл ✅ Юмор ✅ Скуф ✅ Грязнулька ✅\", 0], [\"daxak\", true, \"пытаюсь не сгореть.побеждаю без поражений     !фонбет !бусти !заказ!розыгрыш\", 0], [\"sh0kerix\", true, \"🏆 WCI DROPS 🏆 WCI 2026 | ГРАНД ФІНАЛ ЧЕМПІОНАТУ СВІТУ З WOT | ДЕНЬ 4\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", false, \"\", 0], [\"bysl4m\", false, \"\", 0], [\"cs2_paragon_ru\", false, \"\", 0], [\"br1gk_\", false, \"\", 0], [\"enzzai\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"dmitry_lixxx\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"vovapain\", false, \"\", 0], [\"tpabomah\", false, \"\", 0], [\"blindzonexgod\", false, \"\", 0], [\"tixerok\", false, \"\", 0], [\"keliencs\", false, \"\", 0], [\"alohadancetv\", false, \"\", 0], [\"daxak\", false, \"\", 0], [\"sh0kerix\", false, \"\", 0], [\"firiondhistory\", false, \"\", 0], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0]]"
  },
  "clips": [
   {
