@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:31:30Z",
+ "updated": "2026-11-29T19:31:45Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,73 +15,73 @@
     "name": "nix",
     "display": "twitch.tv/nix",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Team Yandex vs Team Liquid bo5 1:2 BLAST SLAM IX Grand Final"
    },
    {
     "name": "deepins02",
     "display": "twitch.tv/deepins02",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "[2021] | !winline !tg"
    },
    {
     "name": "sasavot",
     "display": "twitch.tv/sasavot",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "БИТВА/КУЛИНАРОВ | @shadowkekw @ivansport_ @narek_cr"
    },
    {
     "name": "leb1ga",
     "display": "twitch.tv/leb1ga",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "⚡️РОЗПАКОВКА ПОДАРУНКІВ НА ДН!!!!"
    },
    {
     "name": "solo",
     "display": "twitch.tv/solo",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "🔴Team Yandex [1:2] Team Liquid | BLAST SLAM IX: Grand Final w/ @геннадий @kyzko_doto @vtunedota @ALOHADANCETV !tg !BETBOOM !розыгрыш"
    },
    {
     "name": "bratishkinoff",
     "display": "twitch.tv/bratishkinoff",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "🔴 БАГАЮ БАГАНУЮ ГТА 🔴 ГЛАВА III 🔴 ДЕНЬ: я уже забыл какой 🔴"
    },
    {
     "name": "betboom_dota_ru",
     "display": "twitch.tv/betboom_dota_ru",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Team Liquid [2] vs [1] Team Yandex | Bo5 | Grand Final | BLAST SLAM IX | cast: @BLACKARHANGEL & @sheyl311 !предикты"
    },
    {
     "name": "5opka",
     "display": "twitch.tv/5opka",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг"
    },
    {
     "name": "leva2k",
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ИЗОЛЯЦИЯ ДЕНЬ 14 @dmitry_lixxx | !tg !donate !winline !ggsel"
    },
    {
     "name": "dawgonosik",
@@ -220,7 +220,7 @@
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"nix\", false, \"\", 0], [\"deepins02\", false, \"\", 0], [\"sasavot\", false, \"\", 0], [\"leb1ga\", false, \"\", 0], [\"solo\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"betboom_dota_ru\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"kopsteep\", false, \"\", 0], [\"stray228\", false, \"\", 0], [\"dyrachyo\", false, \"\", 0], [\"silvername\", false, \"\", 0], [\"rejiboi\", false, \"\", 0], [\"chopperinho\", false, \"\", 0], [\"blackrabbit342\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"mantaq\", false, \"\", 0], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"nix\", true, \"Team Yandex vs Team Liquid bo5 1:2 BLAST SLAM IX Grand Final\", 0], [\"deepins02\", true, \"[2021] | !winline !tg\", 0], [\"sasavot\", true, \"БИТВА/КУЛИНАРОВ | @shadowkekw @ivansport_ @narek_cr\", 0], [\"leb1ga\", true, \"⚡️РОЗПАКОВКА ПОДАРУНКІВ НА ДН!!!!\", 0], [\"solo\", true, \"🔴Team Yandex [1:2] Team Liquid | BLAST SLAM IX: Grand Final w/ @геннадий @kyzko_doto @vtunedota @ALOHADANCETV !tg !BETBOOM !розыгрыш\", 0], [\"bratishkinoff\", true, \"🔴 БАГАЮ БАГАНУЮ ГТА 🔴 ГЛАВА III 🔴 ДЕНЬ: я уже забыл какой 🔴\", 0], [\"betboom_dota_ru\", true, \"Team Liquid [2] vs [1] Team Yandex | Bo5 | Grand Final | BLAST SLAM IX | cast: @BLACKARHANGEL & @sheyl311 !предикты\", 0], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 14 @dmitry_lixxx | !tg !donate !winline !ggsel\", 0], [\"dawgonosik\", false, \"\", 0], [\"kopsteep\", false, \"\", 0], [\"stray228\", false, \"\", 0], [\"dyrachyo\", false, \"\", 0], [\"silvername\", false, \"\", 0], [\"rejiboi\", false, \"\", 0], [\"chopperinho\", false, \"\", 0], [\"blackrabbit342\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"mantaq\", false, \"\", 0], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0]]"
  },
  "clips": [
   {
