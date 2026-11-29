@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T14:52:53Z",
+ "updated": "2026-11-29T14:53:52Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -17,99 +17,107 @@
     "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "Team Yandex vs Team Liquid bo5 0:0 BLAST SLAM IX Grand Final"
+    "title": ""
    },
    {
     "name": "shadowkekw",
     "display": "twitch.tv/shadowkekw",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "БИТВА/КУЛИНАРОВ @sasavot @ivansport_ 👉 !тг !betboom !торнадо !РО !yota"
+    "title": ""
    },
    {
-    "name": "buster",
-    "display": "twitch.tv/buster",
+    "name": "leb1ga",
+    "display": "twitch.tv/leb1ga",
     "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "W"
+    "title": ""
    },
    {
     "name": "solo",
     "display": "twitch.tv/solo",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "🔴Турбо перед Грандфиналом | BLAST SLAM w/ @геннадий @kyzko_doto @alberkaaaa !tg !BETBOOM !розыгрыш"
+    "title": ""
    },
    {
     "name": "ravshann",
     "display": "twitch.tv/ravshann",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "🔴ПОКУПАЮ BENTLEY В PUBG MOBILE И СТАЛ ГОДЗИЛЛОЙ  @darknessa666 @dimasabadun @coh_tv !пабг !бб !yota"
+    "title": ""
    },
    {
     "name": "betboom_dota_ru",
     "display": "twitch.tv/betboom_dota_ru",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "Team Liquid [0] vs [0] Team Yandex | Bo5 | Grand Final | BLAST SLAM IX | cast: @BLACKARHANGEL & @sheyl311 !предикты"
+    "title": ""
    },
    {
-    "name": "stariy_bog",
-    "display": "twitch.tv/stariy_bog",
+    "name": "5opka",
+    "display": "twitch.tv/5opka",
     "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "Кто станет чемпионом? Смотрим гранд-финал Delta Force DFI26 вместе !dfi w/ @zloba113 @mokrivskyi"
-   },
-   {
-    "name": "stintik",
-    "display": "twitch.tv/stintik",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "бубубу"
-   },
-   {
-    "name": "chopperinho",
-    "display": "twitch.tv/chopperinho",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "ОБСУЖДАЕМ МАЖОР --> ДЕМКА ПЕРФОМАНСА ДЕВАЙСА | !bb !tg !yt"
-   },
-   {
-    "name": "leva2k",
-    "display": "twitch.tv/leva2k",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "ИЗОЛЯЦИЯ ДЕНЬ 14 | !tg !donate !winline !ggsel"
+    "title": ""
    },
    {
     "name": "blackufa",
     "display": "twitch.tv/blackufa",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "ВВХ! Вечер Всратых Хорроров! С печеньками"
+    "title": ""
+   },
+   {
+    "name": "leva2k",
+    "display": "twitch.tv/leva2k",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "stintik",
+    "display": "twitch.tv/stintik",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "deko",
+    "display": "twitch.tv/deko",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "morphe_ya",
+    "display": "twitch.tv/morphe_ya",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "daxak",
     "display": "twitch.tv/daxak",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "пытаюсь не сгореть.побеждаю без поражений     !фонбет !бусти !заказ!розыгрыш"
+    "title": ""
    },
    {
-    "name": "rostikfacekid",
-    "display": "twitch.tv/rostikfacekid",
+    "name": "chopperinho",
+    "display": "twitch.tv/chopperinho",
     "platform": "twitch",
     "live": false,
     "viewers": 0,
@@ -119,105 +127,65 @@
     "name": "blindzonexgod",
     "display": "twitch.tv/blindzonexgod",
     "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "Yandex [2:1] 1w w/ @avice @iseedeadp3ople | Bo3 | BLAST SLAM IX | !tg !мерч !bb"
-   },
-   {
-    "name": "zloyn",
-    "display": "twitch.tv/zloyn",
-    "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "УСТРОИЛСЯ НА РАБОТКУ 🛬 | !tg"
+    "title": ""
    },
    {
     "name": "dyrachyo",
     "display": "twitch.tv/dyrachyo",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "Паблик до финала!!! BLAST SLAM IX Final day | !bb !tg"
+    "title": ""
    },
    {
     "name": "ghostik",
     "display": "twitch.tv/ghostik",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "🧐 Паблоси з @dendi (1-3) 🧐"
+    "title": ""
    },
    {
     "name": "raythis",
     "display": "twitch.tv/raythis",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "БАН Трейда за ЭНЧАНТ! Элем Шаман WoW Forever 60 ЛвЛ! 2 День Пуш Р14! Новый WoW ● РЭЙВИС"
+    "title": ""
+   },
+   {
+    "name": "blackrabbit342",
+    "display": "twitch.tv/blackrabbit342",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "bezp",
     "display": "twitch.tv/bezp",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "[EXCLUSIVE DROPS] Вотчпати турика !funpay"
+    "title": ""
    },
    {
     "name": "mainfinitytv",
     "display": "twitch.tv/mainfinitytv",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "Почти  BIS PVE + 8  ранг, чил стрим, отвечаю на ваши вопросы по WOW."
-   },
-   {
-    "name": "mantaq",
-    "display": "twitch.tv/mantaq",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "Liquids x Yandex | Grand-Finale | BLAST SLAM IX | !tg !bb | Единственный ученик додепса на твиче"
-   },
-   {
-    "name": "deko",
-    "display": "twitch.tv/deko",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "prem w/ @tankzor | !bb"
-   },
-   {
-    "name": "5opka",
-    "display": "twitch.tv/5opka",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг"
-   },
-   {
-    "name": "leb1ga",
-    "display": "twitch.tv/leb1ga",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "⚡️РОЗПАКОВКА ПОДАРУНКІВ НА ДН!!!!"
-   },
-   {
-    "name": "morphe_ya",
-    "display": "twitch.tv/morphe_ya",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "ВПЕРВИЕ ХОЛОУ НАЙТ (без гайдов!) ДЕНЬ ТРИ | !tg !winline !мышки !wb"
+    "title": ""
    },
    {
     "name": "exigent_wires",
     "display": "twitch.tv/exigent_wires",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "дропс + тарков голден коинс"
+    "title": ""
    },
    {
     "name": "welovegames",
@@ -276,7 +244,7 @@
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"nix\", false, \"Team Yandex vs Team Liquid bo5 0:0 BLAST SLAM IX Grand Final\", 0], [\"shadowkekw\", true, \"БИТВА/КУЛИНАРОВ @sasavot @ivansport_ 👉 !тг !betboom !торнадо !РО !yota\", 0], [\"buster\", false, \"W\", 0], [\"solo\", true, \"🔴Турбо перед Грандфиналом | BLAST SLAM w/ @геннадий @kyzko_doto @alberkaaaa !tg !BETBOOM !розыгрыш\", 0], [\"ravshann\", true, \"🔴ПОКУПАЮ BENTLEY В PUBG MOBILE И СТАЛ ГОДЗИЛЛОЙ  @darknessa666 @dimasabadun @coh_tv !пабг !бб !yota\", 0], [\"betboom_dota_ru\", true, \"Team Liquid [0] vs [0] Team Yandex | Bo5 | Grand Final | BLAST SLAM IX | cast: @BLACKARHANGEL & @sheyl311 !предикты\", 0], [\"stariy_bog\", false, \"Кто станет чемпионом? Смотрим гранд-финал Delta Force DFI26 вместе !dfi w/ @zloba113 @mokrivskyi\", 0], [\"stintik\", true, \"бубубу\", 0], [\"chopperinho\", true, \"ОБСУЖДАЕМ МАЖОР --> ДЕМКА ПЕРФОМАНСА ДЕВАЙСА | !bb !tg !yt\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 14 | !tg !donate !winline !ggsel\", 0], [\"blackufa\", true, \"ВВХ! Вечер Всратых Хорроров! С печеньками\", 0], [\"daxak\", true, \"пытаюсь не сгореть.побеждаю без поражений     !фонбет !бусти !заказ!розыгрыш\", 0], [\"rostikfacekid\", false, \"\", 0], [\"blindzonexgod\", true, \"Yandex [2:1] 1w w/ @avice @iseedeadp3ople | Bo3 | BLAST SLAM IX | !tg !мерч !bb\", 0], [\"zloyn\", false, \"УСТРОИЛСЯ НА РАБОТКУ 🛬 | !tg\", 0], [\"dyrachyo\", true, \"Паблик до финала!!! BLAST SLAM IX Final day | !bb !tg\", 0], [\"ghostik\", true, \"🧐 Паблоси з @dendi (1-3) 🧐\", 0], [\"raythis\", true, \"БАН Трейда за ЭНЧАНТ! Элем Шаман WoW Forever 60 ЛвЛ! 2 День Пуш Р14! Новый WoW ● РЭЙВИС\", 0], [\"bezp\", true, \"[EXCLUSIVE DROPS] Вотчпати турика !funpay\", 0], [\"mainfinitytv\", true, \"Почти  BIS PVE + 8  ранг, чил стрим, отвечаю на ваши вопросы по WOW.\", 0], [\"mantaq\", true, \"Liquids x Yandex | Grand-Finale | BLAST SLAM IX | !tg !bb | Единственный ученик додепса на твиче\", 0], [\"deko\", true, \"prem w/ @tankzor | !bb\", 0], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг\", 0], [\"leb1ga\", true, \"⚡️РОЗПАКОВКА ПОДАРУНКІВ НА ДН!!!!\", 0], [\"morphe_ya\", true, \"ВПЕРВИЕ ХОЛОУ НАЙТ (без гайдов!) ДЕНЬ ТРИ | !tg !winline !мышки !wb\", 0], [\"exigent_wires\", true, \"дропс + тарков голден коинс\", 0], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"nix\", false, \"\", 0], [\"shadowkekw\", false, \"\", 0], [\"leb1ga\", false, \"\", 0], [\"solo\", false, \"\", 0], [\"ravshann\", false, \"\", 0], [\"betboom_dota_ru\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"blackufa\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"stintik\", false, \"\", 0], [\"deko\", false, \"\", 0], [\"morphe_ya\", false, \"\", 0], [\"daxak\", false, \"\", 0], [\"chopperinho\", false, \"\", 0], [\"blindzonexgod\", false, \"\", 0], [\"dyrachyo\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"raythis\", false, \"\", 0], [\"blackrabbit342\", false, \"\", 0], [\"bezp\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"exigent_wires\", false, \"\", 0], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0]]"
  },
  "clips": [
   {
