@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:14:12Z",
+ "updated": "2026-11-29T07:14:43Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -66,9 +66,65 @@
     "live": true,
     "viewers": 4236,
     "title": "[RU] REDZONE | Natus Vincere [0:0] Team Liquid | PGL Major Singapore 2026: Stage 2 | BO1 | @yarushkin1, @Lampaaa & @cybercracken"
+   },
+   {
+    "name": "welovegames",
+    "display": "youtube.com/@welovegames",
+    "platform": "youtube",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "bratishkinoff",
+    "display": "youtube.com/@bratishkinoff",
+    "platform": "youtube",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "KuplinovPlay",
+    "display": "youtube.com/@KuplinovPlay",
+    "platform": "youtube",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "5opka",
+    "display": "youtube.com/@5opka",
+    "platform": "youtube",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "stariy_bog",
+    "display": "youtube.com/@stariy_bog",
+    "platform": "youtube",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "AlinaRin",
+    "display": "youtube.com/@AlinaRin",
+    "platform": "youtube",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "Okisebi",
+    "display": "youtube.com/@Okisebi",
+    "platform": "youtube",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴 NaVi vs Liquid | PGL Major Singapore 2026 Stage 2 | @m3wsu !бот\", 20125], [\"bysl4m\", true, \"NAVI vs Liquid | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 2 | @FANAT_ROCKA @xryst_t\", 7000], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 14 | !tg !donate !winline !ggsel\", 1700], [\"dmitry_lixxx\", true, \"[MAJOR] Natus Vincere vs Liquid | BO1 | PGL Major Singapore 2026 Stage 2 | !tg !winline !ЯО !ВТБ !avan\", 2225], [\"vovapain\", true, \"🔴 НЮХАО 👃 | !tg !bb !бк !лига\", 1300], [\"keliencs\", true, \"The MongolZ vs FlyQuest | BO1 | PGL Major Singapore 2026 Stage 2 | @quefix_ !tg !fonbet\", 600], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Natus Vincere [0:0] Team Liquid | PGL Major Singapore 2026: Stage 2 | BO1 | @yarushkin1, @Lampaaa & @cybercracken\", 4225]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴 NaVi vs Liquid | PGL Major Singapore 2026 Stage 2 | @m3wsu !бот\", 20125], [\"bysl4m\", true, \"NAVI vs Liquid | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 2 | @FANAT_ROCKA @xryst_t\", 7000], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 14 | !tg !donate !winline !ggsel\", 1700], [\"dmitry_lixxx\", true, \"[MAJOR] Natus Vincere vs Liquid | BO1 | PGL Major Singapore 2026 Stage 2 | !tg !winline !ЯО !ВТБ !avan\", 2225], [\"vovapain\", true, \"🔴 НЮХАО 👃 | !tg !bb !бк !лига\", 1300], [\"keliencs\", true, \"The MongolZ vs FlyQuest | BO1 | PGL Major Singapore 2026 Stage 2 | @quefix_ !tg !fonbet\", 600], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Natus Vincere [0:0] Team Liquid | PGL Major Singapore 2026: Stage 2 | BO1 | @yarushkin1, @Lampaaa & @cybercracken\", 4225], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0]]"
  },
  "clips": [
   {
