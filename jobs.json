@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T15:09:10Z",
+ "updated": "2026-11-30T15:09:27Z",
  "note": "Тест облачной нарезки YouTube (io-игры): 3 шт. Дальше — автодолив из youtube_queue_io.json",
  "jobs": [
   {
    "url": "https://www.youtube.com/watch?v=IKCKfVcXb4Y",
    "kind": "video",
-   "fails": 0,
+   "fails": 1,
    "tag": "io",
    "display": "ДЕВОЧКИ ИЛИ МАЛЬЧИКИ | ИВАНГАЙ VS MARYANA RO | WORMAX.IO",
    "views": 26425503,
