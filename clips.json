@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T10:50:00Z",
+ "updated": "2026-11-30T10:59:20Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -140,14 +140,6 @@
     "title": "ПОВТОР BLAST SLAM IX | Final Day"
    },
    {
-    "name": "aiyumisidee",
-    "display": "twitch.tv/aiyumisidee",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "поднимаю СНГ с колен | !онлик !boosty !туз !iq !чсв"
-   },
-   {
     "name": "daxak",
     "display": "twitch.tv/daxak",
     "platform": "twitch",
@@ -164,62 +156,6 @@
     "title": "на керри к топ1 рангу - cегодня в зоне   !судимости !tg"
    },
    {
-    "name": "welovegames",
-    "display": "youtube.com/@welovegames",
-    "platform": "youtube",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "bratishkinoff",
-    "display": "youtube.com/@bratishkinoff",
-    "platform": "youtube",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "KuplinovPlay",
-    "display": "youtube.com/@KuplinovPlay",
-    "platform": "youtube",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "5opka",
-    "display": "youtube.com/@5opka",
-    "platform": "youtube",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "stariy_bog",
-    "display": "youtube.com/@stariy_bog",
-    "platform": "youtube",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "AlinaRin",
-    "display": "youtube.com/@AlinaRin",
-    "platform": "youtube",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "Okisebi",
-    "display": "youtube.com/@Okisebi",
-    "platform": "youtube",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
     "name": "stariy_bog",
     "display": "twitch.tv/stariy_bog",
     "platform": "twitch",
@@ -234,9 +170,17 @@
     "live": true,
     "viewers": 0,
     "title": "🤯Вперше граю в ELDEN RING 🤯"
+   },
+   {
+    "name": "mainfinitytv",
+    "display": "twitch.tv/mainfinitytv",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴 Astralis 1:0 The MongolZ | PGL Major Singapore 2026 Stage 2 | @m3wsu  !бот\", 0], [\"bysl4m\", true, \"Astralis [1:0] The MongolZ | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 3 | @bySL4M @WorldEdit\", 0], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Astralis [1:0] The MongolZ | PGL Major Singapore 2026: Stage 2 | BO3 | @liTTle_cs, @siberiancaster & @Roma_roo\", 0], [\"koma\", true, \"9K & RANK 30 & CARRY & NEW PATCH | !vtb !tg\", 0], [\"enzzai\", true, \"☀️ДУБАЙ | МОУШНГЕЙТ ПАРК | ДЕНЬ 3 W/ @WHYLOLLYCRY | !ggsel\", 0], [\"dmitry_lixxx\", true, \"СМОТРИМ ВИДОСЫ ЖДЕМ МАТЧ ПАРИ | !tg !winline !ЯО !ВТБ !avan\", 0], [\"melharucos\", true, \"NASRAL 2026 - Ждем главное событие года\", 0], [\"tpabomah\", true, \"С НУЛЯ ДО ИНТА, 7К ММР🔥!конкурс !сборки !руинер !тг\", 0], [\"zxcpulsedx\", true, \"wakeupfromthedeath 1.9 day to streamer d1 e  ( top 0 after ban)\", 0], [\"keliencs\", true, \"FlyQuest [1:1] Eternal Fire | PGL Major Singapore 2026 Stage 2 | !tg !fonbet\", 0], [\"blackufa\", true, \"Последний распоследний стрим по ЖТА\", 0], [\"vovapain\", true, \"🔴 НЮХАО 👃 | !tg !bb !бк !лига\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 15 | !tg !donate !winline !ggsel\", 0], [\"hibako\", true, \"СРОЧНО ЗАХОДИ! ОЧЕНЬ БЫСТРО! ДА ЭТО БАЙТ НАЗВАНИЕ! ВСЕ РАВНО КРАСАВА! !hibako !tg\", 0], [\"exigent_wires\", true, \"тарков\", 0], [\"betboom_dota_ru\", true, \"ПОВТОР BLAST SLAM IX | Final Day\", 0], [\"aiyumisidee\", true, \"поднимаю СНГ с колен | !онлик !boosty !туз !iq !чсв\", 0], [\"daxak\", true, \"мейн 9к !фонбет !бусти !заказ!розыгрыш\", 0], [\"alohadancetv\", true, \"на керри к топ1 рангу - cегодня в зоне   !судимости !tg\", 0], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0], [\"stariy_bog\", true, \"ПАТЧ, НАШЕЛ ИМБУ, 16000 ММР, УСТАЛ, ПОДНИМАЮ РЕЙТИНГ, ПОД КЛАССИЧЕСКОЕ МУЗЫКАЛЬНОЕ СОПРОВОЖДЕНИЕ\", 0], [\"ghostik\", true, \"🤯Вперше граю в ELDEN RING 🤯\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴 Astralis 1:0 The MongolZ | PGL Major Singapore 2026 Stage 2 | @m3wsu  !бот\", 0], [\"bysl4m\", true, \"Astralis [1:0] The MongolZ | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 3 | @bySL4M @WorldEdit\", 0], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Astralis [1:0] The MongolZ | PGL Major Singapore 2026: Stage 2 | BO3 | @liTTle_cs, @siberiancaster & @Roma_roo\", 0], [\"koma\", true, \"9K & RANK 30 & CARRY & NEW PATCH | !vtb !tg\", 0], [\"enzzai\", true, \"☀️ДУБАЙ | МОУШНГЕЙТ ПАРК | ДЕНЬ 3 W/ @WHYLOLLYCRY | !ggsel\", 0], [\"dmitry_lixxx\", true, \"СМОТРИМ ВИДОСЫ ЖДЕМ МАТЧ ПАРИ | !tg !winline !ЯО !ВТБ !avan\", 0], [\"melharucos\", true, \"NASRAL 2026 - Ждем главное событие года\", 0], [\"tpabomah\", true, \"С НУЛЯ ДО ИНТА, 7К ММР🔥!конкурс !сборки !руинер !тг\", 0], [\"zxcpulsedx\", true, \"wakeupfromthedeath 1.9 day to streamer d1 e  ( top 0 after ban)\", 0], [\"keliencs\", true, \"FlyQuest [1:1] Eternal Fire | PGL Major Singapore 2026 Stage 2 | !tg !fonbet\", 0], [\"blackufa\", true, \"Последний распоследний стрим по ЖТА\", 0], [\"vovapain\", true, \"🔴 НЮХАО 👃 | !tg !bb !бк !лига\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 15 | !tg !donate !winline !ggsel\", 0], [\"hibako\", true, \"СРОЧНО ЗАХОДИ! ОЧЕНЬ БЫСТРО! ДА ЭТО БАЙТ НАЗВАНИЕ! ВСЕ РАВНО КРАСАВА! !hibako !tg\", 0], [\"exigent_wires\", true, \"тарков\", 0], [\"betboom_dota_ru\", true, \"ПОВТОР BLAST SLAM IX | Final Day\", 0], [\"daxak\", true, \"мейн 9к !фонбет !бусти !заказ!розыгрыш\", 0], [\"alohadancetv\", true, \"на керри к топ1 рангу - cегодня в зоне   !судимости !tg\", 0], [\"stariy_bog\", true, \"ПАТЧ, НАШЕЛ ИМБУ, 16000 ММР, УСТАЛ, ПОДНИМАЮ РЕЙТИНГ, ПОД КЛАССИЧЕСКОЕ МУЗЫКАЛЬНОЕ СОПРОВОЖДЕНИЕ\", 0], [\"ghostik\", true, \"🤯Вперше граю в ELDEN RING 🤯\", 0], [\"mainfinitytv\", false, \"\", 0]]"
  },
  "clips": [
   {
