@@ -186,9 +186,95 @@ def find_logical_cut(ts_path, workdir, anchor, tail=LOGICAL_TAIL_DEFAULT,
     return anchor
 
 
+# --- ЗВУКОВОЙ ЯКОРЬ (2026-11-30, «усиль нарезки как только можешь») -----------
+# Пик чата (якорь клипа) часто НЕ совпадает с самым сочным звуком: смех и
+# крик YAMNet находит прямо в аудио, и начало клипа сдвигается к «пунчлайну».
+# Плюс обрезка мёртвой тишины в первых секундах — TikTok отсчитывает
+# удержание с первой же секунды, разгон убивает досмотр.
+HEAD_SKIP_MAX_FRAC = 0.30   # сдвигать начало не более чем на 30% длины клипа
+HEAD_SILENCE_MAX = 1.5      # тишина в начале обрезается максимум на 1.5 c
+_HEAD_LAUGH_WIN = 8.0       # окно «сочности» звука для поиска пунчлайна, c
+
+
+def laugh_stats_and_skip(ts_path, workdir, pre, total):
+    """(секунды сдвига начала, статистика смеха) по аудио клипа.
+
+    Статистика {"laugh_pct", "laugh_peak"} идёт в скоринг качества клипа
+    (vod.clip_quality) и в мета. YAMNet недоступен / тишина -> (0.0, {}).
+    """
+    stats = {}
+    try:
+        import numpy as np
+        import moments as moments_mod
+        curves = moments_mod.event_curves(ts_path)
+        if not curves:
+            return 0.0, stats
+        laugh, shout, appl = [np.asarray(c, dtype=np.float64) for c in curves]
+        energy = laugh * 2.5 + shout * 1.5 + appl
+        dur = int(energy.size)
+        if dur < 8:
+            return 0.0, stats
+        thr = max(0.05, float(np.median(laugh)) * 6.0)
+        stats["laugh_pct"] = int(round(100.0 * float((laugh >= thr).mean())))
+        stats["laugh_peak"] = round(float(max(laugh.max(), shout.max())), 2)
+
+        # пунчлайн: центр лучшего окна _HEAD_LAUGH_WIN секунд по энергии
+        win = int(max(3.0, min(_HEAD_LAUGH_WIN, dur)))
+        if dur > win:
+            cs = np.concatenate([[0.0], np.cumsum(energy)])
+            scores = cs[win:] - cs[:dur - win + 1]
+            p = int(np.argmax(scores)) + win // 2
+            # Сдвиг оправдан только когда есть ЧЕМУ сдвигаться: явный смех
+            # (peak >= 0.12) или звук в лучшем окне заметно выше нуля.
+            # На плоском аудио (тихая реакция, фоновая музыка) argmax ловит
+            # шум и сдвигал начало впустую.
+            best_mean = float(scores.max()) / float(win)
+            if float(stats.get("laugh_peak") or 0.0) < 0.12 \
+                    and best_mean < 0.05:
+                return 0.0, stats
+            skip = float(p) - 0.6 * float(pre)
+            if skip > 1.0:
+                cap = min(float(total) * HEAD_SKIP_MAX_FRAC,
+                          max(5.0, float(dur) - 0.75 * float(total)))
+                skip = max(1.0, min(skip, cap))
+                log.info("Смех/крик на %.0f c (якорь %.0f c) — начало клипа "
+                         "сдвигаю на %.1f c", p, pre, skip)
+                return skip, stats
+        return 0.0, stats
+    except Exception:
+        log.exception("Звуковой якорь (смех) не удался — начинаю как считал")
+        return 0.0, stats
+
+
+def silence_head_skip(ts_path, workdir, max_skip=HEAD_SILENCE_MAX):
+    """Сколько секунд мёртвой тишины обрезать в НАЧАЛЕ клипа (0.0 — ничего).
+
+    Ищем конец первой тишины в первых 3 c: если речь/звук начинаются позже
+    ~0.9 c — начало пустое, обрезаем (но не больше max_skip).
+    """
+    try:
+        rc, _out, err = run_cmd(
+            ["ffmpeg", "-hide_banner", "-nostdin", "-i",
+             os.path.basename(str(ts_path)),
+             "-t", "4", "-af", "silencedetect=noise=-30dB:d=0.4",
+             "-f", "null", "-"],
+            timeout=120, cwd=str(workdir))
+        if rc != 0:
+            return 0.0
+        for line in ((err or "") + "\n").splitlines():
+            m = _SILENCE_END_RE.search(line)
+            if m:
+                onset = float(m.group(1))
+                if onset > 0.9:
+                    return round(min(onset - 0.25, float(max_skip)), 2)
+                return 0.0
+    except Exception:
+        log.exception("Анализ тишины в начале не удался — не режу")
+    return 0.0
+
+
 def trim_clip_end(ts_path, cut_dur, workdir):
     """Обрезать хвост клипа до cut_dur секунд (БЕЗ перекодирования).
-
     Возвращает путь (тот же файл, содержимое заменено). Обрезка конца
     копированием точна до кадра: паковщику не нужны ключевые кадры,
     чтение просто останавливается на заданной секунде.
@@ -727,6 +813,31 @@ class Pipeline:
         st.recorder.release(segs)
         orig_ts = raw_ts
 
+        # --- ЗВУКОВОЙ ЯКОРЬ (2026-11-30) --------------------------------------
+        # YAMNet находит смех/крики в аудио готового окна: если самый сочный
+        # звук заметно ПОЗЖЕ якоря чата — начало клипа сдвигается к нему
+        # (пунчлайн ближе к началу = выше досмотр). Если сочности нет вообще —
+        # просто режем мёртвую тишину в первых секундах. Статистика смеха
+        # попадает в скоринг качества (clip_quality): клип без единого смеха,
+        # крика или всплеска голоса теперь теряет баллы.
+        head_skip = 0.0
+        laugh_st = {}
+        if self.vertical:
+            try:
+                head_skip, laugh_st = laugh_stats_and_skip(orig_ts, workdir,
+                                                           pre, total)
+            except Exception:
+                log.exception("Якорь по смеху упал — пропускаю")
+                head_skip, laugh_st = 0.0, {}
+        if head_skip <= 0.0 and self.vertical:
+            try:
+                head_skip = silence_head_skip(orig_ts, workdir)
+                if head_skip > 0:
+                    log.info("Тишина в начале %.1f c — обрезаю", head_skip)
+            except Exception:
+                log.exception("Обрезка тишины упала — не режу")
+                head_skip = 0.0
+
         # --- вертикальный формат 9:16 (TikTok) -------------------------------------
         # До субтитров: ASS рисуется уже под полотно 1080x1920. Если перевод
         # не удался, клип останется горизонтальным — клип не теряется.
@@ -771,7 +882,8 @@ class Pipeline:
                     vcodec_args=self._vcodec_args, raw_boxes=raw_boxes,
                     cam_box=cam_box,
                     fallback=str(clip_cfg.get("vertical_fallback",
-                                              vertical_mod.FALLBACK_DEFAULT)))
+                                              vertical_mod.FALLBACK_DEFAULT)),
+                    start_skip=head_skip)
             except Exception:
                 log.exception("9:16 не удался — клип останется горизонтальным")
                 raw_ts = orig_ts
@@ -807,7 +919,7 @@ class Pipeline:
         # после пика стример договаривает фразу — клип тянется до первой
         # тишины (но не дольше +tail); если тишина уже у расчётного конца —
         # лишнего хвоста нет. Стрим оборвался — режем по фактической длине.
-        intended = (ev.ts + post) - start_ts
+        intended = (ev.ts + post) - (start_ts + head_skip)
         try:
             cut_dur = find_logical_cut(raw_ts, workdir, intended, tail)
         except Exception:
@@ -873,14 +985,32 @@ class Pipeline:
                 log.exception("Лип-синк не удался — субтитры без гейта по губам")
                 lip_iv = None
 
+        # PeakCut-геометрия: меряем ФАКТИЧЕСКИЙ клип (после 9:16 он вертикальный
+        # — субтитры ложатся в нижнюю игровую зону, а не «по слепым умолчаниям»
+        # для горизонтального исходника).
+        sub_cfg = dict(self.sub_cfg or {})
+        try:
+            _m = ffprobe_meta(raw_ts)
+            sub_cfg["peakcut_src_wh"] = [int(_m.get("width") or 0),
+                                         int(_m.get("height") or 0)]
+            if int(_m.get("height") or 0) > int(_m.get("width") or 0):
+                sub_cfg["peakcut_layout"] = "crop"
+        except Exception:
+            pass
+
         try:
             ass, smeta = subtitle.make_subtitles_meta(
-                raw_ts, workdir, self.sub_cfg, self.speech_language,
+                raw_ts, workdir, sub_cfg, self.speech_language,
                 chat_msgs, duration=dur_est, skip_intervals=intervals,
                 lip_intervals=lip_iv)
         except Exception:
             log.exception("Ошибка построения субтитров — клип будет без них")
             ass, smeta = None, {}
+        if laugh_st:
+            try:
+                smeta.update(laugh_st)   # смех/крики -> скоринг и мета клипа
+            except Exception:
+                pass
 
         try:
             self._finalize(raw_ts, out_path, workdir, ass, intervals)

@@ -47,6 +47,22 @@ PROTECT_MAX_OVERLAP = 0.08
 # (прод 2026-11-20: zloyn — замазка виджета рядом с камерой размыла полкамеры).
 PROTECT_MAX_OVERLAP_SPLIT = 0.02
 
+# --- КАЧЕСТВО 2026-11-30 («усиль нарезки как только можешь») -----------------
+# 1) ТЁМНАЯ ИГРА в split: если нижняя секция (игра) почти чёрная — клип
+#    выглядел как «половина экрана чернота» (прод: ghostik 2026-11-30).
+#    Считаем среднюю яркость окна игры; ниже порога — макет меняется на
+#    9:16-кроп ПО ЛИЦУ (камера крупно на весь экран).
+DARK_GAME_LUMA = 22.0        # средняя яркость окна игры 0..255 (ниже = чернота)
+# 2) LOUDNORM: единая громкость TikTok (-14 LUFS). Раньше тихие стримеры
+#    уходили в клипы «звук -31 dB» (прод-лог 2026-11-30) — зритель выкручивает
+#    громкость и свайпает. Нормализация делается один раз, при переводе в 9:16.
+LOUDNORM_AF = "loudnorm=I=-14:TP=-1.5:LRA=11"
+# 3) КРОП ПО ДЕЙСТВИЮ: когда лица нет, слепой центр-кроп мог оставить в кадре
+#    тёмную землю/минимапу, а бой — за кадром (прод: stariy_bog 2026-11-30).
+#    Считаем межкадровую разницу по столбцам и выбираем окно с максимумом
+#    движения (с лёгким сдвигом к центру, чтобы HUD не перетягивал).
+CROP_MOTION_FRAMES = 8       # сколько кадров сэмплируем для оценки движения
+
 
 def _overlap(a, b):
     """Пересекаются ли прямоугольники (x, y, w, h)."""
@@ -213,35 +229,116 @@ def blur_graph(w=WIDTH, h=HEIGHT, blur=26):
             "[bg][fgs]overlay=x=(W-w)/2:y=(H-h)/2[v]")
 
 
-def crop_graph(w=WIDTH, h=HEIGHT, src_w=0, src_h=0, face_box=None):
+def crop_graph(w=WIDTH, h=HEIGHT, src_w=0, src_h=0, face_box=None,
+               x_override=None):
     """Без фона: вертикальная полоса 9:16 растягивается на весь экран.
 
     Если найдено лицо (окно камеры / слабое окно лица) — полоса кропа
     центрируется ТАК, чтобы стример гарантированно попал в кадр:
     слепой центр-кроп резал камеру в углу (жалоба пользователя
-    «опять без лица», прод 2026-11-21). Без лица — центр, как раньше.
+    «опять без лица», прод 2026-11-21). Без лица — кроп ПО ДЕЙСТВИЮ
+    (x_override из _best_crop_x), иначе центр, как раньше.
     """
     if src_w > 0 and src_h > 0:
         cw = min(src_w, int(round(src_h * float(w) / float(h))))
         ch = src_h
-        x = max(0, min((src_w - cw) // 2, src_w - cw))
-        if face_box:
-            fx, fy, fw2, fh2 = [float(v) for v in face_box]
-            cx = fx + fw2 / 2.0
-            x = int(round(max(0.0, min(cx - cw / 2.0, src_w - cw))))
+        if x_override is not None:
+            x = int(round(max(0.0, min(float(x_override), src_w - cw))))
             log = __import__("logging").getLogger("vertical")
-            log.info("9:16 кроп с лицом: окно x=%d (ширина %d, лицо в %.0f/%.0f)",
-                     x, cw, fx + fw2 / 2, fy + fh2 / 2)
+            log.info("9:16 кроп по действию: окно x=%d (ширина %d)", x, cw)
+        else:
+            x = max(0, min((src_w - cw) // 2, src_w - cw))
+            if face_box:
+                fx, fy, fw2, fh2 = [float(v) for v in face_box]
+                cx = fx + fw2 / 2.0
+                x = int(round(max(0.0, min(cx - cw / 2.0, src_w - cw))))
+                log = __import__("logging").getLogger("vertical")
+                log.info("9:16 кроп с лицом: окно x=%d (ширина %d, лицо в %.0f/%.0f)",
+                         x, cw, fx + fw2 / 2, fy + fh2 / 2)
         return (f"[0:v]crop={cw}:{ch}:{x}:0,"
                 f"scale={w}:{h},setsar=1[v]")
     return (f"[0:v]crop='min(iw,ih*{w}/{h})':'min(ih,iw*{h}/{w})',"
             f"scale={w}:{h},setsar=1[v]")
 
 
+def region_luma(video_path, box, workdir, n=5):
+    """Средняя яркость прямоугольника box=(x,y,w,h) по n кадрам (0..255).
+
+    Ошибка чтения -> 255.0 (не блокируем сборку: проверка только улучшает,
+    никогда не должна «съесть» клип из-за сбоя ffmpeg).
+    """
+    try:
+        import numpy as np
+        x, y, w, h = [int(round(float(v))) for v in box]
+        w = max(2, min(w, 4096))
+        h = max(2, min(h, 4096))
+        cmd = (["ffmpeg", "-hide_banner", "-loglevel", "error", "-nostdin",
+                "-i", os.path.basename(str(video_path)),
+                "-vf", "fps=1,crop=%d:%d:%d:%d,scale=64:36" % (w, h, x, y),
+                "-frames:v", str(n), "-f", "rawvideo", "-pix_fmt", "gray",
+                "pipe:1"])
+        rc, out, _err = run_cmd(cmd, timeout=120, cwd=str(workdir), binary=True)
+        frame = 64 * 36
+        cnt = len(out) // frame if rc == 0 else 0
+        if cnt < 2:
+            return 255.0
+        arr = np.frombuffer(out[:cnt * frame], dtype=np.uint8)
+        return float(arr.mean())
+    except Exception:
+        return 255.0
+
+
+def best_crop_x(video_path, src_w, src_h, cw, workdir, n=CROP_MOTION_FRAMES):
+    """x окна кропа (ширины cw) с МАКСИМУМОМ движения по межкадровой разнице.
+
+    Кадры сжимаются до 96x54, разница соседних кадров делится на столбцы,
+    окно кропа с максимумом энергии движения побеждает; к центру — лёгкий
+    бонус (в центре чаще игровая кульминация, у краёв — чат/HUD). Сбой ->
+    None (центр-кроп как раньше).
+    """
+    try:
+        import numpy as np
+        if src_w <= cw + 40:
+            return None                    # окно почти на всю ширину — не двигаем
+        n = max(4, min(int(n), 12))
+        cmd = (["ffmpeg", "-hide_banner", "-loglevel", "error", "-nostdin",
+                "-i", os.path.basename(str(video_path)),
+                "-vf", "fps=0.5,scale=96:54",
+                "-frames:v", str(n + 1), "-f", "rawvideo", "-pix_fmt", "gray",
+                "pipe:1"])
+        rc, out, _err = run_cmd(cmd, timeout=120, cwd=str(workdir), binary=True)
+        frame = 96 * 54
+        cnt = len(out) // frame if rc == 0 else 0
+        if cnt < 4:
+            return None
+        arr = np.frombuffer(out[:cnt * frame], dtype=np.uint8) \
+            .reshape(cnt, 54, 96).astype(np.int16)
+        diff = np.abs(arr[1:] - arr[:-1]).mean(axis=(1, 2))  # движение по кадрам
+        # столбцовая энергия движения: |diff кадра| разложенный по колонкам
+        col_energy = np.abs(arr[1:] - arr[:-1]).mean(axis=0).mean(axis=0)  # (96,)
+        # окно кропа в координатах мини-кадра
+        w96 = max(2, int(round(96.0 * cw / float(src_w))))
+        if w96 >= 96:
+            return None
+        center = (96 - w96) / 2.0
+        best_x, best_s = None, -1.0
+        for x in range(0, 96 - w96 + 1, 2):
+            s = float(col_energy[x:x + w96].sum())
+            s += 0.10 * s * (1.0 - abs(x - center) / max(1.0, center))  # центр-бонус
+            if s > best_s:
+                best_s, best_x = s, x
+        if best_x is None:
+            return None
+        real_x = best_x * src_w / 96.0
+        return max(0.0, min(float(real_x), src_w - cw))
+    except Exception:
+        return None
+
+
 def make_vertical(video_in, video_out, workdir, width=WIDTH, height=HEIGHT,
                   mode="blur", blur=26, vcodec_args=None, mask_boxes=None,
                   raw_boxes=None, cam_frac=SPLIT_CAM_FRAC, cam_box=None,
-                  fallback=FALLBACK_DEFAULT):
+                  fallback=FALLBACK_DEFAULT, start_skip=0.0):
     """Перевести клип в вертикальный формат 9:16.
 
     Принимает собранный сырой клип (ts/mp4), возвращает путь к вертикальному
@@ -357,6 +454,27 @@ def make_vertical(video_in, video_out, workdir, width=WIDTH, height=HEIGHT,
                 graph, base_label, _cam_h = split_graph(
                     src_w, src_h, cam, cam_frac=cam_frac, w=width, h=height)
                 log.info("9:16 макет split: камера сверху, игра снизу")
+                # ТЁМНАЯ ИГРА: нижняя секция почти чёрная (загрузка,
+                # затемнение, меню) — такой клип выглядел как «половина
+                # экрана чернота» (прод: ghostik 2026-11-30). Тогда макет
+                # меняется на 9:16-кроп ПО ЛИЦУ: стример крупно на весь экран.
+                try:
+                    _cam_w, _game_w, _ch = split_windows(
+                        src_w, src_h,
+                        strip_cam_window(src_w, src_h, cam,
+                                         split_cam_h(height, cam_frac), w=width),
+                        cam_frac=cam_frac, w=width, h=height)
+                    luma = region_luma(full_in, _game_w, str(workdir))
+                    log.info("Яркость игровой секции: %.0f/255", luma)
+                    if luma < DARK_GAME_LUMA:
+                        log.info("Игра почти чёрная (%.0f < %.0f) — макет "
+                                 "9:16-кроп по лицу вместо split",
+                                 luma, DARK_GAME_LUMA)
+                        face_override = cam
+                        cam = None
+                        graph = None
+                except Exception:
+                    log.exception("Проверка яркости игры не удалась — оставляю split")
             except Exception:
                 log.exception("split-граф не собрался — макет %s", fallback_low)
                 cam = None
@@ -394,10 +512,25 @@ def make_vertical(video_in, video_out, workdir, width=WIDTH, height=HEIGHT,
 
     if graph is None:
         # split не собрался: фолбэк. В кропе окно смещаем К ЛИЦУ, если оно
-        # найдено — иначе стример остаётся за кадром («без лица»).
-        graph = blur_graph(width, height, blur=blur) \
-            if mode_low != "crop" \
-            else crop_graph(width, height, src_w, src_h, face_box=face_box)
+        # найдено — иначе стример остаётся за кадром («без лица»). Лица нет
+        # вовсе — кроп ПО ДЕЙСТВИЮ (окно с максимумом межкадровой разницы):
+        # слепой центр оставлял в кадре тёмную землю, а бой — за краем
+        # (прод: stariy_bog 2026-11-30).
+        if mode_low != "crop":
+            graph = blur_graph(width, height, blur=blur)
+        else:
+            x_act = None
+            if face_box is None and src_w > 0 and src_h > 0:
+                try:
+                    _cw = min(src_w, int(round(src_h * float(width)
+                                               / float(height))))
+                    x_act = best_crop_x(full_in, src_w, src_h, _cw,
+                                        str(workdir))
+                except Exception:
+                    log.exception("Кроп по действию не удался — центр")
+                    x_act = None
+            graph = crop_graph(width, height, src_w, src_h,
+                               face_box=face_box, x_override=x_act)
         base_label = "v"
 
     # --- замазка чужих оверлеев: маппим ИСХОДНИК -> готовый кадр сами ---
@@ -464,10 +597,28 @@ def make_vertical(video_in, video_out, workdir, width=WIDTH, height=HEIGHT,
         except Exception:
             log.exception("Фрагмент замазки не собрался — клип без неё")
             out_label = base_label
-    cmd = (["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-nostdin",
-            "-i", video_in, "-filter_complex", graph,
-            "-map", "[%s]" % out_label, "-map", "0:a?", "-c:a", "aac", "-b:a", "192k",
-            "-ar", "44100", "-pix_fmt", "yuv420p", "-movflags", "+faststart"]
+    # Сдвиг начала клипа (start_skip): обрезка «разгона» до пика и тишины
+    # в начале. -ss ДО -i на перекодировании даёт точный кадр; тайминги
+    # субтитров/баннера строятся ПО ФАКТИЧЕСКОМУ содержимому (pipeline
+    # пересчитывает якорь сам).
+    pre_in = []
+    try:
+        start_skip = max(0.0, float(start_skip or 0.0))
+    except (TypeError, ValueError):
+        start_skip = 0.0
+    if start_skip > 0.25:
+        pre_in = ["-ss", "%.3f" % start_skip]
+        log.info("9:16: начало клипа сдвинуто на %.1f c", start_skip)
+    cmd = (["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-nostdin"]
+           + pre_in
+           + ["-i", video_in, "-filter_complex", graph,
+              "-map", "[%s]" % out_label, "-map", "0:a?",
+              "-c:a", "aac", "-b:a", "192k",
+              "-ar", "44100",
+              # ЕДИНАЯ ГРОМКОСТЬ TikTok (-14 LUFS): раньше тихие стримеры
+              # шли в клипы «звук -31 dB» (прод-лог 2026-11-30)
+              "-af", LOUDNORM_AF,
+              "-pix_fmt", "yuv420p", "-movflags", "+faststart"]
            + va + [video_out])
     rc, _out, err = run_cmd(cmd, timeout=900, cwd=str(workdir))
     if rc != 0:

@@ -1,16 +1,15 @@
-# StreamClipper: нарезка ГОТОВЫХ видео и клипов (YouTube-видео, записи и
-# клипы Twitch). Задача забирает очередь jobs.json, сам находит интересные
-# моменты (по громкости звука), режет окна по 60 секунд, делает вертикальный
-# формат 9:16, субтитры Whisper, баннер, заливает в Releases, шлёт пуши.
+# StreamClipper: нарезка ГОТОВЫХ записей и клипов Twitch. Задача забирает
+# очередь jobs.json, сама находит интересные моменты (громкость + смех),
+# режет окна по длине момента, делает вертикальный формат 9:16, субтитры
+# Whisper, баннер, заливает в Releases, шлёт пуши.
 #
-# Длинное видео (даже 9 часов) -> ~100 клипов: за один запуск ~40, остаток
+# Длинная запись (даже 9 часов) -> ~100 клипов: за один запуск ~40, остаток
 # цепочкой продолжает следующий запуск (gh_run.py пишет vod_remaining.txt).
-# Новый клип/видео с сайта попадает в очередь через Check live, который
+# Новый клип/запись с сайта попадает в очередь через Check live, который
 # запускает эту задачу сразу же.
 #
-# РУЧНАЯ НАРЕЗКА С САЙТА (youtube-clipper.html): коммит файла
-# requests/req-*.json сам запускает эту задачу (on: push), шаг
-# «Запросы с сайта» ставит ссылку в очередь — и нарезка идёт тут же.
+# (YouTube удалён из проекта 2026-11-30: окно youtube-clipper.html, обработчик
+# process_requests.py и PO-token сервер вырезаны.)
 name: Clip video
 
 on:
@@ -19,10 +18,6 @@ on:
     # сама задача продолжает нарезку, а Check live запускает её мгновенно
     - cron: "*/5 * * * *"
   workflow_dispatch: {}
-  push:
-    # запрос нарезки, отправленный из окна на сайте (YouTube-ссылка)
-    paths:
-      - "requests/*.json"
 
 permissions:
   contents: write                  # релизы + коммиты jobs/processed/clips.json
@@ -80,28 +75,6 @@ jobs:
           fi
           ffmpeg -version | head -n 1
 
-      # PO-токены YouTube: без proof-of-origin YouTube не отдаёт стримы
-      # датацентровым IP (раннер получает «Sign in to confirm» или пустые
-      # форматы). Плагин bgutil-ytdlp-pot-provider (в requirements.txt) сам
-      # ходит на этот сервер и подкладывает токены в yt-dlp.
-      - name: PO-token сервер для YouTube (bgutil)
-        run: |
-          git clone --depth 1 https://github.com/Brainicism/bgutil-ytdlp-pot-provider.git /tmp/bgutil
-          cd /tmp/bgutil/server
-          npm install --no-audit --no-fund --silent
-          npx tsc
-          nohup node build/main.js -p 4416 > /tmp/bgutil.log 2>&1 &
-          sleep 4
-          curl -s http://127.0.0.1:4416/ping || (cat /tmp/bgutil.log && exit 1)
-
-      # Запросы из окна на сайте (requests/*.json) -> в очередь jobs.json.
-      # Файлы запросов удаляются, чтобы их не разбирали повторно.
-      - name: Запросы с сайта -> в очередь нарезки
-        env:
-          GH_TOKEN: ${{ secrets.SC_PAT }}
-          YOUTUBE_COOKIES_FILE: ${{ secrets.YOUTUBE_COOKIES_FILE }}
-        run: python process_requests.py
-
       # Нарезка идёт ДАЖЕ если разбор запросов упал: упавший запрос красит
       # запуск ошибкой (это видно на сайте), но очередь должна обработаться.
       - name: Нарезать видео на клипы
@@ -121,7 +94,6 @@ jobs:
           NOTIFY_WEBHOOK_URL: ${{ secrets.NOTIFY_WEBHOOK_URL }}
           VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
           VAPID_SUB: ${{ secrets.VAPID_SUB }}
-          YOUTUBE_COOKIES_FILE: ${{ secrets.YOUTUBE_COOKIES_FILE }}
         run: python gh_run.py --vod --max-minutes 260
 
       # Остались куски — цепочкой запускаем следующий заход.

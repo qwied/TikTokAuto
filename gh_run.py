@@ -91,8 +91,8 @@ PUSH_SUBS = "push_subscriptions.json"   # подписки Web Push (пишет 
 JOBS_JSON = "jobs.json"                 # очередь нарезки видео (пишет сайт/Check)
 PROCESSED_JSON = "processed.json"       # уже нарезанные видео (не повторяем)
 YT_STATE_JSON = "youtube_cloud.json"    # облако-YouTube: открыт или закрыт бот-чеком
-IO_POOL_JSON = "youtube_queue_io.json"  # пул io-видео: автодолив очереди
-YT_REFILL_BATCH = 6                     # сколько видео доливать из пула за раз
+IO_POOL_JSON = "youtube_queue_io.json"  # УДАЛЁН 2026-11-30 (YouTube убран из проекта)
+YT_REFILL_BATCH = 6                     # упразднено вместе с io-пулом (2026-11-30)
 YT_BURN_AFTER = 3                       # бот-чеков подряд -> YouTube закрыт на запуск
 YT_STATE = "youtube_state.json"         # состояние YouTube-дискавери (пауза при бот-чеке)
 SETTINGS_JSON = "settings.json"         # настройки качества клипов (пишет сайт)
@@ -124,180 +124,11 @@ CHECK_EVERY_S = 15      # пауза чтения статуса внутри --
 CHECK_LOOP_MIN = 55     # длина одной задачи --check-loop (потом эстафета)
 VOD_MAX_WINDOWS = 100   # максимальный клипов из одного длинного видео
 VOD_MAX_JOBS = 40       # сколько окон обрабатывает один запуск --vod
-YT_DISCOVER_EVERY = 1800   # YouTube-дискавери не чаще, чем раз в 30 минут
 
-# --- автопоиск хайповых YouTube-видео (RU) --------------------------------------------------
-# 2026-11-22: тематика снята (запрос: «не обязательно придерживаться тематики,
-# ПРОСТО БЕРИ ВИДЕО КОТОРЫЕ САМЫЕ ПОПУЛЯРНЫЕ ИМЕННО РУССКИЕ»). Префикс "gta6:"
-# остался поддерживаемым (кто-то может вернуть тему через config), но дефолтные
-# запросы — только общие русскоязычные хайп-видео.
-GTA6_RE = re.compile(r"gta\s*6|gta\s*vi|гта\s*6|гта\s*vi|gta6", re.IGNORECASE)
-CYRILLIC_RE = re.compile(r"[а-яё]", re.IGNORECASE)
-
-# Дефолтные поисковые запросы: самые популярные русскоязычные видео (стримы,
-# приколы, шоу, подкасты) — сортировка всё равно по ПРОСМОТРАМ, тема любая.
-DEFAULT_YT_QUERIES = [
-    "ru:смешные моменты стрима", "ru:приколы стримеров",
-    "ru:лучшие моменты", "ru:стрим угар", "ru:стример взбесился",
-    "ru:русские стримы", "ru:пранк", "ru:хайп",
-    "ru:подкаст", "ru:шоу", "ru:стендап", "ru:интервью",
-    "ru:обзор", "ru:эксперимент",
-]
-
-
-def discover_youtube_hype(gh, cfg):
-    """Самые просматриваемые РУССКОЯЗЫЧНЫЕ видео -> очередь нарезки.
-
-    Ищем через yt-dlp (без API-ключей): несколько запросов раз в ~30 минут,
-    фильтр — по просмотрам, длине (не Shorts, не двухчасовые марафоны) и
-    кириллице в заголовке. ТЕМА ЛЮБАЯ (2026-11-22: «теперь просто бери видео
-    которые самые популярные именно русские») — сортировка по просмотрам
-    берёт самые хайповые. Повторы отсеиваются processed.json.
-    Очередь не переполняем: докидываем не больше max_per_check за раз и
-    только если в ней меньше queue_max задач. Найденные окна всё равно
-    анализируются посекундно (громкость + чат), в TikTok идут только
-    хайповые (порог tiktok.min_score).
-    """
-    if gh is None:
-        return 0
-    if os.environ.get("GITHUB_ACTIONS"):
-        # YouTube с раннеров закрыт бот-чеком («Sign in to confirm you're
-        # not a bot» — yt-dlp перепробовал все плеер-клиенты): задачи всё
-        # равно сгорали после 3 попыток, забивая очередь нарезки. На
-        # компьютере дискавери работает как раньше.
-        return 0
-    disc = (cfg.get("youtube_discover") or {})
-    if disc.get("enabled", True) is False:
-        return 0
-    queries = [str(q).strip() for q in (disc.get("queries") or []) if str(q).strip()]
-    if not queries:
-        queries = list(DEFAULT_YT_QUERIES)
-    # ТЕМА запроса через префикс "тема:запрос" (см. config.yaml):
-    #   gta6 — только видео именно про GTA 6/VI (обязателен GTA в заголовке);
-    #   ru   — любая русскоязычная хайп-нарезка (стрим-угар, приколы).
-    tagged = []
-    for q in queries:
-        tag, _, rest = q.partition(":")
-        if tag not in ("gta6", "ru") or not rest:
-            tag, rest = "gta6", q          # без префикса — как раньше, GTA6
-        tagged.append((tag, rest.strip()))
-    queries = [(tag, rest) for tag, rest in tagged if rest]
-    min_views = int(disc.get("min_views") or 50000)
-    min_dur = int(disc.get("min_minutes") or 8) * 60
-    max_dur = int(disc.get("max_minutes") or 180) * 60
-    max_add = int(disc.get("max_per_check") or 2)
-    per_query = int(disc.get("results_per_query") or 10)
-    queue_max = int(disc.get("queue_max") or 10)
-
-    # Самолечение бот-чека: если YouTube заблокировал раннер целиком, поиски
-    # бесполезны — ставим паузу дискавери на 2 часа (youtube_state.json),
-    # чтобы не жечь минуты раннера и не плодить ошибок в логе.
-    yt_state, _ysha = load_json_state(gh, YT_STATE)
-    blocked_until = 0.0
-    try:
-        blocked_until = float(yt_state.get("blocked_until") or 0)
-    except (TypeError, ValueError):
-        blocked_until = 0.0
-    if blocked_until > time.time():
-        log.info("YouTube-дискавери на паузе (бот-чек) до %s UTC — пропускаю",
-                 time.strftime("%H:%M", time.gmtime(blocked_until)))
-        return 0
-
-    jobs_data, jsha = load_json_state(gh, JOBS_JSON)
-    proc_data, _psha = load_json_state(gh, PROCESSED_JSON)
-    jobs = [j for j in (jobs_data.get("jobs") or []) if isinstance(j, dict)]
-    done = set(proc_data.get("done") or [])
-    queued = {vod_key(j) for j in jobs}
-    room = min(max_add, queue_max - len(jobs))
-    if room <= 0:
-        return 0
-
-    found = {}
-    bot_fails = 0          # поисков, упёршихся в бот-чек
-    ok_queries = 0         # поисков, вернувших результат
-    for tag, q in queries:
-        try:
-            rc, out, err = vod_mod.yt_search_json("ytsearch%d:%s" % (per_query, q))
-            if rc != 0 or not (out or "").strip():
-                log.warning("YouTube-поиск «%s»: пусто (rc=%d)", q, rc)
-                if vod_mod._looks_like_bot_check(err):
-                    bot_fails += 1
-                continue
-            data = json.loads(out)
-        except Exception as e:
-            log.warning("YouTube-поиск «%s» не удался: %s", q, e)
-            continue
-        ok_queries += 1
-        for e in (data.get("entries") or []):
-            vid = str(e.get("id") or "")
-            title = str(e.get("title") or "")
-            if not vid or not title:
-                continue
-            try:
-                dur = float(e.get("duration") or 0)
-                views = int(e.get("view_count") or 0)
-            except (TypeError, ValueError):
-                continue
-            if not (min_dur <= dur <= max_dur):
-                continue                      # Shorts и марафоны мимо
-            if views < min_views:
-                continue
-            if tag == "gta6":
-                # тема GTA 6: заголовок обязан содержать GTA 6/VI + быть русским
-                if not (GTA6_RE.search(title) and CYRILLIC_RE.search(title)):
-                    continue
-            elif not CYRILLIC_RE.search(title):
-                continue                      # тема ru: русскоязычное — обязательно
-            url = "https://www.youtube.com/watch?v=" + vid
-            if url in done or url in queued or url in found:
-                continue
-            found[url] = {"url": url, "kind": "video", "fails": 0,
-                          "tag": tag, "display": title[:120],
-                          "views": views,
-                          "added": time.strftime("%Y-%m-%dT%H:%M:%SZ",
-                                                 time.gmtime())}
-    if not found:
-        if ok_queries == 0 and bot_fails >= 2:
-            # YouTube закрыл раннер бот-чеком по всем запросам: пауза на 2 ч,
-            # чтобы не жечь раннер впустую каждые 30 минут
-            yt_state["blocked_until"] = time.time() + 2 * 3600
-            yt_state["reason"] = "bot-check: все поисковые запросы заблокированы"
-            yt_state["updated"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
-            try:
-                _raw, sha2 = load_json_state(gh, YT_STATE)
-                put_json_state(gh, YT_STATE, yt_state, sha2,
-                               "youtube: бот-чек — дискавери на паузе 2 ч (самолечение)")
-            except Exception:
-                log.exception("youtube_state.json не записан")
-            log.warning("YouTube закрыл раннер бот-чеком (%d/%d запросов) — "
-                        "дискавери на паузе 2 ч", bot_fails, len(queries))
-        return 0
-    if ok_queries and yt_state.get("blocked_until"):
-        # YouTube снова отвечает — снимаем паузу дискавери
-        yt_state["blocked_until"] = 0
-        yt_state["updated"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
-        try:
-            _raw, sha2 = load_json_state(gh, YT_STATE)
-            put_json_state(gh, YT_STATE, yt_state, sha2,
-                           "youtube: бот-чек снялся — дискавери снова активен")
-        except Exception:
-            log.exception("youtube_state.json не обновлён")
-    best = sorted(found.values(), key=lambda j: -j["views"])[:room]
-    for j in best:
-        jobs.append(j)
-        queued.add(vod_key(j))
-        log.info("YouTube-дискавери: %s (%s просм.) — в очередь нарезки",
-                 j["display"][:70], j["views"])
-    jobs_data["jobs"] = jobs
-    jobs_data["updated"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
-    try:
-        put_json_state(gh, JOBS_JSON, jobs_data, jsha,
-                       "vod: +хайповые RU-видео с YouTube (популярные, любая тема)")
-    except Exception:
-        log.exception("Не записать jobs.json — дискавери пропущен")
-        return 0
-    gh_workflow_dispatch("clip.yml")          # нарезка стартует сразу
-    return len(best)
+# YouTube удалён 2026-11-30 (запрос: «забей про YouTube вообще, удали всё
+# что с YouTube связано»): дискавери видео, io-пул youtube_queue_io.json,
+# YouTube-каналы в автопоиске и их слежка вырезаны. Нарезка — ТОЛЬКО Twitch:
+# эфиры (Monitor), записи и клипы (Clip video).
 
 
 NO_SPEECH_SKIP_MAX = 10  # сколько окон без РЕЧИ пропускаем за запуск (чтобы
@@ -1218,23 +1049,6 @@ RU_CANDIDATE_LOGINS = [
     "idisbalance sruslannder mart_vorona cybervandam "
 ]
 
-# РУССКОЯЗЫЧНЫЕ YouTube-КАНАЛЫ для слежки (запрос «добавь как можно больше …
-# и ютубов»): 7 каналов, каждый проверен yt-dlp (вкладка /streams существует,
-# контент русский, стримят). Куплинов и Bratishkin стримят в основном тут.
-# Вливаются в auto_channels при каждом автопоиске (см. auto_discover) —
-# опрашиваются youtubei-API, дёшево.
-RU_YOUTUBE_CHANNELS = [
-    "https://www.youtube.com/@welovegames",      # WELOVEGAMES
-    "https://www.youtube.com/@bratishkinoff",    # Bratishkin
-    "https://www.youtube.com/@KuplinovPlay",     # Куплинов
-    "https://www.youtube.com/@5opka",            # ФУГА TV
-    "https://www.youtube.com/@stariy_bog",       # Артём Ка (Старый Бог)
-    "https://www.youtube.com/@AlinaRin",         # Alina Rin (стримит GTA VI)
-    "https://www.youtube.com/@Okisebi",          # Okisebi (GTA VI, RU)
-]
-
-
-
 def ru_probe_streams(logins=None):
     """Живые эфиры среди известных русскоязычных стримеров (GQL users+stream).
 
@@ -1396,13 +1210,6 @@ def auto_discover(gh, cfg, top_fn=None, probe_fn=None):
                  min_viewers, len(urls), DISCOVERY_FALLBACK_VIEWERS)
         urls = discovery_urls(fetch, min_viewers=DISCOVERY_FALLBACK_VIEWERS,
                               count=count, exclude=exclude)
-    # + русскоязычные YouTube-каналы (КУПЛИНОВ, Bratishkin и др.): их
-    # проверяет тот же цикл слежки — youtubei-опрос дешёвый, а стримят
-    # они часто именно на YouTube.
-    yt_have = {str(x).strip().rstrip("/").lower() for x in old_auto}
-    for yu in RU_YOUTUBE_CHANNELS:
-        if str(yu).strip().rstrip("/").lower() not in yt_have:
-            urls.append(yu)
     if set(urls) == set(old_auto):
         if urls:
             log.info("Топ Twitch без изменений (%d каналов) — коммит не нужен",
@@ -1534,47 +1341,6 @@ def _yt_blocked_err(e):
         low = str(e).lower()
         return any(m in low for m in ("sign in to confirm", "not a bot",
                                       "no video formats found", "sabr"))
-
-
-def refill_vod_queue(gh, jobs, save, done):
-    """АВТОДОЛИВ: очередь jobs.json пустеет -> переносим первые видео из
-    io-пула youtube_queue_io.json обратно в очередь.
-
-    Так нарезка io-игр идёт ЦЕЛИКОМ в облаке (GitHub Actions): Python на
-    ноутбуке не нужен вовсе. Перенесённое помечается в done пула; дубли не
-    возможны — уже сделанное/стоящее в очереди пропускается при доливе,
-    порядок записей: сначала очередь (задачи видны), потом пул.
-    """
-    try:
-        io_data, _ = load_json_state(gh, IO_POOL_JSON)
-        pool = [j for j in (io_data.get("jobs") or []) if isinstance(j, dict)]
-        if not pool:
-            log.info("io-пул пуст — автодолив не нужен")
-            return jobs
-        seen = {vod_key(j) for j in jobs} | set(done or ())
-        fresh = [j for j in pool if vod_key(j) not in seen]
-        if not fresh:
-            if all(vod_key(j) in seen for j in pool):
-                save(IO_POOL_JSON, jobs_list=[],
-                     done_set=list(io_data.get("done") or [])[-5000:],
-                     msg="vod: io-пул исчерпан — файл очищен")
-                log.info("io-пул исчерпан: все %d ссылок сделаны или в очереди",
-                         len(pool))
-            return jobs
-        take = fresh[:YT_REFILL_BATCH]
-        take_keys = {vod_key(j) for j in take}
-        rest = [j for j in pool if vod_key(j) not in take_keys]
-        io_done = list(io_data.get("done") or []) + [str(j.get("url")) for j in take]
-        log.info("АВТОДОЛИВ: +%d видео из io-пула — очередь %d, в пуле %d",
-                 len(take), len(jobs) + len(take), len(rest))
-        save(JOBS_JSON, jobs_list=jobs + take,
-             msg="vod: автодолив из io-пула (+%d)" % len(take))
-        save(IO_POOL_JSON, jobs_list=rest, done_set=io_done[-5000:],
-             msg="vod: io-пул после автодолива")
-        return jobs + take
-    except Exception:
-        log.exception("Автодолив io-пула не удался — работаю с очередью как есть")
-        return jobs
 
 
 def live_refs(refs):
@@ -1997,10 +1763,6 @@ def run_check(max_probe=PROBE_WAIT):
             enqueue_vod_jobs(gh, refs, keys)
         except Exception:
             log.exception("Очередь нарезки: не удалось обновить")
-        try:
-            discover_youtube_hype(gh, cfg)    # хайповые RU GTA6 -> очередь
-        except Exception:
-            log.exception("YouTube-дискавери не удался")
     if live:
         if gh_workflow_monitor_in_progress():
             log.info("Monitor уже работает — не запускаю второй")
@@ -2036,7 +1798,6 @@ def run_check_loop(max_minutes=CHECK_LOOP_MIN):
 
     auto_state = {"urls": [], "last": 0.0}
     set_state = {"s": None, "last": 0.0}
-    yt_disc_state = {"last": 0.0}          # YouTube-дискавери (раз в ~30 мин)
 
     def refresh_settings():
         """Настройки качества с сайта (раз в ~2 минуты): язык, строгость отбора."""
@@ -2071,18 +1832,6 @@ def run_check_loop(max_minutes=CHECK_LOOP_MIN):
         except Exception:
             log.exception("Автопоиск топ Twitch не удался — работаем без него")
 
-    def maybe_youtube_discover():
-        """Хайповые RU GTA6-видео — раз в ~30 минут, чтобы не жечь время раннера."""
-        if gh is None:
-            return
-        if time.time() - yt_disc_state["last"] < YT_DISCOVER_EVERY:
-            return
-        yt_disc_state["last"] = time.time()
-        try:
-            discover_youtube_hype(gh, cfg)
-        except Exception:
-            log.exception("YouTube-дискавери не удался")
-
     maybe_discover()
     refs = current_refs()
     mon = StreamMonitor(channels=live_refs(refs), quality="best", poll_twitch=2,
@@ -2103,7 +1852,6 @@ def run_check_loop(max_minutes=CHECK_LOOP_MIN):
             n += 1
             refresh_settings()                # язык субтитров / строгость отбора
             maybe_discover()                  # топ Twitch обновляется сам
-            maybe_youtube_discover()          # хайповые RU GTA6 -> очередь
             refs = current_refs()             # новые каналы — сразу в слежку
             mon.sync_channels(live_refs(refs))
             meta = channels_meta_from_snapshot(refs, mon.status_rows() or [])
@@ -2584,45 +2332,9 @@ def run_vod(max_minutes=260, max_jobs=VOD_MAX_JOBS):
     log.info("YouTube в облаке: %s (серия фейлов: %d)",
              "открыт" if yt_cloud.get("enabled") else "ЗАКРЫТ бот-чеком",
              int(yt_cloud.get("fails") or 0))
-    if (os.environ.get("GITHUB_ACTIONS") and yt_cloud.get("enabled")
-            and len(jobs) < 2):
-        jobs = refill_vod_queue(gh, jobs, save, done)
-        log.info("Очередь после автодолива: %d задач", len(jobs))
     if not jobs:
         log.info("Очередь пуста — нарезать нечего. Ссылки на видео кидаются на сайт "
                  "(Каналы) и попадают сюда через Check live")
-        # Пробник облака-YouTube раз в сутки: не открылся ли бот-чек снова.
-        # probe_video стоит ~1-2 мин; успех открывает облако — автодолив и
-        # нарезка io-игр возобновляются сами, без человека.
-        if os.environ.get("GITHUB_ACTIONS") and not yt_cloud.get("enabled"):
-            due = True
-            try:
-                import calendar as _cal
-                last = _cal.timegm(time.strptime(
-                    yt_cloud.get("updated") or "", "%Y-%m-%dT%H:%M:%SZ"))
-                due = (time.time() - last) > 24 * 3600
-            except Exception:
-                due = True
-            pool_url = ""
-            try:
-                io_data, _ = load_json_state(gh, IO_POOL_JSON)
-                pool_url = next((str(j.get("url")) for j in
-                                 (io_data.get("jobs") or []) if isinstance(j, dict)), "")
-            except Exception:
-                pool_url = ""
-            if due and pool_url:
-                log.info("Пробник YouTube (>24 ч с последней проверки): %s", pool_url)
-                try:
-                    vod_mod.probe_video(pool_url, cookies_file=cookies)
-                    yt_cloud["enabled"] = True
-                    yt_cloud["fails"] = 0
-                    yt_cloud_commit(gh, yt_cloud,
-                                    "vod: пробник прошёл — облако YouTube открыт")
-                    log.info("Пробник ОК: YouTube снова работает — облако открыт")
-                except Exception as pe:
-                    yt_cloud_commit(gh, yt_cloud,
-                                    "vod: пробник не прошёл — облако ещё закрыт")
-                    log.info("Пробник не прошёл: %s", str(pe)[:200])
         if tk is not None and tk.status().get("queued"):
             # вернулись отложенные TikTok-клипы: дожидаемся публикации — иначе
             # раннер умрёт вместе с недопощенными клипами

@@ -386,6 +386,11 @@ def detect_cam_box(video_path, workdir=".", weak=False):
             continue
         if not weak and not _skin_ok(video_path, cand, workdir):
             continue
+        # YuNet-проверка лица (только строгий режим): мини-карта с иконками
+        # героев, NPC-планшеты и прочие «псевдолица» отсеиваются здесь
+        # (прод 2026-11-30: bysl4m — мини-карта встала полосой камеры).
+        if not weak and not _face_yunet_ok(video_path, cand, workdir):
+            continue
         box = cand
         votes_n = len(cl[2])
         break
@@ -398,6 +403,51 @@ def detect_cam_box(video_path, workdir=".", weak=False):
              box[2], box[3], box[0], box[1], votes_n, n_frames,
              " [weak]" if weak else "")
     return box
+
+
+def _face_yunet_ok(video_path, box, workdir, need=2, n_frames=8):
+    """YuNet: в окне «камеры» РЕАЛЬНО есть лицо?
+
+    Финальная проверка кандидата в вебкамеры (2026-11-30, «усиль нарезки»):
+    прод-кейс bysl4m — мини-карта Dota с иконками героев ловила 15-20
+    Хаар-«лиц» подряд и вставала полосой камеры на весь экран, а настоящий
+    стример оставался за кадром. YuNet (нейро-детектор, ONNX вшит в репо,
+    тот же, что в lipsync) почти не даёт таких ложных срабатываний:
+    требуем лицо хотя бы в need из n_frames пробных кадров.
+
+    Fail-open: нет модели / cv2 сломан / кадры не читаются — True (не
+    блокируем сборку: проверка только улучшает).
+    """
+    try:
+        try:
+            import lipsync as _ls
+        except ImportError:
+            from clipper import lipsync as _ls
+        det = _ls._yunet_model()
+        if det is None:
+            log.info("YuNet недоступен — проверку лица в камере пропускаю")
+            return True
+        probe = _ls._probe_frames(video_path, workdir, box,
+                                  n_frames=n_frames, fps=0.5)
+        if probe is None:
+            return True
+        frames, _shape = probe
+        hits = 0
+        for img in frames:
+            try:
+                det.setInputSize((int(img.shape[1]), int(img.shape[0])))
+                _ret, faces = det.detect(img)
+            except Exception:
+                return True
+            if faces is not None and len(faces):
+                hits += 1
+        ok = hits >= int(need)
+        log.info("YuNet в окне камеры: лицо в %d/%d кадрах%s",
+                 hits, len(frames), "" if ok else " — ОТКАЗ")
+        return ok
+    except Exception:
+        log.exception("YuNet-проверка камеры упала — не блокирую")
+        return True
 
 
 def _skin_ok(video_path, box, workdir):

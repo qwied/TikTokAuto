@@ -1241,8 +1241,23 @@ def clip_quality(mp4_path, smeta=None, base=None, duration=None):
     else:
         d_lip = 0.0
 
+    # --- СМЕХ/КРИКИ (YAMNet): самый честный сигнал «сочного» момента ---------
+    # Кривые считает pipeline.laugh_stats_and_skip при нарезке эфира и кладёт
+    # в smeta (laugh_pct — доля секунд со смехом, laugh_peak — пик вероятности).
+    # В VOD-нарезке ключей нет — бонус 0, скоринг как раньше.
+    laugh_pct = int((smeta or {}).get("laugh_pct") or 0)
+    laugh_peak = float((smeta or {}).get("laugh_peak") or 0.0)
+    if laugh_pct >= 18:
+        d_laug = 6.0                # почти треть клипа — смех/крики
+    elif laugh_pct >= 8:
+        d_laug = 3.0
+    elif laugh_peak >= 0.35:
+        d_laug = 2.0                # смеха мало, но был явный всплеск
+    else:
+        d_laug = 0.0
+
     b = 50.0 if base is None else max(0.0, min(100.0, float(base)))
-    score = max(0.0, min(100.0, b + d_bit + d_snd + d_sub + d_lip))
+    score = max(0.0, min(100.0, b + d_bit + d_snd + d_sub + d_lip + d_laug))
 
     # --- ЖЁСТКИЙ ФЛОР: практика показала, что скучные клипы — это почти
     # всегда либо статичная картинка (~0.3 Мбит/с, файл ~2 МБ), либо обрезок.

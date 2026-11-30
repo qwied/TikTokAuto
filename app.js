@@ -30,17 +30,15 @@
     everLoaded: false,     // получили ли хоть один ответ от сервера
     everAnswered: false,   // сервер хоть раз РЕАЛЬНО ответил (успешный ответ)
     polls: 0,
-    platFilter: "all",     // вкладка ленты: all | twitch | youtube
+    platFilter: "all",     // вкладка ленты: all | twitch
     gh: { repo: "", token: "" },   // GitHub-режим: всё работает в Actions репозитория
     ghClips: [], ghMeta: null, ghOk: false, ghEver: false,
     timers: { clips: null, status: null, gh: null }
   };
 
-  // Отдельное окно YouTube-нарезок (youtube-clips.html) и параметр ?platform=
-  // открывают ленту сразу с фильтром по платформе.
-  var FORCE_PLAT = (/(^|\/)youtube-clips\.html$/.test(location.pathname)
-                    ? "youtube"
-                    : ((location.search.match(/[?&]platform=(twitch|youtube)/) || [])[1] || ""));
+  // Параметр ?platform=twitch открывает ленту сразу с фильтром по платформе.
+  // (youtube-clips.html удалён 2026-11-30 — YouTube убран из проекта.)
+  var FORCE_PLAT = ((location.search.match(/[?&]platform=(twitch)/) || [])[1] || "");
 
   function $(id) { return document.getElementById(id); }
 
@@ -83,7 +81,7 @@
 
   // --- утилиты ------------------------------------------------------------------
 
-  // Вкладки ленты: Все | Twitch | YouTube — фильтр без перезагрузки страницы.
+  // Вкладки ленты: Все | Twitch — фильтр без перезагрузки страницы.
   if (el.platTabs) {
     el.platTabs.addEventListener("click", function (ev) {
       var b = ev.target.closest(".ptab");
@@ -407,13 +405,6 @@
     el.empty.hidden = !show;
     if (!show) return;
 
-    if (state.platFilter === "youtube") {
-      el.emptyTitle.textContent = "YouTube-нарезки появятся здесь";
-      el.emptyText.textContent = "Кинь ссылку на видео на странице «YouTube-нарезка» (иконка сверху) или запусти io-очередь на ноутбуке — готовые вертикальные клипы появятся здесь сами.";
-      el.connectCard.hidden = true;
-      return;
-    }
-
     if (!state.server) {
       if (state.ghEver) {
         el.emptyTitle.textContent = "GitHub следит за каналами";
@@ -518,10 +509,9 @@
     var vis = state.clips.filter(function (c) {
       return !isDownloaded(c.id) && !isHidden(c.id);
     });
-    var n = { all: vis.length, twitch: 0, youtube: 0 };
+    var n = { all: vis.length, twitch: 0 };
     for (var i = 0; i < vis.length; i++) {
-      if ((vis[i].platform || "twitch") === "youtube") n.youtube++;
-      else n.twitch++;
+      n.twitch++;
     }
     var tabs = el.platTabs.querySelectorAll(".ptab");
     for (var j = 0; j < tabs.length; j++) {
@@ -1462,9 +1452,9 @@
   }
 
   function ghChanItem(raw) {
+    // YouTube убран из проекта (2026-11-30): любые ссылки показываем как Twitch.
     var s = String(raw || "").trim();
-    var yt = /youtube\.com|youtu\.be/i.test(s);
-    return { name: s, display: s, platform: yt ? "youtube" : "twitch",
+    return { name: s, display: s, platform: "twitch",
              live: false, viewers: 0, title: "" };
   }
 
