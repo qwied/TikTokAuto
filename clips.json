@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T02:13:16Z",
+ "updated": "2026-11-30T02:17:16Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -16,7 +16,7 @@
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
     "live": true,
-    "viewers": 1633,
+    "viewers": 1605,
     "title": "ИЗОЛЯЦИЯ ДЕНЬ 15 | !tg !donate !winline !ggsel"
    },
    {
@@ -32,7 +32,7 @@
     "display": "twitch.tv/betboom_dota_ru",
     "platform": "twitch",
     "live": true,
-    "viewers": 676,
+    "viewers": 693,
     "title": "ПОВТОР BLAST SLAM IX | Final Day"
    },
    {
@@ -100,7 +100,7 @@
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 15 | !tg !donate !winline !ggsel\", 1625], [\"dawgonosik\", true, \"Фрэндслоп\", 1175], [\"betboom_dota_ru\", true, \"ПОВТОР BLAST SLAM IX | Final Day\", 675], [\"blackrabbit342\", true, \"liquid yandex 2 0 финал BLAST и потом долгий гринд... !bb\", 725], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 15 | !tg !donate !winline !ggsel\", 1600], [\"dawgonosik\", true, \"Фрэндслоп\", 1175], [\"betboom_dota_ru\", true, \"ПОВТОР BLAST SLAM IX | Final Day\", 700], [\"blackrabbit342\", true, \"liquid yandex 2 0 финал BLAST и потом долгий гринд... !bb\", 725], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0]]"
  },
  "clips": [
   {
