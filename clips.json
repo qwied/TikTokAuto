@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T22:09:23Z",
+ "updated": "2026-11-30T22:20:40Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -12,84 +12,52 @@
     "title": ""
    },
    {
-    "name": "leb1ga",
-    "display": "twitch.tv/leb1ga",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": "⚡️ФІНАЛЬНА РОЗПАКОВКА ПОДАРУНКІВ НА ДН!!!!"
-   },
-   {
-    "name": "bratishkinoff",
-    "display": "twitch.tv/bratishkinoff",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": "ОБНОВЛЕННАЯ ГТА 6 ЧОЧОЧОЧ ПАТЧ 2.0, ЛЮСИЯ ТЕПЕРЬ МУЖИК?"
-   },
-   {
-    "name": "sasavot",
-    "display": "twitch.tv/sasavot",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": "ПРОСНУЛСЯ/КИСЛЫЙ"
-   },
-   {
-    "name": "lenagol0vach",
-    "display": "twitch.tv/lenagol0vach",
+    "name": "mistafaker",
+    "display": "twitch.tv/mistafaker",
     "platform": "twitch",
     "live": false,
     "viewers": 0,
     "title": ""
    },
    {
-    "name": "mistafaker",
-    "display": "twitch.tv/mistafaker",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "NASRAL 2026. День 1. НУ ЧЕ, ПОГНАЛИ !cock https://t.me/fakerstream"
-   },
-   {
     "name": "dawgonosik",
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "NASRAL ПОБЕДА"
+    "title": ""
    },
    {
     "name": "stray228",
     "display": "twitch.tv/stray228",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "УЧУ ИГРАТЬ НА МИДЕ,НАШЕЛ ИМБУ И ТАЩУ КАТКИ В СОЛО НА ХАЙП ПТС !tg !bb !wow !воппер"
-   },
-   {
-    "name": "melharucos",
-    "display": "twitch.tv/melharucos",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "NASRAL 2026 - Ждем главное событие года"
-   },
-   {
-    "name": "leva2k",
-    "display": "twitch.tv/leva2k",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel"
+    "title": ""
    },
    {
     "name": "keliencs",
     "display": "twitch.tv/keliencs",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "WW [0:0] AUNKERE | BO3 Grand-Final | CyberClash Season 3 Open Qualifier 2 | @m3wsu @hypetried @ryujincs1 @oz1k | !tg !fonbet"
+    "title": ""
+   },
+   {
+    "name": "leva2k",
+    "display": "twitch.tv/leva2k",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "melharucos",
+    "display": "twitch.tv/melharucos",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "welovegames",
@@ -97,50 +65,42 @@
     "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "Следите за новостями → t.me/welovegames | !ggsel"
-   },
-   {
-    "name": "kopsteep",
-    "display": "twitch.tv/kopsteep",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": "встречаем зиму страшилками !tg !bot"
+    "title": ""
    },
    {
     "name": "blackrabbit342",
     "display": "twitch.tv/blackrabbit342",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "долгий гринд… !bb"
+    "title": ""
    },
    {
     "name": "znat51",
     "display": "twitch.tv/znat51",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "пока все хайпят на гта , мы играем на фасике - !тг !vip !дс !донат !музыка"
+    "title": ""
    },
    {
     "name": "sh0kerix",
     "display": "twitch.tv/sh0kerix",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "❄️DROPS❄️ ЯКУ БЕЗКОШТОВНУ ГІЛКУ ОБРАТИ ДЛЯ ПРОКАЧКИ? | РОЗЖОВУЮ ТА ПОКАЗУЮ НА СТРІМІ"
+    "title": ""
    },
    {
     "name": "betboom_dota_ru",
     "display": "twitch.tv/betboom_dota_ru",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "ПОВТОР BLAST SLAM IX | Final Day"
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"leb1ga\", false, \"⚡️ФІНАЛЬНА РОЗПАКОВКА ПОДАРУНКІВ НА ДН!!!!\", 0], [\"bratishkinoff\", false, \"ОБНОВЛЕННАЯ ГТА 6 ЧОЧОЧОЧ ПАТЧ 2.0, ЛЮСИЯ ТЕПЕРЬ МУЖИК?\", 0], [\"sasavot\", false, \"ПРОСНУЛСЯ/КИСЛЫЙ\", 0], [\"lenagol0vach\", false, \"\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 1. НУ ЧЕ, ПОГНАЛИ !cock https://t.me/fakerstream\", 0], [\"dawgonosik\", true, \"NASRAL ПОБЕДА\", 0], [\"stray228\", true, \"УЧУ ИГРАТЬ НА МИДЕ,НАШЕЛ ИМБУ И ТАЩУ КАТКИ В СОЛО НА ХАЙП ПТС !tg !bb !wow !воппер\", 0], [\"melharucos\", true, \"NASRAL 2026 - Ждем главное событие года\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel\", 0], [\"keliencs\", true, \"WW [0:0] AUNKERE | BO3 Grand-Final | CyberClash Season 3 Open Qualifier 2 | @m3wsu @hypetried @ryujincs1 @oz1k | !tg !fonbet\", 0], [\"welovegames\", false, \"Следите за новостями → t.me/welovegames | !ggsel\", 0], [\"kopsteep\", false, \"встречаем зиму страшилками !tg !bot\", 0], [\"blackrabbit342\", true, \"долгий гринд… !bb\", 0], [\"znat51\", true, \"пока все хайпят на гта , мы играем на фасике - !тг !vip !дс !донат !музыка\", 0], [\"sh0kerix\", true, \"❄️DROPS❄️ ЯКУ БЕЗКОШТОВНУ ГІЛКУ ОБРАТИ ДЛЯ ПРОКАЧКИ? | РОЗЖОВУЮ ТА ПОКАЗУЮ НА СТРІМІ\", 0], [\"betboom_dota_ru\", true, \"ПОВТОР BLAST SLAM IX | Final Day\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"stray228\", false, \"\", 0], [\"keliencs\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"welovegames\", false, \"\", 0], [\"blackrabbit342\", false, \"\", 0], [\"znat51\", false, \"\", 0], [\"sh0kerix\", false, \"\", 0], [\"betboom_dota_ru\", false, \"\", 0]]"
  },
  "clips": [
   {
