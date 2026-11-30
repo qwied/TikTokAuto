@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T10:04:10Z",
+ "updated": "2026-11-30T10:04:23Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -119,9 +119,9 @@
     "name": "enzzai",
     "display": "twitch.tv/enzzai",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 3981,
+    "title": "☀️ДУБАЙ | МОУШНГЕЙТ ПАРК | ДЕНЬ 3 W/ @WHYLOLLYCRY | !ggsel"
    },
    {
     "name": "welovegames",
@@ -180,7 +180,7 @@
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴 Astralis 0:0 The MongolZ | PGL Major Singapore 2026 Stage 2 | @m3wsu  !бот\", 32950], [\"bysl4m\", true, \"Astralis [0:0] The MongolZ | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 3 | @bySL4M @WorldEdit\", 13100], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Astralis [0:0] The MongolZ | PGL Major Singapore 2026: Stage 2 | BO3 | @liTTle_cs, @siberiancaster & @Roma_roo\", 6275], [\"koma\", true, \"9K & RANK 30 & CARRY & NEW PATCH | !vtb !tg\", 4050], [\"dmitry_lixxx\", true, \"СМОТРИМ ВИДОСЫ ЖДЕМ МАТЧ ПАРИ | !tg !winline !ЯО !ВТБ !avan\", 3050], [\"vovapain\", true, \"🔴 НЮХАО 👃 | !tg !bb !бк !лига\", 1325], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 15 | !tg !donate !winline !ggsel\", 1075], [\"hibako\", true, \"СРОЧНО ЗАХОДИ! ОЧЕНЬ БЫСТРО! ДА ЭТО БАЙТ НАЗВАНИЕ! ВСЕ РАВНО КРАСАВА! !hibako !tg\", 775], [\"keliencs\", true, \"FlyQuest [1:0] Eternal Fire | PGL Major Singapore 2026 Stage 2 | !tg !fonbet\", 1150], [\"exigent_wires\", true, \"тарков\", 550], [\"betboom_dota_ru\", true, \"ПОВТОР BLAST SLAM IX | Final Day\", 450], [\"amor_ed\", false, \"Здесь лучшее место для отдыха (БЕЗ ВОДЫ И ЛИШНИХ СЛОВ) !pl\", 0], [\"tpabomah\", true, \"С НУЛЯ ДО ИНТА, 7К ММР🔥!конкурс !сборки !руинер !тг\", 2675], [\"enzzai\", false, \"\", 0], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴 Astralis 0:0 The MongolZ | PGL Major Singapore 2026 Stage 2 | @m3wsu  !бот\", 32950], [\"bysl4m\", true, \"Astralis [0:0] The MongolZ | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 3 | @bySL4M @WorldEdit\", 13100], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Astralis [0:0] The MongolZ | PGL Major Singapore 2026: Stage 2 | BO3 | @liTTle_cs, @siberiancaster & @Roma_roo\", 6275], [\"koma\", true, \"9K & RANK 30 & CARRY & NEW PATCH | !vtb !tg\", 4050], [\"dmitry_lixxx\", true, \"СМОТРИМ ВИДОСЫ ЖДЕМ МАТЧ ПАРИ | !tg !winline !ЯО !ВТБ !avan\", 3050], [\"vovapain\", true, \"🔴 НЮХАО 👃 | !tg !bb !бк !лига\", 1325], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 15 | !tg !donate !winline !ggsel\", 1075], [\"hibako\", true, \"СРОЧНО ЗАХОДИ! ОЧЕНЬ БЫСТРО! ДА ЭТО БАЙТ НАЗВАНИЕ! ВСЕ РАВНО КРАСАВА! !hibako !tg\", 775], [\"keliencs\", true, \"FlyQuest [1:0] Eternal Fire | PGL Major Singapore 2026 Stage 2 | !tg !fonbet\", 1150], [\"exigent_wires\", true, \"тарков\", 550], [\"betboom_dota_ru\", true, \"ПОВТОР BLAST SLAM IX | Final Day\", 450], [\"amor_ed\", false, \"Здесь лучшее место для отдыха (БЕЗ ВОДЫ И ЛИШНИХ СЛОВ) !pl\", 0], [\"tpabomah\", true, \"С НУЛЯ ДО ИНТА, 7К ММР🔥!конкурс !сборки !руинер !тг\", 2675], [\"enzzai\", true, \"☀️ДУБАЙ | МОУШНГЕЙТ ПАРК | ДЕНЬ 3 W/ @WHYLOLLYCRY | !ggsel\", 3975], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0]]"
  },
  "clips": [
   {
