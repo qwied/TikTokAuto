@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T09:23:53Z",
+ "updated": "2026-11-30T09:24:08Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,105 +15,105 @@
     "name": "strogo",
     "display": "twitch.tv/strogo",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 25202,
+    "title": "🔴 Astralis 0:0 The MongolZ | PGL Major Singapore 2026 Stage 2 | @m3wsu  !бот"
    },
    {
     "name": "bysl4m",
     "display": "twitch.tv/bysl4m",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 9943,
+    "title": "Astralis [0:0] The MongolZ | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 3 | @bySL4M @WorldEdit"
    },
    {
     "name": "cs2_paragon_ru",
     "display": "twitch.tv/cs2_paragon_ru",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5204,
+    "title": "[RU] REDZONE | Astralis [0:0] The MongolZ | PGL Major Singapore 2026: Stage 2 | BO3 | @liTTle_cs, @siberiancaster & @Roma_roo"
    },
    {
     "name": "koma",
     "display": "twitch.tv/koma",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 3536,
+    "title": "9K & RANK 30 & CARRY & NEW PATCH | !vtb !tg"
    },
    {
     "name": "dmitry_lixxx",
     "display": "twitch.tv/dmitry_lixxx",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 2859,
+    "title": "СМОТРИМ ВИДОСЫ ЖДЕМ МАТЧ ПАРИ | !tg !winline !ЯО !ВТБ !avan"
    },
    {
     "name": "vovapain",
     "display": "twitch.tv/vovapain",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 1332,
+    "title": "🔴 НЮХАО 👃 | !tg !bb !бк !лига"
    },
    {
     "name": "leva2k",
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 1080,
+    "title": "ИЗОЛЯЦИЯ ДЕНЬ 15 | !tg !donate !winline !ggsel"
    },
    {
     "name": "hibako",
     "display": "twitch.tv/hibako",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 750,
+    "title": "СРОЧНО ЗАХОДИ! ОЧЕНЬ БЫСТРО! ДА ЭТО БАЙТ НАЗВАНИЕ! ВСЕ РАВНО КРАСАВА! !hibako !tg"
    },
    {
     "name": "keliencs",
     "display": "twitch.tv/keliencs",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 901,
+    "title": "FlyQuest [1:0] Eternal Fire | PGL Major Singapore 2026 Stage 2 | !tg !fonbet"
    },
    {
     "name": "exigent_wires",
     "display": "twitch.tv/exigent_wires",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 534,
+    "title": "тарков"
    },
    {
     "name": "betboom_dota_ru",
     "display": "twitch.tv/betboom_dota_ru",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 528,
+    "title": "ПОВТОР BLAST SLAM IX | Final Day"
    },
    {
     "name": "amor_ed",
     "display": "twitch.tv/amor_ed",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 484,
+    "title": "Здесь лучшее место для отдыха (БЕЗ ВОДЫ И ЛИШНИХ СЛОВ) !pl"
    },
    {
     "name": "tpabomah",
     "display": "twitch.tv/tpabomah",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 1586,
+    "title": "С НУЛЯ ДО ИНТА, 7К ММР🔥!конкурс !сборки !руинер !тг"
    },
    {
     "name": "welovegames",
@@ -172,7 +172,7 @@
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", false, \"\", 0], [\"bysl4m\", false, \"\", 0], [\"cs2_paragon_ru\", false, \"\", 0], [\"koma\", false, \"\", 0], [\"dmitry_lixxx\", false, \"\", 0], [\"vovapain\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"hibako\", false, \"\", 0], [\"keliencs\", false, \"\", 0], [\"exigent_wires\", false, \"\", 0], [\"betboom_dota_ru\", false, \"\", 0], [\"amor_ed\", false, \"\", 0], [\"tpabomah\", false, \"\", 0], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴 Astralis 0:0 The MongolZ | PGL Major Singapore 2026 Stage 2 | @m3wsu  !бот\", 25200], [\"bysl4m\", true, \"Astralis [0:0] The MongolZ | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 3 | @bySL4M @WorldEdit\", 9950], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Astralis [0:0] The MongolZ | PGL Major Singapore 2026: Stage 2 | BO3 | @liTTle_cs, @siberiancaster & @Roma_roo\", 5200], [\"koma\", true, \"9K & RANK 30 & CARRY & NEW PATCH | !vtb !tg\", 3525], [\"dmitry_lixxx\", true, \"СМОТРИМ ВИДОСЫ ЖДЕМ МАТЧ ПАРИ | !tg !winline !ЯО !ВТБ !avan\", 2850], [\"vovapain\", true, \"🔴 НЮХАО 👃 | !tg !bb !бк !лига\", 1325], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 15 | !tg !donate !winline !ggsel\", 1075], [\"hibako\", true, \"СРОЧНО ЗАХОДИ! ОЧЕНЬ БЫСТРО! ДА ЭТО БАЙТ НАЗВАНИЕ! ВСЕ РАВНО КРАСАВА! !hibako !tg\", 750], [\"keliencs\", true, \"FlyQuest [1:0] Eternal Fire | PGL Major Singapore 2026 Stage 2 | !tg !fonbet\", 900], [\"exigent_wires\", true, \"тарков\", 525], [\"betboom_dota_ru\", true, \"ПОВТОР BLAST SLAM IX | Final Day\", 525], [\"amor_ed\", true, \"Здесь лучшее место для отдыха (БЕЗ ВОДЫ И ЛИШНИХ СЛОВ) !pl\", 475], [\"tpabomah\", true, \"С НУЛЯ ДО ИНТА, 7К ММР🔥!конкурс !сборки !руинер !тг\", 1575], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0]]"
  },
  "clips": [
   {
