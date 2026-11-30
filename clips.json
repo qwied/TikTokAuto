@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T16:47:42Z",
+ "updated": "2026-11-30T16:47:57Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,73 +15,73 @@
     "name": "5opka",
     "display": "twitch.tv/5opka",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг"
    },
    {
     "name": "ravshann",
     "display": "twitch.tv/ravshann",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "🔴ВИДЕО ЛИТВИНА и ЧАТ РУЛЕТКА !тг !бб !yota"
    },
    {
     "name": "zubarefff",
     "display": "twitch.tv/zubarefff",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Любовь в ритме танца 💃 Смотрим «Шаг вперёд» 🕺"
    },
    {
     "name": "bratishkinoff",
     "display": "twitch.tv/bratishkinoff",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ОБНОВЛЕННАЯ ГТА 6 ЧОЧОЧОЧ ПАТЧ 2.0, ЛЮСИЯ ТЕПЕРЬ МУЖИК?"
    },
    {
     "name": "leb1ga",
     "display": "twitch.tv/leb1ga",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "⚡️ФІНАЛЬНА РОЗПАКОВКА ПОДАРУНКІВ НА ДН!!!!"
    },
    {
     "name": "buster",
     "display": "twitch.tv/buster",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "W контент 👽🔞😱"
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "NASRAL 2026. День 1. НУ ЧЕ, ПОГНАЛИ https://t.me/fakerstream"
    },
    {
     "name": "dawgonosik",
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "NASRAL ПОБЕДА"
    },
    {
     "name": "melharucos",
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "NASRAL 2026 - Ждем главное событие года"
    },
    {
     "name": "egorkreed",
@@ -279,9 +279,9 @@
     "name": "AlinaRin",
     "display": "youtube.com/@AlinaRin",
     "platform": "youtube",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "✧ИГРОВОЙ ИВЕНТ N.A.S.R.A.L.✧(North American Streamer Run Auction League) АЛИНА РИН. НАСРАЛ. ПОБЕДА!"
    },
    {
     "name": "Okisebi",
@@ -300,7 +300,7 @@
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"ravshann\", false, \"\", 0], [\"zubarefff\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"leb1ga\", false, \"\", 0], [\"buster\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"egorkreed\", false, \"\", 0], [\"recrent\", false, \"\", 0], [\"lenagol0vach\", false, \"\", 0], [\"skywhywalker\", false, \"\", 0], [\"sasavot\", false, \"\", 0], [\"keliencs\", false, \"\", 0], [\"blackufa\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"uniquee\", false, \"\", 0], [\"morphe_ya\", false, \"\", 0], [\"stintik\", false, \"\", 0], [\"blackrabbit342\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"murzofix\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"betboom_dota_ru\", false, \"\", 0], [\"amor_ed\", false, \"\", 0], [\"ezpvp_lover\", false, \"\", 0], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0], [\"kopsteep\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг\", 0], [\"ravshann\", true, \"🔴ВИДЕО ЛИТВИНА и ЧАТ РУЛЕТКА !тг !бб !yota\", 0], [\"zubarefff\", true, \"Любовь в ритме танца 💃 Смотрим «Шаг вперёд» 🕺\", 0], [\"bratishkinoff\", true, \"ОБНОВЛЕННАЯ ГТА 6 ЧОЧОЧОЧ ПАТЧ 2.0, ЛЮСИЯ ТЕПЕРЬ МУЖИК?\", 0], [\"leb1ga\", true, \"⚡️ФІНАЛЬНА РОЗПАКОВКА ПОДАРУНКІВ НА ДН!!!!\", 0], [\"buster\", true, \"W контент 👽🔞😱\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 1. НУ ЧЕ, ПОГНАЛИ https://t.me/fakerstream\", 0], [\"dawgonosik\", true, \"NASRAL ПОБЕДА\", 0], [\"melharucos\", true, \"NASRAL 2026 - Ждем главное событие года\", 0], [\"egorkreed\", false, \"\", 0], [\"recrent\", false, \"\", 0], [\"lenagol0vach\", false, \"\", 0], [\"skywhywalker\", false, \"\", 0], [\"sasavot\", false, \"\", 0], [\"keliencs\", false, \"\", 0], [\"blackufa\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"uniquee\", false, \"\", 0], [\"morphe_ya\", false, \"\", 0], [\"stintik\", false, \"\", 0], [\"blackrabbit342\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"murzofix\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"betboom_dota_ru\", false, \"\", 0], [\"amor_ed\", false, \"\", 0], [\"ezpvp_lover\", false, \"\", 0], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", true, \"✧ИГРОВОЙ ИВЕНТ N.A.S.R.A.L.✧(North American Streamer Run Auction League) АЛИНА РИН. НАСРАЛ. ПОБЕДА!\", 0], [\"Okisebi\", false, \"\", 0], [\"kopsteep\", false, \"\", 0]]"
  },
  "clips": [
   {
