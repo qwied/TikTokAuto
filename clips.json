@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T03:09:16Z",
+ "updated": "2026-11-30T03:11:56Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -103,6 +103,50 @@
   "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 15 | !tg !donate !winline !ggsel\", 1250], [\"dawgonosik\", true, \"Фрэндслоп\", 1100], [\"betboom_dota_ru\", true, \"ПОВТОР BLAST SLAM IX | Final Day\", 675], [\"blackrabbit342\", true, \"liquid yandex 2 0 финал BLAST и потом долгий гринд... !bb\", 750], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0]]"
  },
  "clips": [
+  {
+   "id": "2026-11-30_03-09-46_dawgonosik",
+   "file": "2026-11-30_03-09-46_dawgonosik.mp4",
+   "url": "https://github.com/qwied/TikTokAuto/releases/download/clips-2026-11-30/2026-11-30_03-09-46_dawgonosik.mp4",
+   "preview": "https://qwied.github.io/TikTokAuto/preview/2026-11-30_03-09-46_dawgonosik.mp4",
+   "thumb": "data:image/jpeg;base64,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",
+   "size": 11528789,
+   "duration": 36.9,
+   "channel": "dawgonosik",
+   "display": "twitch.tv/dawgonosik",
+   "platform": "twitch",
+   "title": "Фрэндслоп",
+   "score": 61.0,
+   "hashtags": [
+    "#dawgonosik",
+    "#twitch",
+    "#рек",
+    "#рекомендации",
+    "#fyp",
+    "#foryou",
+    "#viral",
+    "#прикол",
+    "#смешно",
+    "#хайп",
+    "#стрим",
+    "#клипы",
+    "#стример"
+   ],
+   "caption": "«Пишет, не хочешь не слушай, тут погружение, тут убивать не будут, ему будет холодно» — twitch.tv/dawgonosik",
+   "subs": {
+    "lang": "ru",
+    "words": 49,
+    "aligned": true,
+    "lip_gate": false,
+    "speech_pct": 80,
+    "ok": true,
+    "hook": "Пишет, не хочешь не слушай, тут погружение, тут убивать не будут, ему будет холодно",
+    "peakcut": true
+   },
+   "src": "",
+   "start": 0,
+   "created": 1796008306,
+   "gh": true
+  },
   {
    "id": "2026-11-30_02-40-43_blackrabbit342",
    "file": "2026-11-30_02-40-43_blackrabbit342.mp4",
