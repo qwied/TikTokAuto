@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:32:19Z",
+ "updated": "2026-11-30T01:34:19Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -16,7 +16,7 @@
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
     "live": true,
-    "viewers": 1792,
+    "viewers": 1829,
     "title": "ИЗОЛЯЦИЯ ДЕНЬ 15 | !tg !donate !winline !ggsel"
    },
    {
@@ -52,7 +52,7 @@
     "title": "ПОВТОР BLAST SLAM IX | Final Day"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 15 | !tg !donate !winline !ggsel\", 1800], [\"dawgonosik\", true, \"Фрэндслоп\", 1350], [\"rejiboi\", false, \"давай воровать машинки 6, 12 серия | ФИНАЛ !tg\", 0], [\"blackrabbit342\", true, \"liquid yandex 2 0 финал BLAST и потом долгий гринд... !bb\", 750], [\"betboom_dota_ru\", true, \"ПОВТОР BLAST SLAM IX | Final Day\", 725]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 15 | !tg !donate !winline !ggsel\", 1825], [\"dawgonosik\", true, \"Фрэндслоп\", 1350], [\"rejiboi\", false, \"давай воровать машинки 6, 12 серия | ФИНАЛ !tg\", 0], [\"blackrabbit342\", true, \"liquid yandex 2 0 финал BLAST и потом долгий гринд... !bb\", 750], [\"betboom_dota_ru\", true, \"ПОВТОР BLAST SLAM IX | Final Day\", 725]]"
  },
  "clips": []
 }
