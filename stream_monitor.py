@@ -25,7 +25,7 @@ from dataclasses import dataclass
 import requests
 
 from models import ChannelRef
-from utils import run_cmd
+from utils import run_cmd, ytdlp_cmd
 
 log = logging.getLogger("monitor")
 
@@ -615,7 +615,7 @@ class StreamMonitor(threading.Thread):
         if not url.rstrip("/").endswith("/streams"):
             url = url.rstrip("/") + "/streams"
         rc, out, _err = run_cmd(
-            ["yt-dlp", "--flat-playlist", "--no-warnings"] + self._ytdlp_args() +
+            ytdlp_cmd() + ["--flat-playlist", "--no-warnings"] + self._ytdlp_args() +
             ["-I", "1:20",
              "--print", "%(id)s %(live_status)s", "--print", "%(title)s", url],
             timeout=150)
@@ -633,7 +633,7 @@ class StreamMonitor(threading.Thread):
         """Проверка прямой ссылки на трансляцию (yt-dlp)."""
         url = f"https://www.youtube.com/watch?v={vid}"
         rc, out, _err = run_cmd(
-            ["yt-dlp", "--no-warnings", "--skip-download"] + self._ytdlp_args() +
+            ytdlp_cmd() + ["--no-warnings", "--skip-download"] + self._ytdlp_args() +
             ["--print", "%(live_status)s", "--print", "%(title)s", url],
             timeout=150)
         if rc != 0:
@@ -713,7 +713,7 @@ class StreamMonitor(threading.Thread):
     def _yt_playback(self, video_id):
         fmt = YT_FORMAT.get(self.quality, "b")
         rc, out, _err = run_cmd(
-            ["yt-dlp", "-g", "--no-warnings"] + self._ytdlp_args() +
+            ytdlp_cmd() + ["-g", "--no-warnings"] + self._ytdlp_args() +
             ["-f", fmt,
              f"https://www.youtube.com/watch?v={video_id}"],
             timeout=150)

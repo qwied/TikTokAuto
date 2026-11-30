@@ -1477,6 +1477,31 @@ def put_json_state(gh, path, data, sha, message):
                 sha, message)
 
 
+def _local_tiktok_enqueue(gh, base, entries):
+    """ЛОКАЛЬНАЯ нарезка (TikTok-постера нет): готовые клипы кладём в
+    отложенную очередь репозитория — ОБЛАКО выложит их в TikTok сам,
+    с тем же суточным лимитом 30 в сутки. Клипы уже в Releases,
+    облако скачает по url и опубликует."""
+    if not entries:
+        return
+    try:
+        cur = tiktok_pending_load(gh, base)
+        by_id = {str((e or {}).get("id")): dict(e) for e in cur if isinstance(e, dict)}
+        for e in entries:
+            old = by_id.get(e["id"])
+            if old is None or float(e.get("ts") or 0) >= float(old.get("ts") or 0):
+                by_id[e["id"]] = e
+        with open(os.path.join(base, TIKTOK_PENDING_JSON), "w", encoding="utf-8") as f:
+            json.dump(list(by_id.values())[-5000:], f, ensure_ascii=False)
+        tiktok_pending_commit(
+            gh, base,
+            msg="tiktok: +%d клипов из локальной нарезки (постит облако по 30/сутки)" % len(entries))
+        log.info("TikTok: %d локальных клипов в отложенной очереди — "
+                 "облако выложит по 30 в сутки", len(entries))
+    except Exception:
+        log.exception("Локальную очередь TikTok не сохранить")
+
+
 def yt_cloud_state(gh):
     """Состояние облачной нарезки YouTube (youtube_cloud.json в репо).
 
@@ -2609,6 +2634,7 @@ def run_vod(max_minutes=260, max_jobs=VOD_MAX_JOBS):
     made = 0
     skips = 0
     bored = 0
+    tk_pending_local = []    # локальная нарезка: клипы для отложенной очереди TikTok
     noface_streak = 0          # окна подряд без вебкамеры в ТЕКУЩЕЙ задаче
     face_gate_off = False      # гейт лица выключен сам (стрим без камеры)
     prev_job_key = None
@@ -2859,6 +2885,28 @@ def run_vod(max_minutes=260, max_jobs=VOD_MAX_JOBS):
                 else:
                     log.info("TikTok: пропустил — оценка %.0f < %d "
                              "(только хайповые)", final_score, tk.min_score)
+            elif tk is None and not os.environ.get("GITHUB_ACTIONS"):
+                # ЛОКАЛЬНАЯ нарезка (ноутбук): постера нет — клип в
+                # отложенную очередь репозитория, облако выложит по 30/сутки.
+                tk_title = display
+                try:
+                    tk_title = (ai_caption_mod.make_title(
+                        ai_caption_mod.transcript_of(workdir),
+                        fallback=display) or display)
+                except Exception:
+                    tk_title = display
+                tk_pending_local.append({
+                    "id": os.path.basename(out),
+                    "caption": tiktok_mod.build_caption(
+                        {"title": tk_title, "channel": display,
+                         "platform": platform}, None),
+                    "url": pub.last_url or "",
+                    "ts": time.time(),
+                    "tries": 0,
+                    "last_error": "локальная нарезка",
+                })
+                log.info("TikTok: локальный клип в отложенную очередь (%s)",
+                         os.path.basename(out))
             # кусок обработан: сдвигаем очередь
             for f in (src, os.path.join(workdir, "vod_9x16.mp4"),
                       os.path.join(workdir, "vod_final.mp4"),
@@ -2957,6 +3005,7 @@ def run_vod(max_minutes=260, max_jobs=VOD_MAX_JOBS):
                  st_tk["posted"], st_tk["queued"])
         tk.stop()
     # очередь TikTok (успешно опубликованные клипы из неё удалены) -> репозиторий
+    _local_tiktok_enqueue(gh, base, tk_pending_local)
     tiktok_pending_commit(gh, base)
     flag = "1" if remaining else "0"
     try:

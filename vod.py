@@ -40,7 +40,7 @@ try:
     import overlays as overlays_mod
     import webcam as webcam_mod
     from hype_detector import CLIP_REQ_RE, DEFAULT_KEYWORDS, _is_excited, _norm
-    from utils import ensure_dir, ffprobe_meta, run_cmd, sanitize
+    from utils import ensure_dir, ffprobe_meta, run_cmd, sanitize, ytdlp_cmd
 except ImportError:                                    # плоский репозиторий
     import banner
     import lipsync as lipsync_mod
@@ -50,7 +50,7 @@ except ImportError:                                    # плоский репо
     import overlays as overlays_mod
     import webcam as webcam_mod
     from hype_detector import CLIP_REQ_RE, DEFAULT_KEYWORDS, _is_excited, _norm
-    from utils import ensure_dir, ffprobe_meta, run_cmd, sanitize
+    from utils import ensure_dir, ffprobe_meta, run_cmd, sanitize, ytdlp_cmd
 
 log = __import__("logging").getLogger("vod")
 
@@ -79,8 +79,8 @@ def _cookies_args(cookies_file):
 
 
 def ytdlp_base(cookies_file=""):
-    return ["yt-dlp", "--no-playlist", "--no-warnings", "--socket-timeout", "30",
-            "--retries", "5", "--force-ipv4"] + _cookies_args(cookies_file)
+    return ytdlp_cmd() + ["--no-playlist", "--no-warnings", "--socket-timeout", "30",
+                          "--retries", "5", "--force-ipv4"] + _cookies_args(cookies_file)
 
 
 def _is_youtube(url):

@@ -7,8 +7,21 @@ import re
 import shutil
 import socket
 import subprocess
+import sys
 import threading
 import time
+
+
+def ytdlp_cmd():
+    """Команда вызова yt-dlp.
+
+    Обычный случай — CLI "yt-dlp" с PATH (pip install). В ПОРТАТИВНОМ
+    архиве (встроенный Python,Scripts нет на PATH) запускаем модулем:
+    python -m yt_dlp — работает везде без установки.
+    """
+    if shutil.which("yt-dlp"):
+        return ["yt-dlp"]
+    return [sys.executable, "-m", "yt_dlp"]
 
 
 def setup_logging(level=logging.INFO):
