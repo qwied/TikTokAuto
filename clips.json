@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:01:41Z",
+ "updated": "2026-11-30T14:01:56Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -127,17 +127,17 @@
     "name": "mainfinitytv",
     "display": "twitch.tv/mainfinitytv",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Нужны холи палы в гильду, стримим собрание, лок на 95% BIS."
    },
    {
     "name": "betboom_dota_ru",
     "display": "twitch.tv/betboom_dota_ru",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ПОВТОР BLAST SLAM IX | Final Day"
    },
    {
     "name": "welovegames",
@@ -196,7 +196,7 @@
     "title": "🔴 LIVE Keyboard Challenge! DU KANNST MITMACHEN!"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴 NAVI 1:0 NIP | PGL Major Singapore 2026 Stage 2 | @m3wsu  !бот\", 0], [\"bysl4m\", true, \"100 Thieves [1:0] PVISION | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 3 | @bySL4M @WorldEdit @jerry256cs2\", 0], [\"melharucos\", true, \"NASRAL 2026 - Ждем главное событие года\", 0], [\"bratishkinoff\", true, \"МЫ КОМАНДА WINX А ПОТОМ ОБНОВЛЕННАЯ ГТА\", 0], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | 100 Thieves [1:0] PVISION | PGL Major Singapore 2026: Stage 2 | BO3 | @liTTle_cs, @siberiancaster & @Roma_roo\", 0], [\"stariy_bog\", true, \"ПАТЧ, НАШЕЛ ИМБУ, 16000 ММР, УСТАЛ, ПОДНИМАЮ РЕЙТИНГ, ПОД КЛАССИЧЕСКОЕ МУЗЫКАЛЬНОЕ СОПРОВОЖДЕНИЕ\", 0], [\"dmitry_lixxx\", true, \"[MAJOR] 100 Thieves [1:0] PARIVISION | BO3 | PGL Major Singapore 2026 Stage 2 /w @Aunkere @overdrivezzz | !tg !winline !ЯО !ВТБ !avan\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 15 | !tg !donate !winline !ggsel\", 0], [\"blackufa\", true, \"Последний распоследний стрим по ЖТА\", 0], [\"daxak\", true, \"мейн 9к !фонбет !бусти !заказ!розыгрыш\", 0], [\"keliencs\", true, \"100 Thieves [1:0] PARIVISION | PGL Major Singapore 2026 Stage 2 | @quefix_ !tg !fonbet\", 0], [\"praden\", true, \"NASRAL 2026\", 0], [\"ghostik\", true, \"🤯Вперше граю в ELDEN RING 🤯\", 0], [\"alohadancetv\", true, \"на керри к топ1 рангу - cегодня в зоне   !судимости !tg\", 0], [\"mainfinitytv\", false, \"\", 0], [\"betboom_dota_ru\", false, \"\", 0], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", true, \"🔴 LIVE Keyboard Challenge! DU KANNST MITMACHEN!\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴 NAVI 1:0 NIP | PGL Major Singapore 2026 Stage 2 | @m3wsu  !бот\", 0], [\"bysl4m\", true, \"100 Thieves [1:0] PVISION | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 3 | @bySL4M @WorldEdit @jerry256cs2\", 0], [\"melharucos\", true, \"NASRAL 2026 - Ждем главное событие года\", 0], [\"bratishkinoff\", true, \"МЫ КОМАНДА WINX А ПОТОМ ОБНОВЛЕННАЯ ГТА\", 0], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | 100 Thieves [1:0] PVISION | PGL Major Singapore 2026: Stage 2 | BO3 | @liTTle_cs, @siberiancaster & @Roma_roo\", 0], [\"stariy_bog\", true, \"ПАТЧ, НАШЕЛ ИМБУ, 16000 ММР, УСТАЛ, ПОДНИМАЮ РЕЙТИНГ, ПОД КЛАССИЧЕСКОЕ МУЗЫКАЛЬНОЕ СОПРОВОЖДЕНИЕ\", 0], [\"dmitry_lixxx\", true, \"[MAJOR] 100 Thieves [1:0] PARIVISION | BO3 | PGL Major Singapore 2026 Stage 2 /w @Aunkere @overdrivezzz | !tg !winline !ЯО !ВТБ !avan\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 15 | !tg !donate !winline !ggsel\", 0], [\"blackufa\", true, \"Последний распоследний стрим по ЖТА\", 0], [\"daxak\", true, \"мейн 9к !фонбет !бусти !заказ!розыгрыш\", 0], [\"keliencs\", true, \"100 Thieves [1:0] PARIVISION | PGL Major Singapore 2026 Stage 2 | @quefix_ !tg !fonbet\", 0], [\"praden\", true, \"NASRAL 2026\", 0], [\"ghostik\", true, \"🤯Вперше граю в ELDEN RING 🤯\", 0], [\"alohadancetv\", true, \"на керри к топ1 рангу - cегодня в зоне   !судимости !tg\", 0], [\"mainfinitytv\", true, \"Нужны холи палы в гильду, стримим собрание, лок на 95% BIS.\", 0], [\"betboom_dota_ru\", true, \"ПОВТОР BLAST SLAM IX | Final Day\", 0], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", true, \"🔴 LIVE Keyboard Challenge! DU KANNST MITMACHEN!\", 0]]"
  },
  "clips": [
   {
