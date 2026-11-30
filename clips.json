@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T09:08:26Z",
+ "updated": "2026-11-30T09:08:39Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -103,20 +103,20 @@
     "name": "koma",
     "display": "twitch.tv/koma",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 3983,
+    "title": "9K & RANK 30 & CARRY & NEW PATCH | !vtb !tg"
    },
    {
     "name": "amor_ed",
     "display": "twitch.tv/amor_ed",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 412,
+    "title": "Здесь лучшее место для отдыха (БЕЗ ВОДЫ И ЛИШНИХ СЛОВ) !pl"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴 Astralis 0:0 The MongolZ | PGL Major Singapore 2026 Stage 2 | @m3wsu  !бот\", 21975], [\"bysl4m\", true, \"Astralis [0:0] The MongolZ | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 3 | @bySL4M @WorldEdit\", 8000], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | PGL Major Singapore 2026: Stage 2 | BO3 | @yarushkin1, @siberiancaster & @cybercracken\", 4825], [\"justcooman\", true, \"БОЛею\", 2525], [\"dmitry_lixxx\", true, \"СМОТРИМ ВИДОСЫ ЖДЕМ МАТЧ ПАРИ | !tg !winline !ЯО !ВТБ !avan\", 2850], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 15 | !tg !donate !winline !ggsel\", 1050], [\"keliencs\", true, \"FlyQuest [0:0] Eternal Fire | PGL Major Singapore 2026 Stage 2 | !tg !fonbet\", 625], [\"hibako\", true, \"СРОЧНО ЗАХОДИ! ОЧЕНЬ БЫСТРО! ДА ЭТО БАЙТ НАЗВАНИЕ! ВСЕ РАВНО КРАСАВА! !hibako !tg\", 675], [\"betboom_dota_ru\", true, \"ПОВТОР BLAST SLAM IX | Final Day\", 475], [\"vovapain\", true, \"🔴 НЮХАО 👃 | !tg !bb !бк !лига\", 1175], [\"exigent_wires\", true, \"тарков\", 525], [\"koma\", false, \"\", 0], [\"amor_ed\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴 Astralis 0:0 The MongolZ | PGL Major Singapore 2026 Stage 2 | @m3wsu  !бот\", 21975], [\"bysl4m\", true, \"Astralis [0:0] The MongolZ | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 3 | @bySL4M @WorldEdit\", 8000], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | PGL Major Singapore 2026: Stage 2 | BO3 | @yarushkin1, @siberiancaster & @cybercracken\", 4825], [\"justcooman\", true, \"БОЛею\", 2525], [\"dmitry_lixxx\", true, \"СМОТРИМ ВИДОСЫ ЖДЕМ МАТЧ ПАРИ | !tg !winline !ЯО !ВТБ !avan\", 2850], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 15 | !tg !donate !winline !ggsel\", 1050], [\"keliencs\", true, \"FlyQuest [0:0] Eternal Fire | PGL Major Singapore 2026 Stage 2 | !tg !fonbet\", 625], [\"hibako\", true, \"СРОЧНО ЗАХОДИ! ОЧЕНЬ БЫСТРО! ДА ЭТО БАЙТ НАЗВАНИЕ! ВСЕ РАВНО КРАСАВА! !hibako !tg\", 675], [\"betboom_dota_ru\", true, \"ПОВТОР BLAST SLAM IX | Final Day\", 475], [\"vovapain\", true, \"🔴 НЮХАО 👃 | !tg !bb !бк !лига\", 1175], [\"exigent_wires\", true, \"тарков\", 525], [\"koma\", true, \"9K & RANK 30 & CARRY & NEW PATCH | !vtb !tg\", 3975], [\"amor_ed\", true, \"Здесь лучшее место для отдыха (БЕЗ ВОДЫ И ЛИШНИХ СЛОВ) !pl\", 400]]"
  },
  "clips": [
   {
