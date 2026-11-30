@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T07:32:15Z",
+ "updated": "2026-11-30T07:32:58Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,73 +15,65 @@
     "name": "strogo",
     "display": "twitch.tv/strogo",
     "platform": "twitch",
-    "live": true,
-    "viewers": 24516,
-    "title": "🔴 1w 0:1 Nemiga | PGL Major Singapore 2026 Stage 2 | @m3wsu  !бот"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "bysl4m",
     "display": "twitch.tv/bysl4m",
     "platform": "twitch",
-    "live": true,
-    "viewers": 9771,
-    "title": "The One [0:1] Nemiga | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 3 | @fanat_rocka @xryst_t"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "cs2_paragon_ru",
     "display": "twitch.tv/cs2_paragon_ru",
     "platform": "twitch",
-    "live": true,
-    "viewers": 5494,
-    "title": "[RU] REDZONE | The One [0:1] Nemiga Gaming | PGL Major Singapore 2026: Stage 2 | BO3 | @yarushkin1, @Lampaaa & @cybercracken"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "bobito217",
     "display": "twitch.tv/bobito217",
     "platform": "twitch",
-    "live": true,
-    "viewers": 3458,
-    "title": "игры с максимчиком"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "dmitry_lixxx",
     "display": "twitch.tv/dmitry_lixxx",
     "platform": "twitch",
-    "live": true,
-    "viewers": 2459,
-    "title": "[MAJOR] NEMIGA [1:0] 1W | BO3 | PGL Major Singapore 2026 Stage 2 | !tg !winline !ЯО !ВТБ !avan"
-   },
-   {
-    "name": "betboom_dota_ru",
-    "display": "twitch.tv/betboom_dota_ru",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 424,
-    "title": "ПОВТОР BLAST SLAM IX | Final Day"
-   },
-   {
-    "name": "leva2k",
-    "display": "twitch.tv/leva2k",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 918,
-    "title": "ИЗОЛЯЦИЯ ДЕНЬ 15 | !tg !donate !winline !ggsel"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "keliencs",
     "display": "twitch.tv/keliencs",
     "platform": "twitch",
-    "live": true,
-    "viewers": 1351,
-    "title": "Liquid [0:1] MIBR | PGL Major Singapore 2026 Stage 2 | !tg !fonbet"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
-    "name": "hibako",
-    "display": "twitch.tv/hibako",
+    "name": "leva2k",
+    "display": "twitch.tv/leva2k",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "СРОЧНО ЗАХОДИ! ОЧЕНЬ БЫСТРО! ДА ЭТО БАЙТ НАЗВАНИЕ! ВСЕ РАВНО КРАСАВА! !hibako !tg"
+    "title": ""
+   },
+   {
+    "name": "betboom_dota_ru",
+    "display": "twitch.tv/betboom_dota_ru",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "welovegames",
@@ -140,7 +132,7 @@
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴 1w 0:1 Nemiga | PGL Major Singapore 2026 Stage 2 | @m3wsu  !бот\", 24525], [\"bysl4m\", true, \"The One [0:1] Nemiga | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 3 | @fanat_rocka @xryst_t\", 9775], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | The One [0:1] Nemiga Gaming | PGL Major Singapore 2026: Stage 2 | BO3 | @yarushkin1, @Lampaaa & @cybercracken\", 5500], [\"bobito217\", true, \"игры с максимчиком\", 3450], [\"dmitry_lixxx\", true, \"[MAJOR] NEMIGA [1:0] 1W | BO3 | PGL Major Singapore 2026 Stage 2 | !tg !winline !ЯО !ВТБ !avan\", 2450], [\"betboom_dota_ru\", true, \"ПОВТОР BLAST SLAM IX | Final Day\", 425], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 15 | !tg !donate !winline !ggsel\", 925], [\"keliencs\", true, \"Liquid [0:1] MIBR | PGL Major Singapore 2026 Stage 2 | !tg !fonbet\", 1350], [\"hibako\", true, \"СРОЧНО ЗАХОДИ! ОЧЕНЬ БЫСТРО! ДА ЭТО БАЙТ НАЗВАНИЕ! ВСЕ РАВНО КРАСАВА! !hibako !tg\", 0], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", false, \"\", 0], [\"bysl4m\", false, \"\", 0], [\"cs2_paragon_ru\", false, \"\", 0], [\"bobito217\", false, \"\", 0], [\"dmitry_lixxx\", false, \"\", 0], [\"keliencs\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"betboom_dota_ru\", false, \"\", 0], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0]]"
  },
  "clips": [
   {
