@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T20:03:22Z",
+ "updated": "2026-11-30T20:03:27Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -12,28 +12,20 @@
     "title": ""
    },
    {
-    "name": "ravshann",
-    "display": "twitch.tv/ravshann",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "🔴ЧАТ РУЛЕТКА !тг !бб !yota"
-   },
-   {
-    "name": "zubarefff",
-    "display": "twitch.tv/zubarefff",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
     "name": "leb1ga",
     "display": "twitch.tv/leb1ga",
     "platform": "twitch",
     "live": true,
     "viewers": 0,
     "title": "⚡️ФІНАЛЬНА РОЗПАКОВКА ПОДАРУНКІВ НА ДН!!!!"
+   },
+   {
+    "name": "ravshann",
+    "display": "twitch.tv/ravshann",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 0,
+    "title": "🔴ЧАТ РУЛЕТКА !тг !бб !yota"
    },
    {
     "name": "bratishkinoff",
@@ -68,44 +60,44 @@
     "title": "🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐"
    },
    {
-    "name": "recrent",
-    "display": "twitch.tv/recrent",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "melharucos",
-    "display": "twitch.tv/melharucos",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
     "name": "rostislav_999",
     "display": "twitch.tv/rostislav_999",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "👹НОВАЯ ИМБААААА!👹"
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "NASRAL 2026. День 1. НУ ЧЕ, ПОГНАЛИ https://t.me/fakerstream"
    },
    {
     "name": "skywhywalker",
     "display": "twitch.tv/skywhywalker",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "САМОЕ ТУПОЕ + НЕУМНОЕ ПРОХОЖДЕНИЕ GTA VI 🤓👑"
+   },
+   {
+    "name": "dawgonosik",
+    "display": "twitch.tv/dawgonosik",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 0,
+    "title": "NASRAL ПОБЕДА"
+   },
+   {
+    "name": "melharucos",
+    "display": "twitch.tv/melharucos",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 0,
+    "title": "NASRAL 2026 - Ждем главное событие года"
    },
    {
     "name": "5opka",
@@ -116,52 +108,76 @@
     "title": ""
    },
    {
-    "name": "dawgonosik",
-    "display": "twitch.tv/dawgonosik",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
     "name": "keliencs",
     "display": "twitch.tv/keliencs",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "WW [0:0] Omega | BO3 | CyberClash Season 3 Open Qualifier 2 | @strogo @m3wsu @hypetried @ryujincs1 | !tg !fonbet"
+   },
+   {
+    "name": "recrent",
+    "display": "twitch.tv/recrent",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 0,
+    "title": "[1440p] GTA V с DLSS 5 (RMRP) | !pari !ggsel !tg !мерч"
    },
    {
     "name": "leva2k",
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "СМОТРИМ СЫТЫЕ ИГРЫ НАЧАЛО 21:45 | ИЗОЛ ДЕНЬ 15 | !tg !donate !winline !ggsel"
+   },
+   {
+    "name": "stray228",
+    "display": "twitch.tv/stray228",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 0,
+    "title": "УЧУ ИГРАТЬ НА МИДЕ,НАШЕЛ ИМБУ И ТАЩУ КАТКИ В СОЛО НА ХАЙП ПТС !tg !bb !wow !воппер"
    },
    {
     "name": "kopsteep",
     "display": "twitch.tv/kopsteep",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "встречаем зиму страшилками !tg !bot"
    },
    {
     "name": "stintik",
     "display": "twitch.tv/stintik",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "проспал"
    },
    {
     "name": "blackrabbit342",
     "display": "twitch.tv/blackrabbit342",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "долгий гринд… !bb"
+   },
+   {
+    "name": "welovegames",
+    "display": "twitch.tv/welovegames",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 0,
+    "title": "Меня зондировали в GTA VI | !ggsel"
+   },
+   {
+    "name": "praden",
+    "display": "twitch.tv/praden",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 0,
+    "title": "NASRAL 2026"
    },
    {
     "name": "uniquee",
@@ -172,52 +188,28 @@
     "title": ""
    },
    {
-    "name": "ghostik",
-    "display": "twitch.tv/ghostik",
+    "name": "sh0kerix",
+    "display": "twitch.tv/sh0kerix",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "praden",
-    "display": "twitch.tv/praden",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "murzofix",
-    "display": "twitch.tv/murzofix",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "title": "❄️DROPS❄️ ЯКУ БЕЗКОШТОВНУ ГІЛКУ ОБРАТИ ДЛЯ ПРОКАЧКИ? | РОЗЖОВУЮ ТА ПОКАЗУЮ НА СТРІМІ"
    },
    {
     "name": "betboom_dota_ru",
     "display": "twitch.tv/betboom_dota_ru",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ПОВТОР BLAST SLAM IX | Final Day"
    },
    {
     "name": "mainfinitytv",
     "display": "twitch.tv/mainfinitytv",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "sh0kerix",
-    "display": "twitch.tv/sh0kerix",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "title": "Смотрим \"Титаны\"."
    },
    {
     "name": "ezpvp_lover",
@@ -225,34 +217,18 @@
     "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "stray228",
-    "display": "twitch.tv/stray228",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "welovegames",
-    "display": "twitch.tv/welovegames",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "title": "Вечерний Wow Forever! Охота + т0.5 на Шаме! Но сначала WowCircle !bfa"
    },
    {
     "name": "amor_ed",
     "display": "twitch.tv/amor_ed",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Здесь лучшее место для отдыха (БЕЗ ВОДЫ И ЛИШНИХ СЛОВ) !pl"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ravshann\", true, \"🔴ЧАТ РУЛЕТКА !тг !бб !yota\", 0], [\"zubarefff\", false, \"\", 0], [\"leb1ga\", true, \"⚡️ФІНАЛЬНА РОЗПАКОВКА ПОДАРУНКІВ НА ДН!!!!\", 0], [\"bratishkinoff\", true, \"ОБНОВЛЕННАЯ ГТА 6 ЧОЧОЧОЧ ПАТЧ 2.0, ЛЮСИЯ ТЕПЕРЬ МУЖИК?\", 0], [\"sasavot\", true, \"ПРОСНУЛСЯ/КИСЛЫЙ\", 0], [\"egorkreed\", true, \"ГРАБИМ ЭТИ БАНКИ 4k DLSS / 60 FPS. Марафон GTA6 ДЕНЬ 7 🏎️💨\", 0], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 0], [\"recrent\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"rostislav_999\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"skywhywalker\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"keliencs\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"kopsteep\", false, \"\", 0], [\"stintik\", false, \"\", 0], [\"blackrabbit342\", false, \"\", 0], [\"uniquee\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"murzofix\", false, \"\", 0], [\"betboom_dota_ru\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"sh0kerix\", false, \"\", 0], [\"ezpvp_lover\", false, \"\", 0], [\"stray228\", false, \"\", 0], [\"welovegames\", false, \"\", 0], [\"amor_ed\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"leb1ga\", true, \"⚡️ФІНАЛЬНА РОЗПАКОВКА ПОДАРУНКІВ НА ДН!!!!\", 0], [\"ravshann\", true, \"🔴ЧАТ РУЛЕТКА !тг !бб !yota\", 0], [\"bratishkinoff\", true, \"ОБНОВЛЕННАЯ ГТА 6 ЧОЧОЧОЧ ПАТЧ 2.0, ЛЮСИЯ ТЕПЕРЬ МУЖИК?\", 0], [\"sasavot\", true, \"ПРОСНУЛСЯ/КИСЛЫЙ\", 0], [\"egorkreed\", true, \"ГРАБИМ ЭТИ БАНКИ 4k DLSS / 60 FPS. Марафон GTA6 ДЕНЬ 7 🏎️💨\", 0], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 0], [\"rostislav_999\", true, \"👹НОВАЯ ИМБААААА!👹\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 1. НУ ЧЕ, ПОГНАЛИ https://t.me/fakerstream\", 0], [\"skywhywalker\", true, \"САМОЕ ТУПОЕ + НЕУМНОЕ ПРОХОЖДЕНИЕ GTA VI 🤓👑\", 0], [\"dawgonosik\", true, \"NASRAL ПОБЕДА\", 0], [\"melharucos\", true, \"NASRAL 2026 - Ждем главное событие года\", 0], [\"5opka\", false, \"\", 0], [\"keliencs\", true, \"WW [0:0] Omega | BO3 | CyberClash Season 3 Open Qualifier 2 | @strogo @m3wsu @hypetried @ryujincs1 | !tg !fonbet\", 0], [\"recrent\", true, \"[1440p] GTA V с DLSS 5 (RMRP) | !pari !ggsel !tg !мерч\", 0], [\"leva2k\", true, \"СМОТРИМ СЫТЫЕ ИГРЫ НАЧАЛО 21:45 | ИЗОЛ ДЕНЬ 15 | !tg !donate !winline !ggsel\", 0], [\"stray228\", true, \"УЧУ ИГРАТЬ НА МИДЕ,НАШЕЛ ИМБУ И ТАЩУ КАТКИ В СОЛО НА ХАЙП ПТС !tg !bb !wow !воппер\", 0], [\"kopsteep\", true, \"встречаем зиму страшилками !tg !bot\", 0], [\"stintik\", true, \"проспал\", 0], [\"blackrabbit342\", true, \"долгий гринд… !bb\", 0], [\"welovegames\", true, \"Меня зондировали в GTA VI | !ggsel\", 0], [\"praden\", true, \"NASRAL 2026\", 0], [\"uniquee\", false, \"\", 0], [\"sh0kerix\", true, \"❄️DROPS❄️ ЯКУ БЕЗКОШТОВНУ ГІЛКУ ОБРАТИ ДЛЯ ПРОКАЧКИ? | РОЗЖОВУЮ ТА ПОКАЗУЮ НА СТРІМІ\", 0], [\"betboom_dota_ru\", true, \"ПОВТОР BLAST SLAM IX | Final Day\", 0], [\"mainfinitytv\", true, \"Смотрим \\\"Титаны\\\".\", 0], [\"ezpvp_lover\", false, \"Вечерний Wow Forever! Охота + т0.5 на Шаме! Но сначала WowCircle !bfa\", 0], [\"amor_ed\", true, \"Здесь лучшее место для отдыха (БЕЗ ВОДЫ И ЛИШНИХ СЛОВ) !pl\", 0]]"
  },
  "clips": [
   {
