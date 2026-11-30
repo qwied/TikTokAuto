@@ -30,15 +30,22 @@
     everLoaded: false,     // получили ли хоть один ответ от сервера
     everAnswered: false,   // сервер хоть раз РЕАЛЬНО ответил (успешный ответ)
     polls: 0,
+    platFilter: "all",     // вкладка ленты: all | twitch | youtube
     gh: { repo: "", token: "" },   // GitHub-режим: всё работает в Actions репозитория
     ghClips: [], ghMeta: null, ghOk: false, ghEver: false,
     timers: { clips: null, status: null, gh: null }
   };
 
+  // Отдельное окно YouTube-нарезок (youtube-clips.html) и параметр ?platform=
+  // открывают ленту сразу с фильтром по платформе.
+  var FORCE_PLAT = (/(^|\/)youtube-clips\.html$/.test(location.pathname)
+                    ? "youtube"
+                    : ((location.search.match(/[?&]platform=(twitch|youtube)/) || [])[1] || ""));
+
   function $(id) { return document.getElementById(id); }
 
   var el = {
-    clips: $("clips"), empty: $("empty"),
+    clips: $("clips"), empty: $("empty"), platTabs: $("plat-tabs"),
     emptyTitle: $("empty-title"), emptyText: $("empty-text"),
     connectCard: $("connect-card"), inpEmpty: $("inp-server-empty"),
     btnEmpty: $("btn-connect-empty"), connectStatus: $("connect-status"),
@@ -75,6 +82,16 @@
   };
 
   // --- утилиты ------------------------------------------------------------------
+
+  // Вкладки ленты: Все | Twitch | YouTube — фильтр без перезагрузки страницы.
+  if (el.platTabs) {
+    el.platTabs.addEventListener("click", function (ev) {
+      var b = ev.target.closest(".ptab");
+      if (!b) return;
+      state.platFilter = b.getAttribute("data-plat") || "all";
+      renderClips();
+    });
+  }
 
   function toast(text, kind) {
     el.toast.textContent = text;
@@ -390,6 +407,13 @@
     el.empty.hidden = !show;
     if (!show) return;
 
+    if (state.platFilter === "youtube") {
+      el.emptyTitle.textContent = "YouTube-нарезки появятся здесь";
+      el.emptyText.textContent = "Кинь ссылку на видео на странице «YouTube-нарезка» (иконка сверху) или запусти io-очередь на ноутбуке — готовые вертикальные клипы появятся здесь сами.";
+      el.connectCard.hidden = true;
+      return;
+    }
+
     if (!state.server) {
       if (state.ghEver) {
         el.emptyTitle.textContent = "GitHub следит за каналами";
@@ -482,11 +506,34 @@
 
   function visibleClips() {
     return state.clips.filter(function (c) {
+      if (state.platFilter && state.platFilter !== "all" &&
+          (c.platform || "twitch") !== state.platFilter) return false;
       return !isDownloaded(c.id) && !isHidden(c.id);
     });
   }
 
+  // Вкладки: активная подсветка + счётчики видимых клипов по платформам.
+  function renderPlatTabs() {
+    if (!el.platTabs) return;
+    var vis = state.clips.filter(function (c) {
+      return !isDownloaded(c.id) && !isHidden(c.id);
+    });
+    var n = { all: vis.length, twitch: 0, youtube: 0 };
+    for (var i = 0; i < vis.length; i++) {
+      if ((vis[i].platform || "twitch") === "youtube") n.youtube++;
+      else n.twitch++;
+    }
+    var tabs = el.platTabs.querySelectorAll(".ptab");
+    for (var j = 0; j < tabs.length; j++) {
+      var p = tabs[j].getAttribute("data-plat");
+      tabs[j].classList.toggle("active", p === state.platFilter);
+      var badge = tabs[j].querySelector(".ptab-n");
+      if (badge) badge.textContent = String(n[p]);
+    }
+  }
+
   function renderClips() {
+    renderPlatTabs();
     var list = visibleClips();
 
     // Перерисовываем только если список изменился: кнопки не «улетают»
