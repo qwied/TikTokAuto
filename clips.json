@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T02:55:31Z",
+ "updated": "2026-11-30T02:55:46Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,33 +15,33 @@
     "name": "leva2k",
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 1271,
+    "title": "ИЗОЛЯЦИЯ ДЕНЬ 15 | !tg !donate !winline !ggsel"
    },
    {
     "name": "dawgonosik",
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 1164,
+    "title": "Фрэндслоп"
    },
    {
     "name": "betboom_dota_ru",
     "display": "twitch.tv/betboom_dota_ru",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 748,
+    "title": "ПОВТОР BLAST SLAM IX | Final Day"
    },
    {
     "name": "blackrabbit342",
     "display": "twitch.tv/blackrabbit342",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 750,
+    "title": "liquid yandex 2 0 финал BLAST и потом долгий гринд... !bb"
    },
    {
     "name": "welovegames",
@@ -100,7 +100,7 @@
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"betboom_dota_ru\", false, \"\", 0], [\"blackrabbit342\", false, \"\", 0], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 15 | !tg !donate !winline !ggsel\", 1275], [\"dawgonosik\", true, \"Фрэндслоп\", 1175], [\"betboom_dota_ru\", true, \"ПОВТОР BLAST SLAM IX | Final Day\", 750], [\"blackrabbit342\", true, \"liquid yandex 2 0 финал BLAST и потом долгий гринд... !bb\", 750], [\"welovegames\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"KuplinovPlay\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"stariy_bog\", false, \"\", 0], [\"AlinaRin\", false, \"\", 0], [\"Okisebi\", false, \"\", 0]]"
  },
  "clips": [
   {
