@@ -6,9 +6,9 @@
 
 "use strict";
 
-var CACHE = "sc-shell-v12";  // v12: адаптивная длина клипов 35-60 с (по силе
-                              // момента), RubUP в середине клипа, логический
-                              // конец на паузе речи, split-макет (webcam.py) в проде
+var CACHE = "sc-shell-v13";  // v13: кнопка «В CapCut / Фото» — полный файл из
+                              // ветки assets через navigator.share({files}),
+                              // плеер кэширует полное видео через raw+CORS
 var SHELL = [
   "./",
   "./index.html",

@@ -58,6 +58,7 @@
     player: $("player"), playerBackdrop: $("player-backdrop"),
     playerVideo: $("player-video"), playerTitle: $("player-title"),
     playerNote: $("player-note"), playerDl: $("player-dl"),
+    playerShare: $("player-share"),
     playerClose: $("player-close"),
     settings: $("settings"), modalBackdrop: $("modal-backdrop"),
     inpServer: $("inp-server"), mixWarn: $("mix-warning"),
@@ -753,6 +754,21 @@
     btn.innerHTML = '<span class="prog"></span>' + ICON_DL + "<span>Скачать</span>";
     btn.addEventListener("click", function () { downloadClip(clip, btn); });
     dlRow.appendChild(btn);
+    if (shareFileSupported()) {
+      // полный файл в ветку assets кладёт gh_run; для старых клипов есть 480p
+      var ccBtn = document.createElement("button");
+      ccBtn.type = "button";
+      ccBtn.className = "tt-btn";
+      ccBtn.textContent = clip.raw ? "CapCut" : "CapCut (480p)";
+      ccBtn.title = clip.raw
+        ? "Два тапа: 1) скачает полный файл, 2) меню iPhone — CapCut или «Сохранить в фото»"
+        : "Нативное меню iPhone (черновик 480p) — полная копия есть у свежих клипов";
+      ccBtn.addEventListener("click", function (ev) {
+        ev.stopPropagation();
+        shareClip(clip, ccBtn);
+      });
+      dlRow.appendChild(ccBtn);
+    }
     var ttBtn = document.createElement("button");
     ttBtn.type = "button";
     ttBtn.className = "tt-btn";
@@ -905,6 +921,91 @@
     });
   }
 
+  // --- «В CapCut»: полный файл → нативная шарилка iOS/Android ------------------------
+  // Полная копия лежит в ветке assets (clip.raw): raw.githubusercontent отдаёт
+  // её с CORS * — fetch работает с Pages, файл оборачиваем в File(video/mp4)
+  // и отдаём navigator.share({files}). На iPhone открывается системное меню:
+  // CapCut, «Сохранить в фото» и др. — без танцев с приложением «Файлы».
+  // Фолбэки: нет raw → 480p preview (same-origin); нет share с файлами →
+  // старая дорога «скачать в Файлы».
+
+  function shareFileSupported() {
+    try {
+      if (!navigator.share || !window.File || !window.Blob) return false;
+      var probe = new File(["x"], "probe.mp4", { type: "video/mp4" });
+      return !!(navigator.canShare && navigator.canShare({ files: [probe] }));
+    } catch (e) { return false; }
+  }
+
+  function legacyClipSave(clip) {
+    // старая дорога: прямая ссылка Releases — Safari положит файл в «Файлы»
+    if (!clip || !clip.url) { toast("Нет ссылки на файл", "err"); return; }
+    var a = document.createElement("a");
+    a.href = clip.url;
+    a.download = clip.file || "";
+    a.rel = "noopener";
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(function () { a.remove(); }, 1500);
+    toast("Файл качается в «Файлы» — оттуда «Поделиться» → CapCut", "ok");
+  }
+
+  var shareCache = {};                 // id -> blob: держим только последний
+
+  function doShareFiles(blob, clip, btn, label0) {
+    // НАВИГАТОР.SHARE требует «свежий» жест пользователя — поэтому вызов
+    // всегда из обработчика тапа (файл должен быть скачан ЗАРАНЕЕ:
+    // первый тап качает, второй открывает меню).
+    var file = new File([blob], clip.file || "clip.mp4", { type: "video/mp4" });
+    if (!navigator.canShare || !navigator.canShare({ files: [file] })) {
+      legacyClipSave(clip);
+      if (btn) { btn.disabled = false; btn.textContent = label0; }
+      return;
+    }
+    navigator.share({
+      files: [file],
+      title: clip.display || "клип StreamClipper"
+    }).then(function () {
+      toast("Выбери CapCut или «Сохранить в фото» в меню", "ok");
+    }, function () {
+      // юзер закрыл меню — не ошибка, кнопка остаётся «Открыть меню»
+    });
+  }
+
+  function shareClip(clip, btn) {
+    var src = clip.raw || clip.preview || "";
+    if (!shareFileSupported() || (!src && !clip.__blob)) {
+      legacyClipSave(clip);
+      return;
+    }
+    var label0 = btn ? btn.textContent : "CapCut";
+    function busy(txt) { if (btn) { btn.disabled = true; btn.textContent = txt; } }
+    function restore() {
+      if (btn) { btn.disabled = false; btn.textContent = label0; }
+    }
+
+    // 1) файл уже на устройстве (офлайн-копия или качали ранее) — меню сразу
+    var cached = clip.__blob || shareCache[clip.id] || null;
+    if (cached) { doShareFiles(cached, clip, btn, label0); return; }
+
+    // 2) файла нет: тап 1 качает (прогресс на кнопке), тап 2 открывает меню
+    busy("Качаю…");
+    idbGet(clip.id).then(function (stored) {
+      if (stored && stored.blob) return stored.blob;
+      return fetchBlob(src, function (got, total) {
+        if (total) busy("Качаю… " + Math.min(99, Math.round(100 * got / total)) + "%");
+      });
+    }).then(function (blob) {
+      shareCache = {};                 // память: только последний файл
+      shareCache[clip.id] = blob;
+      if (btn) { btn.disabled = false; btn.textContent = "Открыть меню"; }
+      toast("Файл готов — жми ещё раз и выбирай CapCut или «Сохранить в фото»", "ok");
+    }).catch(function (e) {
+      restore();
+      toast("Не удалось получить файл: " + (e && e.message ? e.message : "сеть"), "err");
+    });
+  }
+
   function finishDownload(clip, blob) {
     markDownloaded(clip);
     if (blob && blob.size <= OFFLINE_CAP) {
@@ -933,7 +1034,8 @@
 
   // --- плеер: офлайн-копия или поток с сервера ---------------------------------------
 
-  var player = { url: null, file: null, urlSrc: null, previewSrc: null };
+  var player = { url: null, file: null, urlSrc: null, previewSrc: null,
+                 rawSrc: null };
 
   function closePlayer() {
     el.playerVideo.pause();
@@ -945,6 +1047,7 @@
     player.file = null;
     player.urlSrc = null;
     player.previewSrc = null;
+    player.rawSrc = null;
   }
 
   function openPlayer(item, rec) {
@@ -952,6 +1055,8 @@
     el.player.hidden = false;
     el.playerBackdrop.hidden = false;
     player.file = item.file;
+    player.rawSrc = null;      // сброс от прошлого клипа (ветки ниже проставят)
+    player.previewSrc = null;
 
     if (rec && rec.blob) {
       if (player.url) URL.revokeObjectURL(player.url);
@@ -959,21 +1064,28 @@
       el.playerVideo.src = player.url;
       el.playerNote.textContent = "Офлайн-копия на этом устройстве — работает без сети · " + fmtSize(rec.blob.size);
       el.playerDl.hidden = false;
+      el.playerShare.hidden = !shareFileSupported();
       return;
     }
     if (item.gh && item.url) {
       player.urlSrc = item.url;          // полный файл в Releases — для «Скачать»
+      player.rawSrc = item.raw || "";    // копия в ветке assets — CORS * (CapCut)
+      el.playerShare.hidden = !shareFileSupported();
       if (item.preview) {
         // 480p-копия в репо: Pages отдаёт её same-origin с video/mp4 —
         // играет сразу, в том числе на iPhone (файлы Releases Safari
         // не играет: Content-Disposition: attachment + нет CORS)
         player.previewSrc = item.preview;
         el.playerVideo.src = item.preview;
-        el.playerNote.textContent = "Играет сразу (лёгкая копия 480p) — полное качество по кнопке «Скачать»";
+        el.playerNote.textContent = player.rawSrc
+          ? "Играет лёгкая копия 480p — «В CapCut» отдаст полное качество без «Файлов»"
+          : "Играет сразу (лёгкая копия 480p) — полное качество по кнопке «Скачать»";
       } else {
         player.previewSrc = null;
-        el.playerVideo.src = item.url;
-        el.playerNote.textContent = "Видео из GitHub (Releases) — если не заиграет, через мгновение кэширую сюда";
+        el.playerVideo.src = player.rawSrc || item.url;
+        el.playerNote.textContent = player.rawSrc
+          ? "Видео из полной копии — если не заиграет, через мгновение кэширую сюда"
+          : "Видео из GitHub (Releases) — если не заиграет, через мгновение кэширую сюда";
       }
       el.playerDl.hidden = false;
       return;
@@ -983,11 +1095,13 @@
       el.playerVideo.src = state.server + "/files/" + encodeURIComponent(item.file);
       el.playerNote.textContent = "Поток с сервера — нужна сеть";
       el.playerDl.hidden = false;
+      el.playerShare.hidden = !shareFileSupported();
       return;
     }
     el.playerVideo.removeAttribute("src");
     el.playerNote.textContent = "Нет ни офлайн-копии, ни связи с сервером";
     el.playerDl.hidden = true;
+    el.playerShare.hidden = true;
   }
 
   // Смотреть ДО скачивания: тап по превью открывает плеер с видео из Releases
@@ -1004,7 +1118,10 @@
   // (Content-Disposition: attachment) — тогда качаем через fetch в blob
   // и играем локально; прогресс виден в подписи плеера.
   function ghBlobFallback() {
-    var url = player.urlSrc;
+    // раньше тут был fetch релизной ссылки — падал по CORS всегда;
+    // теперь сначала полная копия из ветки assets (raw + CORS *),
+    // релизная ссылка — последний фолбэк (обречена, но пусть будет)
+    var url = player.rawSrc || player.urlSrc;
     if (!url || player.url || player.blobBusy) return;
     player.blobBusy = true;
     el.playerNote.textContent = "Кэширую видео: 0%";
@@ -1037,16 +1154,23 @@
     });
   }
 
-  // Ошибка воспроизведения: если играли превью — пробуем Releases;
-  // если Releases — blob-фолбэк (кроме офлайн-копии)
+  // Ошибка воспроизведения: если играли превью — пробуем полную копию из
+  // ветки assets (raw + CORS, fetch всегда работает), затем Releases;
+  // Releases без raw — blob-фолбэк (кроме офлайн-копии)
   el.playerVideo.addEventListener("error", function () {
     if (player.previewSrc) {
       player.previewSrc = null;
+      if (player.rawSrc) {
+        el.playerNote.textContent = "Превью не открылось — кэширую полное видео…";
+        ghBlobFallback();
+        return;
+      }
       el.playerNote.textContent = "Превью не открылось — пробую полное видео…";
       el.playerVideo.src = player.urlSrc;
       return;
     }
-    if (player.urlSrc && !player.url) ghBlobFallback();
+    if (player.rawSrc && !player.url) ghBlobFallback();
+    else if (player.urlSrc && !player.url) ghBlobFallback();
   });
 
   function playerDownload() {
@@ -1073,6 +1197,31 @@
         return;
       }
       toast("Нет офлайн-копии и сервера", "err");
+    });
+  }
+
+  function playerShare() {
+    if (!player.file) return;
+    var c = findClip(player.file) || {};
+    var clip = {
+      id: String(player.file).replace(/\.[a-z0-9]+$/i, ""),
+      file: player.file,
+      raw: player.rawSrc || c.raw || "",
+      preview: player.previewSrc || c.preview || "",
+      url: player.urlSrc || c.url || "",
+      display: c.display || c.channel || ""
+    };
+    if (!clip.raw && !clip.preview && state.server
+        && !httpsPageHttpServer(state.server)) {
+      clip.raw = state.server + "/files/" + encodeURIComponent(player.file);
+    }
+    idbAll().then(function (records) {
+      var rec = null;
+      (records || []).forEach(function (r) {
+        if (r.file === player.file) rec = r;
+      });
+      if (rec && rec.blob) clip.__blob = rec.blob;   // офлайн: шарим сразу
+      shareClip(clip, el.playerShare);
     });
   }
 
@@ -2134,6 +2283,7 @@
   });
   el.playerBackdrop.addEventListener("click", closePlayer);
   el.playerDl.addEventListener("click", playerDownload);
+  el.playerShare.addEventListener("click", playerShare);
 
   // старт
   if ("serviceWorker" in navigator) {

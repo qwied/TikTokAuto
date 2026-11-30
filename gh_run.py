@@ -107,6 +107,9 @@ PREVIEW_DIR = "preview"  # лёгкие 480p-копии клипов в репо
                          # помечены Content-Disposition: attachment и без CORS
                          # — Safari их в <video> не играет и fetch'ем не берёт)
 PREVIEW_KEEP = 12       # сколько последних превью хранить в репо (bloat git-истории ограничиваем)
+ASSETS_BRANCH = "assets"   # полные копии клипов (для «В CapCut» на сайте)
+ASSETS_KEEP_HOURS = 48     # сколько часов держать копию в ветке (потом прун)
+ASSETS_MAX_FILES = 60      # максимум файлов в ветке (второй ограничитель bloat)
 PAGES_BASE = "https://qwied.github.io/TikTokAuto"
 MONITOR_SESSION_MIN = 100  # длина одной сессии --monitor (мин): раньше 280,
                            # но зависшая смена блокировала слежку на часы
@@ -365,6 +368,27 @@ class GitHub:
             raise RuntimeError(f"list {path}: HTTP {r.status_code}")
         return r.json()
 
+    # --- ветка assets (raw-копии клипов для «поделиться в CapCut») ---------------------
+
+    def get_ref(self, branch):
+        """SHA последнего коммита ветки или None (ветки нет)."""
+        r = self.s.get(f"{API}/repos/{self.repo}/git/ref/heads/{branch}",
+                       timeout=30)
+        if r.status_code == 404:
+            return None
+        if r.status_code != 200:
+            raise RuntimeError(f"ref {branch}: HTTP {r.status_code}")
+        return r.json()["object"]["sha"]
+
+    def create_blob(self, data: bytes):
+        """Загрузить двоичный blob в Git Data API, вернуть его SHA."""
+        import base64
+        r = self.req("POST", f"/repos/{self.repo}/git/blobs", ok=(201,),
+                     timeout=900,
+                     json={"content": base64.b64encode(data).decode("ascii"),
+                           "encoding": "base64"})
+        return r.json()["sha"]
+
 
 # --- clips.json ---------------------------------------------------------------------------
 
@@ -387,10 +411,95 @@ def load_clips_json_bytes(raw):
     return data
 
 
+def _asset_file_ts(name):
+    """Timestamp из имени клипа (2026-11-30_16-58-34_nick.mp4) или None."""
+    m = re.match(r"^(\d{4})-(\d{2})-(\d{2})_(\d{2})-(\d{2})-(\d{2})", str(name))
+    if not m:
+        return None
+    try:
+        import calendar
+        return calendar.timegm(tuple(int(x) for x in m.groups()) + (0, 0, 0))
+    except (ValueError, OverflowError):
+        return None
+
+
+def push_clip_to_assets(gh, video_path, keep_hours=ASSETS_KEEP_HOURS,
+                        max_files=ASSETS_MAX_FILES):
+    """Полная копия клипа в ветку assets (один коммит, force-push).
+
+    ЗАЧЕМ: ссылки Releases отдаются с Content-Disposition: attachment и без
+    CORS — Safari их не играет и не может поделиться файлом (только «скачать
+    в Файлы», оттуда ручками в CapCut). raw.githubusercontent.com отдаёт
+    содержимое ветки assets с CORS * — сайт тянет файл fetch'ем и открывает
+    нативную шарилку iOS: CapCut / «Сохранить в фото» одним тапом.
+    Ветку держим одним коммитом (force-push): старые файлы выпадают из дерева,
+    недостижимые blobs GitHub прибирает сам — размер репо не растёт.
+    Возврат raw-URL или "" (не критично: сайт использует фолбэки)."""
+    name = os.path.basename(str(video_path))
+    for attempt in (1, 2):
+        try:
+            with open(str(video_path), "rb") as f:
+                data = f.read()
+            base_sha = gh.get_ref(ASSETS_BRANCH)
+            tree_sha, items = None, []
+            if base_sha:
+                base_commit = gh.req("GET",
+                                     f"/repos/{gh.repo}/git/commits/{base_sha}",
+                                     ok=(200,)).json()
+                tree_sha = base_commit["tree"]["sha"]
+                tree = gh.req("GET", f"/repos/{gh.repo}/git/trees/{tree_sha}",
+                              ok=(200,)).json()
+                cutoff = time.time() - keep_hours * 3600
+                for e in tree.get("tree", []):
+                    if e.get("type") != "blob" or e.get("path") == name:
+                        continue
+                    ts = _asset_file_ts(e.get("path"))
+                    if ts is not None and ts < cutoff:
+                        continue            # старше окна — не тащим дальше
+                    if len(items) >= max_files:
+                        continue
+                    items.append({"path": e["path"],
+                                  "mode": e.get("mode") or "100644",
+                                  "type": "blob", "sha": e["sha"]})
+            blob_sha = gh.create_blob(data)
+            items.append({"path": name, "mode": "100644",
+                          "type": "blob", "sha": blob_sha})
+            body = {"tree": items}
+            if tree_sha:
+                body["base_tree"] = tree_sha
+            new_tree = gh.req("POST", f"/repos/{gh.repo}/git/trees", ok=(201,),
+                              json=body).json()
+            commit = gh.req("POST", f"/repos/{gh.repo}/git/commits", ok=(201,),
+                            json={"message": f"asset: {name}",
+                                  "tree": new_tree["sha"],
+                                  "parents": [base_sha] if base_sha else []},
+                            ).json()
+            if base_sha:
+                gh.req("PATCH",
+                       f"/repos/{gh.repo}/git/refs/heads/{ASSETS_BRANCH}",
+                       ok=(200,),
+                       json={"sha": commit["sha"], "force": True})
+            else:
+                gh.req("POST", f"/repos/{gh.repo}/git/refs", ok=(201,),
+                       json={"ref": f"refs/heads/{ASSETS_BRANCH}",
+                             "sha": commit["sha"]})
+            url = (f"https://raw.githubusercontent.com/{gh.repo}/"
+                   f"{ASSETS_BRANCH}/{quote(name)}")
+            log.info("assets-ветка: %s (файлов в дереве: %d)", name, len(items))
+            return url
+        except Exception as e:
+            # гонка параллельных писателей/прун -> один повтор с свежим деревом
+            log.warning("assets-копия попытка %d не удалась: %s", attempt, e)
+            if attempt == 2:
+                log.warning("assets-копия не удалась — сайт отдаст фолбэк «Скачать»")
+                time.sleep(3)
+    return ""
+
+
 def clip_entry(video_path, asset_url, thumb_b64=None, dur=None, size=None,
                platform="twitch", display=None, title="", score=None,
                hashtags=None, subs=None, src=None, start=None, caption="",
-               preview=""):
+               preview="", raw=""):
     name = os.path.basename(str(video_path))
     stem = os.path.splitext(name)[0]
     parts = stem.split("_")
@@ -409,6 +518,8 @@ def clip_entry(video_path, asset_url, thumb_b64=None, dur=None, size=None,
         "url": asset_url,
         "preview": preview or "",   # 480p-копия в репо (Pages): плеер сайта
                                      # играет её сразу, в т.ч. на iPhone
+        "raw": raw or "",           # полная копия в ветке assets (raw + CORS *):
+                                     # кнопка «В CapCut» шарит файл напрямую
         "thumb": thumb_b64 or "",
         "size": int(size or 0),
         "duration": round(float(dur or 60), 1),
@@ -597,7 +708,13 @@ class GitHubPublisher:
             preview_url = self._make_preview(video_path)
         except Exception:
             preview_url = ""
-        entry = clip_entry(video_path, url,
+        try:
+            # полная копия в ветку assets — для «В CapCut» (шарилка iOS)
+            raw_url = push_clip_to_assets(self.gh, video_path)
+        except Exception:
+            log.exception("push_clip_to_assets упал неожиданно")
+            raw_url = ""
+        entry = clip_entry(video_path, url, raw=raw_url,
                            thumb_b64=compact_thumb(video_path, self.workdir),
                            size=os.path.getsize(str(video_path)),
                            dur=dur_real,
