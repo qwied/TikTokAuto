@@ -2635,12 +2635,11 @@ def run_vod(max_minutes=260, max_jobs=VOD_MAX_JOBS):
                          "серия бот-чеков в этом запуске" if yt_burned
                          else "бот-чек на Actions, youtube_cloud.json",
                          job.get("url"))
+                # НЕ помечаем сделанным: ссылка остаётся в io-пуле и вернётся,
+                # когда облако снова откроется (пробник/ручной запрос).
                 jobs.pop(0)
-                done.add(key)
                 save(JOBS_JSON, jobs_list=jobs,
                      msg="vod: youtube пропущен (бот-чек)")
-                save(PROCESSED_JSON, done_set=done,
-                     msg="vod: отмечаю пропущенное (yt)")
                 continue
             log.info("РУЧНОЙ запрос при закрытом облаке — пробую как пробник: %s",
                      job.get("url"))
@@ -2882,7 +2881,8 @@ def run_vod(max_minutes=260, max_jobs=VOD_MAX_JOBS):
             save(JOBS_JSON, jobs_list=jobs, msg="vod: очередь после клипа")
             save(PROCESSED_JSON, done_set=done, msg="vod: отмечаю сделанное")
         except Exception as e:
-            if is_yt and _yt_blocked_err(e):
+            blocked = is_yt and _yt_blocked_err(e)
+            if blocked:
                 yt_streak += 1
                 yt_cloud["fails"] = int(yt_streak)
                 log.warning("YouTube бот-чек (%d/%d подряд)",
@@ -2898,9 +2898,17 @@ def run_vod(max_minutes=260, max_jobs=VOD_MAX_JOBS):
             job["fails"] = int(job.get("fails") or 0) + 1
             log.exception("Кусок не обработан (%s/3): %s", job["fails"], e)
             if job["fails"] >= 3:
+                if blocked:
+                    # ВИНА YouTube (бот-чек), а не ссылки: не помечаем сделанным
+                    # — видео остаётся в io-пуле и повторится, когда облако
+                    # снова откроется (пробник/ручной запрос).
+                    log.error("3 бот-чека подряд — убираю из очереди, НО "
+                              "не помечаю сделанным (вернётся из пула): %s",
+                              job.get("url"))
+                else:
+                    done.add(key)        # чтобы не зациклиться навсегда
                 log.error("Не осилил после 3 попыток — пропускаю: %s", job.get("url"))
                 jobs.pop(0)
-                done.add(key)            # чтобы не зациклиться навсегда
             save(JOBS_JSON, jobs_list=jobs, msg="vod: очередь после ошибки")
             save(PROCESSED_JSON, done_set=done, msg="vod: отмечаю пропущенное")
 
