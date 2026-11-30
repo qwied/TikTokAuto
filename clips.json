@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T21:25:21Z",
+ "updated": "2026-11-30T21:25:23Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,25 +15,25 @@
     "name": "leb1ga",
     "display": "twitch.tv/leb1ga",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "⚡️ФІНАЛЬНА РОЗПАКОВКА ПОДАРУНКІВ НА ДН!!!!"
    },
    {
     "name": "bratishkinoff",
     "display": "twitch.tv/bratishkinoff",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ОБНОВЛЕННАЯ ГТА 6 ЧОЧОЧОЧ ПАТЧ 2.0, ЛЮСИЯ ТЕПЕРЬ МУЖИК?"
    },
    {
     "name": "sasavot",
     "display": "twitch.tv/sasavot",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ПРОСНУЛСЯ/КИСЛЫЙ"
    },
    {
     "name": "lenagol0vach",
@@ -47,33 +47,33 @@
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "NASRAL 2026. День 1. НУ ЧЕ, ПОГНАЛИ !cock https://t.me/fakerstream"
    },
    {
     "name": "dawgonosik",
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "NASRAL ПОБЕДА"
    },
    {
     "name": "stray228",
     "display": "twitch.tv/stray228",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "УЧУ ИГРАТЬ НА МИДЕ,НАШЕЛ ИМБУ И ТАЩУ КАТКИ В СОЛО НА ХАЙП ПТС !tg !bb !wow !воппер"
    },
    {
     "name": "melharucos",
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "NASRAL 2026 - Ждем главное событие года"
    },
    {
     "name": "leva2k",
@@ -140,7 +140,7 @@
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"leb1ga\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"sasavot\", false, \"\", 0], [\"lenagol0vach\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"stray228\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"keliencs\", false, \"\", 0], [\"welovegames\", false, \"\", 0], [\"kopsteep\", false, \"\", 0], [\"blackrabbit342\", false, \"\", 0], [\"znat51\", false, \"\", 0], [\"sh0kerix\", false, \"\", 0], [\"betboom_dota_ru\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"leb1ga\", true, \"⚡️ФІНАЛЬНА РОЗПАКОВКА ПОДАРУНКІВ НА ДН!!!!\", 0], [\"bratishkinoff\", true, \"ОБНОВЛЕННАЯ ГТА 6 ЧОЧОЧОЧ ПАТЧ 2.0, ЛЮСИЯ ТЕПЕРЬ МУЖИК?\", 0], [\"sasavot\", true, \"ПРОСНУЛСЯ/КИСЛЫЙ\", 0], [\"lenagol0vach\", false, \"\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 1. НУ ЧЕ, ПОГНАЛИ !cock https://t.me/fakerstream\", 0], [\"dawgonosik\", true, \"NASRAL ПОБЕДА\", 0], [\"stray228\", true, \"УЧУ ИГРАТЬ НА МИДЕ,НАШЕЛ ИМБУ И ТАЩУ КАТКИ В СОЛО НА ХАЙП ПТС !tg !bb !wow !воппер\", 0], [\"melharucos\", true, \"NASRAL 2026 - Ждем главное событие года\", 0], [\"leva2k\", false, \"\", 0], [\"keliencs\", false, \"\", 0], [\"welovegames\", false, \"\", 0], [\"kopsteep\", false, \"\", 0], [\"blackrabbit342\", false, \"\", 0], [\"znat51\", false, \"\", 0], [\"sh0kerix\", false, \"\", 0], [\"betboom_dota_ru\", false, \"\", 0]]"
  },
  "clips": [
   {
