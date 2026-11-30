@@ -90,6 +90,10 @@ SUBS_JSON = "subscriptions.json"
 PUSH_SUBS = "push_subscriptions.json"   # подписки Web Push (пишет сайт)
 JOBS_JSON = "jobs.json"                 # очередь нарезки видео (пишет сайт/Check)
 PROCESSED_JSON = "processed.json"       # уже нарезанные видео (не повторяем)
+YT_STATE_JSON = "youtube_cloud.json"    # облако-YouTube: открыт или закрыт бот-чеком
+IO_POOL_JSON = "youtube_queue_io.json"  # пул io-видео: автодолив очереди
+YT_REFILL_BATCH = 6                     # сколько видео доливать из пула за раз
+YT_BURN_AFTER = 3                       # бот-чеков подряд -> YouTube закрыт на запуск
 YT_STATE = "youtube_state.json"         # состояние YouTube-дискавери (пауза при бот-чеке)
 SETTINGS_JSON = "settings.json"         # настройки качества клипов (пишет сайт)
 FEEDBACK_JSON = "feedback.json"         # Интересно/Скучно по клипам (пишет сайт)
@@ -1473,6 +1477,81 @@ def put_json_state(gh, path, data, sha, message):
                 sha, message)
 
 
+def yt_cloud_state(gh):
+    """Состояние облачной нарезки YouTube (youtube_cloud.json в репо).
+
+    enabled=True — YouTube отдаёт стримы раннерам, нарезка идёт в облаке;
+    enabled=False — бот-чек (серия провалов записана сюда): автозадачи
+    пропускаем мгновенно и пул не доливаем, а РУЧНЫЕ запросы с сайта всё
+    равно пробуем — их успех снова открывает облако. Без этого состояния
+    закрытый YouTube жёг попытки на 350-минутных запусках подряд.
+    """
+    st, _ = load_json_state(gh, YT_STATE_JSON)
+    if not isinstance(st, dict) or not isinstance(st.get("enabled"), bool):
+        st = {"enabled": True, "fails": 0, "updated": ""}
+    return st
+
+
+def yt_cloud_commit(gh, st, msg):
+    st["updated"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
+    try:
+        _data, sha = load_json_state(gh, YT_STATE_JSON)
+        put_json_state(gh, YT_STATE_JSON, st, sha, msg)
+    except Exception:
+        log.exception("youtube_cloud.json не записан")
+
+
+def _yt_blocked_err(e):
+    """Похоже ли на бот-чек/мягкую блокировку YouTube (а не битое видео)."""
+    try:
+        return bool(vod_mod._retry_worthy(str(e)))
+    except Exception:
+        low = str(e).lower()
+        return any(m in low for m in ("sign in to confirm", "not a bot",
+                                      "no video formats found", "sabr"))
+
+
+def refill_vod_queue(gh, jobs, save, done):
+    """АВТОДОЛИВ: очередь jobs.json пустеет -> переносим первые видео из
+    io-пула youtube_queue_io.json обратно в очередь.
+
+    Так нарезка io-игр идёт ЦЕЛИКОМ в облаке (GitHub Actions): Python на
+    ноутбуке не нужен вовсе. Перенесённое помечается в done пула; дубли не
+    возможны — уже сделанное/стоящее в очереди пропускается при доливе,
+    порядок записей: сначала очередь (задачи видны), потом пул.
+    """
+    try:
+        io_data, _ = load_json_state(gh, IO_POOL_JSON)
+        pool = [j for j in (io_data.get("jobs") or []) if isinstance(j, dict)]
+        if not pool:
+            log.info("io-пул пуст — автодолив не нужен")
+            return jobs
+        seen = {vod_key(j) for j in jobs} | set(done or ())
+        fresh = [j for j in pool if vod_key(j) not in seen]
+        if not fresh:
+            if all(vod_key(j) in seen for j in pool):
+                save(IO_POOL_JSON, jobs_list=[],
+                     done_set=list(io_data.get("done") or [])[-5000:],
+                     msg="vod: io-пул исчерпан — файл очищен")
+                log.info("io-пул исчерпан: все %d ссылок сделаны или в очереди",
+                         len(pool))
+            return jobs
+        take = fresh[:YT_REFILL_BATCH]
+        take_keys = {vod_key(j) for j in take}
+        rest = [j for j in pool if vod_key(j) not in take_keys]
+        io_done = list(io_data.get("done") or []) + [str(j.get("url")) for j in take]
+        log.info("АВТОДОЛИВ: +%d видео из io-пула — очередь %d, в пуле %d",
+                 len(take), len(jobs) + len(take), len(rest))
+        save(JOBS_JSON, jobs_list=jobs + take,
+             msg="vod: автодолив из io-пула (+%d)" % len(take))
+        save(IO_POOL_JSON, jobs_list=rest, done_set=io_done[-5000:],
+             msg="vod: io-пул после автодолива")
+        return jobs + take
+    except Exception:
+        log.exception("Автодолив io-пула не удался — работаю с очередью как есть")
+        return jobs
+
+
 def live_refs(refs):
     """Ссылки для ПОСТОЯННОГО мониторинга эфиров (без клипов и записей)."""
     return [r for r in refs if getattr(r, "kind", "") in ("", None)]
@@ -2465,9 +2544,52 @@ def run_vod(max_minutes=260, max_jobs=VOD_MAX_JOBS):
     jobs = [j for j in (jobs_data.get("jobs") or []) if isinstance(j, dict)]
     done = set(proc_data.get("done") or [])
     log.info("Очередь нарезки: %d задач, уже сделано %d", len(jobs), len(done))
+    # Состояние облака-YouTube + автодолив из io-пула (только в Actions).
+    yt_cloud = yt_cloud_state(gh)
+    yt_streak = 0            # YouTube-задач подряд, упавших в бот-чек
+    yt_burned = False        # YT_BURN_AFTER подряд — стоп YouTube на запуск
+    log.info("YouTube в облаке: %s (серия фейлов: %d)",
+             "открыт" if yt_cloud.get("enabled") else "ЗАКРЫТ бот-чеком",
+             int(yt_cloud.get("fails") or 0))
+    if (os.environ.get("GITHUB_ACTIONS") and yt_cloud.get("enabled")
+            and len(jobs) < 2):
+        jobs = refill_vod_queue(gh, jobs, save, done)
+        log.info("Очередь после автодолива: %d задач", len(jobs))
     if not jobs:
         log.info("Очередь пуста — нарезать нечего. Ссылки на видео кидаются на сайт "
                  "(Каналы) и попадают сюда через Check live")
+        # Пробник облака-YouTube раз в сутки: не открылся ли бот-чек снова.
+        # probe_video стоит ~1-2 мин; успех открывает облако — автодолив и
+        # нарезка io-игр возобновляются сами, без человека.
+        if os.environ.get("GITHUB_ACTIONS") and not yt_cloud.get("enabled"):
+            due = True
+            try:
+                import calendar as _cal
+                last = _cal.timegm(time.strptime(
+                    yt_cloud.get("updated") or "", "%Y-%m-%dT%H:%M:%SZ"))
+                due = (time.time() - last) > 24 * 3600
+            except Exception:
+                due = True
+            pool_url = ""
+            try:
+                io_data, _ = load_json_state(gh, IO_POOL_JSON)
+                pool_url = next((str(j.get("url")) for j in
+                                 (io_data.get("jobs") or []) if isinstance(j, dict)), "")
+            except Exception:
+                pool_url = ""
+            if due and pool_url:
+                log.info("Пробник YouTube (>24 ч с последней проверки): %s", pool_url)
+                try:
+                    vod_mod.probe_video(pool_url, cookies_file=cookies)
+                    yt_cloud["enabled"] = True
+                    yt_cloud["fails"] = 0
+                    yt_cloud_commit(gh, yt_cloud,
+                                    "vod: пробник прошёл — облако YouTube открыт")
+                    log.info("Пробник ОК: YouTube снова работает — облако открыт")
+                except Exception as pe:
+                    yt_cloud_commit(gh, yt_cloud,
+                                    "vod: пробник не прошёл — облако ещё закрыт")
+                    log.info("Пробник не прошёл: %s", str(pe)[:200])
         if tk is not None and tk.status().get("queued"):
             # вернулись отложенные TikTok-клипы: дожидаемся публикации — иначе
             # раннер умрёт вместе с недопощенными клипами
@@ -2500,23 +2622,28 @@ def run_vod(max_minutes=260, max_jobs=VOD_MAX_JOBS):
             face_gate_off = False
         # Ручной запрос «резать всё» с сайта: гейты качества отключены.
         force = bool(job.get("force"))
-        # YouTube с раннеров закрыт бот-чеком («Sign in to confirm…»):
-        # задача жгла 3 попытки × ~30 c и забивала очередь. Автопоиск
-        # пропускаем мгновенно (на компьютере — как раньше), а вот РУЧНЫЕ
-        # запросы с сайта пользователь ждёт: их пробуем по-настоящему —
-        # yt-dlp сам перебирает плеер-клиенты (android_vr, tv_simply…).
-        if (os.environ.get("GITHUB_ACTIONS")
-                and "youtube." in str(job.get("url") or "")
-                and not force):
-            log.info("YouTube-задача пропущена (бот-чек на Actions): %s",
+        # Облачный YouTube (youtube_cloud.json): закрыт бот-чеком или уже
+        # была серия провалов в этом запуске -> автозадачи пропускаем
+        # мгновенно. РУЧНЫЕ запросы с сайта (force) при закрытом облаке
+        # пробуем как пробник: пользователь ждёт, а их успех снова
+        # открывает облако для всех автозадач.
+        is_yt = "youtube." in str(job.get("url") or "")
+        if os.environ.get("GITHUB_ACTIONS") and is_yt \
+                and (yt_burned or not yt_cloud.get("enabled")):
+            if yt_burned or not force:
+                log.info("YouTube-задача пропущена (%s): %s",
+                         "серия бот-чеков в этом запуске" if yt_burned
+                         else "бот-чек на Actions, youtube_cloud.json",
+                         job.get("url"))
+                jobs.pop(0)
+                done.add(key)
+                save(JOBS_JSON, jobs_list=jobs,
+                     msg="vod: youtube пропущен (бот-чек)")
+                save(PROCESSED_JSON, done_set=done,
+                     msg="vod: отмечаю пропущенное (yt)")
+                continue
+            log.info("РУЧНОЙ запрос при закрытом облаке — пробую как пробник: %s",
                      job.get("url"))
-            jobs.pop(0)
-            done.add(key)
-            save(JOBS_JSON, jobs_list=jobs,
-                 msg="vod: youtube пропущен (бот-чек)")
-            save(PROCESSED_JSON, done_set=done,
-                 msg="vod: отмечаю пропущенное (yt)")
-            continue
         if force:
             log.info("РУЧНОЙ ЗАПРОС «резать всё»: %s — гейты «лицо/речь/скука» "
                      "и порог TikTok отключены, клипы пойдут все", job.get("url"))
@@ -2551,6 +2678,16 @@ def run_vod(max_minutes=260, max_jobs=VOD_MAX_JOBS):
                 start = 0
                 src = vod_mod.download_clip_full(url, "vod_clip.mp4", workdir,
                                                  cookies_file=cookies)
+            if is_yt:
+                # Скачивание удалось: YouTube раннер отпустил. Сброс серии и
+                # самолечение состояния облака (ручной пробник открыл).
+                yt_streak = 0
+                if not yt_cloud.get("enabled"):
+                    yt_cloud["enabled"] = True
+                    yt_cloud["fails"] = 0
+                    yt_cloud_commit(gh, yt_cloud,
+                                    "vod: YouTube снова работает — облако открыт")
+                    log.info("YouTube ОТПУСТИЛ раннер — облако снова открыт")
             try:
                 out, smeta = vod_mod.process_clip(src, clips_dir, workdir, cfg,
                                                   display, platform,
@@ -2745,6 +2882,19 @@ def run_vod(max_minutes=260, max_jobs=VOD_MAX_JOBS):
             save(JOBS_JSON, jobs_list=jobs, msg="vod: очередь после клипа")
             save(PROCESSED_JSON, done_set=done, msg="vod: отмечаю сделанное")
         except Exception as e:
+            if is_yt and _yt_blocked_err(e):
+                yt_streak += 1
+                yt_cloud["fails"] = int(yt_streak)
+                log.warning("YouTube бот-чек (%d/%d подряд)",
+                            yt_streak, YT_BURN_AFTER)
+                if yt_streak >= YT_BURN_AFTER and not yt_burned:
+                    yt_burned = True
+                    yt_cloud["enabled"] = False
+                    yt_cloud_commit(gh, yt_cloud,
+                                    "vod: YouTube закрыл раннер бот-чеком — облако закрыт")
+                    log.error("YouTube ЗАКРЫТ: %d бот-чеков подряд — автозадачи "
+                              "YouTube пропускаю до успеха ручного пробника",
+                              yt_streak)
             job["fails"] = int(job.get("fails") or 0) + 1
             log.exception("Кусок не обработан (%s/3): %s", job["fails"], e)
             if job["fails"] >= 3:
