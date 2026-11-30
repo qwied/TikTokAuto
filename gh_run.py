@@ -2533,6 +2533,14 @@ def run_vod(max_minutes=260, max_jobs=VOD_MAX_JOBS):
                 break
     if cookies:
         log.info("Cookies для YouTube: %s", cookies)
+    elif not os.environ.get("GITHUB_ACTIONS"):
+        # ЛОКАЛЬНЫЙ запуск: живые cookies прямо из браузера (config.yaml ->
+        # youtube.cookies_from_browser). Домашний IP + свежая сессия Chrome
+        # качают YouTube без бот-чеков — это и есть путь «без установки».
+        cfg_cb = str(((cfg.get("youtube") or {}).get("cookies_from_browser")) or "").strip()
+        if cfg_cb:
+            cookies = "browser:" + cfg_cb
+            log.info("Cookies YouTube: из браузера (%s) — локальный запуск", cfg_cb)
     elif os.environ.get("GITHUB_ACTIONS"):
         log.warning("Cookies YouTube НЕ заданы: раннеры GitHub бот-чеком закрываются "
                     "— нарезка YouTube-ссылок на Actions не сможет скачаться. "
