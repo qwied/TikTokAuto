@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T16:51:04Z",
+ "updated": "2026-12-01T16:51:19Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,65 +15,65 @@
     "name": "anarabdullaev",
     "display": "twitch.tv/anarabdullaev",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Мы в Шанхае, перекус и на улицу тик токеров /w Огр Эксити Лера Вика"
    },
    {
     "name": "t2x2",
     "display": "twitch.tv/t2x2",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "༼ ºل͟º༼ ºل͟º( ͡° ͜ʖ ͡°)ºل͟º ༽ºل͟º ༽ | Тг: t.me/t2xtwitch (мемы офф)"
    },
    {
     "name": "sasavot",
     "display": "twitch.tv/sasavot",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ВТОРНИК/ПЕРВЫЙ"
    },
    {
     "name": "mafanyaking",
     "display": "twitch.tv/mafanyaking",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "СУД НАДО МНОЙ / !тг !донат !предложка"
    },
    {
     "name": "ravshann",
     "display": "twitch.tv/ravshann",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "🔴 НИВА, ШЕСТЕРКА, ВАТРУШКИ С ХИЛМИ w/ @steel !тг !бб !yota"
    },
    {
     "name": "gadjiev57",
     "display": "twitch.tv/gadjiev57",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "МЫ В ТАЙЛАНДЕ ЕДЕМ НА Аттракционы😂"
    },
    {
     "name": "bratishkinoff",
     "display": "twitch.tv/bratishkinoff",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "🚨 Bratishkinoff получил перманентную блокировку"
    },
    {
     "name": "dkincc",
     "display": "twitch.tv/dkincc",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Стрим для грязнулек"
    },
    {
     "name": "zxcursed",
@@ -204,7 +204,7 @@
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"anarabdullaev\", false, \"\", 0], [\"t2x2\", false, \"\", 0], [\"sasavot\", false, \"\", 0], [\"mafanyaking\", false, \"\", 0], [\"ravshann\", false, \"\", 0], [\"gadjiev57\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"dkincc\", false, \"\", 0], [\"zxcursed\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"skywhywalker\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"lenagol0vach\", false, \"\", 0], [\"chopperinho\", false, \"\", 0], [\"morphe_ya\", false, \"\", 0], [\"blackufa\", false, \"\", 0], [\"welovegames\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"sh0kerix\", false, \"\", 0], [\"wildanimalhs\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"anarabdullaev\", true, \"Мы в Шанхае, перекус и на улицу тик токеров /w Огр Эксити Лера Вика\", 0], [\"t2x2\", true, \"༼ ºل͟º༼ ºل͟º( ͡° ͜ʖ ͡°)ºل͟º ༽ºل͟º ༽ | Тг: t.me/t2xtwitch (мемы офф)\", 0], [\"sasavot\", true, \"ВТОРНИК/ПЕРВЫЙ\", 0], [\"mafanyaking\", true, \"СУД НАДО МНОЙ / !тг !донат !предложка\", 0], [\"ravshann\", true, \"🔴 НИВА, ШЕСТЕРКА, ВАТРУШКИ С ХИЛМИ w/ @steel !тг !бб !yota\", 0], [\"gadjiev57\", true, \"МЫ В ТАЙЛАНДЕ ЕДЕМ НА Аттракционы😂\", 0], [\"bratishkinoff\", true, \"🚨 Bratishkinoff получил перманентную блокировку\", 0], [\"dkincc\", true, \"Стрим для грязнулек\", 0], [\"zxcursed\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"skywhywalker\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"lenagol0vach\", false, \"\", 0], [\"chopperinho\", false, \"\", 0], [\"morphe_ya\", false, \"\", 0], [\"blackufa\", false, \"\", 0], [\"welovegames\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"sh0kerix\", false, \"\", 0], [\"wildanimalhs\", false, \"\", 0]]"
  },
  "clips": [
   {
