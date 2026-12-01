@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:20:58Z",
+ "updated": "2026-12-01T18:21:43Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -47,7 +47,7 @@
     "name": "t2x2",
     "display": "twitch.tv/t2x2",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
     "title": "༼ ºل͟º༼ ºل͟º( ͡° ͜ʖ ͡°)ºل͟º ༽ºل͟º ༽ | Тг: t.me/t2xtwitch (мемы офф)"
    },
@@ -196,7 +196,7 @@
     "title": "3500 ELO БОСС ВЕРНУЛСЯ"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", true, \"[мж] | !winline !tg\", 0], [\"sasavot\", true, \"ВТОРНИК/ПЕРВЫЙ\", 0], [\"zloyeugene\", true, \"ПОКАЗЫВАЮ СВОЮ НОВУЮ ИГРУ 🔥 !ютуб\", 0], [\"mafanyaking\", false, \"ку / !тг !донат !предложка\", 0], [\"t2x2\", true, \"༼ ºل͟º༼ ºل͟º( ͡° ͜ʖ ͡°)ºل͟º ༽ºل͟º ༽ | Тг: t.me/t2xtwitch (мемы офф)\", 0], [\"ravshann\", true, \"🔴 НИВА, ШЕСТЕРКА, ВАТРУШКИ С ХИЛМИ w/ @steel !тг !бб !yota\", 0], [\"bratishkinoff\", false, \"\", 0], [\"dkincc\", true, \"Стрим для грязнулек\", 0], [\"dawgonosik\", true, \"NASRAL ПОРАЖЕНИЕ\", 0], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 0], [\"zxcursed\", true, \"аккуратно превосходим других\", 0], [\"skywhywalker\", true, \"ФИНАЛ САМОГО ТУПОГО ПРОХОЖДЕНИЯ GTA VI 🤓👑\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream\", 0], [\"melharucos\", true, \"ВТОРОЙ ДЕНЬ НАСРАЛА\", 0], [\"chopperinho\", true, \"vs SPARX | Играем квалы на ЛАН в Казахстане w/ @aunkere @anarkez @supra @oz1k | !bb !tg !yt\", 0], [\"welovegames\", true, \"Я здесь надолго | !гилан\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel\", 0], [\"praden\", true, \"Варкрафт 3, NASRAL 2026\", 0], [\"ghostik\", true, \"🤯Вперше проходжу ELDEN RING 🤯Проходжу голяка з КАТАНОЮ\", 0], [\"mainfinitytv\", true, \"Смотрим всякое с ютуба!\", 0], [\"wildanimalhs\", true, \"Беру легенду на Европе  !телега !колоды !плейлист !donate !обучение !промокод !заказдеки !бравлик\", 0], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг\", 0], [\"raze_iam\", true, \"3500 ELO БОСС ВЕРНУЛСЯ\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", true, \"[мж] | !winline !tg\", 0], [\"sasavot\", true, \"ВТОРНИК/ПЕРВЫЙ\", 0], [\"zloyeugene\", true, \"ПОКАЗЫВАЮ СВОЮ НОВУЮ ИГРУ 🔥 !ютуб\", 0], [\"mafanyaking\", false, \"ку / !тг !донат !предложка\", 0], [\"t2x2\", false, \"༼ ºل͟º༼ ºل͟º( ͡° ͜ʖ ͡°)ºل͟º ༽ºل͟º ༽ | Тг: t.me/t2xtwitch (мемы офф)\", 0], [\"ravshann\", true, \"🔴 НИВА, ШЕСТЕРКА, ВАТРУШКИ С ХИЛМИ w/ @steel !тг !бб !yota\", 0], [\"bratishkinoff\", false, \"\", 0], [\"dkincc\", true, \"Стрим для грязнулек\", 0], [\"dawgonosik\", true, \"NASRAL ПОРАЖЕНИЕ\", 0], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 0], [\"zxcursed\", true, \"аккуратно превосходим других\", 0], [\"skywhywalker\", true, \"ФИНАЛ САМОГО ТУПОГО ПРОХОЖДЕНИЯ GTA VI 🤓👑\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream\", 0], [\"melharucos\", true, \"ВТОРОЙ ДЕНЬ НАСРАЛА\", 0], [\"chopperinho\", true, \"vs SPARX | Играем квалы на ЛАН в Казахстане w/ @aunkere @anarkez @supra @oz1k | !bb !tg !yt\", 0], [\"welovegames\", true, \"Я здесь надолго | !гилан\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel\", 0], [\"praden\", true, \"Варкрафт 3, NASRAL 2026\", 0], [\"ghostik\", true, \"🤯Вперше проходжу ELDEN RING 🤯Проходжу голяка з КАТАНОЮ\", 0], [\"mainfinitytv\", true, \"Смотрим всякое с ютуба!\", 0], [\"wildanimalhs\", true, \"Беру легенду на Европе  !телега !колоды !плейлист !donate !обучение !промокод !заказдеки !бравлик\", 0], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг\", 0], [\"raze_iam\", true, \"3500 ELO БОСС ВЕРНУЛСЯ\", 0]]"
  },
  "clips": [
   {
