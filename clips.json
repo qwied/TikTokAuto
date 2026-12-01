@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T23:07:04Z",
+ "updated": "2026-12-01T23:07:15Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -28,11 +28,19 @@
     "title": "NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream"
    },
    {
+    "name": "zxcursed",
+    "display": "twitch.tv/zxcursed",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
     "name": "dawgonosik",
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
     "live": true,
-    "viewers": 5264,
+    "viewers": 5191,
     "title": "NASRAL ПОРАЖЕНИЕ"
    },
    {
@@ -40,7 +48,7 @@
     "display": "twitch.tv/stray228",
     "platform": "twitch",
     "live": true,
-    "viewers": 3990,
+    "viewers": 3931,
     "title": "Показываю как тащить мид на имбе патча, винрейт 90% !tg !bb !wow !воппер"
    },
    {
@@ -48,7 +56,7 @@
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
     "live": true,
-    "viewers": 2630,
+    "viewers": 2533,
     "title": "ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel"
    },
    {
@@ -64,7 +72,7 @@
     "display": "twitch.tv/5opka",
     "platform": "twitch",
     "live": true,
-    "viewers": 2821,
+    "viewers": 2792,
     "title": "ЛУЧШИЙ СТРИМ ПО ГТА 6 // !донат !приватка !правила !funpay !тг"
    },
    {
@@ -73,18 +81,34 @@
     "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": ""
+    "title": "Какой то день прохождения Тёмные Души Три | !bb !tg !yt"
+   },
+   {
+    "name": "znat51",
+    "display": "twitch.tv/znat51",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": "пока все хайпят на гта , мы играем на фасике - !тг !vip !дс !донат !музыка"
    },
    {
     "name": "syslov171",
     "display": "twitch.tv/syslov171",
     "platform": "twitch",
     "live": true,
-    "viewers": 642,
+    "viewers": 619,
     "title": "легкий вечер"
+   },
+   {
+    "name": "mainfinitytv",
+    "display": "twitch.tv/mainfinitytv",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": "Смотрим всякое с ютуба!"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"egorkreed\", true, \"87% ГРАБИМ В GTA6 4k DLSS / 60 FPS. Марафон ДЕНЬ 8 🏎️💨\", 7975], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream\", 6000], [\"dawgonosik\", true, \"NASRAL ПОРАЖЕНИЕ\", 5275], [\"stray228\", true, \"Показываю как тащить мид на имбе патча, винрейт 90% !tg !bb !wow !воппер\", 4000], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel\", 2625], [\"renatko\", true, \"🔴 ИРЛ СНЕГ ВРАНГЛЕР, ДРИФТ В ГОРАХ | !bb !tg\", 2725], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ ПО ГТА 6 // !донат !приватка !правила !funpay !тг\", 2825], [\"chopperinho\", false, \"\", 0], [\"syslov171\", true, \"легкий вечер\", 650]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"egorkreed\", true, \"87% ГРАБИМ В GTA6 4k DLSS / 60 FPS. Марафон ДЕНЬ 8 🏎️💨\", 7975], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream\", 6000], [\"zxcursed\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL ПОРАЖЕНИЕ\", 5200], [\"stray228\", true, \"Показываю как тащить мид на имбе патча, винрейт 90% !tg !bb !wow !воппер\", 3925], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel\", 2525], [\"renatko\", true, \"🔴 ИРЛ СНЕГ ВРАНГЛЕР, ДРИФТ В ГОРАХ | !bb !tg\", 2725], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ ПО ГТА 6 // !донат !приватка !правила !funpay !тг\", 2800], [\"chopperinho\", false, \"Какой то день прохождения Тёмные Души Три | !bb !tg !yt\", 0], [\"znat51\", false, \"пока все хайпят на гта , мы играем на фасике - !тг !vip !дс !донат !музыка\", 0], [\"syslov171\", true, \"легкий вечер\", 625], [\"mainfinitytv\", false, \"Смотрим всякое с ютуба!\", 0]]"
  },
  "clips": [
   {
