@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T05:45:10Z",
+ "updated": "2026-12-01T05:46:09Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -71,6 +71,54 @@
   "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"arrowwoods\", true, \"NASRAL 2026 ДЕНЬ 1\", 3850], [\"mistafaker\", true, \"NASRAL 2026. День 1. НУ ЧЕ, ПОГНАЛИ !cock https://t.me/fakerstream\", 2475], [\"vovapain\", true, \"🔴 НЮХАО 👃 | !tg !bb !бк !лига\", 1200], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel\", 850], [\"betboom_dota_ru\", true, \"ПОВТОР BLAST SLAM IX | Final Day\", 450], [\"dmitry_lixxx\", true, \"[MAJOR] NEMIGA [0:0] MIBR | BO3 | PGL Major Singapore 2026 Stage 2 /w @Aunkere @overdrivezzz | !tg !winline !ЯО !ВТБ !avan\", 1675], [\"hibako\", true, \"СРОЧНО ЗАХОДИ! ОЧЕНЬ БЫСТРО! ДА ЭТО БАЙТ НАЗВАНИЕ! ВСЕ РАВНО КРАСАВА! !hibako !tg\", 425]]"
  },
  "clips": [
+  {
+   "id": "2026-12-01_05-43-40_arrowwoods",
+   "file": "2026-12-01_05-43-40_arrowwoods.mp4",
+   "url": "https://github.com/qwied/TikTokAuto/releases/download/clips-2026-12-01/2026-12-01_05-43-40_arrowwoods.mp4",
+   "preview": "https://qwied.github.io/TikTokAuto/preview/2026-12-01_05-43-40_arrowwoods.mp4",
+   "raw": "https://raw.githubusercontent.com/qwied/TikTokAuto/assets/2026-12-01_05-43-40_arrowwoods.mp4",
+   "thumb": "data:image/jpeg;base64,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",
+   "size": 23822150,
+   "duration": 44.5,
+   "channel": "arrowwoods",
+   "display": "twitch.tv/arrowwoods",
+   "platform": "twitch",
+   "title": "NASRAL 2026 ДЕНЬ 1",
+   "score": 70.0,
+   "hashtags": [
+    "#arrowwoods",
+    "#twitch",
+    "#рек",
+    "#рекомендации",
+    "#fyp",
+    "#foryou",
+    "#viral",
+    "#прикол",
+    "#смешно",
+    "#хайп",
+    "#стрим",
+    "#клипы",
+    "#стример"
+   ],
+   "caption": "«Представьте, был какая ситуация, кто тут подошел? Игра ли в игру? Она вылетела? И» — twitch.tv/arrowwoods",
+   "subs": {
+    "lang": "ru",
+    "words": 53,
+    "aligned": true,
+    "lip_gate": true,
+    "lip_speech_pct": 61,
+    "speech_pct": 34,
+    "ok": true,
+    "hook": "Представьте, был какая ситуация, кто тут подошел? Игра ли в игру? Она вылетела? И",
+    "peakcut": true,
+    "laugh_pct": 0,
+    "laugh_peak": 0.0
+   },
+   "src": "",
+   "start": 0,
+   "created": 1796103945,
+   "gh": true
+  },
   {
    "id": "2026-12-01_05-39-31_leva2k",
    "file": "2026-12-01_05-39-31_leva2k.mp4",
