@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T05:44:55Z",
+ "updated": "2026-12-01T05:45:10Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,60 +15,60 @@
     "name": "arrowwoods",
     "display": "twitch.tv/arrowwoods",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 3845,
+    "title": "NASRAL 2026 ДЕНЬ 1"
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 2484,
+    "title": "NASRAL 2026. День 1. НУ ЧЕ, ПОГНАЛИ !cock https://t.me/fakerstream"
    },
    {
     "name": "vovapain",
     "display": "twitch.tv/vovapain",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 1204,
+    "title": "🔴 НЮХАО 👃 | !tg !bb !бк !лига"
    },
    {
     "name": "leva2k",
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 848,
+    "title": "ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel"
    },
    {
     "name": "betboom_dota_ru",
     "display": "twitch.tv/betboom_dota_ru",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 452,
+    "title": "ПОВТОР BLAST SLAM IX | Final Day"
    },
    {
     "name": "dmitry_lixxx",
     "display": "twitch.tv/dmitry_lixxx",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 1680,
+    "title": "[MAJOR] NEMIGA [0:0] MIBR | BO3 | PGL Major Singapore 2026 Stage 2 /w @Aunkere @overdrivezzz | !tg !winline !ЯО !ВТБ !avan"
    },
    {
     "name": "hibako",
     "display": "twitch.tv/hibako",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 421,
+    "title": "СРОЧНО ЗАХОДИ! ОЧЕНЬ БЫСТРО! ДА ЭТО БАЙТ НАЗВАНИЕ! ВСЕ РАВНО КРАСАВА! !hibako !tg"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"arrowwoods\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"vovapain\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"betboom_dota_ru\", false, \"\", 0], [\"dmitry_lixxx\", false, \"\", 0], [\"hibako\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"arrowwoods\", true, \"NASRAL 2026 ДЕНЬ 1\", 3850], [\"mistafaker\", true, \"NASRAL 2026. День 1. НУ ЧЕ, ПОГНАЛИ !cock https://t.me/fakerstream\", 2475], [\"vovapain\", true, \"🔴 НЮХАО 👃 | !tg !bb !бк !лига\", 1200], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel\", 850], [\"betboom_dota_ru\", true, \"ПОВТОР BLAST SLAM IX | Final Day\", 450], [\"dmitry_lixxx\", true, \"[MAJOR] NEMIGA [0:0] MIBR | BO3 | PGL Major Singapore 2026 Stage 2 /w @Aunkere @overdrivezzz | !tg !winline !ЯО !ВТБ !avan\", 1675], [\"hibako\", true, \"СРОЧНО ЗАХОДИ! ОЧЕНЬ БЫСТРО! ДА ЭТО БАЙТ НАЗВАНИЕ! ВСЕ РАВНО КРАСАВА! !hibako !tg\", 425]]"
  },
  "clips": [
   {
