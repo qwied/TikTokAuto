@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T04:45:13Z",
+ "updated": "2026-12-01T04:45:27Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -55,6 +55,54 @@
   "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"arrowwoods\", true, \"NASRAL 2026 ДЕНЬ 1\", 3825], [\"mistafaker\", true, \"NASRAL 2026. День 1. НУ ЧЕ, ПОГНАЛИ !cock https://t.me/fakerstream\", 2400], [\"blackrabbit342\", false, \"долгий гринд… !bb\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel\", 850], [\"vovapain\", true, \"🔴 НЮХАО 👃 | !tg !bb !бк !лига\", 700]]"
  },
  "clips": [
+  {
+   "id": "2026-12-01_04-41-02_arrowwoods",
+   "file": "2026-12-01_04-41-02_arrowwoods.mp4",
+   "url": "https://github.com/qwied/TikTokAuto/releases/download/clips-2026-12-01/2026-12-01_04-41-02_arrowwoods.mp4",
+   "preview": "https://qwied.github.io/TikTokAuto/preview/2026-12-01_04-41-02_arrowwoods.mp4",
+   "raw": "",
+   "thumb": "data:image/jpeg;base64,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",
+   "size": 50880194,
+   "duration": 46.6,
+   "channel": "arrowwoods",
+   "display": "twitch.tv/arrowwoods",
+   "platform": "twitch",
+   "title": "NASRAL 2026 ДЕНЬ 1",
+   "score": 69.0,
+   "hashtags": [
+    "#arrowwoods",
+    "#twitch",
+    "#рек",
+    "#рекомендации",
+    "#fyp",
+    "#foryou",
+    "#viral",
+    "#прикол",
+    "#смешно",
+    "#хайп",
+    "#стрим",
+    "#клипы",
+    "#стример"
+   ],
+   "caption": "«Да я вроде на всех тажах был. Естественными ответим тоже. Нихуя себе. Бля, может» — twitch.tv/arrowwoods",
+   "subs": {
+    "lang": "ru",
+    "words": 31,
+    "aligned": true,
+    "lip_gate": true,
+    "lip_speech_pct": 56,
+    "speech_pct": 16,
+    "ok": true,
+    "hook": "Да я вроде на всех тажах был. Естественными ответим тоже. Нихуя себе. Бля, может",
+    "peakcut": true,
+    "laugh_pct": 0,
+    "laugh_peak": 0.01
+   },
+   "src": "",
+   "start": 0,
+   "created": 1796100296,
+   "gh": true
+  },
   {
    "id": "2026-12-01_04-40-49_leva2k",
    "file": "2026-12-01_04-40-49_leva2k.mp4",
