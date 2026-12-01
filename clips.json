@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T08:18:31Z",
+ "updated": "2026-12-01T08:18:41Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -28,20 +28,20 @@
     "title": "100 Thieves [0:0] FlyQuest | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 4 | @bySL4M @WorldEdit"
    },
    {
+    "name": "melharucos",
+    "display": "twitch.tv/melharucos",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 7902,
+    "title": "ВТОРОЙ ДЕНЬ НАСРАЛА"
+   },
+   {
     "name": "cs2_paragon_ru",
     "display": "twitch.tv/cs2_paragon_ru",
     "platform": "twitch",
     "live": true,
     "viewers": 4487,
     "title": "[RU] 100 Thieves [0:0] FlyQuest | PGL Major Singapore 2026: Stage 2 | BO3 | @Lampaaa & @siberiancaster"
-   },
-   {
-    "name": "lasqa",
-    "display": "twitch.tv/lasqa",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
    },
    {
     "name": "bobito217",
@@ -52,6 +52,14 @@
     "title": ""
    },
    {
+    "name": "dmitry_lixxx",
+    "display": "twitch.tv/dmitry_lixxx",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 2698,
+    "title": "ПЕРЕРЫВ ОТ КС | !tg !winline !ЯО !ВТБ !avan"
+   },
+   {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
@@ -60,12 +68,12 @@
     "title": "NASRAL 2026. День 1. НУ ЧЕ, ПОГНАЛИ !cock https://t.me/fakerstream"
    },
    {
-    "name": "dmitry_lixxx",
-    "display": "twitch.tv/dmitry_lixxx",
+    "name": "praden",
+    "display": "twitch.tv/praden",
     "platform": "twitch",
     "live": true,
-    "viewers": 2698,
-    "title": "ПЕРЕРЫВ ОТ КС | !tg !winline !ЯО !ВТБ !avan"
+    "viewers": 2115,
+    "title": "Ноги в руки, NASRAL 2026"
    },
    {
     "name": "vovapain",
@@ -92,28 +100,12 @@
     "title": "СРОЧНО ЗАХОДИ! ОЧЕНЬ БЫСТРО! ДА ЭТО БАЙТ НАЗВАНИЕ! ВСЕ РАВНО КРАСАВА! !hibako !tg"
    },
    {
-    "name": "praden",
-    "display": "twitch.tv/praden",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 2115,
-    "title": "Ноги в руки, NASRAL 2026"
-   },
-   {
     "name": "betboom_dota_ru",
     "display": "twitch.tv/betboom_dota_ru",
     "platform": "twitch",
     "live": true,
     "viewers": 347,
     "title": "ПОВТОР BLAST SLAM IX | Final Day"
-   },
-   {
-    "name": "melharucos",
-    "display": "twitch.tv/melharucos",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 7902,
-    "title": "ВТОРОЙ ДЕНЬ НАСРАЛА"
    },
    {
     "name": "exigent_wires",
@@ -124,7 +116,7 @@
     "title": "тарков"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴100 Thieves 0:0 FlyQuest | PGL Major Singapore 2026 Stage 2 | !бот\", 18725], [\"bysl4m\", true, \"100 Thieves [0:0] FlyQuest | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 4 | @bySL4M @WorldEdit\", 6550], [\"cs2_paragon_ru\", true, \"[RU] 100 Thieves [0:0] FlyQuest | PGL Major Singapore 2026: Stage 2 | BO3 | @Lampaaa & @siberiancaster\", 4475], [\"lasqa\", false, \"\", 0], [\"bobito217\", false, \"\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 1. НУ ЧЕ, ПОГНАЛИ !cock https://t.me/fakerstream\", 2450], [\"dmitry_lixxx\", true, \"ПЕРЕРЫВ ОТ КС | !tg !winline !ЯО !ВТБ !avan\", 2700], [\"vovapain\", true, \"🔴 НЮХАО 👃 | !tg !bb !бк !лига\", 1875], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel\", 1050], [\"hibako\", true, \"СРОЧНО ЗАХОДИ! ОЧЕНЬ БЫСТРО! ДА ЭТО БАЙТ НАЗВАНИЕ! ВСЕ РАВНО КРАСАВА! !hibako !tg\", 950], [\"praden\", true, \"Ноги в руки, NASRAL 2026\", 2125], [\"betboom_dota_ru\", true, \"ПОВТОР BLAST SLAM IX | Final Day\", 350], [\"melharucos\", true, \"ВТОРОЙ ДЕНЬ НАСРАЛА\", 7900], [\"exigent_wires\", true, \"тарков\", 475]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴100 Thieves 0:0 FlyQuest | PGL Major Singapore 2026 Stage 2 | !бот\", 18725], [\"bysl4m\", true, \"100 Thieves [0:0] FlyQuest | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 4 | @bySL4M @WorldEdit\", 6550], [\"melharucos\", true, \"ВТОРОЙ ДЕНЬ НАСРАЛА\", 7900], [\"cs2_paragon_ru\", true, \"[RU] 100 Thieves [0:0] FlyQuest | PGL Major Singapore 2026: Stage 2 | BO3 | @Lampaaa & @siberiancaster\", 4475], [\"bobito217\", false, \"\", 0], [\"dmitry_lixxx\", true, \"ПЕРЕРЫВ ОТ КС | !tg !winline !ЯО !ВТБ !avan\", 2700], [\"mistafaker\", true, \"NASRAL 2026. День 1. НУ ЧЕ, ПОГНАЛИ !cock https://t.me/fakerstream\", 2450], [\"praden\", true, \"Ноги в руки, NASRAL 2026\", 2125], [\"vovapain\", true, \"🔴 НЮХАО 👃 | !tg !bb !бк !лига\", 1875], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel\", 1050], [\"hibako\", true, \"СРОЧНО ЗАХОДИ! ОЧЕНЬ БЫСТРО! ДА ЭТО БАЙТ НАЗВАНИЕ! ВСЕ РАВНО КРАСАВА! !hibako !tg\", 950], [\"betboom_dota_ru\", true, \"ПОВТОР BLAST SLAM IX | Final Day\", 350], [\"exigent_wires\", true, \"тарков\", 475]]"
  },
  "clips": [
   {
