@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T22:31:50Z",
+ "updated": "2026-12-01T22:32:00Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -12,35 +12,19 @@
     "title": ""
    },
    {
-    "name": "deepins02",
-    "display": "twitch.tv/deepins02",
+    "name": "egorkreed",
+    "display": "twitch.tv/egorkreed",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "sasavot",
-    "display": "twitch.tv/sasavot",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "skywhywalker",
-    "display": "twitch.tv/skywhywalker",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 8257,
+    "title": "87% ГРАБИМ В GTA6 4k DLSS / 60 FPS. Марафон ДЕНЬ 8 🏎️💨"
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
     "live": true,
-    "viewers": 0,
+    "viewers": 6344,
     "title": "NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream"
    },
    {
@@ -52,68 +36,68 @@
     "title": ""
    },
    {
-    "name": "lenagol0vach",
-    "display": "twitch.tv/lenagol0vach",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
     "name": "dawgonosik",
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
     "live": true,
-    "viewers": 0,
+    "viewers": 5754,
     "title": "NASRAL ПОРАЖЕНИЕ"
-   },
-   {
-    "name": "chopperinho",
-    "display": "twitch.tv/chopperinho",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "Какой то день прохождения Тёмные Души Три | !bb !tg !yt"
-   },
-   {
-    "name": "5opka",
-    "display": "twitch.tv/5opka",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "ЛУЧШИЙ СТРИМ ПО ГТА 6 // !донат !приватка !правила !funpay !тг"
    },
    {
     "name": "stray228",
     "display": "twitch.tv/stray228",
     "platform": "twitch",
     "live": true,
-    "viewers": 0,
+    "viewers": 4288,
     "title": "Показываю как тащить мид на имбе патча, винрейт 90% !tg !bb !wow !воппер"
+   },
+   {
+    "name": "leva2k",
+    "display": "twitch.tv/leva2k",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 3526,
+    "title": "СЫТЫЕ ИГРЫ ЧАСТЬ 2 начало 23:02 | ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel"
    },
    {
     "name": "renatko",
     "display": "twitch.tv/renatko",
     "platform": "twitch",
     "live": true,
-    "viewers": 0,
+    "viewers": 3374,
     "title": "🔴 ИРЛ СНЕГ ВРАНГЛЕР, ДРИФТ В ГОРАХ | !bb !tg"
    },
    {
-    "name": "leva2k",
-    "display": "twitch.tv/leva2k",
+    "name": "5opka",
+    "display": "twitch.tv/5opka",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 3019,
+    "title": "ЛУЧШИЙ СТРИМ ПО ГТА 6 // !донат !приватка !правила !funpay !тг"
    },
    {
-    "name": "welovegames",
-    "display": "twitch.tv/welovegames",
+    "name": "chopperinho",
+    "display": "twitch.tv/chopperinho",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 1536,
+    "title": "Какой то день прохождения Тёмные Души Три | !bb !tg !yt"
+   },
+   {
+    "name": "znat51",
+    "display": "twitch.tv/znat51",
     "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": ""
+    "title": "пока все хайпят на гта , мы играем на фасике - !тг !vip !дс !донат !музыка"
+   },
+   {
+    "name": "syslov171",
+    "display": "twitch.tv/syslov171",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 1265,
+    "title": "легкий вечер"
    },
    {
     "name": "mainfinitytv",
@@ -121,34 +105,10 @@
     "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "wildanimalhs",
-    "display": "twitch.tv/wildanimalhs",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "egorkreed",
-    "display": "twitch.tv/egorkreed",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "syslov171",
-    "display": "twitch.tv/syslov171",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "title": "Смотрим всякое с ютуба!"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", false, \"\", 0], [\"sasavot\", false, \"\", 0], [\"skywhywalker\", false, \"\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream\", 0], [\"zxcursed\", false, \"\", 0], [\"lenagol0vach\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL ПОРАЖЕНИЕ\", 0], [\"chopperinho\", true, \"Какой то день прохождения Тёмные Души Три | !bb !tg !yt\", 0], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ ПО ГТА 6 // !донат !приватка !правила !funpay !тг\", 0], [\"stray228\", true, \"Показываю как тащить мид на имбе патча, винрейт 90% !tg !bb !wow !воппер\", 0], [\"renatko\", true, \"🔴 ИРЛ СНЕГ ВРАНГЛЕР, ДРИФТ В ГОРАХ | !bb !tg\", 0], [\"leva2k\", false, \"\", 0], [\"welovegames\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"wildanimalhs\", false, \"\", 0], [\"egorkreed\", false, \"\", 0], [\"syslov171\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"egorkreed\", true, \"87% ГРАБИМ В GTA6 4k DLSS / 60 FPS. Марафон ДЕНЬ 8 🏎️💨\", 8250], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream\", 6350], [\"zxcursed\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL ПОРАЖЕНИЕ\", 5750], [\"stray228\", true, \"Показываю как тащить мид на имбе патча, винрейт 90% !tg !bb !wow !воппер\", 4300], [\"leva2k\", true, \"СЫТЫЕ ИГРЫ ЧАСТЬ 2 начало 23:02 | ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel\", 3525], [\"renatko\", true, \"🔴 ИРЛ СНЕГ ВРАНГЛЕР, ДРИФТ В ГОРАХ | !bb !tg\", 3375], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ ПО ГТА 6 // !донат !приватка !правила !funpay !тг\", 3025], [\"chopperinho\", true, \"Какой то день прохождения Тёмные Души Три | !bb !tg !yt\", 1525], [\"znat51\", false, \"пока все хайпят на гта , мы играем на фасике - !тг !vip !дс !донат !музыка\", 0], [\"syslov171\", true, \"легкий вечер\", 1275], [\"mainfinitytv\", false, \"Смотрим всякое с ютуба!\", 0]]"
  },
  "clips": [
   {
