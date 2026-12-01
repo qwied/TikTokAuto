@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T04:48:10Z",
+ "updated": "2026-12-01T04:49:20Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,44 +15,36 @@
     "name": "arrowwoods",
     "display": "twitch.tv/arrowwoods",
     "platform": "twitch",
-    "live": true,
-    "viewers": 3835,
-    "title": "NASRAL 2026 ДЕНЬ 1"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": true,
-    "viewers": 2449,
-    "title": "NASRAL 2026. День 1. НУ ЧЕ, ПОГНАЛИ !cock https://t.me/fakerstream"
-   },
-   {
-    "name": "blackrabbit342",
-    "display": "twitch.tv/blackrabbit342",
-    "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "долгий гринд… !bb"
+    "title": ""
    },
    {
     "name": "leva2k",
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
-    "live": true,
-    "viewers": 806,
-    "title": "ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "vovapain",
     "display": "twitch.tv/vovapain",
     "platform": "twitch",
-    "live": true,
-    "viewers": 799,
-    "title": "🔴 НЮХАО 👃 | !tg !bb !бк !лига"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"arrowwoods\", true, \"NASRAL 2026 ДЕНЬ 1\", 3825], [\"mistafaker\", true, \"NASRAL 2026. День 1. НУ ЧЕ, ПОГНАЛИ !cock https://t.me/fakerstream\", 2450], [\"blackrabbit342\", false, \"долгий гринд… !bb\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel\", 800], [\"vovapain\", true, \"🔴 НЮХАО 👃 | !tg !bb !бк !лига\", 800]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"arrowwoods\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"vovapain\", false, \"\", 0]]"
  },
  "clips": [
   {
