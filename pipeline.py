@@ -109,13 +109,13 @@ def pick_total(score, clip_cfg):
 # --- логическое завершение клипа ------------------------------------------------
 # После пика хвост тянется до первой ПАУЗЫ речи: клип обрывается на конце
 # фразы, а не посреди слова. Максимум +logical_tail секунд к расчётной длине.
-LOGICAL_TAIL_DEFAULT = 10.0
+LOGICAL_TAIL_DEFAULT = 14.0
 _SILENCE_START_RE = re.compile(r"silence_start:\s*([0-9.]+)")
 _SILENCE_END_RE = re.compile(r"silence_end:\s*([0-9.]+)")
 
 
 def find_logical_cut(ts_path, workdir, anchor, tail=LOGICAL_TAIL_DEFAULT,
-                     min_len=25.0):
+                     min_len=25.0, mouth_iv=None):
     """Секунда ЛОГИЧЕСКОГО конца клипа (пауза речи вокруг расчётного конца).
 
     anchor — расчётная длина (пик + post_roll). Тишина ищется ffmpeg
@@ -123,7 +123,12 @@ def find_logical_cut(ts_path, workdir, anchor, tail=LOGICAL_TAIL_DEFAULT,
       1) пауза, накрывающая anchor — режем прямо по anchor (лишнего нет);
       2) первая пауза ПОСЛЕ anchor — режем на её начале: стример договорил
          фразу, клип заканчивается на конце речи, а не посреди слова;
-      3) пауза ДО anchor (в окне) — режем в её середине (фallback, когда
+      3) ПАУЗА СТРИМЕРА (губы неподвижны >= 0.7 c после anchor) — на
+         реакциях нижнее видео звучит БЕЗ ПАУЗ, аудио-тишины не бывает
+         (прод-кейс leva2k 2026-12-01: «непонятно чем закончилось») —
+         режем, когда сам стример закончил реплику, даже если реакция
+         продолжает звучать;
+      4) пауза ДО anchor (в окне) — режем в её середине (фallback, когда
          речь уже кончилась и хвост тянуть нечем).
     Паузы нет вовсе — режем по anchor (как раньше, без хвоста).
     """
@@ -180,6 +185,29 @@ def find_logical_cut(ts_path, workdir, anchor, tail=LOGICAL_TAIL_DEFAULT,
     if future:
         s, e = min(future, key=lambda p: p[0])   # первая тишина после anchor
         return min(max(s + 0.15, lo), hi)        # режем сразу за концом речи
+    # --- 3) ПАУЗА СТРИМЕРА: губы неподвижны >= 0.7 c после anchor -----------
+    # Реакции: нижнее видео звучит постоянно, аудио-тишины нет — но у
+    # СТРИМЕРА фраза кончается. Режем на завершении его реплики.
+    if mouth_iv:
+        try:
+            miv = sorted((float(s), float(e)) for s, e in mouth_iv)
+            for i, (ms, me) in enumerate(miv):
+                nxt = miv[i + 1][0] if i + 1 < len(miv) else dur
+                gap = nxt - me
+                if gap < 0.7:
+                    continue
+                # пауза начинается не сильно раньше расчётного конца —
+                # иначе режем сочную часть до пика
+                if me < anchor - 2.0:
+                    continue
+                cand = min(me + 0.3, dur)
+                if cand < anchor - 3.0:
+                    continue
+                log.info("Логический конец по паузе СТРИМЕРА: %.1f c "
+                         "(расчёт %.1f c, %+0.1f c)", cand, anchor, cand - anchor)
+                return max(5.0, min(cand, max(hi, cand)))
+        except Exception:
+            log.exception("Пауза стримера не учлась — конец по аудио")
     if past:
         s, e = max(past, key=lambda p: p[1])     # ближайшая тишина сзади
         return min(max((s + e) / 2.0, lo), hi)
@@ -192,7 +220,9 @@ def find_logical_cut(ts_path, workdir, anchor, tail=LOGICAL_TAIL_DEFAULT,
 # Плюс обрезка мёртвой тишины в первых секундах — TikTok отсчитывает
 # удержание с первой же секунды, разгон убивает досмотр.
 HEAD_SKIP_MAX_FRAC = 0.30   # сдвигать начало не более чем на 30% длины клипа
-HEAD_SILENCE_MAX = 1.5      # тишина в начале обрезается максимум на 1.5 c
+HEAD_SILENCE_MAX = 6.0      # тишина в начале обрезается максимум на 6 c
+HEAD_PHRASE_MAX = 8.0       # «склейка с середины фразы» сдвигается не более 8 c
+HEAD_PHRASE_FRAC = 0.25     # и не более 25% длины клипа
 _HEAD_LAUGH_WIN = 8.0       # окно «сочности» звука для поиска пунчлайна, c
 
 
@@ -246,28 +276,54 @@ def laugh_stats_and_skip(ts_path, workdir, pre, total):
         return 0.0, stats
 
 
-def silence_head_skip(ts_path, workdir, max_skip=HEAD_SILENCE_MAX):
-    """Сколько секунд мёртвой тишины обрезать в НАЧАЛЕ клипа (0.0 — ничего).
+def silence_head_skip(ts_path, workdir, max_skip=HEAD_SILENCE_MAX, total=0.0):
+    """Сколько секунд отрезать в НАЧАЛЕ клипа, чтобы он начался С ФРАЗЫ.
 
-    Ищем конец первой тишины в первых 3 c: если речь/звук начинаются позже
-    ~0.9 c — начало пустое, обрезаем (но не больше max_skip).
+    Жалоба 2026-12-01: «не понятно с чего началось» — клип стартовал
+    посреди предложения. Два случая:
+      * мёртвая тишина в начале: речь начинается позже ~0.9 c — режем
+        до её начала (до 6 c);
+      * речь УЖЕ ИДЁТ с первой секунды (склейка с середины фразы): ищем
+        первую паузу >= 0.4 c в первых 12 c и начинаем клип с её КОНЦА —
+        с начала следующей законченной мысли (до 8 c / 25% длины).
     """
     try:
         rc, _out, err = run_cmd(
             ["ffmpeg", "-hide_banner", "-nostdin", "-i",
              os.path.basename(str(ts_path)),
-             "-t", "4", "-af", "silencedetect=noise=-30dB:d=0.4",
+             "-t", "12", "-af", "silencedetect=noise=-30dB:d=0.4",
              "-f", "null", "-"],
             timeout=120, cwd=str(workdir))
         if rc != 0:
             return 0.0
+        sil, cur = [], None
         for line in ((err or "") + "\n").splitlines():
-            m = _SILENCE_END_RE.search(line)
+            m = _SILENCE_START_RE.search(line)
             if m:
-                onset = float(m.group(1))
-                if onset > 0.9:
-                    return round(min(onset - 0.25, float(max_skip)), 2)
-                return 0.0
+                cur = float(m.group(1))
+                continue
+            m = _SILENCE_END_RE.search(line)
+            if m and cur is not None:
+                sil.append((cur, float(m.group(1))))
+                cur = None
+        if not sil:
+            # речи нет вовсе или паузы длиннее окна — ничего не режем
+            return 0.0
+        s0, e0 = sil[0]
+        if s0 <= 0.01:
+            # тишина С НАЧАЛА: onset = e0; обрезаем пустоту, если она длинная
+            if e0 > 0.9:
+                return round(min(e0 - 0.25, float(max_skip)), 2)
+            return 0.0
+        # речь идёт С ПЕРВОЙ СЕКУНДЫ (вероятно, склейка с середины фразы):
+        # начинаем с начала следующей фразы — с конца первой паузы
+        cap = min(float(HEAD_PHRASE_MAX),
+                  max(0.0, float(total or 0)) * HEAD_PHRASE_FRAC) \
+            if total else float(HEAD_PHRASE_MAX)
+        skip = e0 - 0.2
+        if skip >= 1.2:
+            return round(min(skip, max(cap, 1.2)), 2)
+        return 0.0
     except Exception:
         log.exception("Анализ тишины в начале не удался — не режу")
     return 0.0
@@ -831,9 +887,10 @@ class Pipeline:
                 head_skip, laugh_st = 0.0, {}
         if head_skip <= 0.0 and self.vertical:
             try:
-                head_skip = silence_head_skip(orig_ts, workdir)
+                head_skip = silence_head_skip(orig_ts, workdir, total=total)
                 if head_skip > 0:
-                    log.info("Тишина в начале %.1f c — обрезаю", head_skip)
+                    log.info("Начало клипа выравнено по фразе: срезаю %.1f c "
+                             "(склейка с середины мысли/мёртвая тишина)", head_skip)
             except Exception:
                 log.exception("Обрезка тишины упала — не режу")
                 head_skip = 0.0
@@ -914,14 +971,49 @@ class Pipeline:
                         pass
                 return
 
+        # --- ЛИП-СИНК: когда стример РЕАЛЬНО говорит (по движению губ) -----------
+        # Считаем ДО логической обрезки (см. ниже): интервалы рта нужны ДВАЖДЫ —
+        # (а) в find_logical_cut для «паузы стримера» (на реакциях нижнее видео
+        # звучит без пауз, и конец клипа ищется по МОЛЧАНИЮ СТРИМЕРА) и
+        # (б) в субтитрах. raw_ts не меняется до обрезки, тайминги от начала
+        # клипа у обоих совпадают. Жалоба 2026-12-01: субтитры «перебиваются
+        # на речь нижнего видео» — строгий гейт «губы+голос» в _lip_gate.
+        # Геометрия: в split полоса камеры известна из макета (0..cam_h) —
+        # повторный детект лица не нужен; в crop-фолбэке лицо за кадром —
+        # гейт невозможен; в blur лицо по центру — lipsync детектит сам.
+        lip_iv = None
+        clip_cfg = self.cfg.get("clip") or {}
+        # Лип-гейт ВКЛЮЧЁН по умолчанию (требование пользователя: «субтитры
+        # следят ИМЕННО за губами стримера»). Речь, не подтверждённую губами
+        # + голосом, гейт вырезает; если речь стримера отделить нельзя —
+        # субтитров нет вовсе (fail-safe, см. subtitle._lip_gate).
+        # Отключается осознанно: subtitle.lip_sync: false в config.yaml.
+        sub_lip_on = bool((self.sub_cfg or {}).get("lip_sync", True))
+        if sub_lip_on and os.path.exists(raw_ts):
+            try:
+                if (cam_box and self.vertical_mode == "split"
+                        and str(raw_ts).endswith("_9x16.mp4")):
+                    strip_h = vertical_mod.split_cam_h()
+                    lip_iv = lipsync_mod.speaking_intervals(
+                        raw_ts, workdir, cam_box=(0, 0, 1080, strip_h))
+                elif cam_box or str(clip_cfg.get("vertical_fallback",
+                                                 "crop")) == "blur":
+                    lip_iv = lipsync_mod.speaking_intervals(raw_ts, workdir)
+                # иначе (crop без камеры): лица в кадре нет — гейт не нужен
+            except Exception:
+                log.exception("Лип-синк не удался — субтитры без гейта по губам")
+                lip_iv = None
+
         # --- ЛОГИЧЕСКИЙ КОНЕЦ: хвост режется на паузе речи, не посреди слова --
         # Расчётная длина (пик + post). Буфер запасён с хвостом +tail: если
         # после пика стример договаривает фразу — клип тянется до первой
-        # тишины (но не дольше +tail); если тишина уже у расчётного конца —
-        # лишнего хвоста нет. Стрим оборвался — режем по фактической длине.
+        # тишины (но не дольше +tail); на реакциях аудио-тишины не бывает —
+        # режем по ПАУЗЕ СТРИМЕРА (губы неподвижны). Стрим оборвался —
+        # режем по фактической длине.
         intended = (ev.ts + post) - (start_ts + head_skip)
         try:
-            cut_dur = find_logical_cut(raw_ts, workdir, intended, tail)
+            cut_dur = find_logical_cut(raw_ts, workdir, intended, tail,
+                                       mouth_iv=lip_iv)
         except Exception:
             log.exception("Анализ паузы не удался — режу по расчётной длине")
             cut_dur = intended
@@ -954,38 +1046,7 @@ class Pipeline:
             except Exception:
                 log.warning("Не удалось рассчитать показы баннера — без пауз")
                 intervals = None
-        # --- ЛИП-СИНК: когда стример РЕАЛЬНО говорит (по движению губ) -----------
-        # Считаем ПОСЛЕ логической обрезки (raw_ts уже финальной длины) и
-        # на вертикальном клипе (субтитры строятся по нему же — тайминги
-        # сходятся). Жалоба пользователя: субтитры «проносятся», когда
-        # стример молчит — Whisper тянет речь из игры/войсчата.
-        # Геометрия: в split полоса камеры известна из макета (0..cam_h) —
-        # повторный детект лица не нужен; в crop-фолбэке лицо за кадром —
-        # гейт невозможен; в blur лицо по центру — lipsync детектит сам.
-        lip_iv = None
-        # Лип-гейт ВКЛЮЧЁН по умолчанию (требование пользователя: «субтитры
-        # следят ИМЕННО за губами стримера»). Старый прод-инцидент exigent_wires
-        # (гейт резал половину честной речи на тёмном лице) лечится YuNet-детектом
-        # лица (lipsync.py) и арбитражем «губы vs аудио-VAD» в subtitle._lip_gate:
-        # детект рта сломан — гейт сам выключается, субтитры остаются по аудио.
-        # Отключается осознанно: subtitle.lip_sync: false в config.yaml.
-        sub_lip_on = bool((self.sub_cfg or {}).get("lip_sync", True))
-        if sub_lip_on and os.path.exists(raw_ts):
-            try:
-                if (cam_box and self.vertical_mode == "split"
-                        and str(raw_ts).endswith("_9x16.mp4")):
-                    strip_h = vertical_mod.split_cam_h()
-                    lip_iv = lipsync_mod.speaking_intervals(
-                        raw_ts, workdir, cam_box=(0, 0, 1080, strip_h))
-                elif cam_box or str(clip_cfg.get("vertical_fallback",
-                                                 "crop")) == "blur":
-                    lip_iv = lipsync_mod.speaking_intervals(raw_ts, workdir)
-                # иначе (crop без камеры): лица в кадре нет — гейт не нужен
-            except Exception:
-                log.exception("Лип-синк не удался — субтитры без гейта по губам")
-                lip_iv = None
-
-        # PeakCut-геометрия: меряем ФАКТИЧЕСКИЙ клип (после 9:16 он вертикальный
+        # --- PeakCut-геометрия: меряем ФАКТИЧЕСКИЙ клип (после 9:16 он вертикальный
         # — субтитры ложатся в нижнюю игровую зону, а не «по слепым умолчаниям»
         # для горизонтального исходника).
         sub_cfg = dict(self.sub_cfg or {})
