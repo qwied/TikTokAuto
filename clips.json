@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:18:12Z",
+ "updated": "2026-12-01T11:18:27Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -71,49 +71,49 @@
     "name": "dmitry_lixxx",
     "display": "twitch.tv/dmitry_lixxx",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "[MAJOR] The MongolZ [0:0] Natus Vincere | BO3 | PGL Major Singapore 2026 Stage 2 | !tg !winline !ЯО !ВТБ !avan"
    },
    {
     "name": "silvername",
     "display": "twitch.tv/silvername",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ  // !forever !wowinfo !мета !аддоны !гильдия !тг"
    },
    {
     "name": "praden",
     "display": "twitch.tv/praden",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Ноги в руки, NASRAL 2026"
    },
    {
     "name": "blackufa",
     "display": "twitch.tv/blackufa",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Точно последний распоследний стрим по ЖТА"
    },
    {
     "name": "alohadancetv",
     "display": "twitch.tv/alohadancetv",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "trance. стараюсь. помылся. удутый. пикми. !bc !tg"
    },
    {
     "name": "leva2k",
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel"
    },
    {
     "name": "murzofix",
@@ -135,17 +135,17 @@
     "name": "exigent_wires",
     "display": "twitch.tv/exigent_wires",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "тарков"
    },
    {
     "name": "sh0kerix",
     "display": "twitch.tv/sh0kerix",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "❄️DROPS❄️ЙС-4 | ДОФАРМЛЮЮ ДОСВІД НА 11 РІВЕНЬ"
    },
    {
     "name": "stintik",
@@ -164,7 +164,7 @@
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴The MongolZ 0:0 NaVi | PGL Major Singapore 2026 Stage 2 | @m3wsu !бот\", 0], [\"bysl4m\", true, \"The MongolZ [0:0] NAVI | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 4 | @bySL4M @WorldEdit\", 0], [\"melharucos\", true, \"ВТОРОЙ ДЕНЬ НАСРАЛА\", 0], [\"cs2_paragon_ru\", true, \"[RU] The MongolZ [0:0] Natus Vincere | PGL Major Singapore 2026: Stage 2 | BO3 | @little_cs, @siberiancaster, @Roma_roo & @nastyamulla\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock https://t.me/fakerstream\", 0], [\"enzzai\", true, \"☀️ДУБАЙ | ПО МАГАЗИНАМ | ДЕНЬ 4 W/ @WHYLOLLYCRY | !ggsel\", 0], [\"tpabomah\", true, \"ЛЕСНОЙ ЖИТЕЛЬ ВЕРНУЛСЯ🔥!конкурс !сборки !руинер !тг\", 0], [\"dmitry_lixxx\", false, \"\", 0], [\"silvername\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"blackufa\", false, \"\", 0], [\"alohadancetv\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"murzofix\", false, \"\", 0], [\"vovapain\", false, \"\", 0], [\"exigent_wires\", false, \"\", 0], [\"sh0kerix\", false, \"\", 0], [\"stintik\", false, \"\", 0], [\"rostikfacekid\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴The MongolZ 0:0 NaVi | PGL Major Singapore 2026 Stage 2 | @m3wsu !бот\", 0], [\"bysl4m\", true, \"The MongolZ [0:0] NAVI | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 4 | @bySL4M @WorldEdit\", 0], [\"melharucos\", true, \"ВТОРОЙ ДЕНЬ НАСРАЛА\", 0], [\"cs2_paragon_ru\", true, \"[RU] The MongolZ [0:0] Natus Vincere | PGL Major Singapore 2026: Stage 2 | BO3 | @little_cs, @siberiancaster, @Roma_roo & @nastyamulla\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock https://t.me/fakerstream\", 0], [\"enzzai\", true, \"☀️ДУБАЙ | ПО МАГАЗИНАМ | ДЕНЬ 4 W/ @WHYLOLLYCRY | !ggsel\", 0], [\"tpabomah\", true, \"ЛЕСНОЙ ЖИТЕЛЬ ВЕРНУЛСЯ🔥!конкурс !сборки !руинер !тг\", 0], [\"dmitry_lixxx\", true, \"[MAJOR] The MongolZ [0:0] Natus Vincere | BO3 | PGL Major Singapore 2026 Stage 2 | !tg !winline !ЯО !ВТБ !avan\", 0], [\"silvername\", true, \"Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ  // !forever !wowinfo !мета !аддоны !гильдия !тг\", 0], [\"praden\", true, \"Ноги в руки, NASRAL 2026\", 0], [\"blackufa\", true, \"Точно последний распоследний стрим по ЖТА\", 0], [\"alohadancetv\", true, \"trance. стараюсь. помылся. удутый. пикми. !bc !tg\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel\", 0], [\"murzofix\", false, \"\", 0], [\"vovapain\", false, \"\", 0], [\"exigent_wires\", true, \"тарков\", 0], [\"sh0kerix\", true, \"❄️DROPS❄️ЙС-4 | ДОФАРМЛЮЮ ДОСВІД НА 11 РІВЕНЬ\", 0], [\"stintik\", false, \"\", 0], [\"rostikfacekid\", false, \"\", 0]]"
  },
  "clips": [
   {
