@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T03:52:23Z",
+ "updated": "2026-12-01T03:53:55Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -12,16 +12,24 @@
     "title": ""
    },
    {
+    "name": "arrowwoods",
+    "display": "twitch.tv/arrowwoods",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": true,
-    "viewers": 2557,
-    "title": "NASRAL 2026. День 1. НУ ЧЕ, ПОГНАЛИ !cock https://t.me/fakerstream"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
-    "name": "stray228",
-    "display": "twitch.tv/stray228",
+    "name": "blackrabbit342",
+    "display": "twitch.tv/blackrabbit342",
     "platform": "twitch",
     "live": false,
     "viewers": 0,
@@ -31,28 +39,12 @@
     "name": "leva2k",
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
-    "live": true,
-    "viewers": 891,
-    "title": "ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel"
-   },
-   {
-    "name": "blackrabbit342",
-    "display": "twitch.tv/blackrabbit342",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 895,
-    "title": "долгий гринд… !bb"
-   },
-   {
-    "name": "arrowwoods",
-    "display": "twitch.tv/arrowwoods",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 4057,
-    "title": "NASRAL 2026 ДЕНЬ 1"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 1. НУ ЧЕ, ПОГНАЛИ !cock https://t.me/fakerstream\", 2550], [\"stray228\", false, \"\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel\", 900], [\"blackrabbit342\", true, \"долгий гринд… !bb\", 900], [\"arrowwoods\", true, \"NASRAL 2026 ДЕНЬ 1\", 4050]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"arrowwoods\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"blackrabbit342\", false, \"\", 0], [\"leva2k\", false, \"\", 0]]"
  },
  "clips": [
   {
