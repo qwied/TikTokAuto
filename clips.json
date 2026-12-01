@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T04:33:24Z",
+ "updated": "2026-12-01T04:34:12Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -24,7 +24,7 @@
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
     "live": true,
-    "viewers": 2378,
+    "viewers": 2432,
     "title": "NASRAL 2026. День 1. НУ ЧЕ, ПОГНАЛИ !cock https://t.me/fakerstream"
    },
    {
@@ -40,11 +40,19 @@
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
     "live": true,
-    "viewers": 817,
+    "viewers": 833,
     "title": "ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel"
+   },
+   {
+    "name": "vovapain",
+    "display": "twitch.tv/vovapain",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"arrowwoods\", true, \"NASRAL 2026 ДЕНЬ 1\", 3875], [\"mistafaker\", true, \"NASRAL 2026. День 1. НУ ЧЕ, ПОГНАЛИ !cock https://t.me/fakerstream\", 2375], [\"blackrabbit342\", false, \"долгий гринд… !bb\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel\", 825]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"arrowwoods\", true, \"NASRAL 2026 ДЕНЬ 1\", 3875], [\"mistafaker\", true, \"NASRAL 2026. День 1. НУ ЧЕ, ПОГНАЛИ !cock https://t.me/fakerstream\", 2425], [\"blackrabbit342\", false, \"долгий гринд… !bb\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel\", 825], [\"vovapain\", false, \"\", 0]]"
  },
  "clips": [
   {
