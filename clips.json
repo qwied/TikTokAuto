@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:40:34Z",
+ "updated": "2026-12-01T18:42:02Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,53 +15,29 @@
     "name": "deepins02",
     "display": "twitch.tv/deepins02",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "[мж] | !winline !tg"
+    "title": ""
    },
    {
     "name": "sasavot",
     "display": "twitch.tv/sasavot",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "ВТОРНИК/ПЕРВЫЙ"
+    "title": ""
    },
    {
-    "name": "zloyeugene",
-    "display": "twitch.tv/zloyeugene",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "Стрим зла и негатива | Играю только на геймченджер героях 🔥 !ютуб"
-   },
-   {
-    "name": "mafanyaking",
-    "display": "twitch.tv/mafanyaking",
+    "name": "egorkreed",
+    "display": "twitch.tv/egorkreed",
     "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "ку / !тг !донат !предложка"
+    "title": ""
    },
    {
-    "name": "t2x2",
-    "display": "twitch.tv/t2x2",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": "༼ ºل͟º༼ ºل͟º( ͡° ͜ʖ ͡°)ºل͟º ༽ºل͟º ༽ | Тг: t.me/t2xtwitch (мемы офф)"
-   },
-   {
-    "name": "ravshann",
-    "display": "twitch.tv/ravshann",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": "🔴 НИВА, ШЕСТЕРКА, ВАТРУШКИ С ХИЛМИ w/ @steel !тг !бб !yota"
-   },
-   {
-    "name": "bratishkinoff",
-    "display": "twitch.tv/bratishkinoff",
+    "name": "5opka",
+    "display": "twitch.tv/5opka",
     "platform": "twitch",
     "live": false,
     "viewers": 0,
@@ -71,156 +47,156 @@
     "name": "dkincc",
     "display": "twitch.tv/dkincc",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "Стрим для грязнулек"
-   },
-   {
-    "name": "dawgonosik",
-    "display": "twitch.tv/dawgonosik",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "NASRAL ПОРАЖЕНИЕ"
+    "title": ""
    },
    {
     "name": "lenagol0vach",
     "display": "twitch.tv/lenagol0vach",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐"
+    "title": ""
+   },
+   {
+    "name": "dawgonosik",
+    "display": "twitch.tv/dawgonosik",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "zxcursed",
     "display": "twitch.tv/zxcursed",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "аккуратно превосходим других"
+    "title": ""
    },
    {
     "name": "skywhywalker",
     "display": "twitch.tv/skywhywalker",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "ФИНАЛ САМОГО ТУПОГО ПРОХОЖДЕНИЯ GTA VI 🤓👑"
+    "title": ""
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream"
+    "title": ""
    },
    {
     "name": "melharucos",
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "ВТОРОЙ ДЕНЬ НАСРАЛА"
+    "title": ""
    },
    {
     "name": "chopperinho",
     "display": "twitch.tv/chopperinho",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "vs SPARX | Играем квалы на ЛАН в Казахстане w/ @aunkere @anarkez @supra @oz1k | !bb !tg !yt"
+    "title": ""
    },
    {
     "name": "welovegames",
     "display": "twitch.tv/welovegames",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "Я здесь надолго | !гилан"
+    "title": ""
    },
    {
     "name": "leva2k",
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel"
+    "title": ""
    },
    {
     "name": "praden",
     "display": "twitch.tv/praden",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "Варкрафт 3, NASRAL 2026"
+    "title": ""
    },
    {
     "name": "ghostik",
     "display": "twitch.tv/ghostik",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "🤯Вперше проходжу ELDEN RING 🤯Проходжу голяка з КАТАНОЮ"
-   },
-   {
-    "name": "mainfinitytv",
-    "display": "twitch.tv/mainfinitytv",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "Смотрим всякое с ютуба!"
-   },
-   {
-    "name": "wildanimalhs",
-    "display": "twitch.tv/wildanimalhs",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "Беру легенду на Европе  !телега !колоды !плейлист !donate !обучение !промокод !заказдеки !бравлик"
-   },
-   {
-    "name": "5opka",
-    "display": "twitch.tv/5opka",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг"
-   },
-   {
-    "name": "raze_iam",
-    "display": "twitch.tv/raze_iam",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "3500 ELO БОСС ВЕРНУЛСЯ"
-   },
-   {
-    "name": "egorkreed",
-    "display": "twitch.tv/egorkreed",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "87% ГРАБИМ В GTA6 4k DLSS / 60 FPS. Марафон ДЕНЬ 8 🏎️💨"
+    "title": ""
    },
    {
     "name": "stray228",
     "display": "twitch.tv/stray228",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "Показываю как тащить мид на имбе патча, винрейт 90% !tg !bb !wow !воппер"
+    "title": ""
+   },
+   {
+    "name": "mainfinitytv",
+    "display": "twitch.tv/mainfinitytv",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "raze_iam",
+    "display": "twitch.tv/raze_iam",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "amor_ed",
     "display": "twitch.tv/amor_ed",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "Здесь лучшее место для отдыха (БЕЗ ВОДЫ И ЛИШНИХ СЛОВ) !pl"
+    "title": ""
+   },
+   {
+    "name": "woodskiyded",
+    "display": "twitch.tv/woodskiyded",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "renatko",
+    "display": "twitch.tv/renatko",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "wildanimalhs",
+    "display": "twitch.tv/wildanimalhs",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", true, \"[мж] | !winline !tg\", 0], [\"sasavot\", true, \"ВТОРНИК/ПЕРВЫЙ\", 0], [\"zloyeugene\", true, \"Стрим зла и негатива | Играю только на геймченджер героях 🔥 !ютуб\", 0], [\"mafanyaking\", false, \"ку / !тг !донат !предложка\", 0], [\"t2x2\", false, \"༼ ºل͟º༼ ºل͟º( ͡° ͜ʖ ͡°)ºل͟º ༽ºل͟º ༽ | Тг: t.me/t2xtwitch (мемы офф)\", 0], [\"ravshann\", false, \"🔴 НИВА, ШЕСТЕРКА, ВАТРУШКИ С ХИЛМИ w/ @steel !тг !бб !yota\", 0], [\"bratishkinoff\", false, \"\", 0], [\"dkincc\", true, \"Стрим для грязнулек\", 0], [\"dawgonosik\", true, \"NASRAL ПОРАЖЕНИЕ\", 0], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 0], [\"zxcursed\", true, \"аккуратно превосходим других\", 0], [\"skywhywalker\", true, \"ФИНАЛ САМОГО ТУПОГО ПРОХОЖДЕНИЯ GTA VI 🤓👑\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream\", 0], [\"melharucos\", true, \"ВТОРОЙ ДЕНЬ НАСРАЛА\", 0], [\"chopperinho\", true, \"vs SPARX | Играем квалы на ЛАН в Казахстане w/ @aunkere @anarkez @supra @oz1k | !bb !tg !yt\", 0], [\"welovegames\", true, \"Я здесь надолго | !гилан\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel\", 0], [\"praden\", true, \"Варкрафт 3, NASRAL 2026\", 0], [\"ghostik\", true, \"🤯Вперше проходжу ELDEN RING 🤯Проходжу голяка з КАТАНОЮ\", 0], [\"mainfinitytv\", true, \"Смотрим всякое с ютуба!\", 0], [\"wildanimalhs\", true, \"Беру легенду на Европе  !телега !колоды !плейлист !donate !обучение !промокод !заказдеки !бравлик\", 0], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг\", 0], [\"raze_iam\", true, \"3500 ELO БОСС ВЕРНУЛСЯ\", 0], [\"egorkreed\", true, \"87% ГРАБИМ В GTA6 4k DLSS / 60 FPS. Марафон ДЕНЬ 8 🏎️💨\", 0], [\"stray228\", true, \"Показываю как тащить мид на имбе патча, винрейт 90% !tg !bb !wow !воппер\", 0], [\"amor_ed\", true, \"Здесь лучшее место для отдыха (БЕЗ ВОДЫ И ЛИШНИХ СЛОВ) !pl\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", false, \"\", 0], [\"sasavot\", false, \"\", 0], [\"egorkreed\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"dkincc\", false, \"\", 0], [\"lenagol0vach\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"zxcursed\", false, \"\", 0], [\"skywhywalker\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"chopperinho\", false, \"\", 0], [\"welovegames\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"stray228\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"raze_iam\", false, \"\", 0], [\"amor_ed\", false, \"\", 0], [\"woodskiyded\", false, \"\", 0], [\"renatko\", false, \"\", 0], [\"wildanimalhs\", false, \"\", 0]]"
  },
  "clips": [
   {
