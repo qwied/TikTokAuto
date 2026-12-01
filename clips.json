@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T23:18:55Z",
+ "updated": "2026-12-01T23:19:27Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,21 +15,13 @@
     "name": "egorkreed",
     "display": "twitch.tv/egorkreed",
     "platform": "twitch",
-    "live": true,
-    "viewers": 7906,
-    "title": "87% ГРАБИМ В GTA6 4k DLSS / 60 FPS. Марафон ДЕНЬ 8 🏎️💨"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 6166,
-    "title": "NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream"
-   },
-   {
-    "name": "zxcursed",
-    "display": "twitch.tv/zxcursed",
     "platform": "twitch",
     "live": false,
     "viewers": 0,
@@ -39,76 +31,52 @@
     "name": "dawgonosik",
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
-    "live": true,
-    "viewers": 5158,
-    "title": "NASRAL ПОРАЖЕНИЕ"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "stray228",
     "display": "twitch.tv/stray228",
     "platform": "twitch",
-    "live": true,
-    "viewers": 3988,
-    "title": "Показываю как тащить мид на имбе патча, винрейт 90% !tg !bb !wow !воппер"
-   },
-   {
-    "name": "leva2k",
-    "display": "twitch.tv/leva2k",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 2370,
-    "title": "ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "renatko",
     "display": "twitch.tv/renatko",
     "platform": "twitch",
-    "live": true,
-    "viewers": 2768,
-    "title": "🔴 ИРЛ СНЕГ ВРАНГЛЕР, ДРИФТ В ГОРАХ | !bb !tg"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "5opka",
     "display": "twitch.tv/5opka",
     "platform": "twitch",
-    "live": true,
-    "viewers": 2808,
-    "title": "ЛУЧШИЙ СТРИМ ПО ГТА 6 // !донат !приватка !правила !funpay !тг"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
-    "name": "chopperinho",
-    "display": "twitch.tv/chopperinho",
+    "name": "leva2k",
+    "display": "twitch.tv/leva2k",
     "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "Какой то день прохождения Тёмные Души Три | !bb !tg !yt"
-   },
-   {
-    "name": "znat51",
-    "display": "twitch.tv/znat51",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": "пока все хайпят на гта , мы играем на фасике - !тг !vip !дс !донат !музыка"
+    "title": ""
    },
    {
     "name": "syslov171",
     "display": "twitch.tv/syslov171",
     "platform": "twitch",
-    "live": true,
-    "viewers": 687,
-    "title": "легкий вечер"
-   },
-   {
-    "name": "mainfinitytv",
-    "display": "twitch.tv/mainfinitytv",
-    "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "Смотрим всякое с ютуба!"
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"egorkreed\", true, \"87% ГРАБИМ В GTA6 4k DLSS / 60 FPS. Марафон ДЕНЬ 8 🏎️💨\", 7900], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream\", 6175], [\"zxcursed\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL ПОРАЖЕНИЕ\", 5150], [\"stray228\", true, \"Показываю как тащить мид на имбе патча, винрейт 90% !tg !bb !wow !воппер\", 4000], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel\", 2375], [\"renatko\", true, \"🔴 ИРЛ СНЕГ ВРАНГЛЕР, ДРИФТ В ГОРАХ | !bb !tg\", 2775], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ ПО ГТА 6 // !донат !приватка !правила !funpay !тг\", 2800], [\"chopperinho\", false, \"Какой то день прохождения Тёмные Души Три | !bb !tg !yt\", 0], [\"znat51\", false, \"пока все хайпят на гта , мы играем на фасике - !тг !vip !дс !донат !музыка\", 0], [\"syslov171\", true, \"легкий вечер\", 675], [\"mainfinitytv\", false, \"Смотрим всякое с ютуба!\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"egorkreed\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"stray228\", false, \"\", 0], [\"renatko\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"syslov171\", false, \"\", 0]]"
  },
  "clips": [
   {
