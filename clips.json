@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T12:13:37Z",
+ "updated": "2026-12-01T12:13:52Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,57 +15,57 @@
     "name": "strogo",
     "display": "twitch.tv/strogo",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "🔴The MongolZ 1:0 NaVi | PGL Major Singapore 2026 Stage 2 | @m3wsu !бот"
    },
    {
     "name": "bysl4m",
     "display": "twitch.tv/bysl4m",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "The MongolZ [1:0] NAVI | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 4 | @bySL4M @WorldEdit"
    },
    {
     "name": "cs2_paragon_ru",
     "display": "twitch.tv/cs2_paragon_ru",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "[RU] The MongolZ [1:0] Natus Vincere | PGL Major Singapore 2026: Stage 2 | BO3 | @little_cs, @siberiancaster, @Roma_roo & @nastyamulla"
    },
    {
     "name": "melharucos",
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ВТОРОЙ ДЕНЬ НАСРАЛА"
    },
    {
     "name": "ravshann",
     "display": "twitch.tv/ravshann",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "🔴ИРЛ НА НИВЕ В СНЕЖНОМ КРАСНОДАРЕ w/ @steel !тг !бб !yota"
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock https://t.me/fakerstream"
    },
    {
     "name": "tpabomah",
     "display": "twitch.tv/tpabomah",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ЛЕСНОЙ ЖИТЕЛЬ ВЕРНУЛСЯ🔥!конкурс !сборки !руинер !тг"
    },
    {
     "name": "dmitry_lixxx",
@@ -148,7 +148,7 @@
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", false, \"\", 0], [\"bysl4m\", false, \"\", 0], [\"cs2_paragon_ru\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"ravshann\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"tpabomah\", false, \"\", 0], [\"dmitry_lixxx\", false, \"\", 0], [\"stintik\", false, \"\", 0], [\"rostikfacekid\", false, \"\", 0], [\"blackufa\", false, \"\", 0], [\"silvername\", false, \"\", 0], [\"daxak\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"alohadancetv\", false, \"\", 0], [\"exigent_wires\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴The MongolZ 1:0 NaVi | PGL Major Singapore 2026 Stage 2 | @m3wsu !бот\", 0], [\"bysl4m\", true, \"The MongolZ [1:0] NAVI | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 4 | @bySL4M @WorldEdit\", 0], [\"cs2_paragon_ru\", true, \"[RU] The MongolZ [1:0] Natus Vincere | PGL Major Singapore 2026: Stage 2 | BO3 | @little_cs, @siberiancaster, @Roma_roo & @nastyamulla\", 0], [\"melharucos\", true, \"ВТОРОЙ ДЕНЬ НАСРАЛА\", 0], [\"ravshann\", true, \"🔴ИРЛ НА НИВЕ В СНЕЖНОМ КРАСНОДАРЕ w/ @steel !тг !бб !yota\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock https://t.me/fakerstream\", 0], [\"tpabomah\", true, \"ЛЕСНОЙ ЖИТЕЛЬ ВЕРНУЛСЯ🔥!конкурс !сборки !руинер !тг\", 0], [\"dmitry_lixxx\", false, \"\", 0], [\"stintik\", false, \"\", 0], [\"rostikfacekid\", false, \"\", 0], [\"blackufa\", false, \"\", 0], [\"silvername\", false, \"\", 0], [\"daxak\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"alohadancetv\", false, \"\", 0], [\"exigent_wires\", false, \"\", 0]]"
  },
  "clips": [
   {
