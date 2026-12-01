@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T05:32:20Z",
+ "updated": "2026-12-01T05:33:20Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -48,11 +48,11 @@
     "display": "twitch.tv/betboom_dota_ru",
     "platform": "twitch",
     "live": true,
-    "viewers": 424,
+    "viewers": 404,
     "title": "ПОВТОР BLAST SLAM IX | Final Day"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"arrowwoods\", true, \"NASRAL 2026 ДЕНЬ 1\", 3800], [\"mistafaker\", true, \"NASRAL 2026. День 1. НУ ЧЕ, ПОГНАЛИ !cock https://t.me/fakerstream\", 2475], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel\", 850], [\"vovapain\", true, \"🔴 НЮХАО 👃 | !tg !bb !бк !лига\", 1150], [\"betboom_dota_ru\", true, \"ПОВТОР BLAST SLAM IX | Final Day\", 425]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"arrowwoods\", true, \"NASRAL 2026 ДЕНЬ 1\", 3800], [\"mistafaker\", true, \"NASRAL 2026. День 1. НУ ЧЕ, ПОГНАЛИ !cock https://t.me/fakerstream\", 2475], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel\", 850], [\"vovapain\", true, \"🔴 НЮХАО 👃 | !tg !bb !бк !лига\", 1150], [\"betboom_dota_ru\", true, \"ПОВТОР BLAST SLAM IX | Final Day\", 400]]"
  },
  "clips": [
   {
