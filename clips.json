@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T17:48:00Z",
+ "updated": "2026-12-01T17:59:13Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -39,7 +39,7 @@
     "name": "mafanyaking",
     "display": "twitch.tv/mafanyaking",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
     "title": "ку / !тг !донат !предложка"
    },
@@ -196,7 +196,7 @@
     "title": "ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", true, \"[мж] | !winline !tg\", 0], [\"sasavot\", true, \"ВТОРНИК/ПЕРВЫЙ\", 0], [\"zloyeugene\", true, \"Стрим зла и негатива | Играю только на геймченджер героях 🔥 !ютуб\", 0], [\"mafanyaking\", true, \"ку / !тг !донат !предложка\", 0], [\"t2x2\", true, \"༼ ºل͟º༼ ºل͟º( ͡° ͜ʖ ͡°)ºل͟º ༽ºل͟º ༽ | Тг: t.me/t2xtwitch (мемы офф)\", 0], [\"ravshann\", true, \"🔴 НИВА, ШЕСТЕРКА, ВАТРУШКИ С ХИЛМИ w/ @steel !тг !бб !yota\", 0], [\"bratishkinoff\", false, \"\", 0], [\"dkincc\", true, \"Стрим для грязнулек\", 0], [\"dawgonosik\", true, \"NASRAL ПОРАЖЕНИЕ\", 0], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 0], [\"zxcursed\", true, \"аккуратно превосходим других\", 0], [\"skywhywalker\", true, \"ФИНАЛ САМОГО ТУПОГО ПРОХОЖДЕНИЯ GTA VI 🤓👑\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream\", 0], [\"melharucos\", true, \"ВТОРОЙ ДЕНЬ НАСРАЛА\", 0], [\"chopperinho\", true, \"vs team_-shark-- | Играем квалы на ЛАН в Казахстане w/ @aunkere @anarkez @supra oz1k | !bb !tg !yt\", 0], [\"welovegames\", true, \"Я здесь надолго | !гилан\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel\", 0], [\"praden\", true, \"Варкрафт 3, NASRAL 2026\", 0], [\"ghostik\", true, \"🤯Вперше проходжу ELDEN RING 🤯Проходжу голяка з КАТАНОЮ\", 0], [\"mainfinitytv\", true, \"!TG Качаем шамана, болтаем, позитивные вайбы и чил <3\", 0], [\"wildanimalhs\", true, \"Беру легенду на Европе  !телега !колоды !плейлист !donate !обучение !промокод !заказдеки !бравлик\", 0], [\"woodskiyded\", true, \"ПОДБОР С ВИНСТРИКОМ 13 / 100 звезд за ДВА СТРИМА - Mobile Legends Вудский !тг !донат\", 0], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", true, \"[мж] | !winline !tg\", 0], [\"sasavot\", true, \"ВТОРНИК/ПЕРВЫЙ\", 0], [\"zloyeugene\", true, \"Стрим зла и негатива | Играю только на геймченджер героях 🔥 !ютуб\", 0], [\"mafanyaking\", false, \"ку / !тг !донат !предложка\", 0], [\"t2x2\", true, \"༼ ºل͟º༼ ºل͟º( ͡° ͜ʖ ͡°)ºل͟º ༽ºل͟º ༽ | Тг: t.me/t2xtwitch (мемы офф)\", 0], [\"ravshann\", true, \"🔴 НИВА, ШЕСТЕРКА, ВАТРУШКИ С ХИЛМИ w/ @steel !тг !бб !yota\", 0], [\"bratishkinoff\", false, \"\", 0], [\"dkincc\", true, \"Стрим для грязнулек\", 0], [\"dawgonosik\", true, \"NASRAL ПОРАЖЕНИЕ\", 0], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 0], [\"zxcursed\", true, \"аккуратно превосходим других\", 0], [\"skywhywalker\", true, \"ФИНАЛ САМОГО ТУПОГО ПРОХОЖДЕНИЯ GTA VI 🤓👑\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream\", 0], [\"melharucos\", true, \"ВТОРОЙ ДЕНЬ НАСРАЛА\", 0], [\"chopperinho\", true, \"vs team_-shark-- | Играем квалы на ЛАН в Казахстане w/ @aunkere @anarkez @supra oz1k | !bb !tg !yt\", 0], [\"welovegames\", true, \"Я здесь надолго | !гилан\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel\", 0], [\"praden\", true, \"Варкрафт 3, NASRAL 2026\", 0], [\"ghostik\", true, \"🤯Вперше проходжу ELDEN RING 🤯Проходжу голяка з КАТАНОЮ\", 0], [\"mainfinitytv\", true, \"!TG Качаем шамана, болтаем, позитивные вайбы и чил <3\", 0], [\"wildanimalhs\", true, \"Беру легенду на Европе  !телега !колоды !плейлист !donate !обучение !промокод !заказдеки !бравлик\", 0], [\"woodskiyded\", true, \"ПОДБОР С ВИНСТРИКОМ 13 / 100 звезд за ДВА СТРИМА - Mobile Legends Вудский !тг !донат\", 0], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг\", 0]]"
  },
  "clips": [
   {
