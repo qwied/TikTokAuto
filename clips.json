@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:09:29Z",
+ "updated": "2026-12-01T21:13:20Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -148,15 +148,23 @@
     "title": "Смотрим всякое с ютуба!"
    },
    {
-    "name": "wildanimalhs",
-    "display": "twitch.tv/wildanimalhs",
+    "name": "znat51",
+    "display": "twitch.tv/znat51",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "Беру легенду на Европе  !телега !колоды !плейлист !donate !обучение !промокод !заказдеки !бравлик"
+    "title": ""
+   },
+   {
+    "name": "raze_iam",
+    "display": "twitch.tv/raze_iam",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", true, \"[мж] | !winline !tg\", 0], [\"sasavot\", false, \"ВТОРНИК/ПЕРВЫЙ\", 0], [\"zxcursed\", true, \"аккуратно превосходим других\", 0], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream\", 0], [\"skywhywalker\", true, \"ФИНАЛ САМОГО ТУПОГО ПРОХОЖДЕНИЯ GTA VI 🤓👑\", 0], [\"dawgonosik\", true, \"NASRAL ПОРАЖЕНИЕ\", 0], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ ПО ГТА 6 // !донат !приватка !правила !funpay !тг\", 0], [\"stray228\", true, \"Показываю как тащить мид на имбе патча, винрейт 90% !tg !bb !wow !воппер\", 0], [\"melharucos\", false, \"ВТОРОЙ ДЕНЬ НАСРАЛА\", 0], [\"chopperinho\", true, \"GAMBLERbl [0:1] Y27 | BO3 | w/ @aunkere @anarkez @supra @oz1k | !bb !tg !yt\", 0], [\"renatko\", true, \"🔴 ИРЛ СНЕГ ВРАНГЛЕР, ДРИФТ В ГОРАХ | !bb !tg\", 0], [\"leva2k\", true, \"СЫТЫЕ ИГРЫ ЧАСТЬ 2 начало 23:02 | ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel\", 0], [\"welovegames\", true, \"Я здесь надолго | !гилан\", 0], [\"praden\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"mainfinitytv\", true, \"Смотрим всякое с ютуба!\", 0], [\"wildanimalhs\", true, \"Беру легенду на Европе  !телега !колоды !плейлист !donate !обучение !промокод !заказдеки !бравлик\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", true, \"[мж] | !winline !tg\", 0], [\"sasavot\", false, \"ВТОРНИК/ПЕРВЫЙ\", 0], [\"zxcursed\", true, \"аккуратно превосходим других\", 0], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream\", 0], [\"skywhywalker\", true, \"ФИНАЛ САМОГО ТУПОГО ПРОХОЖДЕНИЯ GTA VI 🤓👑\", 0], [\"dawgonosik\", true, \"NASRAL ПОРАЖЕНИЕ\", 0], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ ПО ГТА 6 // !донат !приватка !правила !funpay !тг\", 0], [\"stray228\", true, \"Показываю как тащить мид на имбе патча, винрейт 90% !tg !bb !wow !воппер\", 0], [\"melharucos\", false, \"ВТОРОЙ ДЕНЬ НАСРАЛА\", 0], [\"chopperinho\", true, \"GAMBLERbl [0:1] Y27 | BO3 | w/ @aunkere @anarkez @supra @oz1k | !bb !tg !yt\", 0], [\"renatko\", true, \"🔴 ИРЛ СНЕГ ВРАНГЛЕР, ДРИФТ В ГОРАХ | !bb !tg\", 0], [\"leva2k\", true, \"СЫТЫЕ ИГРЫ ЧАСТЬ 2 начало 23:02 | ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel\", 0], [\"welovegames\", true, \"Я здесь надолго | !гилан\", 0], [\"praden\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"mainfinitytv\", true, \"Смотрим всякое с ютуба!\", 0], [\"znat51\", false, \"\", 0], [\"raze_iam\", false, \"\", 0]]"
  },
  "clips": [
   {
