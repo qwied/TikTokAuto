@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T03:38:24Z",
+ "updated": "2026-12-01T03:38:38Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -47,12 +47,12 @@
     "name": "arrowwoods",
     "display": "twitch.tv/arrowwoods",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 3945,
+    "title": "NASRAL 2026 ДЕНЬ 1"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 1. НУ ЧЕ, ПОГНАЛИ !cock https://t.me/fakerstream\", 2450], [\"stray228\", false, \"\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel\", 900], [\"blackrabbit342\", true, \"долгий гринд… !bb\", 925], [\"arrowwoods\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 1. НУ ЧЕ, ПОГНАЛИ !cock https://t.me/fakerstream\", 2450], [\"stray228\", false, \"\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel\", 900], [\"blackrabbit342\", true, \"долгий гринд… !bb\", 925], [\"arrowwoods\", true, \"NASRAL 2026 ДЕНЬ 1\", 3950]]"
  },
  "clips": [
   {
