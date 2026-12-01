@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T23:42:46Z",
+ "updated": "2026-12-01T23:42:49Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -79,6 +79,54 @@
   "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"egorkreed\", false, \"87% ГРАБИМ В GTA6 4k DLSS / 60 FPS. Марафон ДЕНЬ 8 🏎️💨\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream\", 16650], [\"dawgonosik\", true, \"NASRAL ПОРАЖЕНИЕ\", 4875], [\"stray228\", true, \"Показываю как тащить мид на имбе патча, винрейт 90% !tg !bb !wow !воппер\", 3750], [\"renatko\", false, \"🔴 ИРЛ СНЕГ ВРАНГЛЕР, ДРИФТ В ГОРАХ | !bb !tg\", 0], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ ПО ГТА 6 // !донат !приватка !правила !funpay !тг\", 2650], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel\", 2525], [\"syslov171\", false, \"легкий вечер\", 0]]"
  },
  "clips": [
+  {
+   "id": "2026-12-01_23-36-53_dawgonosik",
+   "file": "2026-12-01_23-36-53_dawgonosik.mp4",
+   "url": "https://github.com/qwied/TikTokAuto/releases/download/clips-2026-12-01/2026-12-01_23-36-53_dawgonosik.mp4",
+   "preview": "https://qwied.github.io/TikTokAuto/preview/2026-12-01_23-36-53_dawgonosik.mp4",
+   "raw": "https://raw.githubusercontent.com/qwied/TikTokAuto/assets/2026-12-01_23-36-53_dawgonosik.mp4",
+   "thumb": "data:image/jpeg;base64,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",
+   "size": 19972258,
+   "duration": 36.9,
+   "channel": "dawgonosik",
+   "display": "twitch.tv/dawgonosik",
+   "platform": "twitch",
+   "title": "NASRAL ПОРАЖЕНИЕ",
+   "score": 67.0,
+   "hashtags": [
+    "#dawgonosik",
+    "#twitch",
+    "#рек",
+    "#рекомендации",
+    "#fyp",
+    "#foryou",
+    "#viral",
+    "#прикол",
+    "#смешно",
+    "#хайп",
+    "#стрим",
+    "#клипы",
+    "#стример"
+   ],
+   "caption": "«*** хотя мультик красивый. так долго шли? убил главного босса ОА. И спасибо, тебе» — twitch.tv/dawgonosik",
+   "subs": {
+    "lang": "ru",
+    "words": 37,
+    "aligned": true,
+    "lip_gate": true,
+    "lip_speech_pct": 54,
+    "speech_pct": 93,
+    "ok": true,
+    "hook": "*** хотя мультик красивый. так долго шли? убил главного босса ОА. И спасибо, тебе",
+    "peakcut": true,
+    "laugh_pct": 0,
+    "laugh_peak": 0.0
+   },
+   "src": "",
+   "start": 0,
+   "created": 1796168537,
+   "gh": true
+  },
   {
    "id": "2026-12-01_23-37-38_5opka",
    "file": "2026-12-01_23-37-38_5opka.mp4",
