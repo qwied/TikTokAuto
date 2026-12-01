@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T23:29:12Z",
+ "updated": "2026-12-01T23:29:57Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,8 +15,8 @@
     "name": "egorkreed",
     "display": "twitch.tv/egorkreed",
     "platform": "twitch",
-    "live": true,
-    "viewers": 7817,
+    "live": false,
+    "viewers": 0,
     "title": "87% ГРАБИМ В GTA6 4k DLSS / 60 FPS. Марафон ДЕНЬ 8 🏎️💨"
    },
    {
@@ -47,8 +47,8 @@
     "name": "renatko",
     "display": "twitch.tv/renatko",
     "platform": "twitch",
-    "live": true,
-    "viewers": 2509,
+    "live": false,
+    "viewers": 0,
     "title": "🔴 ИРЛ СНЕГ ВРАНГЛЕР, ДРИФТ В ГОРАХ | !bb !tg"
    },
    {
@@ -76,7 +76,7 @@
     "title": "легкий вечер"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"egorkreed\", true, \"87% ГРАБИМ В GTA6 4k DLSS / 60 FPS. Марафон ДЕНЬ 8 🏎️💨\", 7825], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream\", 6025], [\"dawgonosik\", true, \"NASRAL ПОРАЖЕНИЕ\", 4950], [\"stray228\", true, \"Показываю как тащить мид на имбе патча, винрейт 90% !tg !bb !wow !воппер\", 3625], [\"renatko\", true, \"🔴 ИРЛ СНЕГ ВРАНГЛЕР, ДРИФТ В ГОРАХ | !bb !tg\", 2500], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ ПО ГТА 6 // !донат !приватка !правила !funpay !тг\", 2625], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel\", 2275], [\"syslov171\", true, \"легкий вечер\", 675]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"egorkreed\", false, \"87% ГРАБИМ В GTA6 4k DLSS / 60 FPS. Марафон ДЕНЬ 8 🏎️💨\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream\", 6025], [\"dawgonosik\", true, \"NASRAL ПОРАЖЕНИЕ\", 4950], [\"stray228\", true, \"Показываю как тащить мид на имбе патча, винрейт 90% !tg !bb !wow !воппер\", 3625], [\"renatko\", false, \"🔴 ИРЛ СНЕГ ВРАНГЛЕР, ДРИФТ В ГОРАХ | !bb !tg\", 0], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ ПО ГТА 6 // !донат !приватка !правила !funpay !тг\", 2625], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel\", 2275], [\"syslov171\", true, \"легкий вечер\", 675]]"
  },
  "clips": [
   {
