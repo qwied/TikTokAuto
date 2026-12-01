@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T10:06:52Z",
+ "updated": "2026-12-01T10:08:06Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -143,12 +143,12 @@
     "name": "blackufa",
     "display": "twitch.tv/blackufa",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Точно последний распоследний стрим по ЖТА"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴100 Thieves 1:0 FlyQuest | PGL Major Singapore 2026 Stage 2 | @m3wsu !бот\", 0], [\"bysl4m\", true, \"100 Thieves [1:0] FlyQuest | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 4 | @bySL4M @WorldEdit\", 0], [\"melharucos\", true, \"ВТОРОЙ ДЕНЬ НАСРАЛА\", 0], [\"cs2_paragon_ru\", true, \"[RU] 100 Thieves [1:0] FlyQuest | PGL Major Singapore 2026: Stage 2 | BO3 | @little_cs, @siberiancaster & @Roma_roo\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock https://t.me/fakerstream\", 0], [\"tpabomah\", true, \"ЛЕСНОЙ ЖИТЕЛЬ ВЕРНУЛСЯ🔥!конкурс !сборки !руинер !тг\", 0], [\"dmitry_lixxx\", true, \"ПЕРЕРЫВ ОТ КС | !tg !winline !ЯО !ВТБ !avan\", 0], [\"praden\", true, \"Ноги в руки, NASRAL 2026\", 0], [\"silvername\", true, \"Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ  // !forever !wowinfo !мета !аддоны !гильдия !тг\", 0], [\"vovapain\", true, \"🔴 НЮХАО 👃 ИДУЩИЙ СКВОЗЬ АД | !tg !bb !бк !лига\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel\", 0], [\"hibako\", false, \"СРОЧНО ЗАХОДИ! ОЧЕНЬ БЫСТРО! ДА ЭТО БАЙТ НАЗВАНИЕ! ВСЕ РАВНО КРАСАВА! !hibako !tg\", 0], [\"murzofix\", true, \"Первый день зимы на FACEIT 😈😈😈 w. @synd1cat !tg\", 0], [\"exigent_wires\", true, \"тарков\", 0], [\"lalipinkcheeks\", true, \"храм\", 0], [\"sh0kerix\", true, \"❄️DROPS❄️ЙС-4 | ДОФАРМЛЮЮ ДОСВІД НА 11 РІВЕНЬ\", 0], [\"blackufa\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴100 Thieves 1:0 FlyQuest | PGL Major Singapore 2026 Stage 2 | @m3wsu !бот\", 0], [\"bysl4m\", true, \"100 Thieves [1:0] FlyQuest | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 4 | @bySL4M @WorldEdit\", 0], [\"melharucos\", true, \"ВТОРОЙ ДЕНЬ НАСРАЛА\", 0], [\"cs2_paragon_ru\", true, \"[RU] 100 Thieves [1:0] FlyQuest | PGL Major Singapore 2026: Stage 2 | BO3 | @little_cs, @siberiancaster & @Roma_roo\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock https://t.me/fakerstream\", 0], [\"tpabomah\", true, \"ЛЕСНОЙ ЖИТЕЛЬ ВЕРНУЛСЯ🔥!конкурс !сборки !руинер !тг\", 0], [\"dmitry_lixxx\", true, \"ПЕРЕРЫВ ОТ КС | !tg !winline !ЯО !ВТБ !avan\", 0], [\"praden\", true, \"Ноги в руки, NASRAL 2026\", 0], [\"silvername\", true, \"Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ  // !forever !wowinfo !мета !аддоны !гильдия !тг\", 0], [\"vovapain\", true, \"🔴 НЮХАО 👃 ИДУЩИЙ СКВОЗЬ АД | !tg !bb !бк !лига\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel\", 0], [\"hibako\", false, \"СРОЧНО ЗАХОДИ! ОЧЕНЬ БЫСТРО! ДА ЭТО БАЙТ НАЗВАНИЕ! ВСЕ РАВНО КРАСАВА! !hibako !tg\", 0], [\"murzofix\", true, \"Первый день зимы на FACEIT 😈😈😈 w. @synd1cat !tg\", 0], [\"exigent_wires\", true, \"тарков\", 0], [\"lalipinkcheeks\", true, \"храм\", 0], [\"sh0kerix\", true, \"❄️DROPS❄️ЙС-4 | ДОФАРМЛЮЮ ДОСВІД НА 11 РІВЕНЬ\", 0], [\"blackufa\", true, \"Точно последний распоследний стрим по ЖТА\", 0]]"
  },
  "clips": [
   {
