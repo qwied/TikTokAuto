@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T07:55:12Z",
+ "updated": "2026-12-01T07:55:58Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -114,9 +114,17 @@
     "live": true,
     "viewers": 3033,
     "title": "[RU 2K] NEMIGA vs MIBR | PGL Major Singapore | Telegram: @watchfulTV"
+   },
+   {
+    "name": "exigent_wires",
+    "display": "twitch.tv/exigent_wires",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴NEMIGA 1:0 MIBR | PGL Major Singapore 2026 Stage 2 | !бот\", 32025], [\"bysl4m\", true, \"Nemiga [1:0] MIBR | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 4 | @FANAT_ROCKA @xryst_t\", 13625], [\"melharucos\", true, \"ВТОРОЙ ДЕНЬ НАСРАЛА\", 7600], [\"cs2_paragon_ru\", true, \"[RU] Nemiga Gaming [1:0] MIBR | PGL Major Singapore 2026: Stage 2 | BO3 | @yarushkin1, @Lampaaa & @cybercracken\", 7575], [\"bobito217\", false, \"\", 0], [\"dmitry_lixxx\", true, \"[MAJOR] NEMIGA [1:0] MIBR | BO3 | PGL Major Singapore 2026 Stage 2 | !tg !winline !ЯО !ВТБ !avan\", 3575], [\"mistafaker\", true, \"NASRAL 2026. День 1. НУ ЧЕ, ПОГНАЛИ !cock https://t.me/fakerstream\", 2400], [\"praden\", true, \"Ноги в руки, NASRAL 2026\", 2050], [\"vovapain\", true, \"🔴 НЮХАО 👃 | !tg !bb !бк !лига\", 1625], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel\", 925], [\"hibako\", true, \"СРОЧНО ЗАХОДИ! ОЧЕНЬ БЫСТРО! ДА ЭТО БАЙТ НАЗВАНИЕ! ВСЕ РАВНО КРАСАВА! !hibako !tg\", 675], [\"betboom_dota_ru\", true, \"ПОВТОР BLAST SLAM IX | Final Day\", 550], [\"watchfultv\", true, \"[RU 2K] NEMIGA vs MIBR | PGL Major Singapore | Telegram: @watchfulTV\", 3025]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴NEMIGA 1:0 MIBR | PGL Major Singapore 2026 Stage 2 | !бот\", 32025], [\"bysl4m\", true, \"Nemiga [1:0] MIBR | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 4 | @FANAT_ROCKA @xryst_t\", 13625], [\"melharucos\", true, \"ВТОРОЙ ДЕНЬ НАСРАЛА\", 7600], [\"cs2_paragon_ru\", true, \"[RU] Nemiga Gaming [1:0] MIBR | PGL Major Singapore 2026: Stage 2 | BO3 | @yarushkin1, @Lampaaa & @cybercracken\", 7575], [\"bobito217\", false, \"\", 0], [\"dmitry_lixxx\", true, \"[MAJOR] NEMIGA [1:0] MIBR | BO3 | PGL Major Singapore 2026 Stage 2 | !tg !winline !ЯО !ВТБ !avan\", 3575], [\"mistafaker\", true, \"NASRAL 2026. День 1. НУ ЧЕ, ПОГНАЛИ !cock https://t.me/fakerstream\", 2400], [\"praden\", true, \"Ноги в руки, NASRAL 2026\", 2050], [\"vovapain\", true, \"🔴 НЮХАО 👃 | !tg !bb !бк !лига\", 1625], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel\", 925], [\"hibako\", true, \"СРОЧНО ЗАХОДИ! ОЧЕНЬ БЫСТРО! ДА ЭТО БАЙТ НАЗВАНИЕ! ВСЕ РАВНО КРАСАВА! !hibako !tg\", 675], [\"betboom_dota_ru\", true, \"ПОВТОР BLAST SLAM IX | Final Day\", 550], [\"watchfultv\", true, \"[RU 2K] NEMIGA vs MIBR | PGL Major Singapore | Telegram: @watchfulTV\", 3025], [\"exigent_wires\", false, \"\", 0]]"
  },
  "clips": [
   {
