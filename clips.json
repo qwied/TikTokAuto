@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T20:42:47Z",
+ "updated": "2026-12-01T20:43:02Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -28,68 +28,60 @@
     "title": "ВТОРНИК/ПЕРВЫЙ"
    },
    {
-    "name": "egorkreed",
-    "display": "twitch.tv/egorkreed",
+    "name": "zxcursed",
+    "display": "twitch.tv/zxcursed",
     "platform": "twitch",
     "live": true,
     "viewers": 0,
-    "title": "87% ГРАБИМ В GTA6 4k DLSS / 60 FPS. Марафон ДЕНЬ 8 🏎️💨"
+    "title": "аккуратно превосходим других"
    },
    {
     "name": "lenagol0vach",
     "display": "twitch.tv/lenagol0vach",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "dawgonosik",
-    "display": "twitch.tv/dawgonosik",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "skywhywalker",
-    "display": "twitch.tv/skywhywalker",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "zxcursed",
-    "display": "twitch.tv/zxcursed",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "title": "🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐"
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream"
+   },
+   {
+    "name": "skywhywalker",
+    "display": "twitch.tv/skywhywalker",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 0,
+    "title": "ФИНАЛ САМОГО ТУПОГО ПРОХОЖДЕНИЯ GTA VI 🤓👑"
+   },
+   {
+    "name": "dawgonosik",
+    "display": "twitch.tv/dawgonosik",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 0,
+    "title": "NASRAL ПОРАЖЕНИЕ"
    },
    {
     "name": "5opka",
     "display": "twitch.tv/5opka",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ЛУЧШИЙ СТРИМ ПО ГТА 6 // !донат !приватка !правила !funpay !тг"
    },
    {
-    "name": "chopperinho",
-    "display": "twitch.tv/chopperinho",
+    "name": "stray228",
+    "display": "twitch.tv/stray228",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Показываю как тащить мид на имбе патча, винрейт 90% !tg !bb !wow !воппер"
    },
    {
     "name": "melharucos",
@@ -97,39 +89,39 @@
     "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": ""
+    "title": "ВТОРОЙ ДЕНЬ НАСРАЛА"
+   },
+   {
+    "name": "chopperinho",
+    "display": "twitch.tv/chopperinho",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 0,
+    "title": "vs Y27 | Играем квалы на ЛАН в Казахстане w/ @aunkere @anarkez @supra @oz1k | !bb !tg !yt"
    },
    {
     "name": "renatko",
     "display": "twitch.tv/renatko",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "stray228",
-    "display": "twitch.tv/stray228",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "title": "🔴 ИРЛ СНЕГ ВРАНГЛЕР, ДРИФТ В ГОРАХ | !bb !tg"
    },
    {
     "name": "leva2k",
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "СЫТЫЕ ИГРЫ ЧАСТЬ 2 начало 23:02 | ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel"
    },
    {
     "name": "welovegames",
     "display": "twitch.tv/welovegames",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Я здесь надолго | !гилан"
    },
    {
     "name": "praden",
@@ -148,31 +140,15 @@
     "title": ""
    },
    {
-    "name": "raze_iam",
-    "display": "twitch.tv/raze_iam",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
     "name": "mainfinitytv",
     "display": "twitch.tv/mainfinitytv",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "wildanimalhs",
-    "display": "twitch.tv/wildanimalhs",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "title": "Смотрим всякое с ютуба!"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", true, \"[мж] | !winline !tg\", 0], [\"sasavot\", true, \"ВТОРНИК/ПЕРВЫЙ\", 0], [\"egorkreed\", true, \"87% ГРАБИМ В GTA6 4k DLSS / 60 FPS. Марафон ДЕНЬ 8 🏎️💨\", 0], [\"lenagol0vach\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"skywhywalker\", false, \"\", 0], [\"zxcursed\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"chopperinho\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"renatko\", false, \"\", 0], [\"stray228\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"welovegames\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"raze_iam\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"wildanimalhs\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", true, \"[мж] | !winline !tg\", 0], [\"sasavot\", true, \"ВТОРНИК/ПЕРВЫЙ\", 0], [\"zxcursed\", true, \"аккуратно превосходим других\", 0], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream\", 0], [\"skywhywalker\", true, \"ФИНАЛ САМОГО ТУПОГО ПРОХОЖДЕНИЯ GTA VI 🤓👑\", 0], [\"dawgonosik\", true, \"NASRAL ПОРАЖЕНИЕ\", 0], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ ПО ГТА 6 // !донат !приватка !правила !funpay !тг\", 0], [\"stray228\", true, \"Показываю как тащить мид на имбе патча, винрейт 90% !tg !bb !wow !воппер\", 0], [\"melharucos\", false, \"ВТОРОЙ ДЕНЬ НАСРАЛА\", 0], [\"chopperinho\", true, \"vs Y27 | Играем квалы на ЛАН в Казахстане w/ @aunkere @anarkez @supra @oz1k | !bb !tg !yt\", 0], [\"renatko\", true, \"🔴 ИРЛ СНЕГ ВРАНГЛЕР, ДРИФТ В ГОРАХ | !bb !tg\", 0], [\"leva2k\", true, \"СЫТЫЕ ИГРЫ ЧАСТЬ 2 начало 23:02 | ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel\", 0], [\"welovegames\", true, \"Я здесь надолго | !гилан\", 0], [\"praden\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"mainfinitytv\", true, \"Смотрим всякое с ютуба!\", 0]]"
  },
  "clips": [
   {
