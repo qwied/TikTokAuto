@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T15:21:40Z",
+ "updated": "2026-12-01T15:23:25Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -17,7 +17,7 @@
     "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "🔴The MongolZ 1:1 NaVi | PGL Major Singapore 2026 Stage 2 | @m3wsu !бот"
+    "title": ""
    },
    {
     "name": "bysl4m",
@@ -25,7 +25,7 @@
     "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "The MongolZ [1:1] NAVI | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 4 | @bySL4M @WorldEdit"
+    "title": ""
    },
    {
     "name": "ravshann",
@@ -36,36 +36,12 @@
     "title": "🔴ИНТЕРВЬЮ С ХИЛМИ ПОСЛЕ ТУРМЫ w/ @steel !тг !бб !yota"
    },
    {
-    "name": "t2x2",
-    "display": "twitch.tv/t2x2",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "༼ ºل͟º༼ ºل͟º( ͡° ͜ʖ ͡°)ºل͟º ༽ºل͟º ༽ | Тг: t.me/t2xtwitch"
-   },
-   {
-    "name": "gadjiev57",
-    "display": "twitch.tv/gadjiev57",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "МЫ В ТАЙЛАНДЕ ЕДЕМ НА Аттракционы😂"
-   },
-   {
     "name": "cs2_paragon_ru",
     "display": "twitch.tv/cs2_paragon_ru",
     "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "[RU] The MongolZ [1:2] Natus Vincere | PGL Major Singapore 2026: Stage 2 | BO3 | @little_cs, @siberiancaster, @Roma_roo & @nastyamulla"
-   },
-   {
-    "name": "bratishkinoff",
-    "display": "twitch.tv/bratishkinoff",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "🚨 Bratishkinoff получил перманентную блокировку"
+    "title": ""
    },
    {
     "name": "melharucos",
@@ -79,17 +55,9 @@
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock https://t.me/fakerstream"
-   },
-   {
-    "name": "daxak",
-    "display": "twitch.tv/daxak",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "6 игр до ранга.МЕЙН !фонбет !бусти !заказ!розыгрыш"
+    "title": ""
    },
    {
     "name": "dmitry_lixxx",
@@ -97,146 +65,194 @@
     "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "[MAJOR] The MongolZ [1:1] Natus Vincere | BO3 | PGL Major Singapore 2026 Stage 2 /w @Aunkere @overdrivezzz | !tg !winline !ЯО !ВТБ !avan"
+    "title": ""
    },
    {
-    "name": "morphe_ya",
-    "display": "twitch.tv/morphe_ya",
+    "name": "daxak",
+    "display": "twitch.tv/daxak",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "ВПЕРВИЕ ХОЛОУ НАЙТ (без гайдов!) ДЕНЬ ЧЕТЫРИ | !tg !winline !мышки !wb"
-   },
-   {
-    "name": "rostikfacekid",
-    "display": "twitch.tv/rostikfacekid",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "спокойный тактичный сосредоточенный😎😎😎"
-   },
-   {
-    "name": "blackufa",
-    "display": "twitch.tv/blackufa",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "Точно предпоследний распоследний стрим по ЖТА"
+    "title": ""
    },
    {
     "name": "stintik",
     "display": "twitch.tv/stintik",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "проспал"
+    "title": ""
+   },
+   {
+    "name": "rostikfacekid",
+    "display": "twitch.tv/rostikfacekid",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "silvername",
     "display": "twitch.tv/silvername",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ  // !forever !wowinfo !мета !аддоны !гильдия !тг"
+    "title": ""
    },
    {
     "name": "leva2k",
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel"
+    "title": ""
+   },
+   {
+    "name": "blackufa",
+    "display": "twitch.tv/blackufa",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "praden",
     "display": "twitch.tv/praden",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "Ноги в руки, NASRAL 2026. Я ОСТАЮСЬ"
+    "title": ""
    },
    {
-    "name": "welovegames",
-    "display": "twitch.tv/welovegames",
+    "name": "alohadancetv",
+    "display": "twitch.tv/alohadancetv",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "Я здесь надолго | !гилан"
+    "title": ""
    },
    {
     "name": "raythis",
     "display": "twitch.tv/raythis",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "ДОБИВАЕМ Р14 шмот на ЭЛЕМ Шаму! WoW Forever! Пуш продолжается! Новый WoW ● РЭЙВИС"
+    "title": ""
    },
    {
-    "name": "ghostik",
-    "display": "twitch.tv/ghostik",
+    "name": "zloyn",
+    "display": "twitch.tv/zloyn",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "🤯Вперше проходжу ELDEN RING 🤯Проходжу голяка з КАТАНОЮ"
+    "title": ""
    },
    {
     "name": "mainfinitytv",
     "display": "twitch.tv/mainfinitytv",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "!TG Качаем шамана, болтаем, позитивные вайбы и чил <3"
-   },
-   {
-    "name": "sh0kerix",
-    "display": "twitch.tv/sh0kerix",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "❄️DROPS❄️КАТАЮ ТАНКИ З КОРОБОК АЛЕ НЕ ВСІ..."
+    "title": ""
    },
    {
     "name": "anarabdullaev",
     "display": "twitch.tv/anarabdullaev",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "Мы в Шанхае, смотрим корабль Луи Виттон и улица тик токеров /w Огр Эксити Лера Вика"
+    "title": ""
+   },
+   {
+    "name": "t2x2",
+    "display": "twitch.tv/t2x2",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "gadjiev57",
+    "display": "twitch.tv/gadjiev57",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "bratishkinoff",
+    "display": "twitch.tv/bratishkinoff",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "dkincc",
     "display": "twitch.tv/dkincc",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "Стрим для грязнулек"
+    "title": ""
    },
    {
     "name": "avice",
     "display": "twitch.tv/avice",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "top 100 eu ladder/tryhard !tg !BETBOOM !плеерок"
+    "title": ""
    },
    {
     "name": "chopperinho",
     "display": "twitch.tv/chopperinho",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "vs Rise Esports | Играем квалы на ЛАН в Казахстане w/ @aunkere @anarkez @supra ozik | !bb !tg !yt"
+    "title": ""
    },
    {
     "name": "skywhywalker",
     "display": "twitch.tv/skywhywalker",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "ФИНАЛ САМОГО ТУПОГО ПРОХОЖДЕНИЯ GTA VI 🤓👑"
+    "title": ""
+   },
+   {
+    "name": "morphe_ya",
+    "display": "twitch.tv/morphe_ya",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "welovegames",
+    "display": "twitch.tv/welovegames",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "ghostik",
+    "display": "twitch.tv/ghostik",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "sh0kerix",
+    "display": "twitch.tv/sh0kerix",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", false, \"🔴The MongolZ 1:1 NaVi | PGL Major Singapore 2026 Stage 2 | @m3wsu !бот\", 0], [\"bysl4m\", false, \"The MongolZ [1:1] NAVI | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 4 | @bySL4M @WorldEdit\", 0], [\"ravshann\", true, \"🔴ИНТЕРВЬЮ С ХИЛМИ ПОСЛЕ ТУРМЫ w/ @steel !тг !бб !yota\", 0], [\"t2x2\", true, \"༼ ºل͟º༼ ºل͟º( ͡° ͜ʖ ͡°)ºل͟º ༽ºل͟º ༽ | Тг: t.me/t2xtwitch\", 0], [\"gadjiev57\", true, \"МЫ В ТАЙЛАНДЕ ЕДЕМ НА Аттракционы😂\", 0], [\"cs2_paragon_ru\", false, \"[RU] The MongolZ [1:2] Natus Vincere | PGL Major Singapore 2026: Stage 2 | BO3 | @little_cs, @siberiancaster, @Roma_roo & @nastyamulla\", 0], [\"bratishkinoff\", true, \"🚨 Bratishkinoff получил перманентную блокировку\", 0], [\"melharucos\", true, \"ВТОРОЙ ДЕНЬ НАСРАЛА\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock https://t.me/fakerstream\", 0], [\"daxak\", true, \"6 игр до ранга.МЕЙН !фонбет !бусти !заказ!розыгрыш\", 0], [\"dmitry_lixxx\", false, \"[MAJOR] The MongolZ [1:1] Natus Vincere | BO3 | PGL Major Singapore 2026 Stage 2 /w @Aunkere @overdrivezzz | !tg !winline !ЯО !ВТБ !avan\", 0], [\"morphe_ya\", true, \"ВПЕРВИЕ ХОЛОУ НАЙТ (без гайдов!) ДЕНЬ ЧЕТЫРИ | !tg !winline !мышки !wb\", 0], [\"rostikfacekid\", true, \"спокойный тактичный сосредоточенный😎😎😎\", 0], [\"blackufa\", true, \"Точно предпоследний распоследний стрим по ЖТА\", 0], [\"stintik\", true, \"проспал\", 0], [\"silvername\", true, \"Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ  // !forever !wowinfo !мета !аддоны !гильдия !тг\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel\", 0], [\"praden\", true, \"Ноги в руки, NASRAL 2026. Я ОСТАЮСЬ\", 0], [\"welovegames\", true, \"Я здесь надолго | !гилан\", 0], [\"raythis\", true, \"ДОБИВАЕМ Р14 шмот на ЭЛЕМ Шаму! WoW Forever! Пуш продолжается! Новый WoW ● РЭЙВИС\", 0], [\"ghostik\", true, \"🤯Вперше проходжу ELDEN RING 🤯Проходжу голяка з КАТАНОЮ\", 0], [\"mainfinitytv\", true, \"!TG Качаем шамана, болтаем, позитивные вайбы и чил <3\", 0], [\"sh0kerix\", true, \"❄️DROPS❄️КАТАЮ ТАНКИ З КОРОБОК АЛЕ НЕ ВСІ...\", 0], [\"anarabdullaev\", true, \"Мы в Шанхае, смотрим корабль Луи Виттон и улица тик токеров /w Огр Эксити Лера Вика\", 0], [\"dkincc\", true, \"Стрим для грязнулек\", 0], [\"avice\", true, \"top 100 eu ladder/tryhard !tg !BETBOOM !плеерок\", 0], [\"chopperinho\", true, \"vs Rise Esports | Играем квалы на ЛАН в Казахстане w/ @aunkere @anarkez @supra ozik | !bb !tg !yt\", 0], [\"skywhywalker\", true, \"ФИНАЛ САМОГО ТУПОГО ПРОХОЖДЕНИЯ GTA VI 🤓👑\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", false, \"\", 0], [\"bysl4m\", false, \"\", 0], [\"ravshann\", true, \"🔴ИНТЕРВЬЮ С ХИЛМИ ПОСЛЕ ТУРМЫ w/ @steel !тг !бб !yota\", 0], [\"cs2_paragon_ru\", false, \"\", 0], [\"melharucos\", true, \"ВТОРОЙ ДЕНЬ НАСРАЛА\", 0], [\"mistafaker\", false, \"\", 0], [\"dmitry_lixxx\", false, \"\", 0], [\"daxak\", false, \"\", 0], [\"stintik\", false, \"\", 0], [\"rostikfacekid\", false, \"\", 0], [\"silvername\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"blackufa\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"alohadancetv\", false, \"\", 0], [\"raythis\", false, \"\", 0], [\"zloyn\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"anarabdullaev\", false, \"\", 0], [\"t2x2\", false, \"\", 0], [\"gadjiev57\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"dkincc\", false, \"\", 0], [\"avice\", false, \"\", 0], [\"chopperinho\", false, \"\", 0], [\"skywhywalker\", false, \"\", 0], [\"morphe_ya\", false, \"\", 0], [\"welovegames\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"sh0kerix\", false, \"\", 0]]"
  },
  "clips": [
   {
