@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T17:46:28Z",
+ "updated": "2026-12-01T17:46:43Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,49 +15,49 @@
     "name": "deepins02",
     "display": "twitch.tv/deepins02",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "[мж] | !winline !tg"
    },
    {
     "name": "sasavot",
     "display": "twitch.tv/sasavot",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ВТОРНИК/ПЕРВЫЙ"
    },
    {
     "name": "zloyeugene",
     "display": "twitch.tv/zloyeugene",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Стрим зла и негатива | Играю только на геймченджер героях 🔥 !ютуб"
    },
    {
     "name": "mafanyaking",
     "display": "twitch.tv/mafanyaking",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ку / !тг !донат !предложка"
    },
    {
     "name": "t2x2",
     "display": "twitch.tv/t2x2",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "༼ ºل͟º༼ ºل͟º( ͡° ͜ʖ ͡°)ºل͟º ༽ºل͟º ༽ | Тг: t.me/t2xtwitch (мемы офф)"
    },
    {
     "name": "ravshann",
     "display": "twitch.tv/ravshann",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "🔴 НИВА, ШЕСТЕРКА, ВАТРУШКИ С ХИЛМИ w/ @steel !тг !бб !yota"
    },
    {
     "name": "bratishkinoff",
@@ -71,17 +71,17 @@
     "name": "dkincc",
     "display": "twitch.tv/dkincc",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Стрим для грязнулек"
    },
    {
     "name": "dawgonosik",
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "NASRAL ПОРАЖЕНИЕ"
    },
    {
     "name": "lenagol0vach",
@@ -196,7 +196,7 @@
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", false, \"\", 0], [\"sasavot\", false, \"\", 0], [\"zloyeugene\", false, \"\", 0], [\"mafanyaking\", false, \"\", 0], [\"t2x2\", false, \"\", 0], [\"ravshann\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"dkincc\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"lenagol0vach\", false, \"\", 0], [\"zxcursed\", false, \"\", 0], [\"skywhywalker\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"chopperinho\", false, \"\", 0], [\"welovegames\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"wildanimalhs\", false, \"\", 0], [\"woodskiyded\", false, \"\", 0], [\"5opka\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", true, \"[мж] | !winline !tg\", 0], [\"sasavot\", true, \"ВТОРНИК/ПЕРВЫЙ\", 0], [\"zloyeugene\", true, \"Стрим зла и негатива | Играю только на геймченджер героях 🔥 !ютуб\", 0], [\"mafanyaking\", true, \"ку / !тг !донат !предложка\", 0], [\"t2x2\", true, \"༼ ºل͟º༼ ºل͟º( ͡° ͜ʖ ͡°)ºل͟º ༽ºل͟º ༽ | Тг: t.me/t2xtwitch (мемы офф)\", 0], [\"ravshann\", true, \"🔴 НИВА, ШЕСТЕРКА, ВАТРУШКИ С ХИЛМИ w/ @steel !тг !бб !yota\", 0], [\"bratishkinoff\", false, \"\", 0], [\"dkincc\", true, \"Стрим для грязнулек\", 0], [\"dawgonosik\", true, \"NASRAL ПОРАЖЕНИЕ\", 0], [\"lenagol0vach\", false, \"\", 0], [\"zxcursed\", false, \"\", 0], [\"skywhywalker\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"chopperinho\", false, \"\", 0], [\"welovegames\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"wildanimalhs\", false, \"\", 0], [\"woodskiyded\", false, \"\", 0], [\"5opka\", false, \"\", 0]]"
  },
  "clips": [
   {
