@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T04:29:10Z",
+ "updated": "2026-12-01T04:29:25Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -31,8 +31,8 @@
     "name": "blackrabbit342",
     "display": "twitch.tv/blackrabbit342",
     "platform": "twitch",
-    "live": true,
-    "viewers": 844,
+    "live": false,
+    "viewers": 0,
     "title": "долгий гринд… !bb"
    },
    {
@@ -44,7 +44,7 @@
     "title": "ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"arrowwoods\", true, \"NASRAL 2026 ДЕНЬ 1\", 3875], [\"mistafaker\", true, \"NASRAL 2026. День 1. НУ ЧЕ, ПОГНАЛИ !cock https://t.me/fakerstream\", 2375], [\"blackrabbit342\", true, \"долгий гринд… !bb\", 850], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel\", 825]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"arrowwoods\", true, \"NASRAL 2026 ДЕНЬ 1\", 3875], [\"mistafaker\", true, \"NASRAL 2026. День 1. НУ ЧЕ, ПОГНАЛИ !cock https://t.me/fakerstream\", 2375], [\"blackrabbit342\", false, \"долгий гринд… !bb\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel\", 825]]"
  },
  "clips": [
   {
