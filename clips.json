@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T15:00:15Z",
+ "updated": "2026-12-01T15:00:25Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,57 +15,57 @@
     "name": "strogo",
     "display": "twitch.tv/strogo",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "🔴The MongolZ 1:1 NaVi | PGL Major Singapore 2026 Stage 2 | @m3wsu !бот"
    },
    {
     "name": "bysl4m",
     "display": "twitch.tv/bysl4m",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "The MongolZ [1:1] NAVI | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 4 | @bySL4M @WorldEdit"
    },
    {
     "name": "ravshann",
     "display": "twitch.tv/ravshann",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "🔴ИНТЕРВЬЮ С ХИЛМИ ПОСЛЕ ТУРМЫ w/ @steel !тг !бб !yota"
    },
    {
     "name": "t2x2",
     "display": "twitch.tv/t2x2",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "༼ ºل͟º༼ ºل͟º( ͡° ͜ʖ ͡°)ºل͟º ༽ºل͟º ༽ | Тг: t.me/t2xtwitch"
    },
    {
     "name": "gadjiev57",
     "display": "twitch.tv/gadjiev57",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "МЫ В ТАЙЛАНДЕ ЕДЕМ НА Аттракционы😂"
    },
    {
     "name": "cs2_paragon_ru",
     "display": "twitch.tv/cs2_paragon_ru",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "[RU] The MongolZ [1:2] Natus Vincere | PGL Major Singapore 2026: Stage 2 | BO3 | @little_cs, @siberiancaster, @Roma_roo & @nastyamulla"
    },
    {
     "name": "bratishkinoff",
     "display": "twitch.tv/bratishkinoff",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "🚨 Bratishkinoff получил перманентную блокировку"
    },
    {
     "name": "melharucos",
@@ -196,7 +196,7 @@
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", false, \"\", 0], [\"bysl4m\", false, \"\", 0], [\"ravshann\", false, \"\", 0], [\"t2x2\", false, \"\", 0], [\"gadjiev57\", false, \"\", 0], [\"cs2_paragon_ru\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"daxak\", false, \"\", 0], [\"dmitry_lixxx\", false, \"\", 0], [\"morphe_ya\", false, \"\", 0], [\"rostikfacekid\", false, \"\", 0], [\"blackufa\", false, \"\", 0], [\"stintik\", false, \"\", 0], [\"silvername\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"welovegames\", false, \"\", 0], [\"raythis\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"sh0kerix\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴The MongolZ 1:1 NaVi | PGL Major Singapore 2026 Stage 2 | @m3wsu !бот\", 0], [\"bysl4m\", true, \"The MongolZ [1:1] NAVI | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 4 | @bySL4M @WorldEdit\", 0], [\"ravshann\", true, \"🔴ИНТЕРВЬЮ С ХИЛМИ ПОСЛЕ ТУРМЫ w/ @steel !тг !бб !yota\", 0], [\"t2x2\", true, \"༼ ºل͟º༼ ºل͟º( ͡° ͜ʖ ͡°)ºل͟º ༽ºل͟º ༽ | Тг: t.me/t2xtwitch\", 0], [\"gadjiev57\", true, \"МЫ В ТАЙЛАНДЕ ЕДЕМ НА Аттракционы😂\", 0], [\"cs2_paragon_ru\", true, \"[RU] The MongolZ [1:2] Natus Vincere | PGL Major Singapore 2026: Stage 2 | BO3 | @little_cs, @siberiancaster, @Roma_roo & @nastyamulla\", 0], [\"bratishkinoff\", true, \"🚨 Bratishkinoff получил перманентную блокировку\", 0], [\"melharucos\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"daxak\", false, \"\", 0], [\"dmitry_lixxx\", false, \"\", 0], [\"morphe_ya\", false, \"\", 0], [\"rostikfacekid\", false, \"\", 0], [\"blackufa\", false, \"\", 0], [\"stintik\", false, \"\", 0], [\"silvername\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"welovegames\", false, \"\", 0], [\"raythis\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"sh0kerix\", false, \"\", 0]]"
  },
  "clips": [
   {
