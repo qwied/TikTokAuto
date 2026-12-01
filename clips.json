@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T00:11:17Z",
+ "updated": "2026-12-01T00:11:40Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,25 +15,25 @@
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": true,
-    "viewers": 4917,
-    "title": "NASRAL 2026. День 1. НУ ЧЕ, ПОГНАЛИ !cock https://t.me/fakerstream"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "dawgonosik",
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
-    "live": true,
-    "viewers": 5064,
-    "title": "NASRAL ПОБЕДА"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "stray228",
     "display": "twitch.tv/stray228",
     "platform": "twitch",
-    "live": true,
-    "viewers": 3308,
-    "title": "УЧУ ИГРАТЬ НА МИДЕ,НАШЕЛ ИМБУ И ТАЩУ КАТКИ В СОЛО НА ХАЙП ПТС !tg !bb !wow !воппер"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "melharucos",
@@ -41,34 +41,26 @@
     "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "NASRAL 2026 - Ждем главное событие года"
-   },
-   {
-    "name": "keliencs",
-    "display": "twitch.tv/keliencs",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": "WW [1:0] AUNKERE | BO3 Grand-Final | CyberClash Season 3 Open Qualifier 2 | @m3wsu @hypetried @ryujincs1 @oz1k | !tg !fonbet"
+    "title": ""
    },
    {
     "name": "leva2k",
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
-    "live": true,
-    "viewers": 2257,
-    "title": "ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "blackrabbit342",
     "display": "twitch.tv/blackrabbit342",
     "platform": "twitch",
-    "live": true,
-    "viewers": 1130,
-    "title": "долгий гринд… !bb"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 1. НУ ЧЕ, ПОГНАЛИ !cock https://t.me/fakerstream\", 4925], [\"dawgonosik\", true, \"NASRAL ПОБЕДА\", 5075], [\"stray228\", true, \"УЧУ ИГРАТЬ НА МИДЕ,НАШЕЛ ИМБУ И ТАЩУ КАТКИ В СОЛО НА ХАЙП ПТС !tg !bb !wow !воппер\", 3300], [\"melharucos\", false, \"NASRAL 2026 - Ждем главное событие года\", 0], [\"keliencs\", false, \"WW [1:0] AUNKERE | BO3 Grand-Final | CyberClash Season 3 Open Qualifier 2 | @m3wsu @hypetried @ryujincs1 @oz1k | !tg !fonbet\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 16 | !tg !donate !winline !ggsel\", 2250], [\"blackrabbit342\", true, \"долгий гринд… !bb\", 1125]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"stray228\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"blackrabbit342\", false, \"\", 0]]"
  },
  "clips": [
   {
