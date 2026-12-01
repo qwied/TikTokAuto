@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T15:00:25Z",
+ "updated": "2026-12-01T15:00:40Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -71,57 +71,57 @@
     "name": "melharucos",
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ВТОРОЙ ДЕНЬ НАСРАЛА"
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock https://t.me/fakerstream"
    },
    {
     "name": "daxak",
     "display": "twitch.tv/daxak",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "6 игр до ранга.МЕЙН !фонбет !бусти !заказ!розыгрыш"
    },
    {
     "name": "dmitry_lixxx",
     "display": "twitch.tv/dmitry_lixxx",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "[MAJOR] The MongolZ [1:1] Natus Vincere | BO3 | PGL Major Singapore 2026 Stage 2 /w @Aunkere @overdrivezzz | !tg !winline !ЯО !ВТБ !avan"
    },
    {
     "name": "morphe_ya",
     "display": "twitch.tv/morphe_ya",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ВПЕРВИЕ ХОЛОУ НАЙТ (без гайдов!) ДЕНЬ ЧЕТЫРИ | !tg !winline !мышки !wb"
    },
    {
     "name": "rostikfacekid",
     "display": "twitch.tv/rostikfacekid",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "НОВЫЙ ГОД спокойный тактичный сосредоточенный😎😎😎газявыч+кирик"
    },
    {
     "name": "blackufa",
     "display": "twitch.tv/blackufa",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Точно предпоследний распоследний стрим по ЖТА"
    },
    {
     "name": "stintik",
@@ -196,7 +196,7 @@
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴The MongolZ 1:1 NaVi | PGL Major Singapore 2026 Stage 2 | @m3wsu !бот\", 0], [\"bysl4m\", true, \"The MongolZ [1:1] NAVI | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 4 | @bySL4M @WorldEdit\", 0], [\"ravshann\", true, \"🔴ИНТЕРВЬЮ С ХИЛМИ ПОСЛЕ ТУРМЫ w/ @steel !тг !бб !yota\", 0], [\"t2x2\", true, \"༼ ºل͟º༼ ºل͟º( ͡° ͜ʖ ͡°)ºل͟º ༽ºل͟º ༽ | Тг: t.me/t2xtwitch\", 0], [\"gadjiev57\", true, \"МЫ В ТАЙЛАНДЕ ЕДЕМ НА Аттракционы😂\", 0], [\"cs2_paragon_ru\", true, \"[RU] The MongolZ [1:2] Natus Vincere | PGL Major Singapore 2026: Stage 2 | BO3 | @little_cs, @siberiancaster, @Roma_roo & @nastyamulla\", 0], [\"bratishkinoff\", true, \"🚨 Bratishkinoff получил перманентную блокировку\", 0], [\"melharucos\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"daxak\", false, \"\", 0], [\"dmitry_lixxx\", false, \"\", 0], [\"morphe_ya\", false, \"\", 0], [\"rostikfacekid\", false, \"\", 0], [\"blackufa\", false, \"\", 0], [\"stintik\", false, \"\", 0], [\"silvername\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"welovegames\", false, \"\", 0], [\"raythis\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"sh0kerix\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴The MongolZ 1:1 NaVi | PGL Major Singapore 2026 Stage 2 | @m3wsu !бот\", 0], [\"bysl4m\", true, \"The MongolZ [1:1] NAVI | PGL Major Singapore 2026 Stage 2 | КРИВОЙ ЭФИР | Day 4 | @bySL4M @WorldEdit\", 0], [\"ravshann\", true, \"🔴ИНТЕРВЬЮ С ХИЛМИ ПОСЛЕ ТУРМЫ w/ @steel !тг !бб !yota\", 0], [\"t2x2\", true, \"༼ ºل͟º༼ ºل͟º( ͡° ͜ʖ ͡°)ºل͟º ༽ºل͟º ༽ | Тг: t.me/t2xtwitch\", 0], [\"gadjiev57\", true, \"МЫ В ТАЙЛАНДЕ ЕДЕМ НА Аттракционы😂\", 0], [\"cs2_paragon_ru\", true, \"[RU] The MongolZ [1:2] Natus Vincere | PGL Major Singapore 2026: Stage 2 | BO3 | @little_cs, @siberiancaster, @Roma_roo & @nastyamulla\", 0], [\"bratishkinoff\", true, \"🚨 Bratishkinoff получил перманентную блокировку\", 0], [\"melharucos\", true, \"ВТОРОЙ ДЕНЬ НАСРАЛА\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock https://t.me/fakerstream\", 0], [\"daxak\", true, \"6 игр до ранга.МЕЙН !фонбет !бусти !заказ!розыгрыш\", 0], [\"dmitry_lixxx\", true, \"[MAJOR] The MongolZ [1:1] Natus Vincere | BO3 | PGL Major Singapore 2026 Stage 2 /w @Aunkere @overdrivezzz | !tg !winline !ЯО !ВТБ !avan\", 0], [\"morphe_ya\", true, \"ВПЕРВИЕ ХОЛОУ НАЙТ (без гайдов!) ДЕНЬ ЧЕТЫРИ | !tg !winline !мышки !wb\", 0], [\"rostikfacekid\", true, \"НОВЫЙ ГОД спокойный тактичный сосредоточенный😎😎😎газявыч+кирик\", 0], [\"blackufa\", true, \"Точно предпоследний распоследний стрим по ЖТА\", 0], [\"stintik\", false, \"\", 0], [\"silvername\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"welovegames\", false, \"\", 0], [\"raythis\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"sh0kerix\", false, \"\", 0]]"
  },
  "clips": [
   {
