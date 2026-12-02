@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T19:41:18Z",
+ "updated": "2026-12-02T19:41:31Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,81 +15,81 @@
     "name": "leb1ga",
     "display": "twitch.tv/leb1ga",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "⚡️ХАЙПОВИЙ ВИПУСК КОХАННЯ!!!"
    },
    {
     "name": "n_masteroff",
     "display": "twitch.tv/n_masteroff",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Лучший друг Эльдара Джарахова объективно смотрит на ситуацию вокруг него // Слушать альбом: http://music.thefence.me/nmkit"
    },
    {
     "name": "ramzes",
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "PARIVISION [0:0] Team Lynx | DreamLeague S30: Group Stage | bo3 | \\w @icebergdoto !tg !win !ggsel"
    },
    {
     "name": "bratishkinoff",
     "display": "twitch.tv/bratishkinoff",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Я НАШЕЛ В ГТА 6 СИДЖЕЯ ИЗ GTA SA! ЭКСКЛЮЗИВ! I !пасхалки"
    },
    {
     "name": "dkincc",
     "display": "twitch.tv/dkincc",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Стрим для цветочных лохов"
    },
    {
     "name": "dota2_paragon_ru",
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Team Lynx [0:1] PARIVISION | DreamLeague S30: Group Stage | BO3 | @Maelstorm & @Grayne"
    },
    {
     "name": "r1fmabes2tipa",
     "display": "twitch.tv/r1fmabes2tipa",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "СМОТРИМ СОПРАНО 2 СЕЗОН! КРИСТОФЕР ЖИВИ!"
    },
    {
     "name": "mafanyaking",
     "display": "twitch.tv/mafanyaking",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "гэха / !тг !донат !предложка"
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream"
    },
    {
     "name": "dawgonosik",
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "NASRAL ПОРАЖЕНИЕ. Со мной воюет САТАНА"
    },
    {
     "name": "recrent",
@@ -180,7 +180,7 @@
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"leb1ga\", false, \"\", 0], [\"n_masteroff\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"dkincc\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0], [\"r1fmabes2tipa\", false, \"\", 0], [\"mafanyaking\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"recrent\", false, \"\", 0], [\"renatko\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"kopsteep\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"syslov171\", false, \"\", 0], [\"chopperinho\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"stray228\", false, \"\", 0], [\"amor_ed\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"leb1ga\", true, \"⚡️ХАЙПОВИЙ ВИПУСК КОХАННЯ!!!\", 0], [\"n_masteroff\", true, \"Лучший друг Эльдара Джарахова объективно смотрит на ситуацию вокруг него // Слушать альбом: http://music.thefence.me/nmkit\", 0], [\"ramzes\", true, \"PARIVISION [0:0] Team Lynx | DreamLeague S30: Group Stage | bo3 | \\\\w @icebergdoto !tg !win !ggsel\", 0], [\"bratishkinoff\", true, \"Я НАШЕЛ В ГТА 6 СИДЖЕЯ ИЗ GTA SA! ЭКСКЛЮЗИВ! I !пасхалки\", 0], [\"dkincc\", true, \"Стрим для цветочных лохов\", 0], [\"dota2_paragon_ru\", true, \"Team Lynx [0:1] PARIVISION | DreamLeague S30: Group Stage | BO3 | @Maelstorm & @Grayne\", 0], [\"r1fmabes2tipa\", true, \"СМОТРИМ СОПРАНО 2 СЕЗОН! КРИСТОФЕР ЖИВИ!\", 0], [\"mafanyaking\", true, \"гэха / !тг !донат !предложка\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream\", 0], [\"dawgonosik\", true, \"NASRAL ПОРАЖЕНИЕ. Со мной воюет САТАНА\", 0], [\"recrent\", false, \"\", 0], [\"renatko\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"kopsteep\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"syslov171\", false, \"\", 0], [\"chopperinho\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"stray228\", false, \"\", 0], [\"amor_ed\", false, \"\", 0]]"
  },
  "clips": [
   {
