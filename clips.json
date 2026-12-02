@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T14:07:34Z",
+ "updated": "2026-12-02T14:07:49Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,49 +15,49 @@
     "name": "strogo",
     "display": "twitch.tv/strogo",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "🔴FURIA 1:0 NIP | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот"
    },
    {
     "name": "bysl4m",
     "display": "twitch.tv/bysl4m",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "FURIA [1:0] NiP | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 1 | @bySL4M @WorldEdit @hooch"
    },
    {
     "name": "ramzes",
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Xtreme Gaming [1:1] Team Nemesis | DreamLeague S30: Group Stage | bo3 | \\w @afoninje  !tg !win !ggsel"
    },
    {
     "name": "t2x2",
     "display": "twitch.tv/t2x2",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "༼ ºل͟º༼ ºل͟º( ͡° ͜ʖ ͡°)ºل͟º ༽ºل͟º ༽ | Тг: t.me/t2xtwitch"
    },
    {
     "name": "deepins02",
     "display": "twitch.tv/deepins02",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "[YaC смотрим умности] | !tg"
    },
    {
     "name": "skywhywalker",
     "display": "twitch.tv/skywhywalker",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "🏆 Aurora [0:1] 1win | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet"
    },
    {
     "name": "melharucos",
@@ -220,7 +220,7 @@
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", false, \"\", 0], [\"bysl4m\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"t2x2\", false, \"\", 0], [\"deepins02\", false, \"\", 0], [\"skywhywalker\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"cs2_paragon_ru\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"yandex\", false, \"\", 0], [\"recrent\", false, \"\", 0], [\"dunduk\", false, \"\", 0], [\"daxak\", false, \"\", 0], [\"blackufa\", false, \"\", 0], [\"dmitry_lixxx\", false, \"\", 0], [\"rostikfacekid\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"stintik\", false, \"\", 0], [\"blindzonexgod\", false, \"\", 0], [\"raythis\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"keliencs\", false, \"\", 0], [\"followkudes\", false, \"\", 0], [\"ezpvp_lover\", false, \"\", 0], [\"hibako\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴FURIA 1:0 NIP | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот\", 0], [\"bysl4m\", true, \"FURIA [1:0] NiP | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 1 | @bySL4M @WorldEdit @hooch\", 0], [\"ramzes\", true, \"Xtreme Gaming [1:1] Team Nemesis | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje  !tg !win !ggsel\", 0], [\"t2x2\", true, \"༼ ºل͟º༼ ºل͟º( ͡° ͜ʖ ͡°)ºل͟º ༽ºل͟º ༽ | Тг: t.me/t2xtwitch\", 0], [\"deepins02\", true, \"[YaC смотрим умности] | !tg\", 0], [\"skywhywalker\", true, \"🏆 Aurora [0:1] 1win | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 0], [\"melharucos\", false, \"\", 0], [\"cs2_paragon_ru\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"yandex\", false, \"\", 0], [\"recrent\", false, \"\", 0], [\"dunduk\", false, \"\", 0], [\"daxak\", false, \"\", 0], [\"blackufa\", false, \"\", 0], [\"dmitry_lixxx\", false, \"\", 0], [\"rostikfacekid\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"stintik\", false, \"\", 0], [\"blindzonexgod\", false, \"\", 0], [\"raythis\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"keliencs\", false, \"\", 0], [\"followkudes\", false, \"\", 0], [\"ezpvp_lover\", false, \"\", 0], [\"hibako\", false, \"\", 0]]"
  },
  "clips": [
   {
