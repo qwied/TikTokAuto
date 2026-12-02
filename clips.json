@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:10:21Z",
+ "updated": "2026-12-02T18:11:21Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -167,20 +167,20 @@
     "name": "chopperinho",
     "display": "twitch.tv/chopperinho",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Разбираем демку MOUZ FUT | !bb !tg !yt"
    },
    {
     "name": "syslov171",
     "display": "twitch.tv/syslov171",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "легкий вечер"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"1w Team [1:1] Froglings | DreamLeague S30: Group Stage | bo3 | \\\\w @icebergdoto !tg !win !ggsel\", 0], [\"shadowkekw\", true, \"зАВОЗ ИГРА w/ @iceicell @evelone2004 @dmitry_lixxx 👉 тг !betboom !торнадо !РО !yota\", 0], [\"bratishkinoff\", true, \"Я НАШЕЛ В ГТА 6 СИДЖЕЯ ИЗ GTA SA! ЭКСКЛЮЗИВ! I !пасхалки\", 0], [\"dkincc\", true, \"Стрим для цветочных лохов\", 0], [\"mafanyaking\", true, \"ЗУМ ПРИКОЛЫ / !тг !донат !предложка\", 0], [\"dota2_paragon_ru\", true, \"GamerLegion [1:2] RISE | DreamLeague S30: Group Stage | BO3 | @Eiritel & @Blackarhangel\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream\", 0], [\"dawgonosik\", true, \"NASRAL ПОРАЖЕНИЕ. Со мной воюет САТАНА\", 0], [\"recrent\", true, \"[1440p] Апаем ранги в шедевре от VALVE | !pari !ggsel !tg !мерч\", 0], [\"dunduk\", false, \"\", 0], [\"5opka\", true, \"ЧИЛЛЮ В ГТА 6 // !донат !приватка !правила !funpay !тг\", 0], [\"melharucos\", true, \"ТРЕТИЙ ДЕНЬ НАСРАЛА\", 0], [\"daxak\", true, \"[NO DELAY] DreamLeague | OG 1:0 Team Tidebound | w/ @eccobladee2k !фонбет !ставка\", 0], [\"blackufa\", true, \"Ваш предпоследний СДВГ стрим по ЖТА\", 0], [\"leva2k\", true, \"АУК НА ВЕЩЬ | ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel\", 0], [\"praden\", true, \"Варкрафт 3 первое прохождение, NASRAL 2026, день 3\", 0], [\"ghostik\", true, \"NAVI vs жовта бляшанка (0-0) bo3 | Dreamleague Season 29\", 0], [\"amor_ed\", true, \"Здесь лучшее место для отдыха (БЕЗ ВОДЫ И ЛИШНИХ СЛОВ) !pl\", 0], [\"renatko\", true, \"🔴СМОТРИМ ВИДОС ЮРЫ ВОЛКОВА | !bb !tg\", 0], [\"chopperinho\", false, \"\", 0], [\"syslov171\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"1w Team [1:1] Froglings | DreamLeague S30: Group Stage | bo3 | \\\\w @icebergdoto !tg !win !ggsel\", 0], [\"shadowkekw\", true, \"зАВОЗ ИГРА w/ @iceicell @evelone2004 @dmitry_lixxx 👉 тг !betboom !торнадо !РО !yota\", 0], [\"bratishkinoff\", true, \"Я НАШЕЛ В ГТА 6 СИДЖЕЯ ИЗ GTA SA! ЭКСКЛЮЗИВ! I !пасхалки\", 0], [\"dkincc\", true, \"Стрим для цветочных лохов\", 0], [\"mafanyaking\", true, \"ЗУМ ПРИКОЛЫ / !тг !донат !предложка\", 0], [\"dota2_paragon_ru\", true, \"GamerLegion [1:2] RISE | DreamLeague S30: Group Stage | BO3 | @Eiritel & @Blackarhangel\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream\", 0], [\"dawgonosik\", true, \"NASRAL ПОРАЖЕНИЕ. Со мной воюет САТАНА\", 0], [\"recrent\", true, \"[1440p] Апаем ранги в шедевре от VALVE | !pari !ggsel !tg !мерч\", 0], [\"dunduk\", false, \"\", 0], [\"5opka\", true, \"ЧИЛЛЮ В ГТА 6 // !донат !приватка !правила !funpay !тг\", 0], [\"melharucos\", true, \"ТРЕТИЙ ДЕНЬ НАСРАЛА\", 0], [\"daxak\", true, \"[NO DELAY] DreamLeague | OG 1:0 Team Tidebound | w/ @eccobladee2k !фонбет !ставка\", 0], [\"blackufa\", true, \"Ваш предпоследний СДВГ стрим по ЖТА\", 0], [\"leva2k\", true, \"АУК НА ВЕЩЬ | ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel\", 0], [\"praden\", true, \"Варкрафт 3 первое прохождение, NASRAL 2026, день 3\", 0], [\"ghostik\", true, \"NAVI vs жовта бляшанка (0-0) bo3 | Dreamleague Season 29\", 0], [\"amor_ed\", true, \"Здесь лучшее место для отдыха (БЕЗ ВОДЫ И ЛИШНИХ СЛОВ) !pl\", 0], [\"renatko\", true, \"🔴СМОТРИМ ВИДОС ЮРЫ ВОЛКОВА | !bb !tg\", 0], [\"chopperinho\", true, \"Разбираем демку MOUZ FUT | !bb !tg !yt\", 0], [\"syslov171\", true, \"легкий вечер\", 0]]"
  },
  "clips": [
   {
