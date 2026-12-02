@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T15:03:28Z",
+ "updated": "2026-12-02T15:03:43Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -79,81 +79,81 @@
     "name": "recrent",
     "display": "twitch.tv/recrent",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "[1440p] БОЛЬШОЕ ОБНОВЛЕНИЕ. НОВОЕ ОРУЖИЕ + РЕЖИМ с Саней Головиным | !pari !ggsel !tg !мерч"
    },
    {
     "name": "melharucos",
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ТРЕТИЙ ДЕНЬ НАСРАЛА"
    },
    {
     "name": "dunduk",
     "display": "twitch.tv/dunduk",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "насрал день 3"
    },
    {
     "name": "dawgonosik",
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "NASRAL ПОРАЖЕНИЕ. Со мной воюет САТАНА"
    },
    {
     "name": "daxak",
     "display": "twitch.tv/daxak",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "[NO DELAY] DreamLeague | Yandex 1:0 HULIGANI | w/ @eccobladee2k !фонбет !ставка"
    },
    {
     "name": "blackufa",
     "display": "twitch.tv/blackufa",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Ваш предпоследний СДВГ стрим по ЖТА"
    },
    {
     "name": "dmitry_lixxx",
     "display": "twitch.tv/dmitry_lixxx",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "[MAJOR] FURIA [1:0] NIP | BO3 | PGL Major Singapore 2026 Stage 3 w/ @Aunkere | !tg !winline !ЯО !ВТБ !avan"
    },
    {
     "name": "praden",
     "display": "twitch.tv/praden",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Варкрафт 3 первое прохождение, NASRAL 2026, день 3"
    },
    {
     "name": "leva2k",
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel"
    },
    {
     "name": "raythis",
     "display": "twitch.tv/raythis",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "БОЛЬШИЕ Правки БАЛАНСА! Пуш Р9 на ЭНХ ШАМАНЕ! WoW Forever! Новый WoW ● РЭЙВИС"
    },
    {
     "name": "stintik",
@@ -188,7 +188,7 @@
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴FURIA 1:0 NIP | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот\", 0], [\"ramzes\", true, \"1w Team [0:0] Froglings | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @vtunedota !tg !win !ggsel\", 0], [\"bysl4m\", true, \"FURIA [1:0] NiP | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 1 | @bySL4M @WorldEdit @hooch\", 0], [\"t2x2\", true, \"༼ ºل͟º༼ ºل͟º( ͡° ͜ʖ ͡°)ºل͟º ༽ºل͟º ༽ | Тг: t.me/t2xtwitch\", 0], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг\", 0], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | FURIA [1:0] Ninjas in Pyjamas | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @siberiancaster & @Roma_roo\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream\", 0], [\"bratishkinoff\", true, \"🚨 YAC 2026 // ЧТО ПОКАЖУТ НОВОГО  // ПОСЛЕ ИДЕМ В ГТА 6\", 0], [\"recrent\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"dunduk\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"daxak\", false, \"\", 0], [\"blackufa\", false, \"\", 0], [\"dmitry_lixxx\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"raythis\", false, \"\", 0], [\"stintik\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"followkudes\", false, \"\", 0], [\"ezpvp_lover\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴FURIA 1:0 NIP | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот\", 0], [\"ramzes\", true, \"1w Team [0:0] Froglings | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @vtunedota !tg !win !ggsel\", 0], [\"bysl4m\", true, \"FURIA [1:0] NiP | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 1 | @bySL4M @WorldEdit @hooch\", 0], [\"t2x2\", true, \"༼ ºل͟º༼ ºل͟º( ͡° ͜ʖ ͡°)ºل͟º ༽ºل͟º ༽ | Тг: t.me/t2xtwitch\", 0], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг\", 0], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | FURIA [1:0] Ninjas in Pyjamas | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @siberiancaster & @Roma_roo\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream\", 0], [\"bratishkinoff\", true, \"🚨 YAC 2026 // ЧТО ПОКАЖУТ НОВОГО  // ПОСЛЕ ИДЕМ В ГТА 6\", 0], [\"recrent\", true, \"[1440p] БОЛЬШОЕ ОБНОВЛЕНИЕ. НОВОЕ ОРУЖИЕ + РЕЖИМ с Саней Головиным | !pari !ggsel !tg !мерч\", 0], [\"melharucos\", true, \"ТРЕТИЙ ДЕНЬ НАСРАЛА\", 0], [\"dunduk\", true, \"насрал день 3\", 0], [\"dawgonosik\", true, \"NASRAL ПОРАЖЕНИЕ. Со мной воюет САТАНА\", 0], [\"daxak\", true, \"[NO DELAY] DreamLeague | Yandex 1:0 HULIGANI | w/ @eccobladee2k !фонбет !ставка\", 0], [\"blackufa\", true, \"Ваш предпоследний СДВГ стрим по ЖТА\", 0], [\"dmitry_lixxx\", true, \"[MAJOR] FURIA [1:0] NIP | BO3 | PGL Major Singapore 2026 Stage 3 w/ @Aunkere | !tg !winline !ЯО !ВТБ !avan\", 0], [\"praden\", true, \"Варкрафт 3 первое прохождение, NASRAL 2026, день 3\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel\", 0], [\"raythis\", true, \"БОЛЬШИЕ Правки БАЛАНСА! Пуш Р9 на ЭНХ ШАМАНЕ! WoW Forever! Новый WoW ● РЭЙВИС\", 0], [\"stintik\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"followkudes\", false, \"\", 0], [\"ezpvp_lover\", false, \"\", 0]]"
  },
  "clips": [
   {
