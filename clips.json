@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:27:46Z",
+ "updated": "2026-12-02T22:28:01Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,76 +15,76 @@
     "name": "bratishkinoff",
     "display": "twitch.tv/bratishkinoff",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 11411,
+    "title": "Я НАШЕЛ В ГТА 6 СИДЖЕЯ ИЗ GTA SA! ЭКСКЛЮЗИВ! I !пасхалки"
    },
    {
     "name": "lizok_ssk",
     "display": "twitch.tv/lizok_ssk",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 6901,
+    "title": "ТРАЙХАРД  10К ММР, 139IQ PLAY, МИКРО МАКРО ИНТЕЛЛЕКТ"
    },
    {
     "name": "dawgonosik",
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 6148,
+    "title": "NASRAL ПОРАЖЕНИЕ. Со мной воюет САТАНА"
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 6128,
+    "title": "NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream"
    },
    {
     "name": "stray228",
     "display": "twitch.tv/stray228",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 4058,
+    "title": "Скорбим по Ворнеру Баферу, мид игрок !tg !bb !wow !воппер"
    },
    {
     "name": "leva2k",
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 2251,
+    "title": "ПОТЕМКИ ЧАСТЬ 2 НАЧАЛО В 01:00 | ИЗОЛ ДЕНЬ 17 | !tg !donate !winline !ggsel"
    },
    {
     "name": "syslov171",
     "display": "twitch.tv/syslov171",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 1889,
+    "title": "КАРТАЦИОН ВОКРУГ ХОДЫНКИ (37 кругов)"
    },
    {
     "name": "kopsteep",
     "display": "twitch.tv/kopsteep",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 1574,
+    "title": "кринж, неприятные шутки, оскорбления !tg !bot"
    },
    {
     "name": "chopperinho",
     "display": "twitch.tv/chopperinho",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 551,
+    "title": "Какой-то день прохождения Тёмных Душ Три | !bb !tg !yt"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"lizok_ssk\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"stray228\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"syslov171\", false, \"\", 0], [\"kopsteep\", false, \"\", 0], [\"chopperinho\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"bratishkinoff\", true, \"Я НАШЕЛ В ГТА 6 СИДЖЕЯ ИЗ GTA SA! ЭКСКЛЮЗИВ! I !пасхалки\", 11400], [\"lizok_ssk\", true, \"ТРАЙХАРД  10К ММР, 139IQ PLAY, МИКРО МАКРО ИНТЕЛЛЕКТ\", 6900], [\"dawgonosik\", true, \"NASRAL ПОРАЖЕНИЕ. Со мной воюет САТАНА\", 6150], [\"mistafaker\", true, \"NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream\", 6125], [\"stray228\", true, \"Скорбим по Ворнеру Баферу, мид игрок !tg !bb !wow !воппер\", 4050], [\"leva2k\", true, \"ПОТЕМКИ ЧАСТЬ 2 НАЧАЛО В 01:00 | ИЗОЛ ДЕНЬ 17 | !tg !donate !winline !ggsel\", 2250], [\"syslov171\", true, \"КАРТАЦИОН ВОКРУГ ХОДЫНКИ (37 кругов)\", 1900], [\"kopsteep\", true, \"кринж, неприятные шутки, оскорбления !tg !bot\", 1575], [\"chopperinho\", true, \"Какой-то день прохождения Тёмных Душ Три | !bb !tg !yt\", 550]]"
  },
  "clips": [
   {
