@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:12:13Z",
+ "updated": "2026-12-02T05:12:30Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -76,15 +76,15 @@
     "title": "BETBOOM [1:0] Nemiga | PGL Major Singapore 2026 | !tg !fonbet"
    },
    {
-    "name": "cs2_paragon_ru",
-    "display": "twitch.tv/cs2_paragon_ru",
+    "name": "vovapain",
+    "display": "twitch.tv/vovapain",
     "platform": "twitch",
-    "live": true,
-    "viewers": 3983,
-    "title": "[RU] REDZONE | BB TEAM [1:0] Nemiga Gaming | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @Lampaaa & @cybercracken"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴Falcons 0:0 100 Thieves | PGL Major Singapore 2026 Stage 3 | !бот\", 21250], [\"bysl4m\", true, \"Falcons [1:0] 100 Thieves | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 1 | @FANAT_ROCKA @xryst_t\", 8275], [\"skywhywalker\", true, \"🏆 Falcons [1:0] 100 Thieves | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 5625], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream\", 2425], [\"dmitry_lixxx\", true, \"[MAJOR] BB [1:0] NEMIGA | BO3 | PGL Major Singapore 2026 Stage 3 | !tg !winline !ЯО !ВТБ !avan\", 2325], [\"dunduk\", true, \"насрал день 3\", 3200], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel\", 700], [\"keliencs\", true, \"BETBOOM [1:0] Nemiga | PGL Major Singapore 2026 | !tg !fonbet\", 700], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | BB TEAM [1:0] Nemiga Gaming | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @Lampaaa & @cybercracken\", 3975]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴Falcons 0:0 100 Thieves | PGL Major Singapore 2026 Stage 3 | !бот\", 21250], [\"bysl4m\", true, \"Falcons [1:0] 100 Thieves | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 1 | @FANAT_ROCKA @xryst_t\", 8275], [\"skywhywalker\", true, \"🏆 Falcons [1:0] 100 Thieves | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 5625], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream\", 2425], [\"dmitry_lixxx\", true, \"[MAJOR] BB [1:0] NEMIGA | BO3 | PGL Major Singapore 2026 Stage 3 | !tg !winline !ЯО !ВТБ !avan\", 2325], [\"dunduk\", true, \"насрал день 3\", 3200], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel\", 700], [\"keliencs\", true, \"BETBOOM [1:0] Nemiga | PGL Major Singapore 2026 | !tg !fonbet\", 700], [\"vovapain\", false, \"\", 0]]"
  },
  "clips": [
   {
