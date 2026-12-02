@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:12:47Z",
+ "updated": "2026-12-02T22:27:46Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -12,72 +12,40 @@
     "title": ""
    },
    {
-    "name": "leb1ga",
-    "display": "twitch.tv/leb1ga",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": "⚡️ХАЙПОВИЙ ВИПУСК КОХАННЯ!!!"
-   },
-   {
     "name": "bratishkinoff",
     "display": "twitch.tv/bratishkinoff",
     "platform": "twitch",
-    "live": true,
-    "viewers": 11544,
-    "title": "Я НАШЕЛ В ГТА 6 СИДЖЕЯ ИЗ GTA SA! ЭКСКЛЮЗИВ! I !пасхалки"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
-    "name": "ramzes",
-    "display": "twitch.tv/ramzes",
+    "name": "lizok_ssk",
+    "display": "twitch.tv/lizok_ssk",
     "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "Aurora Gaming [1:1] PlayTime | DreamLeague S30: Group Stage | bo3 | \\w @icebergdoto !tg !win !ggsel"
-   },
-   {
-    "name": "mistafaker",
-    "display": "twitch.tv/mistafaker",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 6416,
-    "title": "NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream"
+    "title": ""
    },
    {
     "name": "dawgonosik",
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
-    "live": true,
-    "viewers": 6656,
-    "title": "NASRAL ПОРАЖЕНИЕ. Со мной воюет САТАНА"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
-    "name": "melharucos",
-    "display": "twitch.tv/melharucos",
+    "name": "mistafaker",
+    "display": "twitch.tv/mistafaker",
     "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "ТРЕТИЙ ДЕНЬ НАСРАЛА"
-   },
-   {
-    "name": "recrent",
-    "display": "twitch.tv/recrent",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": "[1440p] 3200 монстр набирает пиковую форму | !pari !ggsel !tg !мерч"
+    "title": ""
    },
    {
     "name": "stray228",
     "display": "twitch.tv/stray228",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 3986,
-    "title": "Скорбим по Ворнеру Баферу, мид игрок !tg !bb !wow !воппер"
-   },
-   {
-    "name": "mafanyaking",
-    "display": "twitch.tv/mafanyaking",
     "platform": "twitch",
     "live": false,
     "viewers": 0,
@@ -87,52 +55,36 @@
     "name": "leva2k",
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
-    "live": true,
-    "viewers": 2239,
-    "title": "ПОТЕМКИ ЧАСТЬ 2 НАЧАЛО В 01:00 | ИЗОЛ ДЕНЬ 17 | !tg !donate !winline !ggsel"
-   },
-   {
-    "name": "kopsteep",
-    "display": "twitch.tv/kopsteep",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 1638,
-    "title": "кринж, неприятные шутки, оскорбления !tg !bot"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "syslov171",
     "display": "twitch.tv/syslov171",
     "platform": "twitch",
-    "live": true,
-    "viewers": 1675,
-    "title": "КАРТАЦИОН ВОКРУГ ХОДЫНКИ (37 кругов)"
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "kopsteep",
+    "display": "twitch.tv/kopsteep",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "chopperinho",
     "display": "twitch.tv/chopperinho",
     "platform": "twitch",
-    "live": true,
-    "viewers": 609,
-    "title": "Какой-то день прохождения Тёмных Душ Три | !bb !tg !yt"
-   },
-   {
-    "name": "ghostik",
-    "display": "twitch.tv/ghostik",
-    "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "🫪Вперше ПРОХОДЖУ Elden Ring ГОЛЯКА 🫪тільки з катаною 🫪"
-   },
-   {
-    "name": "lizok_ssk",
-    "display": "twitch.tv/lizok_ssk",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "ТРАЙХАРД  10К ММР, 139IQ PLAY, МИКРО МАКРО ИНТЕЛЛЕКТ"
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"leb1ga\", false, \"⚡️ХАЙПОВИЙ ВИПУСК КОХАННЯ!!!\", 0], [\"bratishkinoff\", true, \"Я НАШЕЛ В ГТА 6 СИДЖЕЯ ИЗ GTA SA! ЭКСКЛЮЗИВ! I !пасхалки\", 11550], [\"ramzes\", false, \"Aurora Gaming [1:1] PlayTime | DreamLeague S30: Group Stage | bo3 | \\\\w @icebergdoto !tg !win !ggsel\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream\", 6425], [\"dawgonosik\", true, \"NASRAL ПОРАЖЕНИЕ. Со мной воюет САТАНА\", 6650], [\"melharucos\", false, \"ТРЕТИЙ ДЕНЬ НАСРАЛА\", 0], [\"recrent\", false, \"[1440p] 3200 монстр набирает пиковую форму | !pari !ggsel !tg !мерч\", 0], [\"stray228\", true, \"Скорбим по Ворнеру Баферу, мид игрок !tg !bb !wow !воппер\", 3975], [\"mafanyaking\", false, \"\", 0], [\"leva2k\", true, \"ПОТЕМКИ ЧАСТЬ 2 НАЧАЛО В 01:00 | ИЗОЛ ДЕНЬ 17 | !tg !donate !winline !ggsel\", 2250], [\"kopsteep\", true, \"кринж, неприятные шутки, оскорбления !tg !bot\", 1650], [\"syslov171\", true, \"КАРТАЦИОН ВОКРУГ ХОДЫНКИ (37 кругов)\", 1675], [\"chopperinho\", true, \"Какой-то день прохождения Тёмных Душ Три | !bb !tg !yt\", 600], [\"ghostik\", false, \"🫪Вперше ПРОХОДЖУ Elden Ring ГОЛЯКА 🫪тільки з катаною 🫪\", 0], [\"lizok_ssk\", true, \"ТРАЙХАРД  10К ММР, 139IQ PLAY, МИКРО МАКРО ИНТЕЛЛЕКТ\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"lizok_ssk\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"stray228\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"syslov171\", false, \"\", 0], [\"kopsteep\", false, \"\", 0], [\"chopperinho\", false, \"\", 0]]"
  },
  "clips": [
   {
