@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T03:41:31Z",
+ "updated": "2026-12-02T03:41:44Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -31,12 +31,12 @@
     "name": "dmitry_lixxx",
     "display": "twitch.tv/dmitry_lixxx",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 1428,
+    "title": "[MAJOR] BB [0:0] NEMIGA | BO3 | PGL Major Singapore 2026 Stage 3  | !tg !winline !ЯО !ВТБ !avan"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream\", 3000], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel\", 1075], [\"dmitry_lixxx\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream\", 3000], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel\", 1075], [\"dmitry_lixxx\", true, \"[MAJOR] BB [0:0] NEMIGA | BO3 | PGL Major Singapore 2026 Stage 3  | !tg !winline !ЯО !ВТБ !avan\", 1425]]"
  },
  "clips": [
   {
