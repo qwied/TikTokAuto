@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T04:26:13Z",
+ "updated": "2026-12-02T04:27:01Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -20,14 +20,6 @@
     "title": "NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream"
    },
    {
-    "name": "dmitry_lixxx",
-    "display": "twitch.tv/dmitry_lixxx",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 2834,
-    "title": "[MAJOR] BB [0:0] NEMIGA | BO3 | PGL Major Singapore 2026 Stage 3  | !tg !winline !ЯО !ВТБ !avan"
-   },
-   {
     "name": "leva2k",
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
@@ -44,12 +36,28 @@
     "title": "🔴Falcons 0:0 100 Thieves | PGL Major Singapore 2026 Stage 3 | !бот"
    },
    {
+    "name": "bysl4m",
+    "display": "twitch.tv/bysl4m",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 6645,
+    "title": "Falcons [0:0] 100 Thieves | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 1 | @FANAT_ROCKA @xryst_t"
+   },
+   {
     "name": "skywhywalker",
     "display": "twitch.tv/skywhywalker",
     "platform": "twitch",
     "live": true,
     "viewers": 5073,
     "title": "🏆 Falcons [0:0] 100 Thieves | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet"
+   },
+   {
+    "name": "dmitry_lixxx",
+    "display": "twitch.tv/dmitry_lixxx",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 2834,
+    "title": "[MAJOR] BB [0:0] NEMIGA | BO3 | PGL Major Singapore 2026 Stage 3  | !tg !winline !ЯО !ВТБ !avan"
    },
    {
     "name": "dunduk",
@@ -60,14 +68,6 @@
     "title": "насрал день 3"
    },
    {
-    "name": "bysl4m",
-    "display": "twitch.tv/bysl4m",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 6645,
-    "title": "Falcons [0:0] 100 Thieves | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 1 | @FANAT_ROCKA @xryst_t"
-   },
-   {
     "name": "keliencs",
     "display": "twitch.tv/keliencs",
     "platform": "twitch",
@@ -76,7 +76,7 @@
     "title": "BETBOOM [0:0] Nemiga | PGL Major Singapore 2026 | !tg !fonbet"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream\", 2525], [\"dmitry_lixxx\", true, \"[MAJOR] BB [0:0] NEMIGA | BO3 | PGL Major Singapore 2026 Stage 3  | !tg !winline !ЯО !ВТБ !avan\", 2825], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel\", 850], [\"strogo\", true, \"🔴Falcons 0:0 100 Thieves | PGL Major Singapore 2026 Stage 3 | !бот\", 22425], [\"skywhywalker\", true, \"🏆 Falcons [0:0] 100 Thieves | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 5075], [\"dunduk\", true, \"насрал день 3\", 1975], [\"bysl4m\", true, \"Falcons [0:0] 100 Thieves | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 1 | @FANAT_ROCKA @xryst_t\", 6650], [\"keliencs\", true, \"BETBOOM [0:0] Nemiga | PGL Major Singapore 2026 | !tg !fonbet\", 925]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream\", 2525], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel\", 850], [\"strogo\", true, \"🔴Falcons 0:0 100 Thieves | PGL Major Singapore 2026 Stage 3 | !бот\", 22425], [\"bysl4m\", true, \"Falcons [0:0] 100 Thieves | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 1 | @FANAT_ROCKA @xryst_t\", 6650], [\"skywhywalker\", true, \"🏆 Falcons [0:0] 100 Thieves | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 5075], [\"dmitry_lixxx\", true, \"[MAJOR] BB [0:0] NEMIGA | BO3 | PGL Major Singapore 2026 Stage 3  | !tg !winline !ЯО !ВТБ !avan\", 2825], [\"dunduk\", true, \"насрал день 3\", 1975], [\"keliencs\", true, \"BETBOOM [0:0] Nemiga | PGL Major Singapore 2026 | !tg !fonbet\", 925]]"
  },
  "clips": [
   {
