@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T06:13:12Z",
+ "updated": "2026-12-02T06:13:29Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -36,14 +36,6 @@
     "title": "🏆 Falcons [1:1] 100 Thieves | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet"
    },
    {
-    "name": "dunduk",
-    "display": "twitch.tv/dunduk",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 3180,
-    "title": "насрал день 3"
-   },
-   {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
@@ -60,12 +52,12 @@
     "title": "[MAJOR] BB [1:1] NEMIGA | BO3 | PGL Major Singapore 2026 Stage 3 | !tg !winline !ЯО !ВТБ !avan"
    },
    {
-    "name": "keliencs",
-    "display": "twitch.tv/keliencs",
+    "name": "dunduk",
+    "display": "twitch.tv/dunduk",
     "platform": "twitch",
     "live": true,
-    "viewers": 732,
-    "title": "BETBOOM [1:1] Nemiga | PGL Major Singapore 2026 | !tg !fonbet"
+    "viewers": 3180,
+    "title": "насрал день 3"
    },
    {
     "name": "leva2k",
@@ -76,12 +68,12 @@
     "title": "ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel"
    },
    {
-    "name": "vovapain",
-    "display": "twitch.tv/vovapain",
+    "name": "keliencs",
+    "display": "twitch.tv/keliencs",
     "platform": "twitch",
     "live": true,
-    "viewers": 967,
-    "title": "🔴 НЮХАО 👃 | !tg !bb !бк !лига"
+    "viewers": 732,
+    "title": "BETBOOM [1:1] Nemiga | PGL Major Singapore 2026 | !tg !fonbet"
    },
    {
     "name": "cs2_paragon_ru",
@@ -90,9 +82,17 @@
     "live": true,
     "viewers": 4342,
     "title": "[RU] REDZONE | BB TEAM [1:1] Nemiga Gaming | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @Lampaaa & @cybercracken"
+   },
+   {
+    "name": "vovapain",
+    "display": "twitch.tv/vovapain",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 967,
+    "title": "🔴 НЮХАО 👃 | !tg !bb !бк !лига"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴Falcons 1:1 100 Thieves | PGL Major Singapore 2026 Stage 3 | !бот\", 22750], [\"bysl4m\", true, \"Falcons [1:1] 100 Thieves | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 1 | @FANAT_ROCKA @xryst_t\", 8125], [\"skywhywalker\", true, \"🏆 Falcons [1:1] 100 Thieves | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 6575], [\"dunduk\", true, \"насрал день 3\", 3175], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream\", 2400], [\"dmitry_lixxx\", true, \"[MAJOR] BB [1:1] NEMIGA | BO3 | PGL Major Singapore 2026 Stage 3 | !tg !winline !ЯО !ВТБ !avan\", 3025], [\"keliencs\", true, \"BETBOOM [1:1] Nemiga | PGL Major Singapore 2026 | !tg !fonbet\", 725], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel\", 625], [\"vovapain\", true, \"🔴 НЮХАО 👃 | !tg !bb !бк !лига\", 975], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | BB TEAM [1:1] Nemiga Gaming | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @Lampaaa & @cybercracken\", 4350]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴Falcons 1:1 100 Thieves | PGL Major Singapore 2026 Stage 3 | !бот\", 22750], [\"bysl4m\", true, \"Falcons [1:1] 100 Thieves | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 1 | @FANAT_ROCKA @xryst_t\", 8125], [\"skywhywalker\", true, \"🏆 Falcons [1:1] 100 Thieves | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 6575], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream\", 2400], [\"dmitry_lixxx\", true, \"[MAJOR] BB [1:1] NEMIGA | BO3 | PGL Major Singapore 2026 Stage 3 | !tg !winline !ЯО !ВТБ !avan\", 3025], [\"dunduk\", true, \"насрал день 3\", 3175], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel\", 625], [\"keliencs\", true, \"BETBOOM [1:1] Nemiga | PGL Major Singapore 2026 | !tg !fonbet\", 725], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | BB TEAM [1:1] Nemiga Gaming | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @Lampaaa & @cybercracken\", 4350], [\"vovapain\", true, \"🔴 НЮХАО 👃 | !tg !bb !бк !лига\", 975]]"
  },
  "clips": [
   {
