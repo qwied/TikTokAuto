@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:36:47Z",
+ "updated": "2026-12-02T20:37:02Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,65 +15,65 @@
     "name": "leb1ga",
     "display": "twitch.tv/leb1ga",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "⚡️ХАЙПОВИЙ ВИПУСК КОХАННЯ!!!"
    },
    {
     "name": "ramzes",
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Aurora Gaming [0:0] PlayTime | DreamLeague S30: Group Stage | bo3 | \\w @icebergdoto !tg !win !ggsel"
    },
    {
     "name": "bratishkinoff",
     "display": "twitch.tv/bratishkinoff",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Я НАШЕЛ В ГТА 6 СИДЖЕЯ ИЗ GTA SA! ЭКСКЛЮЗИВ! I !пасхалки"
    },
    {
     "name": "dkincc",
     "display": "twitch.tv/dkincc",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Стрим для цветочных лохов"
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream"
    },
    {
     "name": "dawgonosik",
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "NASRAL ПОРАЖЕНИЕ. Со мной воюет САТАНА"
    },
    {
     "name": "recrent",
     "display": "twitch.tv/recrent",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "[1440p] 3200 монстр набирает пиковую форму | !pari !ggsel !tg !мерч"
    },
    {
     "name": "stray228",
     "display": "twitch.tv/stray228",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Скорбим по Ворнеру Баферу, мид игрок !tg !bb !wow !воппер"
    },
    {
     "name": "kopsteep",
@@ -156,7 +156,7 @@
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"leb1ga\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"dkincc\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"recrent\", false, \"\", 0], [\"stray228\", false, \"\", 0], [\"kopsteep\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"mafanyaking\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"syslov171\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"chopperinho\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"raze_iam\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"leb1ga\", true, \"⚡️ХАЙПОВИЙ ВИПУСК КОХАННЯ!!!\", 0], [\"ramzes\", true, \"Aurora Gaming [0:0] PlayTime | DreamLeague S30: Group Stage | bo3 | \\\\w @icebergdoto !tg !win !ggsel\", 0], [\"bratishkinoff\", true, \"Я НАШЕЛ В ГТА 6 СИДЖЕЯ ИЗ GTA SA! ЭКСКЛЮЗИВ! I !пасхалки\", 0], [\"dkincc\", true, \"Стрим для цветочных лохов\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream\", 0], [\"dawgonosik\", true, \"NASRAL ПОРАЖЕНИЕ. Со мной воюет САТАНА\", 0], [\"recrent\", true, \"[1440p] 3200 монстр набирает пиковую форму | !pari !ggsel !tg !мерч\", 0], [\"stray228\", true, \"Скорбим по Ворнеру Баферу, мид игрок !tg !bb !wow !воппер\", 0], [\"kopsteep\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"mafanyaking\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"syslov171\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"chopperinho\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"raze_iam\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0]]"
  },
  "clips": [
   {
