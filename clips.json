@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T01:36:20Z",
+ "updated": "2026-12-02T01:37:15Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -47,6 +47,52 @@
   "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream\", 3775], [\"dawgonosik\", false, \"NASRAL ПОРАЖЕНИЕ\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel\", 1750], [\"egxrdemxn\", true, \"𝓜𝓻. 𝓜𝓘𝓵𝓵𝓮𝓻 #на_гриндухе !tg\", 27250]]"
  },
  "clips": [
+  {
+   "id": "2026-12-02_01-32-00_mistafaker",
+   "file": "2026-12-02_01-32-00_mistafaker.mp4",
+   "url": "https://github.com/qwied/TikTokAuto/releases/download/clips-2026-12-02/2026-12-02_01-32-00_mistafaker.mp4",
+   "preview": "https://qwied.github.io/TikTokAuto/preview/2026-12-02_01-32-00_mistafaker.mp4",
+   "raw": "",
+   "thumb": "data:image/jpeg;base64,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",
+   "size": 51407609,
+   "duration": 68.7,
+   "channel": "mistafaker",
+   "display": "twitch.tv/mistafaker",
+   "platform": "twitch",
+   "title": "NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream",
+   "score": 98.0,
+   "hashtags": [
+    "#mistafaker",
+    "#twitch",
+    "#рек",
+    "#рекомендации",
+    "#fyp",
+    "#foryou",
+    "#viral",
+    "#прикол",
+    "#смешно",
+    "#хайп",
+    "#стрим",
+    "#клипы",
+    "#стример"
+   ],
+   "caption": "«Дневесной, может быть раним летом Я люблю слушать песни и костраню хэкдым Но нельзя» — twitch.tv/mistafaker",
+   "subs": {
+    "lang": "ru",
+    "words": 79,
+    "aligned": true,
+    "speech_pct": 92,
+    "ok": true,
+    "hook": "Дневесной, может быть раним летом Я люблю слушать песни и костраню хэкдым Но нельзя",
+    "peakcut": true,
+    "laugh_pct": 0,
+    "laugh_peak": 0.0
+   },
+   "src": "",
+   "start": 0,
+   "created": 1796175391,
+   "gh": true
+  },
   {
    "id": "2026-12-02_01-23-56_mistafaker",
    "file": "2026-12-02_01-23-56_mistafaker.mp4",
