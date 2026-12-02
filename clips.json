@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T09:29:54Z",
+ "updated": "2026-12-02T09:30:08Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,73 +15,73 @@
     "name": "strogo",
     "display": "twitch.tv/strogo",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "🔴Vitality 0:0 G2 | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот"
    },
    {
     "name": "bysl4m",
     "display": "twitch.tv/bysl4m",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Vitality [0:0] G2 | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 1 | @bySL4M @WorldEdit @chopperinho"
    },
    {
     "name": "egxrdemxn",
     "display": "twitch.tv/egxrdemxn",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "𝓜𝓻. 𝓜𝓘𝓵𝓵𝓮𝓻 #на_гриндухе !tg"
    },
    {
     "name": "skywhywalker",
     "display": "twitch.tv/skywhywalker",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "🏆 Vitality [0:0] G2 | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet"
    },
    {
     "name": "cs2_paragon_ru",
     "display": "twitch.tv/cs2_paragon_ru",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "[RU] REDZONE | Team Vitality [0:0] G2 Esports | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @siberiancaster & @Roma_roo"
    },
    {
     "name": "dunduk",
     "display": "twitch.tv/dunduk",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "насрал день 3"
    },
    {
     "name": "melharucos",
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ТРЕТИЙ ДЕНЬ НАСРАЛА"
    },
    {
     "name": "dmitry_lixxx",
     "display": "twitch.tv/dmitry_lixxx",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "[MAJOR] Legacy [0:0] NAVI | BO3 | PGL Major Singapore 2026 Stage 3 w/ @Aunkere @degst3r | !tg !winline !ЯО !ВТБ !avan"
    },
    {
     "name": "praden",
     "display": "twitch.tv/praden",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Варкрафт 3 первое прохождение, NASRAL 2026, день 3"
    },
    {
     "name": "mistafaker",
@@ -156,7 +156,7 @@
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", false, \"\", 0], [\"bysl4m\", false, \"\", 0], [\"egxrdemxn\", false, \"\", 0], [\"skywhywalker\", false, \"\", 0], [\"cs2_paragon_ru\", false, \"\", 0], [\"dunduk\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"dmitry_lixxx\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"blindzonexgod\", false, \"\", 0], [\"hibako\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"keliencs\", false, \"\", 0], [\"alohadancetv\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"amor_ed\", false, \"\", 0], [\"exigent_wires\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴Vitality 0:0 G2 | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот\", 0], [\"bysl4m\", true, \"Vitality [0:0] G2 | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 1 | @bySL4M @WorldEdit @chopperinho\", 0], [\"egxrdemxn\", true, \"𝓜𝓻. 𝓜𝓘𝓵𝓵𝓮𝓻 #на_гриндухе !tg\", 0], [\"skywhywalker\", true, \"🏆 Vitality [0:0] G2 | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 0], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Team Vitality [0:0] G2 Esports | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @siberiancaster & @Roma_roo\", 0], [\"dunduk\", true, \"насрал день 3\", 0], [\"melharucos\", true, \"ТРЕТИЙ ДЕНЬ НАСРАЛА\", 0], [\"dmitry_lixxx\", true, \"[MAJOR] Legacy [0:0] NAVI | BO3 | PGL Major Singapore 2026 Stage 3 w/ @Aunkere @degst3r | !tg !winline !ЯО !ВТБ !avan\", 0], [\"praden\", true, \"Варкрафт 3 первое прохождение, NASRAL 2026, день 3\", 0], [\"mistafaker\", false, \"\", 0], [\"blindzonexgod\", false, \"\", 0], [\"hibako\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"keliencs\", false, \"\", 0], [\"alohadancetv\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"amor_ed\", false, \"\", 0], [\"exigent_wires\", false, \"\", 0]]"
  },
  "clips": [
   {
