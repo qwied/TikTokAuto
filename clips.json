@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:31:13Z",
+ "updated": "2026-12-02T05:31:48Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -87,6 +87,54 @@
   "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴Falcons 1:0 100 Thieves | PGL Major Singapore 2026 Stage 3 | !бот\", 30250], [\"bysl4m\", true, \"Falcons [1:0] 100 Thieves | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 1 | @FANAT_ROCKA @xryst_t\", 10675], [\"skywhywalker\", true, \"🏆 Falcons [1:0] 100 Thieves | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 6600], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream\", 2500], [\"dmitry_lixxx\", true, \"[MAJOR] BB [1:0] NEMIGA | BO3 | PGL Major Singapore 2026 Stage 3 | !tg !winline !ЯО !ВТБ !avan\", 2900], [\"dunduk\", true, \"насрал день 3\", 3175], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel\", 675], [\"keliencs\", true, \"BETBOOM [1:0] Nemiga | PGL Major Singapore 2026 | !tg !fonbet\", 875], [\"vovapain\", true, \"🔴 НЮХАО 👃 | !tg !bb !бк !лига\", 650]]"
  },
  "clips": [
+  {
+   "id": "2026-12-02_05-28-27_dunduk",
+   "file": "2026-12-02_05-28-27_dunduk.mp4",
+   "url": "https://github.com/qwied/TikTokAuto/releases/download/clips-2026-12-02/2026-12-02_05-28-27_dunduk.mp4",
+   "preview": "https://qwied.github.io/TikTokAuto/preview/2026-12-02_05-28-27_dunduk.mp4",
+   "raw": "https://raw.githubusercontent.com/qwied/TikTokAuto/assets/2026-12-02_05-28-27_dunduk.mp4",
+   "thumb": "data:image/jpeg;base64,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",
+   "size": 7590390,
+   "duration": 47.1,
+   "channel": "dunduk",
+   "display": "twitch.tv/dunduk",
+   "platform": "twitch",
+   "title": "насрал день 3",
+   "score": 51.5,
+   "hashtags": [
+    "#dunduk",
+    "#twitch",
+    "#рек",
+    "#рекомендации",
+    "#fyp",
+    "#foryou",
+    "#viral",
+    "#прикол",
+    "#смешно",
+    "#хайп",
+    "#стрим",
+    "#клипы",
+    "#стример"
+   ],
+   "caption": "«Сторожно играет Дундук, а чё -то с Майлики такие непонятные. Парта 2, в смысле» — twitch.tv/dunduk",
+   "subs": {
+    "lang": "ru",
+    "words": 14,
+    "aligned": true,
+    "lip_gate": true,
+    "lip_speech_pct": 58,
+    "speech_pct": 18,
+    "ok": true,
+    "hook": "Сторожно играет Дундук, а чё -то с Майлики такие непонятные. Парта 2, в смысле",
+    "peakcut": true,
+    "laugh_pct": 0,
+    "laugh_peak": 0.0
+   },
+   "src": "",
+   "start": 0,
+   "created": 1796189482,
+   "gh": true
+  },
   {
    "id": "2026-12-02_05-10-41_dunduk",
    "file": "2026-12-02_05-10-41_dunduk.mp4",
