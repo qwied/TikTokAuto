@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T23:22:16Z",
+ "updated": "2026-12-02T23:23:14Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,84 +15,76 @@
     "name": "bratishkinoff",
     "display": "twitch.tv/bratishkinoff",
     "platform": "twitch",
-    "live": true,
-    "viewers": 9556,
-    "title": "Я НАШЕЛ В ГТА 6 СИДЖЕЯ ИЗ GTA SA! ЭКСКЛЮЗИВ! I !пасхалки"
-   },
-   {
-    "name": "lizok_ssk",
-    "display": "twitch.tv/lizok_ssk",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 5425,
-    "title": "ТРАЙХАРД  10К ММР, 139IQ PLAY, МИКРО МАКРО ИНТЕЛЛЕКТ"
-   },
-   {
-    "name": "dawgonosik",
-    "display": "twitch.tv/dawgonosik",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 5132,
-    "title": "NASRAL ПОРАЖЕНИЕ. Со мной воюет САТАНА"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": true,
-    "viewers": 5391,
-    "title": "NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream"
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "dawgonosik",
+    "display": "twitch.tv/dawgonosik",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "stray228",
     "display": "twitch.tv/stray228",
     "platform": "twitch",
-    "live": true,
-    "viewers": 3874,
-    "title": "Скорбим по Ворнеру Баферу, мид игрок !tg !bb !wow !воппер"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "leva2k",
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
-    "live": true,
-    "viewers": 2216,
-    "title": "ПОТЕМКИ ЧАСТЬ 2 НАЧАЛО В 01:00 | ИЗОЛ ДЕНЬ 17 | !tg !donate !winline !ggsel"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "syslov171",
     "display": "twitch.tv/syslov171",
     "platform": "twitch",
-    "live": true,
-    "viewers": 1504,
-    "title": "КАРТАЦИОН ВОКРУГ ХОДЫНКИ (37 кругов)"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "kopsteep",
     "display": "twitch.tv/kopsteep",
     "platform": "twitch",
-    "live": true,
-    "viewers": 1435,
-    "title": "кринж, неприятные шутки, оскорбления !tg !bot"
-   },
-   {
-    "name": "chopperinho",
-    "display": "twitch.tv/chopperinho",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 1480,
-    "title": "Какой-то день прохождения Тёмных Душ Три | !bb !tg !yt"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "silvername",
     "display": "twitch.tv/silvername",
     "platform": "twitch",
-    "live": true,
-    "viewers": 1269,
-    "title": "Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ  // !forever !wowinfo !мета !аддоны !гильдия !тг"
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "chopperinho",
+    "display": "twitch.tv/chopperinho",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"bratishkinoff\", true, \"Я НАШЕЛ В ГТА 6 СИДЖЕЯ ИЗ GTA SA! ЭКСКЛЮЗИВ! I !пасхалки\", 9550], [\"lizok_ssk\", true, \"ТРАЙХАРД  10К ММР, 139IQ PLAY, МИКРО МАКРО ИНТЕЛЛЕКТ\", 5425], [\"dawgonosik\", true, \"NASRAL ПОРАЖЕНИЕ. Со мной воюет САТАНА\", 5125], [\"mistafaker\", true, \"NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream\", 5400], [\"stray228\", true, \"Скорбим по Ворнеру Баферу, мид игрок !tg !bb !wow !воппер\", 3875], [\"leva2k\", true, \"ПОТЕМКИ ЧАСТЬ 2 НАЧАЛО В 01:00 | ИЗОЛ ДЕНЬ 17 | !tg !donate !winline !ggsel\", 2225], [\"syslov171\", true, \"КАРТАЦИОН ВОКРУГ ХОДЫНКИ (37 кругов)\", 1500], [\"kopsteep\", true, \"кринж, неприятные шутки, оскорбления !tg !bot\", 1425], [\"chopperinho\", true, \"Какой-то день прохождения Тёмных Душ Три | !bb !tg !yt\", 1475], [\"silvername\", true, \"Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ  // !forever !wowinfo !мета !аддоны !гильдия !тг\", 1275]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"stray228\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"syslov171\", false, \"\", 0], [\"kopsteep\", false, \"\", 0], [\"silvername\", false, \"\", 0], [\"chopperinho\", false, \"\", 0]]"
  },
  "clips": [
   {
