@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:54:26Z",
+ "updated": "2026-12-02T16:54:41Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,65 +15,65 @@
     "name": "shadowkekw",
     "display": "twitch.tv/shadowkekw",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "зАВОЗ ИГРА w/ @iceicell @evelone2004 @dmitry_lixxx 👉 тг !betboom !торнадо !РО !yota"
    },
    {
     "name": "ramzes",
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "OG [1:0] Team Tidebound | DreamLeague S30: Group Stage | bo3 | \\w @afoninje @vtunedota !tg !win !ggsel"
    },
    {
     "name": "bratishkinoff",
     "display": "twitch.tv/bratishkinoff",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "🚨 YAC 2026 // ЧТО ПОКАЖУТ НОВОГО  // ПОСЛЕ ИДЕМ В ГТА 6"
    },
    {
     "name": "dkincc",
     "display": "twitch.tv/dkincc",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Стрим для цветочных лохов"
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream"
    },
    {
     "name": "mafanyaking",
     "display": "twitch.tv/mafanyaking",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ЗУМ ПРИКОЛЫ / !тг !донат !предложка"
    },
    {
     "name": "dota2_paragon_ru",
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "RISE [1:1] GamerLegion | DreamLeague S30: Group Stage | BO3 | @Eiritel & @Blackarhangel"
    },
    {
     "name": "recrent",
     "display": "twitch.tv/recrent",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "[1440p] БОЛЬШОЕ ОБНОВЛЕНИЕ. НОВОЕ ОРУЖИЕ + РЕЖИМ с Саней Головиным | !pari !ggsel !tg !мерч"
    },
    {
     "name": "5opka",
@@ -164,7 +164,7 @@
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"shadowkekw\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"dkincc\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"mafanyaking\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0], [\"recrent\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"dunduk\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"daxak\", false, \"\", 0], [\"blackufa\", false, \"\", 0], [\"chopperinho\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"amor_ed\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"shadowkekw\", true, \"зАВОЗ ИГРА w/ @iceicell @evelone2004 @dmitry_lixxx 👉 тг !betboom !торнадо !РО !yota\", 0], [\"ramzes\", true, \"OG [1:0] Team Tidebound | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @vtunedota !tg !win !ggsel\", 0], [\"bratishkinoff\", true, \"🚨 YAC 2026 // ЧТО ПОКАЖУТ НОВОГО  // ПОСЛЕ ИДЕМ В ГТА 6\", 0], [\"dkincc\", true, \"Стрим для цветочных лохов\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream\", 0], [\"mafanyaking\", true, \"ЗУМ ПРИКОЛЫ / !тг !донат !предложка\", 0], [\"dota2_paragon_ru\", true, \"RISE [1:1] GamerLegion | DreamLeague S30: Group Stage | BO3 | @Eiritel & @Blackarhangel\", 0], [\"recrent\", true, \"[1440p] БОЛЬШОЕ ОБНОВЛЕНИЕ. НОВОЕ ОРУЖИЕ + РЕЖИМ с Саней Головиным | !pari !ggsel !tg !мерч\", 0], [\"5opka\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"dunduk\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"daxak\", false, \"\", 0], [\"blackufa\", false, \"\", 0], [\"chopperinho\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"amor_ed\", false, \"\", 0]]"
  },
  "clips": [
   {
