@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T11:39:23Z",
+ "updated": "2026-12-02T11:40:55Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -186,9 +186,41 @@
     "live": true,
     "viewers": 0,
     "title": "мама в 16 ! ! !"
+   },
+   {
+    "name": "ramzes",
+    "display": "twitch.tv/ramzes",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "recrent",
+    "display": "twitch.tv/recrent",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "praden",
+    "display": "twitch.tv/praden",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "followkudes",
+    "display": "twitch.tv/followkudes",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴Vitality 1:1 G2 | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот\", 0], [\"bysl4m\", true, \"Vitality [1:1] G2 | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 1 | @bySL4M @WorldEdit\", 0], [\"anarabdullaev\", true, \"Вечерний Шанхай, улица тик токеров и развлечения /w Огр Эксити Лера Вика\", 0], [\"skywhywalker\", true, \"🏆 Vitality [1:1] G2 | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 0], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Team Vitality [1:1] G2 Esports | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @siberiancaster & @Roma_roo\", 0], [\"melharucos\", true, \"ТРЕТИЙ ДЕНЬ НАСРАЛА\", 0], [\"dunduk\", true, \"насрал день 3\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream\", 0], [\"dmitry_lixxx\", true, \"[MAJOR] Aurora [0:0] 1W | BO3 | PGL Major Singapore 2026 Stage 3 | !tg !winline !ЯО !ВТБ !avan\", 0], [\"blindzonexgod\", true, \"#grind road to human 7.5k mmr pos 3 | !tg !мерч !bb\", 0], [\"blackufa\", true, \"Ваш последний СДВГ стрим по ЖТА\", 0], [\"keliencs\", true, \"Aurora [0:0] 1w | PGL Major Singapore 2026 | !розыгрыш !tg !fonbet\", 0], [\"stintik\", true, \"прохожу рэпом майнкрафт\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel\", 0], [\"mainfinitytv\", true, \"Близард опять  делают хрень, обсуждаем  \\\"PVP апдейт\\\" и пытаемся фармить голду.\", 0], [\"exigent_wires\", true, \"тарков -> плохие парни (1995)\", 0], [\"hibako\", true, \"PUBG UNITED 2026 Watch Party Survival Stage Day 1 PGC 2026 ОЧЕНЬ БЫСТРО! ДА ЭТО БАЙТ НАЗВАНИЕ! ВСЕ РАВНО КРАСАВА! !hibako !tg\", 0], [\"ezpvp_lover\", true, \"Wow Forever БАФ СТАМИНЫ?? Нужно сделать Аттюн на ОНЮ\", 0], [\"sh0kerix\", true, \"❄️DROPS❄️ЗАБИРАЮ ЗАСЛУЖЕНУ НАГОРОДУ ТА ОБКАТУЮ АПНУТІ ПРЕМИ З КОРОБОК |\", 0], [\"d1pro4\", true, \"Я снова один в этом Ламбо\", 0], [\"daxak\", true, \"БЕЗ ЗАДЕРЖКИ DREAMLEAGUE DO KONCA 0:0 legion !фонбет !ставка\", 0], [\"rostikfacekid\", true, \"мама в 16 ! ! !\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴Vitality 1:1 G2 | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот\", 0], [\"bysl4m\", true, \"Vitality [1:1] G2 | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 1 | @bySL4M @WorldEdit\", 0], [\"anarabdullaev\", true, \"Вечерний Шанхай, улица тик токеров и развлечения /w Огр Эксити Лера Вика\", 0], [\"skywhywalker\", true, \"🏆 Vitality [1:1] G2 | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 0], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Team Vitality [1:1] G2 Esports | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @siberiancaster & @Roma_roo\", 0], [\"melharucos\", true, \"ТРЕТИЙ ДЕНЬ НАСРАЛА\", 0], [\"dunduk\", true, \"насрал день 3\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream\", 0], [\"dmitry_lixxx\", true, \"[MAJOR] Aurora [0:0] 1W | BO3 | PGL Major Singapore 2026 Stage 3 | !tg !winline !ЯО !ВТБ !avan\", 0], [\"blindzonexgod\", true, \"#grind road to human 7.5k mmr pos 3 | !tg !мерч !bb\", 0], [\"blackufa\", true, \"Ваш последний СДВГ стрим по ЖТА\", 0], [\"keliencs\", true, \"Aurora [0:0] 1w | PGL Major Singapore 2026 | !розыгрыш !tg !fonbet\", 0], [\"stintik\", true, \"прохожу рэпом майнкрафт\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel\", 0], [\"mainfinitytv\", true, \"Близард опять  делают хрень, обсуждаем  \\\"PVP апдейт\\\" и пытаемся фармить голду.\", 0], [\"exigent_wires\", true, \"тарков -> плохие парни (1995)\", 0], [\"hibako\", true, \"PUBG UNITED 2026 Watch Party Survival Stage Day 1 PGC 2026 ОЧЕНЬ БЫСТРО! ДА ЭТО БАЙТ НАЗВАНИЕ! ВСЕ РАВНО КРАСАВА! !hibako !tg\", 0], [\"ezpvp_lover\", true, \"Wow Forever БАФ СТАМИНЫ?? Нужно сделать Аттюн на ОНЮ\", 0], [\"sh0kerix\", true, \"❄️DROPS❄️ЗАБИРАЮ ЗАСЛУЖЕНУ НАГОРОДУ ТА ОБКАТУЮ АПНУТІ ПРЕМИ З КОРОБОК |\", 0], [\"d1pro4\", true, \"Я снова один в этом Ламбо\", 0], [\"daxak\", true, \"БЕЗ ЗАДЕРЖКИ DREAMLEAGUE DO KONCA 0:0 legion !фонбет !ставка\", 0], [\"rostikfacekid\", true, \"мама в 16 ! ! !\", 0], [\"ramzes\", false, \"\", 0], [\"recrent\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"followkudes\", false, \"\", 0]]"
  },
  "clips": [
   {
