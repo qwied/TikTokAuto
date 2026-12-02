@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:40:13Z",
+ "updated": "2026-12-02T05:41:37Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -87,6 +87,54 @@
   "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴Falcons 1:0 100 Thieves | PGL Major Singapore 2026 Stage 3 | !бот\", 32150], [\"bysl4m\", true, \"Falcons [1:0] 100 Thieves | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 1 | @FANAT_ROCKA @xryst_t\", 11750], [\"skywhywalker\", true, \"🏆 Falcons [1:0] 100 Thieves | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 7200], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream\", 2450], [\"dmitry_lixxx\", true, \"[MAJOR] BB [1:0] NEMIGA | BO3 | PGL Major Singapore 2026 Stage 3 | !tg !winline !ЯО !ВТБ !avan\", 3000], [\"dunduk\", true, \"насрал день 3\", 3175], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel\", 625], [\"keliencs\", true, \"BETBOOM [1:0] Nemiga | PGL Major Singapore 2026 | !tg !fonbet\", 875], [\"vovapain\", true, \"🔴 НЮХАО 👃 | !tg !bb !бк !лига\", 700]]"
  },
  "clips": [
+  {
+   "id": "2026-12-02_05-36-58_dunduk",
+   "file": "2026-12-02_05-36-58_dunduk.mp4",
+   "url": "https://github.com/qwied/TikTokAuto/releases/download/clips-2026-12-02/2026-12-02_05-36-58_dunduk.mp4",
+   "preview": "https://qwied.github.io/TikTokAuto/preview/2026-12-02_05-36-58_dunduk.mp4",
+   "raw": "https://raw.githubusercontent.com/qwied/TikTokAuto/assets/2026-12-02_05-36-58_dunduk.mp4",
+   "thumb": "data:image/jpeg;base64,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",
+   "size": 12185604,
+   "duration": 74.5,
+   "channel": "dunduk",
+   "display": "twitch.tv/dunduk",
+   "platform": "twitch",
+   "title": "насрал день 3",
+   "score": 69.0,
+   "hashtags": [
+    "#dunduk",
+    "#twitch",
+    "#рек",
+    "#рекомендации",
+    "#fyp",
+    "#foryou",
+    "#viral",
+    "#прикол",
+    "#смешно",
+    "#хайп",
+    "#стрим",
+    "#клипы",
+    "#стример"
+   ],
+   "caption": "«Блин, а это обманочный полотал, так -то. Нам покажешь. Хотите посмотреть, как я встаю?» — twitch.tv/dunduk",
+   "subs": {
+    "lang": "ru",
+    "words": 39,
+    "aligned": true,
+    "lip_gate": true,
+    "lip_speech_pct": 44,
+    "speech_pct": 16,
+    "ok": true,
+    "hook": "Блин, а это обманочный полотал, так -то. Нам покажешь. Хотите посмотреть, как я встаю?",
+    "peakcut": true,
+    "laugh_pct": 0,
+    "laugh_peak": 0.01
+   },
+   "src": "",
+   "start": 0,
+   "created": 1796190060,
+   "gh": true
+  },
   {
    "id": "2026-12-02_05-28-27_dunduk",
    "file": "2026-12-02_05-28-27_dunduk.mp4",
