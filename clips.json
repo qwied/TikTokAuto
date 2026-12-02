@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T01:29:31Z",
+ "updated": "2026-12-02T01:30:22Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -34,9 +34,17 @@
     "live": true,
     "viewers": 1927,
     "title": "ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel"
+   },
+   {
+    "name": "egxrdemxn",
+    "display": "twitch.tv/egxrdemxn",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream\", 3825], [\"dawgonosik\", false, \"NASRAL ПОРАЖЕНИЕ\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel\", 1925]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream\", 3825], [\"dawgonosik\", false, \"NASRAL ПОРАЖЕНИЕ\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel\", 1925], [\"egxrdemxn\", false, \"\", 0]]"
  },
  "clips": [
   {
