@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:05:48Z",
+ "updated": "2026-12-02T02:06:03Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,28 +15,28 @@
     "name": "egxrdemxn",
     "display": "twitch.tv/egxrdemxn",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 27139,
+    "title": "𝓜𝓻. 𝓜𝓘𝓵𝓵𝓮𝓻 #на_гриндухе !tg"
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 3582,
+    "title": "NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream"
    },
    {
     "name": "leva2k",
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 1465,
+    "title": "ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"egxrdemxn\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"leva2k\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"egxrdemxn\", true, \"𝓜𝓻. 𝓜𝓘𝓵𝓵𝓮𝓻 #на_гриндухе !tg\", 27150], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream\", 3575], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel\", 1475]]"
  },
  "clips": [
   {
