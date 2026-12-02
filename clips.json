@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T03:01:22Z",
+ "updated": "2026-12-02T03:01:37Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,20 +15,20 @@
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 3653,
+    "title": "NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream"
    },
    {
     "name": "leva2k",
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 1227,
+    "title": "ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"leva2k\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream\", 3650], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel\", 1225]]"
  },
  "clips": [
   {
