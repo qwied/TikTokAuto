@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:29:32Z",
+ "updated": "2026-12-02T21:32:17Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,81 +15,65 @@
     "name": "leb1ga",
     "display": "twitch.tv/leb1ga",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "⚡️ХАЙПОВИЙ ВИПУСК КОХАННЯ!!!"
-   },
-   {
-    "name": "ramzes",
-    "display": "twitch.tv/ramzes",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "Aurora Gaming [0:1] PlayTime | DreamLeague S30: Group Stage | bo3 | \\w @icebergdoto !tg !win !ggsel"
+    "title": ""
    },
    {
     "name": "bratishkinoff",
     "display": "twitch.tv/bratishkinoff",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "Я НАШЕЛ В ГТА 6 СИДЖЕЯ ИЗ GTA SA! ЭКСКЛЮЗИВ! I !пасхалки"
+    "title": ""
    },
    {
-    "name": "dkincc",
-    "display": "twitch.tv/dkincc",
+    "name": "ramzes",
+    "display": "twitch.tv/ramzes",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "Объективная аналитика фильма \"Шрек 3 и возможно 4\""
+    "title": ""
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream"
+    "title": ""
    },
    {
     "name": "dawgonosik",
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "NASRAL ПОРАЖЕНИЕ. Со мной воюет САТАНА"
-   },
-   {
-    "name": "recrent",
-    "display": "twitch.tv/recrent",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "[1440p] 3200 монстр набирает пиковую форму | !pari !ggsel !tg !мерч"
-   },
-   {
-    "name": "stray228",
-    "display": "twitch.tv/stray228",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "Скорбим по Ворнеру Баферу, мид игрок !tg !bb !wow !воппер"
-   },
-   {
-    "name": "kopsteep",
-    "display": "twitch.tv/kopsteep",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "кринж, неприятные шутки, оскорбления !tg !bot"
+    "title": ""
    },
    {
     "name": "melharucos",
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "ТРЕТИЙ ДЕНЬ НАСРАЛА"
+    "title": ""
+   },
+   {
+    "name": "recrent",
+    "display": "twitch.tv/recrent",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "stray228",
+    "display": "twitch.tv/stray228",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "mafanyaking",
@@ -97,27 +81,27 @@
     "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "ку / !тг !донат !предложка"
+    "title": ""
    },
    {
     "name": "leva2k",
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "ПОТЕМКИ ЧАСТЬ 1 НАЧАЛО В 22:45| ИЗОЛ ДЕНЬ 17 | !tg !donate !winline !ggsel"
+    "title": ""
+   },
+   {
+    "name": "kopsteep",
+    "display": "twitch.tv/kopsteep",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "syslov171",
     "display": "twitch.tv/syslov171",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "КАРТАЦИОН ВОКРУГ ХОДЫНКИ (37 кругов)"
-   },
-   {
-    "name": "praden",
-    "display": "twitch.tv/praden",
     "platform": "twitch",
     "live": false,
     "viewers": 0,
@@ -127,28 +111,20 @@
     "name": "chopperinho",
     "display": "twitch.tv/chopperinho",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "Какой-то день прохождения Тёмных Душ Три | !bb !tg !yt"
+    "title": ""
    },
    {
     "name": "ghostik",
     "display": "twitch.tv/ghostik",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "🫪Вперше ПРОХОДЖУ Elden Ring ГОЛЯКА 🫪тільки з катаною 🫪"
-   },
-   {
-    "name": "raze_iam",
-    "display": "twitch.tv/raze_iam",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "3500 ELO БОСС ВЕРНУЛСЯ"
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"leb1ga\", true, \"⚡️ХАЙПОВИЙ ВИПУСК КОХАННЯ!!!\", 0], [\"ramzes\", true, \"Aurora Gaming [0:1] PlayTime | DreamLeague S30: Group Stage | bo3 | \\\\w @icebergdoto !tg !win !ggsel\", 0], [\"bratishkinoff\", true, \"Я НАШЕЛ В ГТА 6 СИДЖЕЯ ИЗ GTA SA! ЭКСКЛЮЗИВ! I !пасхалки\", 0], [\"dkincc\", true, \"Объективная аналитика фильма \\\"Шрек 3 и возможно 4\\\"\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream\", 0], [\"dawgonosik\", true, \"NASRAL ПОРАЖЕНИЕ. Со мной воюет САТАНА\", 0], [\"recrent\", true, \"[1440p] 3200 монстр набирает пиковую форму | !pari !ggsel !tg !мерч\", 0], [\"stray228\", true, \"Скорбим по Ворнеру Баферу, мид игрок !tg !bb !wow !воппер\", 0], [\"kopsteep\", true, \"кринж, неприятные шутки, оскорбления !tg !bot\", 0], [\"melharucos\", true, \"ТРЕТИЙ ДЕНЬ НАСРАЛА\", 0], [\"mafanyaking\", false, \"ку / !тг !донат !предложка\", 0], [\"leva2k\", true, \"ПОТЕМКИ ЧАСТЬ 1 НАЧАЛО В 22:45| ИЗОЛ ДЕНЬ 17 | !tg !donate !winline !ggsel\", 0], [\"syslov171\", true, \"КАРТАЦИОН ВОКРУГ ХОДЫНКИ (37 кругов)\", 0], [\"praden\", false, \"\", 0], [\"chopperinho\", true, \"Какой-то день прохождения Тёмных Душ Три | !bb !tg !yt\", 0], [\"ghostik\", true, \"🫪Вперше ПРОХОДЖУ Elden Ring ГОЛЯКА 🫪тільки з катаною 🫪\", 0], [\"raze_iam\", true, \"3500 ELO БОСС ВЕРНУЛСЯ\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"leb1ga\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"recrent\", false, \"\", 0], [\"stray228\", false, \"\", 0], [\"mafanyaking\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"kopsteep\", false, \"\", 0], [\"syslov171\", false, \"\", 0], [\"chopperinho\", false, \"\", 0], [\"ghostik\", false, \"\", 0]]"
  },
  "clips": [
   {
