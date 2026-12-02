@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T13:12:10Z",
+ "updated": "2026-12-02T13:12:25Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -87,81 +87,81 @@
     "name": "recrent",
     "display": "twitch.tv/recrent",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "[1440p] БОЛЬШОЕ ОБНОВЛЕНИЕ. НОВОЕ ОРУЖИЕ + РЕЖИМ | !pari !ggsel !tg !мерч"
    },
    {
     "name": "melharucos",
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ТРЕТИЙ ДЕНЬ НАСРАЛА"
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream"
    },
    {
     "name": "dunduk",
     "display": "twitch.tv/dunduk",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "насрал день 3"
    },
    {
     "name": "dmitry_lixxx",
     "display": "twitch.tv/dmitry_lixxx",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "[MAJOR] Aurora [0:0] 1W | BO3 | PGL Major Singapore 2026 Stage 3 /w @overdrivezzz | !tg !winline !ЯО !ВТБ !avan"
    },
    {
     "name": "stintik",
     "display": "twitch.tv/stintik",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "прохожу рэпом майнкрафт"
    },
    {
     "name": "daxak",
     "display": "twitch.tv/daxak",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "БЕЗ ЗАДЕРЖКИ DREAMLEAGUE DO KONCA 1:0 legion w ekoblade !фонбет !ставка"
    },
    {
     "name": "rostikfacekid",
     "display": "twitch.tv/rostikfacekid",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ПЫХТИМ-КУМАРИМ 😶‍🌫️ 😶‍🌫️ 😶‍🌫️"
    },
    {
     "name": "blackufa",
     "display": "twitch.tv/blackufa",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Ваш предпоследний СДВГ стрим по ЖТА"
    },
    {
     "name": "praden",
     "display": "twitch.tv/praden",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Варкрафт 3 первое прохождение, NASRAL 2026, день 3"
    },
    {
     "name": "blindzonexgod",
@@ -244,7 +244,7 @@
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴FURIA 0:0 NIP | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот\", 0], [\"bysl4m\", true, \"FURIA [0:0] NiP | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 1 | @bySL4M @WorldEdit @hooch\", 0], [\"dota2_paragon_ru\", true, \"DO KONСA [2:0] LEGION | DreamLeague S30: Group Stage | BO3 | @Jamclub & @Santadoto\", 0], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Aurora Gaming [0:0] The One | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @siberiancaster & @Roma_roo\", 0], [\"deepins02\", true, \"[YaC смотрим умности] | !tg\", 0], [\"skywhywalker\", true, \"🏆 Aurora [0:0] 1win | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 0], [\"ramzes\", true, \"Xtreme Gaming [0:1] Team Nemesis | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje  !tg !win !ggsel\", 0], [\"yandex\", true, \"YaC Live: Яндекс в прямом эфире\", 0], [\"t2x2\", true, \"༼ ºل͟º༼ ºل͟º( ͡° ͜ʖ ͡°)ºل͟º ༽ºل͟º ༽ | Тг: t.me/t2xtwitch\", 0], [\"recrent\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"dunduk\", false, \"\", 0], [\"dmitry_lixxx\", false, \"\", 0], [\"stintik\", false, \"\", 0], [\"daxak\", false, \"\", 0], [\"rostikfacekid\", false, \"\", 0], [\"blackufa\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"blindzonexgod\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"keliencs\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"followkudes\", false, \"\", 0], [\"ezpvp_lover\", false, \"\", 0], [\"sh0kerix\", false, \"\", 0], [\"hibako\", false, \"\", 0], [\"raythis\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴FURIA 0:0 NIP | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот\", 0], [\"bysl4m\", true, \"FURIA [0:0] NiP | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 1 | @bySL4M @WorldEdit @hooch\", 0], [\"dota2_paragon_ru\", true, \"DO KONСA [2:0] LEGION | DreamLeague S30: Group Stage | BO3 | @Jamclub & @Santadoto\", 0], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Aurora Gaming [0:0] The One | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @siberiancaster & @Roma_roo\", 0], [\"deepins02\", true, \"[YaC смотрим умности] | !tg\", 0], [\"skywhywalker\", true, \"🏆 Aurora [0:0] 1win | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 0], [\"ramzes\", true, \"Xtreme Gaming [0:1] Team Nemesis | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje  !tg !win !ggsel\", 0], [\"yandex\", true, \"YaC Live: Яндекс в прямом эфире\", 0], [\"t2x2\", true, \"༼ ºل͟º༼ ºل͟º( ͡° ͜ʖ ͡°)ºل͟º ༽ºل͟º ༽ | Тг: t.me/t2xtwitch\", 0], [\"recrent\", true, \"[1440p] БОЛЬШОЕ ОБНОВЛЕНИЕ. НОВОЕ ОРУЖИЕ + РЕЖИМ | !pari !ggsel !tg !мерч\", 0], [\"melharucos\", true, \"ТРЕТИЙ ДЕНЬ НАСРАЛА\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream\", 0], [\"dunduk\", true, \"насрал день 3\", 0], [\"dmitry_lixxx\", true, \"[MAJOR] Aurora [0:0] 1W | BO3 | PGL Major Singapore 2026 Stage 3 /w @overdrivezzz | !tg !winline !ЯО !ВТБ !avan\", 0], [\"stintik\", true, \"прохожу рэпом майнкрафт\", 0], [\"daxak\", true, \"БЕЗ ЗАДЕРЖКИ DREAMLEAGUE DO KONCA 1:0 legion w ekoblade !фонбет !ставка\", 0], [\"rostikfacekid\", true, \"ПЫХТИМ-КУМАРИМ 😶‍🌫️ 😶‍🌫️ 😶‍🌫️\", 0], [\"blackufa\", true, \"Ваш предпоследний СДВГ стрим по ЖТА\", 0], [\"praden\", true, \"Варкрафт 3 первое прохождение, NASRAL 2026, день 3\", 0], [\"blindzonexgod\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"keliencs\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"followkudes\", false, \"\", 0], [\"ezpvp_lover\", false, \"\", 0], [\"sh0kerix\", false, \"\", 0], [\"hibako\", false, \"\", 0], [\"raythis\", false, \"\", 0]]"
  },
  "clips": [
   {
