@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T12:16:21Z",
+ "updated": "2026-12-02T12:16:36Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,73 +15,73 @@
     "name": "strogo",
     "display": "twitch.tv/strogo",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "🔴Vitality 1:1 G2 | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот"
    },
    {
     "name": "bysl4m",
     "display": "twitch.tv/bysl4m",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Vitality [1:1] G2 | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 1 | @bySL4M @WorldEdit"
    },
    {
     "name": "anarabdullaev",
     "display": "twitch.tv/anarabdullaev",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Вечерний Шанхай, улица тик токеров и развлечения /w Огр Эксити Лера Вика"
    },
    {
     "name": "skywhywalker",
     "display": "twitch.tv/skywhywalker",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "🏆 Vitality [1:1] G2 | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet"
    },
    {
     "name": "ramzes",
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "DO KONCA [1:0] LEGION | DreamLeague S30: Group Stage | bo3 | \\w @afoninje  !tg !win !ggsel"
    },
    {
     "name": "cs2_paragon_ru",
     "display": "twitch.tv/cs2_paragon_ru",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "[RU] REDZONE | Team Vitality [1:1] G2 Esports | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @siberiancaster & @Roma_roo"
    },
    {
     "name": "recrent",
     "display": "twitch.tv/recrent",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "[1440p] БОЛЬШОЕ ОБНОВЛЕНИЕ. НОВОЕ ОРУЖИЕ + РЕЖИМ | !pari !ggsel !tg !мерч"
    },
    {
     "name": "melharucos",
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ТРЕТИЙ ДЕНЬ НАСРАЛА"
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream"
    },
    {
     "name": "dunduk",
@@ -244,7 +244,7 @@
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", false, \"\", 0], [\"bysl4m\", false, \"\", 0], [\"anarabdullaev\", false, \"\", 0], [\"skywhywalker\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"cs2_paragon_ru\", false, \"\", 0], [\"recrent\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"dunduk\", false, \"\", 0], [\"stintik\", false, \"\", 0], [\"dmitry_lixxx\", false, \"\", 0], [\"daxak\", false, \"\", 0], [\"rostikfacekid\", false, \"\", 0], [\"blackufa\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"blindzonexgod\", false, \"\", 0], [\"keliencs\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"followkudes\", false, \"\", 0], [\"exigent_wires\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"hibako\", false, \"\", 0], [\"sh0kerix\", false, \"\", 0], [\"ezpvp_lover\", false, \"\", 0], [\"deepins02\", false, \"\", 0], [\"yandex\", false, \"\", 0], [\"t2x2\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴Vitality 1:1 G2 | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот\", 0], [\"bysl4m\", true, \"Vitality [1:1] G2 | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 1 | @bySL4M @WorldEdit\", 0], [\"anarabdullaev\", true, \"Вечерний Шанхай, улица тик токеров и развлечения /w Огр Эксити Лера Вика\", 0], [\"skywhywalker\", true, \"🏆 Vitality [1:1] G2 | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 0], [\"ramzes\", true, \"DO KONCA [1:0] LEGION | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje  !tg !win !ggsel\", 0], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Team Vitality [1:1] G2 Esports | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @siberiancaster & @Roma_roo\", 0], [\"recrent\", true, \"[1440p] БОЛЬШОЕ ОБНОВЛЕНИЕ. НОВОЕ ОРУЖИЕ + РЕЖИМ | !pari !ggsel !tg !мерч\", 0], [\"melharucos\", true, \"ТРЕТИЙ ДЕНЬ НАСРАЛА\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream\", 0], [\"dunduk\", false, \"\", 0], [\"stintik\", false, \"\", 0], [\"dmitry_lixxx\", false, \"\", 0], [\"daxak\", false, \"\", 0], [\"rostikfacekid\", false, \"\", 0], [\"blackufa\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"blindzonexgod\", false, \"\", 0], [\"keliencs\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"followkudes\", false, \"\", 0], [\"exigent_wires\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"hibako\", false, \"\", 0], [\"sh0kerix\", false, \"\", 0], [\"ezpvp_lover\", false, \"\", 0], [\"deepins02\", false, \"\", 0], [\"yandex\", false, \"\", 0], [\"t2x2\", false, \"\", 0]]"
  },
  "clips": [
   {
