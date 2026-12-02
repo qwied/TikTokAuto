@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:37:02Z",
+ "updated": "2026-12-02T20:37:17Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -79,41 +79,41 @@
     "name": "kopsteep",
     "display": "twitch.tv/kopsteep",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "кринж, неприятные шутки, оскорбления !tg !bot"
    },
    {
     "name": "melharucos",
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ТРЕТИЙ ДЕНЬ НАСРАЛА"
    },
    {
     "name": "mafanyaking",
     "display": "twitch.tv/mafanyaking",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "гэха | сервер Rockford / !тг !донат !предложка"
    },
    {
     "name": "leva2k",
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ПОТЕМКИ ЧАСТЬ 1 НАЧАЛО В 22:45| ИЗОЛ ДЕНЬ 17 | !tg !donate !winline !ggsel"
    },
    {
     "name": "syslov171",
     "display": "twitch.tv/syslov171",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "КАРТАЦИОН ВОКРУГ ХОДЫНКИ (37 кругов)"
    },
    {
     "name": "praden",
@@ -127,36 +127,36 @@
     "name": "chopperinho",
     "display": "twitch.tv/chopperinho",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ПРЕМЬЕР С ПОДПИЩЕКАМИ | !bb !tg !yt"
    },
    {
     "name": "ghostik",
     "display": "twitch.tv/ghostik",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "🫪Вперше ПРОХОДЖУ Elden Ring ГОЛЯКА 🫪тільки з катаною 🫪"
    },
    {
     "name": "raze_iam",
     "display": "twitch.tv/raze_iam",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "3500 ELO БОСС ВЕРНУЛСЯ"
    },
    {
     "name": "dota2_paragon_ru",
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "PARIVISION [1:0] Team Lynx | DreamLeague S30: Group Stage | BO3 | @Maelstorm & @Grayne"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"leb1ga\", true, \"⚡️ХАЙПОВИЙ ВИПУСК КОХАННЯ!!!\", 0], [\"ramzes\", true, \"Aurora Gaming [0:0] PlayTime | DreamLeague S30: Group Stage | bo3 | \\\\w @icebergdoto !tg !win !ggsel\", 0], [\"bratishkinoff\", true, \"Я НАШЕЛ В ГТА 6 СИДЖЕЯ ИЗ GTA SA! ЭКСКЛЮЗИВ! I !пасхалки\", 0], [\"dkincc\", true, \"Стрим для цветочных лохов\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream\", 0], [\"dawgonosik\", true, \"NASRAL ПОРАЖЕНИЕ. Со мной воюет САТАНА\", 0], [\"recrent\", true, \"[1440p] 3200 монстр набирает пиковую форму | !pari !ggsel !tg !мерч\", 0], [\"stray228\", true, \"Скорбим по Ворнеру Баферу, мид игрок !tg !bb !wow !воппер\", 0], [\"kopsteep\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"mafanyaking\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"syslov171\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"chopperinho\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"raze_iam\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"leb1ga\", true, \"⚡️ХАЙПОВИЙ ВИПУСК КОХАННЯ!!!\", 0], [\"ramzes\", true, \"Aurora Gaming [0:0] PlayTime | DreamLeague S30: Group Stage | bo3 | \\\\w @icebergdoto !tg !win !ggsel\", 0], [\"bratishkinoff\", true, \"Я НАШЕЛ В ГТА 6 СИДЖЕЯ ИЗ GTA SA! ЭКСКЛЮЗИВ! I !пасхалки\", 0], [\"dkincc\", true, \"Стрим для цветочных лохов\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream\", 0], [\"dawgonosik\", true, \"NASRAL ПОРАЖЕНИЕ. Со мной воюет САТАНА\", 0], [\"recrent\", true, \"[1440p] 3200 монстр набирает пиковую форму | !pari !ggsel !tg !мерч\", 0], [\"stray228\", true, \"Скорбим по Ворнеру Баферу, мид игрок !tg !bb !wow !воппер\", 0], [\"kopsteep\", true, \"кринж, неприятные шутки, оскорбления !tg !bot\", 0], [\"melharucos\", true, \"ТРЕТИЙ ДЕНЬ НАСРАЛА\", 0], [\"mafanyaking\", true, \"гэха | сервер Rockford / !тг !донат !предложка\", 0], [\"leva2k\", true, \"ПОТЕМКИ ЧАСТЬ 1 НАЧАЛО В 22:45| ИЗОЛ ДЕНЬ 17 | !tg !donate !winline !ggsel\", 0], [\"syslov171\", true, \"КАРТАЦИОН ВОКРУГ ХОДЫНКИ (37 кругов)\", 0], [\"praden\", false, \"\", 0], [\"chopperinho\", true, \"ПРЕМЬЕР С ПОДПИЩЕКАМИ | !bb !tg !yt\", 0], [\"ghostik\", true, \"🫪Вперше ПРОХОДЖУ Elden Ring ГОЛЯКА 🫪тільки з катаною 🫪\", 0], [\"raze_iam\", true, \"3500 ELO БОСС ВЕРНУЛСЯ\", 0], [\"dota2_paragon_ru\", true, \"PARIVISION [1:0] Team Lynx | DreamLeague S30: Group Stage | BO3 | @Maelstorm & @Grayne\", 0]]"
  },
  "clips": [
   {
