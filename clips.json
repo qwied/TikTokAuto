@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T10:09:24Z",
+ "updated": "2026-12-02T10:09:54Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -154,9 +154,17 @@
     "live": true,
     "viewers": 0,
     "title": "тарков -> плохие парни (1995)"
+   },
+   {
+    "name": "anarabdullaev",
+    "display": "twitch.tv/anarabdullaev",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴Vitality 0:0 G2 | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот\", 0], [\"bysl4m\", true, \"Vitality [0:0] G2 | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 1 | @bySL4M @WorldEdit @chopperinho\", 0], [\"egxrdemxn\", false, \"𝓜𝓻. 𝓜𝓘𝓵𝓵𝓮𝓻 #на_гриндухе !tg\", 0], [\"skywhywalker\", true, \"🏆 Vitality [0:0] G2 | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 0], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Team Vitality [0:0] G2 Esports | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @siberiancaster & @Roma_roo\", 0], [\"dunduk\", true, \"насрал день 3\", 0], [\"melharucos\", true, \"ТРЕТИЙ ДЕНЬ НАСРАЛА\", 0], [\"dmitry_lixxx\", true, \"[MAJOR] Legacy [0:0] NAVI | BO3 | PGL Major Singapore 2026 Stage 3 w/ @Aunkere @degst3r | !tg !winline !ЯО !ВТБ !avan\", 0], [\"praden\", true, \"Варкрафт 3 первое прохождение, NASRAL 2026, день 3\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream\", 0], [\"blindzonexgod\", true, \"#grind road to human 7.5k mmr pos 3 | !tg !мерч !bb\", 0], [\"hibako\", true, \"ОБНОВА ГОДА СРОЧНО ЗАХОДИ! ОЧЕНЬ БЫСТРО! ДА ЭТО БАЙТ НАЗВАНИЕ! ВСЕ РАВНО КРАСАВА! !hibako !tg\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel\", 0], [\"keliencs\", true, \"Legacy [0:0] NAVI | PGL Major Singapore 2026 | !розыгрыш !tg !fonbet\", 0], [\"alohadancetv\", true, \"trance. стараюсь. помылся. удутый.  !bc !tg\", 0], [\"mainfinitytv\", true, \"Близард опять  делают хрень, обсуждаем  \\\"PVP апдейт\\\" и пытаемся фармить голду.\", 0], [\"amor_ed\", false, \"Здесь лучшее место для отдыха (БЕЗ ВОДЫ И ЛИШНИХ СЛОВ) !pl\", 0], [\"exigent_wires\", true, \"тарков -> плохие парни (1995)\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴Vitality 0:0 G2 | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот\", 0], [\"bysl4m\", true, \"Vitality [0:0] G2 | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 1 | @bySL4M @WorldEdit @chopperinho\", 0], [\"egxrdemxn\", false, \"𝓜𝓻. 𝓜𝓘𝓵𝓵𝓮𝓻 #на_гриндухе !tg\", 0], [\"skywhywalker\", true, \"🏆 Vitality [0:0] G2 | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 0], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Team Vitality [0:0] G2 Esports | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @siberiancaster & @Roma_roo\", 0], [\"dunduk\", true, \"насрал день 3\", 0], [\"melharucos\", true, \"ТРЕТИЙ ДЕНЬ НАСРАЛА\", 0], [\"dmitry_lixxx\", true, \"[MAJOR] Legacy [0:0] NAVI | BO3 | PGL Major Singapore 2026 Stage 3 w/ @Aunkere @degst3r | !tg !winline !ЯО !ВТБ !avan\", 0], [\"praden\", true, \"Варкрафт 3 первое прохождение, NASRAL 2026, день 3\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream\", 0], [\"blindzonexgod\", true, \"#grind road to human 7.5k mmr pos 3 | !tg !мерч !bb\", 0], [\"hibako\", true, \"ОБНОВА ГОДА СРОЧНО ЗАХОДИ! ОЧЕНЬ БЫСТРО! ДА ЭТО БАЙТ НАЗВАНИЕ! ВСЕ РАВНО КРАСАВА! !hibako !tg\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel\", 0], [\"keliencs\", true, \"Legacy [0:0] NAVI | PGL Major Singapore 2026 | !розыгрыш !tg !fonbet\", 0], [\"alohadancetv\", true, \"trance. стараюсь. помылся. удутый.  !bc !tg\", 0], [\"mainfinitytv\", true, \"Близард опять  делают хрень, обсуждаем  \\\"PVP апдейт\\\" и пытаемся фармить голду.\", 0], [\"amor_ed\", false, \"Здесь лучшее место для отдыха (БЕЗ ВОДЫ И ЛИШНИХ СЛОВ) !pl\", 0], [\"exigent_wires\", true, \"тарков -> плохие парни (1995)\", 0], [\"anarabdullaev\", false, \"\", 0]]"
  },
  "clips": [
   {
