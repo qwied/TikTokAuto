@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T07:03:09Z",
+ "updated": "2026-12-02T07:03:26Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -41,7 +41,7 @@
     "platform": "twitch",
     "live": true,
     "viewers": 5458,
-    "title": "[RU] REDZONE | Team Falcons [2:1] 100 Thieves | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @Lampaaa & @cybercracken"
+    "title": "[RU] REDZONE | Team Spirit [0:0] Astralis | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @Lampaaa & @cybercracken"
    },
    {
     "name": "dmitry_lixxx",
@@ -81,7 +81,7 @@
     "platform": "twitch",
     "live": true,
     "viewers": 794,
-    "title": "BETBOOM [1:1] Nemiga | PGL Major Singapore 2026 | !tg !fonbet"
+    "title": "MOUZ [0:0] FUT | PGL Major Singapore 2026 | !tg !fonbet"
    },
    {
     "name": "vovapain",
@@ -114,9 +114,17 @@
     "live": true,
     "viewers": 762,
     "title": "ОБНОВА ГОДА СРОЧНО ЗАХОДИ! ОЧЕНЬ БЫСТРО! ДА ЭТО БАЙТ НАЗВАНИЕ! ВСЕ РАВНО КРАСАВА! !hibako !tg"
+   },
+   {
+    "name": "blindzonexgod",
+    "display": "twitch.tv/blindzonexgod",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴Spirit 0:0 Astralis | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот\", 31675], [\"bysl4m\", true, \"Spirit [0:0] Astralis | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 1 | @bySL4M @WorldEdit @chopperinho\", 13325], [\"skywhywalker\", true, \"🏆 Spirit [0:0] Astralis | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 8000], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Team Falcons [2:1] 100 Thieves | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @Lampaaa & @cybercracken\", 5450], [\"dmitry_lixxx\", true, \"[MAJOR] Spirit [0:0] Astralis | BO3 | PGL Major Singapore 2026 Stage 3 | !tg !winline !ЯО !ВТБ !avan\", 3425], [\"dunduk\", true, \"насрал день 3\", 3200], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream\", 2175], [\"melharucos\", true, \"ТРЕТИЙ ДЕНЬ НАСРАЛА\", 3250], [\"keliencs\", true, \"BETBOOM [1:1] Nemiga | PGL Major Singapore 2026 | !tg !fonbet\", 800], [\"vovapain\", false, \"\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel\", 675], [\"praden\", true, \"Варкрафт 3, NASRAL 2026, день 3\", 1850], [\"hibako\", true, \"ОБНОВА ГОДА СРОЧНО ЗАХОДИ! ОЧЕНЬ БЫСТРО! ДА ЭТО БАЙТ НАЗВАНИЕ! ВСЕ РАВНО КРАСАВА! !hibako !tg\", 750]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴Spirit 0:0 Astralis | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот\", 31675], [\"bysl4m\", true, \"Spirit [0:0] Astralis | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 1 | @bySL4M @WorldEdit @chopperinho\", 13325], [\"skywhywalker\", true, \"🏆 Spirit [0:0] Astralis | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 8000], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Team Spirit [0:0] Astralis | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @Lampaaa & @cybercracken\", 5450], [\"dmitry_lixxx\", true, \"[MAJOR] Spirit [0:0] Astralis | BO3 | PGL Major Singapore 2026 Stage 3 | !tg !winline !ЯО !ВТБ !avan\", 3425], [\"dunduk\", true, \"насрал день 3\", 3200], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream\", 2175], [\"melharucos\", true, \"ТРЕТИЙ ДЕНЬ НАСРАЛА\", 3250], [\"keliencs\", true, \"MOUZ [0:0] FUT | PGL Major Singapore 2026 | !tg !fonbet\", 800], [\"vovapain\", false, \"\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel\", 675], [\"praden\", true, \"Варкрафт 3, NASRAL 2026, день 3\", 1850], [\"hibako\", true, \"ОБНОВА ГОДА СРОЧНО ЗАХОДИ! ОЧЕНЬ БЫСТРО! ДА ЭТО БАЙТ НАЗВАНИЕ! ВСЕ РАВНО КРАСАВА! !hibako !tg\", 750], [\"blindzonexgod\", false, \"\", 0]]"
  },
  "clips": [
   {
