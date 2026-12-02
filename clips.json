@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T13:11:59Z",
+ "updated": "2026-12-02T13:12:10Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,73 +15,73 @@
     "name": "strogo",
     "display": "twitch.tv/strogo",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "🔴FURIA 0:0 NIP | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот"
    },
    {
     "name": "bysl4m",
     "display": "twitch.tv/bysl4m",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "FURIA [0:0] NiP | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 1 | @bySL4M @WorldEdit @hooch"
    },
    {
     "name": "dota2_paragon_ru",
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "DO KONСA [2:0] LEGION | DreamLeague S30: Group Stage | BO3 | @Jamclub & @Santadoto"
    },
    {
     "name": "cs2_paragon_ru",
     "display": "twitch.tv/cs2_paragon_ru",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "[RU] REDZONE | Aurora Gaming [0:0] The One | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @siberiancaster & @Roma_roo"
    },
    {
     "name": "deepins02",
     "display": "twitch.tv/deepins02",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "[YaC смотрим умности] | !tg"
    },
    {
     "name": "skywhywalker",
     "display": "twitch.tv/skywhywalker",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "🏆 Aurora [0:0] 1win | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet"
    },
    {
     "name": "ramzes",
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Xtreme Gaming [0:1] Team Nemesis | DreamLeague S30: Group Stage | bo3 | \\w @afoninje  !tg !win !ggsel"
    },
    {
     "name": "yandex",
     "display": "twitch.tv/yandex",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "YaC Live: Яндекс в прямом эфире"
    },
    {
     "name": "t2x2",
     "display": "twitch.tv/t2x2",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "༼ ºل͟º༼ ºل͟º( ͡° ͜ʖ ͡°)ºل͟º ༽ºل͟º ༽ | Тг: t.me/t2xtwitch"
    },
    {
     "name": "recrent",
@@ -244,7 +244,7 @@
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", false, \"\", 0], [\"bysl4m\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0], [\"cs2_paragon_ru\", false, \"\", 0], [\"deepins02\", false, \"\", 0], [\"skywhywalker\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"yandex\", false, \"\", 0], [\"t2x2\", false, \"\", 0], [\"recrent\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"dunduk\", false, \"\", 0], [\"dmitry_lixxx\", false, \"\", 0], [\"stintik\", false, \"\", 0], [\"daxak\", false, \"\", 0], [\"rostikfacekid\", false, \"\", 0], [\"blackufa\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"blindzonexgod\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"keliencs\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"followkudes\", false, \"\", 0], [\"ezpvp_lover\", false, \"\", 0], [\"sh0kerix\", false, \"\", 0], [\"hibako\", false, \"\", 0], [\"raythis\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴FURIA 0:0 NIP | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот\", 0], [\"bysl4m\", true, \"FURIA [0:0] NiP | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 1 | @bySL4M @WorldEdit @hooch\", 0], [\"dota2_paragon_ru\", true, \"DO KONСA [2:0] LEGION | DreamLeague S30: Group Stage | BO3 | @Jamclub & @Santadoto\", 0], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Aurora Gaming [0:0] The One | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @siberiancaster & @Roma_roo\", 0], [\"deepins02\", true, \"[YaC смотрим умности] | !tg\", 0], [\"skywhywalker\", true, \"🏆 Aurora [0:0] 1win | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 0], [\"ramzes\", true, \"Xtreme Gaming [0:1] Team Nemesis | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje  !tg !win !ggsel\", 0], [\"yandex\", true, \"YaC Live: Яндекс в прямом эфире\", 0], [\"t2x2\", true, \"༼ ºل͟º༼ ºل͟º( ͡° ͜ʖ ͡°)ºل͟º ༽ºل͟º ༽ | Тг: t.me/t2xtwitch\", 0], [\"recrent\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"dunduk\", false, \"\", 0], [\"dmitry_lixxx\", false, \"\", 0], [\"stintik\", false, \"\", 0], [\"daxak\", false, \"\", 0], [\"rostikfacekid\", false, \"\", 0], [\"blackufa\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"blindzonexgod\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"keliencs\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"followkudes\", false, \"\", 0], [\"ezpvp_lover\", false, \"\", 0], [\"sh0kerix\", false, \"\", 0], [\"hibako\", false, \"\", 0], [\"raythis\", false, \"\", 0]]"
  },
  "clips": [
   {
