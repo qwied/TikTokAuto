@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T08:23:19Z",
+ "updated": "2026-12-02T08:34:23Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,132 +15,132 @@
     "name": "strogo",
     "display": "twitch.tv/strogo",
     "platform": "twitch",
-    "live": true,
-    "viewers": 37995,
-    "title": "🔴Spirit 1:0 Astralis | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "bysl4m",
     "display": "twitch.tv/bysl4m",
     "platform": "twitch",
-    "live": true,
-    "viewers": 17616,
-    "title": "Spirit [1:0] Astralis | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 1 | @bySL4M @WorldEdit @chopperinho"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "skywhywalker",
     "display": "twitch.tv/skywhywalker",
     "platform": "twitch",
-    "live": true,
-    "viewers": 8738,
-    "title": "🏆 Spirit [1:0] Astralis | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "cs2_paragon_ru",
     "display": "twitch.tv/cs2_paragon_ru",
     "platform": "twitch",
-    "live": true,
-    "viewers": 8350,
-    "title": "[RU] REDZONE | Team Spirit [1:0] Astralis | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @Lampaaa & @cybercracken"
-   },
-   {
-    "name": "dmitry_lixxx",
-    "display": "twitch.tv/dmitry_lixxx",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 3720,
-    "title": "[MAJOR] Spirit [1:0] Astralis | BO3 | PGL Major Singapore 2026 Stage 3 w/ @Aunkere | !tg !winline !ЯО !ВТБ !avan"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "melharucos",
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
-    "live": true,
-    "viewers": 4910,
-    "title": "ТРЕТИЙ ДЕНЬ НАСРАЛА"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "dunduk",
     "display": "twitch.tv/dunduk",
     "platform": "twitch",
-    "live": true,
-    "viewers": 4896,
-    "title": "насрал день 3"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
-    "name": "mistafaker",
-    "display": "twitch.tv/mistafaker",
+    "name": "dmitry_lixxx",
+    "display": "twitch.tv/dmitry_lixxx",
     "platform": "twitch",
-    "live": true,
-    "viewers": 2368,
-    "title": "NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "praden",
     "display": "twitch.tv/praden",
     "platform": "twitch",
-    "live": true,
-    "viewers": 3334,
-    "title": "Варкрафт 3 первое прохождение, NASRAL 2026, день 3"
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "mistafaker",
+    "display": "twitch.tv/mistafaker",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "keliencs",
     "display": "twitch.tv/keliencs",
     "platform": "twitch",
-    "live": true,
-    "viewers": 1089,
-    "title": "MOUZ [0:1] FUT | PGL Major Singapore 2026 | !tg !fonbet"
-   },
-   {
-    "name": "hibako",
-    "display": "twitch.tv/hibako",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 886,
-    "title": "ОБНОВА ГОДА СРОЧНО ЗАХОДИ! ОЧЕНЬ БЫСТРО! ДА ЭТО БАЙТ НАЗВАНИЕ! ВСЕ РАВНО КРАСАВА! !hibako !tg"
-   },
-   {
-    "name": "leva2k",
-    "display": "twitch.tv/leva2k",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 758,
-    "title": "ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "blindzonexgod",
     "display": "twitch.tv/blindzonexgod",
     "platform": "twitch",
-    "live": true,
-    "viewers": 1026,
-    "title": "#grind road to human 7.5k mmr pos 3 | !tg !мерч !bb"
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "hibako",
+    "display": "twitch.tv/hibako",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "leva2k",
+    "display": "twitch.tv/leva2k",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "alohadancetv",
     "display": "twitch.tv/alohadancetv",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "trance. стараюсь. помылся. удутый.  !bc !tg"
+    "title": ""
    },
    {
     "name": "exigent_wires",
     "display": "twitch.tv/exigent_wires",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "тарков -> плохие парни (1995)"
+    "title": ""
    },
    {
     "name": "amor_ed",
     "display": "twitch.tv/amor_ed",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "Здесь лучшее место для отдыха (БЕЗ ВОДЫ И ЛИШНИХ СЛОВ) !pl"
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴Spirit 1:0 Astralis | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот\", 38000], [\"bysl4m\", true, \"Spirit [1:0] Astralis | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 1 | @bySL4M @WorldEdit @chopperinho\", 17625], [\"skywhywalker\", true, \"🏆 Spirit [1:0] Astralis | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 8750], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Team Spirit [1:0] Astralis | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @Lampaaa & @cybercracken\", 8350], [\"dmitry_lixxx\", true, \"[MAJOR] Spirit [1:0] Astralis | BO3 | PGL Major Singapore 2026 Stage 3 w/ @Aunkere | !tg !winline !ЯО !ВТБ !avan\", 3725], [\"melharucos\", true, \"ТРЕТИЙ ДЕНЬ НАСРАЛА\", 4900], [\"dunduk\", true, \"насрал день 3\", 4900], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream\", 2375], [\"praden\", true, \"Варкрафт 3 первое прохождение, NASRAL 2026, день 3\", 3325], [\"keliencs\", true, \"MOUZ [0:1] FUT | PGL Major Singapore 2026 | !tg !fonbet\", 1100], [\"hibako\", true, \"ОБНОВА ГОДА СРОЧНО ЗАХОДИ! ОЧЕНЬ БЫСТРО! ДА ЭТО БАЙТ НАЗВАНИЕ! ВСЕ РАВНО КРАСАВА! !hibako !tg\", 875], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel\", 750], [\"blindzonexgod\", true, \"#grind road to human 7.5k mmr pos 3 | !tg !мерч !bb\", 1025], [\"alohadancetv\", true, \"trance. стараюсь. помылся. удутый.  !bc !tg\", 0], [\"exigent_wires\", true, \"тарков -> плохие парни (1995)\", 0], [\"amor_ed\", true, \"Здесь лучшее место для отдыха (БЕЗ ВОДЫ И ЛИШНИХ СЛОВ) !pl\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", false, \"\", 0], [\"bysl4m\", false, \"\", 0], [\"skywhywalker\", false, \"\", 0], [\"cs2_paragon_ru\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"dunduk\", false, \"\", 0], [\"dmitry_lixxx\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"keliencs\", false, \"\", 0], [\"blindzonexgod\", false, \"\", 0], [\"hibako\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"alohadancetv\", false, \"\", 0], [\"exigent_wires\", false, \"\", 0], [\"amor_ed\", false, \"\", 0]]"
  },
  "clips": [
   {
