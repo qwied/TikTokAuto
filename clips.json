@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T01:30:22Z",
+ "updated": "2026-12-02T01:30:35Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -39,12 +39,12 @@
     "name": "egxrdemxn",
     "display": "twitch.tv/egxrdemxn",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 27258,
+    "title": "𝓜𝓻. 𝓜𝓘𝓵𝓵𝓮𝓻 #на_гриндухе !tg"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream\", 3825], [\"dawgonosik\", false, \"NASRAL ПОРАЖЕНИЕ\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel\", 1925], [\"egxrdemxn\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 2. РАСПЕРЖИВАЕМСЯ !cock !насрал https://t.me/fakerstream\", 3825], [\"dawgonosik\", false, \"NASRAL ПОРАЖЕНИЕ\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel\", 1925], [\"egxrdemxn\", true, \"𝓜𝓻. 𝓜𝓘𝓵𝓵𝓮𝓻 #на_гриндухе !tg\", 27250]]"
  },
  "clips": [
   {
