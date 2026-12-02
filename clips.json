@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T14:08:02Z",
+ "updated": "2026-12-02T14:08:04Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -63,73 +63,73 @@
     "name": "melharucos",
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ТРЕТИЙ ДЕНЬ НАСРАЛА"
    },
    {
     "name": "cs2_paragon_ru",
     "display": "twitch.tv/cs2_paragon_ru",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "[RU] REDZONE | Aurora Gaming [0:1] The One | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @siberiancaster & @Roma_roo"
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream"
    },
    {
     "name": "yandex",
     "display": "twitch.tv/yandex",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "YaC Live: Яндекс в прямом эфире"
    },
    {
     "name": "recrent",
     "display": "twitch.tv/recrent",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "[1440p] БОЛЬШОЕ ОБНОВЛЕНИЕ. НОВОЕ ОРУЖИЕ + РЕЖИМ | !pari !ggsel !tg !мерч"
    },
    {
     "name": "dunduk",
     "display": "twitch.tv/dunduk",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "насрал день 3"
    },
    {
     "name": "daxak",
     "display": "twitch.tv/daxak",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "[NO DELAY] DreamLeague | Yandex 1:0 HULIGANI | w/ @eccobladee2k !фонбет !ставка"
    },
    {
     "name": "blackufa",
     "display": "twitch.tv/blackufa",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Ваш предпоследний СДВГ стрим по ЖТА"
    },
    {
     "name": "dmitry_lixxx",
     "display": "twitch.tv/dmitry_lixxx",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "[MAJOR] Aurora [0:1] 1W | BO3 | PGL Major Singapore 2026 Stage 3 /w @Aunkere @overdrivezzz | !tg !winline !ЯО !ВТБ !avan"
    },
    {
     "name": "rostikfacekid",
@@ -220,7 +220,7 @@
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴FURIA 1:0 NIP | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот\", 0], [\"bysl4m\", true, \"FURIA [1:0] NiP | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 1 | @bySL4M @WorldEdit @hooch\", 0], [\"ramzes\", true, \"Xtreme Gaming [1:1] Team Nemesis | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje  !tg !win !ggsel\", 0], [\"t2x2\", true, \"༼ ºل͟º༼ ºل͟º( ͡° ͜ʖ ͡°)ºل͟º ༽ºل͟º ༽ | Тг: t.me/t2xtwitch\", 0], [\"deepins02\", true, \"[YaC смотрим умности] | !tg\", 0], [\"skywhywalker\", true, \"🏆 Aurora [0:1] 1win | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 0], [\"melharucos\", false, \"\", 0], [\"cs2_paragon_ru\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"yandex\", false, \"\", 0], [\"recrent\", false, \"\", 0], [\"dunduk\", false, \"\", 0], [\"daxak\", false, \"\", 0], [\"blackufa\", false, \"\", 0], [\"dmitry_lixxx\", false, \"\", 0], [\"rostikfacekid\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"stintik\", false, \"\", 0], [\"blindzonexgod\", false, \"\", 0], [\"raythis\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"keliencs\", false, \"\", 0], [\"followkudes\", false, \"\", 0], [\"ezpvp_lover\", false, \"\", 0], [\"hibako\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴FURIA 1:0 NIP | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот\", 0], [\"bysl4m\", true, \"FURIA [1:0] NiP | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 1 | @bySL4M @WorldEdit @hooch\", 0], [\"ramzes\", true, \"Xtreme Gaming [1:1] Team Nemesis | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje  !tg !win !ggsel\", 0], [\"t2x2\", true, \"༼ ºل͟º༼ ºل͟º( ͡° ͜ʖ ͡°)ºل͟º ༽ºل͟º ༽ | Тг: t.me/t2xtwitch\", 0], [\"deepins02\", true, \"[YaC смотрим умности] | !tg\", 0], [\"skywhywalker\", true, \"🏆 Aurora [0:1] 1win | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 0], [\"melharucos\", true, \"ТРЕТИЙ ДЕНЬ НАСРАЛА\", 0], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Aurora Gaming [0:1] The One | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @siberiancaster & @Roma_roo\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream\", 0], [\"yandex\", true, \"YaC Live: Яндекс в прямом эфире\", 0], [\"recrent\", true, \"[1440p] БОЛЬШОЕ ОБНОВЛЕНИЕ. НОВОЕ ОРУЖИЕ + РЕЖИМ | !pari !ggsel !tg !мерч\", 0], [\"dunduk\", true, \"насрал день 3\", 0], [\"daxak\", true, \"[NO DELAY] DreamLeague | Yandex 1:0 HULIGANI | w/ @eccobladee2k !фонбет !ставка\", 0], [\"blackufa\", true, \"Ваш предпоследний СДВГ стрим по ЖТА\", 0], [\"dmitry_lixxx\", true, \"[MAJOR] Aurora [0:1] 1W | BO3 | PGL Major Singapore 2026 Stage 3 /w @Aunkere @overdrivezzz | !tg !winline !ЯО !ВТБ !avan\", 0], [\"rostikfacekid\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"stintik\", false, \"\", 0], [\"blindzonexgod\", false, \"\", 0], [\"raythis\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"keliencs\", false, \"\", 0], [\"followkudes\", false, \"\", 0], [\"ezpvp_lover\", false, \"\", 0], [\"hibako\", false, \"\", 0]]"
  },
  "clips": [
   {
