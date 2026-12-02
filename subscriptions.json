@@ -4,14 +4,15 @@
   "https://www.twitch.tv/honeymad"
  ],
  "auto_channels": [
-  "https://www.twitch.tv/ramzes",
   "https://www.twitch.tv/shadowkekw",
-  "https://www.twitch.tv/5opka",
+  "https://www.twitch.tv/ramzes",
   "https://www.twitch.tv/bratishkinoff",
   "https://www.twitch.tv/dkincc",
   "https://www.twitch.tv/mistafaker",
-  "https://www.twitch.tv/recrent",
   "https://www.twitch.tv/mafanyaking",
+  "https://www.twitch.tv/dota2_paragon_ru",
+  "https://www.twitch.tv/recrent",
+  "https://www.twitch.tv/5opka",
   "https://www.twitch.tv/dawgonosik",
   "https://www.twitch.tv/dunduk",
   "https://www.twitch.tv/melharucos",
@@ -20,8 +21,7 @@
   "https://www.twitch.tv/chopperinho",
   "https://www.twitch.tv/leva2k",
   "https://www.twitch.tv/praden",
-  "https://www.twitch.tv/raythis",
   "https://www.twitch.tv/ghostik"
  ],
- "auto_updated": "2026-12-02T16:18:54Z"
+ "auto_updated": "2026-12-02T16:38:54Z"
 }
