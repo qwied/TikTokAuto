@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T15:59:08Z",
+ "updated": "2026-12-02T15:59:23Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -79,81 +79,81 @@
     "name": "recrent",
     "display": "twitch.tv/recrent",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "[1440p] БОЛЬШОЕ ОБНОВЛЕНИЕ. НОВОЕ ОРУЖИЕ + РЕЖИМ с Саней Головиным | !pari !ggsel !tg !мерч"
    },
    {
     "name": "dawgonosik",
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "NASRAL ПОРАЖЕНИЕ. Со мной воюет САТАНА"
    },
    {
     "name": "dunduk",
     "display": "twitch.tv/dunduk",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "насрал день 3"
    },
    {
     "name": "melharucos",
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ТРЕТИЙ ДЕНЬ НАСРАЛА"
    },
    {
     "name": "daxak",
     "display": "twitch.tv/daxak",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "[NO DELAY] DreamLeague | OG 0:0 Team Tidebound | w/ @eccobladee2k !фонбет !ставка"
    },
    {
     "name": "blackufa",
     "display": "twitch.tv/blackufa",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Ваш предпоследний СДВГ стрим по ЖТА"
    },
    {
     "name": "leva2k",
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel"
    },
    {
     "name": "praden",
     "display": "twitch.tv/praden",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Варкрафт 3 первое прохождение, NASRAL 2026, день 3"
    },
    {
     "name": "chopperinho",
     "display": "twitch.tv/chopperinho",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Обсуждаем Мажор | !bb !tg !yt"
    },
    {
     "name": "raythis",
     "display": "twitch.tv/raythis",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "БОЛЬШИЕ Правки БАЛАНСА! Пуш Р9 на ЭНХ ШАМАНЕ! WoW Forever! Новый WoW ● РЭЙВИС"
    },
    {
     "name": "ghostik",
@@ -180,7 +180,7 @@
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"1w Team [0:0] Froglings | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @vtunedota !tg !win !ggsel\", 0], [\"shadowkekw\", true, \"зАВОЗ ИГРА w/ @iceicell @evelone2004 @dmitry_lixxx 👉 тг !betboom !торнадо !РО !yota\", 0], [\"t2x2\", true, \"༼ ºل͟º༼ ºل͟º( ͡° ͜ʖ ͡°)ºل͟º ༽ºل͟º ༽ | Тг: t.me/t2xtwitch\", 0], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream\", 0], [\"bratishkinoff\", true, \"🚨 YAC 2026 // ЧТО ПОКАЖУТ НОВОГО  // ПОСЛЕ ИДЕМ В ГТА 6\", 0], [\"dkincc\", true, \"Стрим для цветочных лохов\", 0], [\"dota2_paragon_ru\", true, \"RISE [0:1] GamerLegion | DreamLeague S30: Group Stage | BO3 | @Eiritel & @Blackarhangel\", 0], [\"recrent\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"dunduk\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"daxak\", false, \"\", 0], [\"blackufa\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"chopperinho\", false, \"\", 0], [\"raythis\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"followkudes\", false, \"\", 0], [\"mafanyaking\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"1w Team [0:0] Froglings | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @vtunedota !tg !win !ggsel\", 0], [\"shadowkekw\", true, \"зАВОЗ ИГРА w/ @iceicell @evelone2004 @dmitry_lixxx 👉 тг !betboom !торнадо !РО !yota\", 0], [\"t2x2\", true, \"༼ ºل͟º༼ ºل͟º( ͡° ͜ʖ ͡°)ºل͟º ༽ºل͟º ༽ | Тг: t.me/t2xtwitch\", 0], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream\", 0], [\"bratishkinoff\", true, \"🚨 YAC 2026 // ЧТО ПОКАЖУТ НОВОГО  // ПОСЛЕ ИДЕМ В ГТА 6\", 0], [\"dkincc\", true, \"Стрим для цветочных лохов\", 0], [\"dota2_paragon_ru\", true, \"RISE [0:1] GamerLegion | DreamLeague S30: Group Stage | BO3 | @Eiritel & @Blackarhangel\", 0], [\"recrent\", true, \"[1440p] БОЛЬШОЕ ОБНОВЛЕНИЕ. НОВОЕ ОРУЖИЕ + РЕЖИМ с Саней Головиным | !pari !ggsel !tg !мерч\", 0], [\"dawgonosik\", true, \"NASRAL ПОРАЖЕНИЕ. Со мной воюет САТАНА\", 0], [\"dunduk\", true, \"насрал день 3\", 0], [\"melharucos\", true, \"ТРЕТИЙ ДЕНЬ НАСРАЛА\", 0], [\"daxak\", true, \"[NO DELAY] DreamLeague | OG 0:0 Team Tidebound | w/ @eccobladee2k !фонбет !ставка\", 0], [\"blackufa\", true, \"Ваш предпоследний СДВГ стрим по ЖТА\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 17 | !tg !donate !winline !ggsel\", 0], [\"praden\", true, \"Варкрафт 3 первое прохождение, NASRAL 2026, день 3\", 0], [\"chopperinho\", true, \"Обсуждаем Мажор | !bb !tg !yt\", 0], [\"raythis\", true, \"БОЛЬШИЕ Правки БАЛАНСА! Пуш Р9 на ЭНХ ШАМАНЕ! WoW Forever! Новый WoW ● РЭЙВИС\", 0], [\"ghostik\", false, \"\", 0], [\"followkudes\", false, \"\", 0], [\"mafanyaking\", false, \"\", 0]]"
  },
  "clips": [
   {
