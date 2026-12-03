@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:02:29Z",
+ "updated": "2026-12-03T16:02:44Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -63,73 +63,73 @@
     "name": "bysl4m",
     "display": "twitch.tv/bysl4m",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Aurora [0:1] NiP | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 2 | @bySL4M @WorldEdit @hooch"
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "NASRAL 2026. День 4. НИЧЕГО НЕ ОЧЕВИДНО !cock !насрал https://t.me/fakerstream"
    },
    {
     "name": "dota2_paragon_ru",
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "LGD Gaming [0:0] Team Liquid | DreamLeague S30: Group Stage | BO3 | @Mr_Zais & @ArsZeeqq"
    },
    {
     "name": "stintik",
     "display": "twitch.tv/stintik",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "плс, ростелеком, не выключайте стрим"
    },
    {
     "name": "dunduk",
     "display": "twitch.tv/dunduk",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "!насрал день 4 !нога"
    },
    {
     "name": "recrent",
     "display": "twitch.tv/recrent",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "[1440p] Апаем этернуса | !pari !ggsel !tg !мерч"
    },
    {
     "name": "melharucos",
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "4ый ДЕНЬ НАСРАЛА"
    },
    {
     "name": "morphe_ya",
     "display": "twitch.tv/morphe_ya",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Новое место. Холоу найт дэй 5 | !tg !winline !мышки"
    },
    {
     "name": "daxak",
     "display": "twitch.tv/daxak",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "[NO DELAY] 1ПВЕ>Дримлига с @misolo3 | !фонбет !ставка !сундук"
    },
    {
     "name": "praden",
@@ -188,7 +188,7 @@
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Liquid [0:0] LGD Gaming | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @icebergdoto !tg !win !ggsel\", 0], [\"ravshann\", true, \"🔴 ЧЕСТНЫЙ ТЕСТ-ДРАЙВ \\\"LADA AZIMUT\\\" w/ @steel !тг !бб !yota\", 0], [\"sasavot\", true, \"ОПА/ДОТКА\", 0], [\"buster\", true, \"Теннис с Медведевым Рублевым @exileshow @paradeev1ch и @vladragovski 😱🔞🏆\", 0], [\"bratishkinoff\", true, \"НАКОНЕЦ ПАСХАЛКИ 👽 !пасхалки\", 0], [\"egorkreed\", true, \"91% ВСЕ БЛИЗИТСЯ К ФИНАЛУ GTA6. Марафон ДЕНЬ 9 🏎️💨\", 0], [\"bysl4m\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0], [\"stintik\", false, \"\", 0], [\"dunduk\", false, \"\", 0], [\"recrent\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"morphe_ya\", false, \"\", 0], [\"daxak\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"silvername\", false, \"\", 0], [\"raythis\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"wildanimalhs\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Liquid [0:0] LGD Gaming | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @icebergdoto !tg !win !ggsel\", 0], [\"ravshann\", true, \"🔴 ЧЕСТНЫЙ ТЕСТ-ДРАЙВ \\\"LADA AZIMUT\\\" w/ @steel !тг !бб !yota\", 0], [\"sasavot\", true, \"ОПА/ДОТКА\", 0], [\"buster\", true, \"Теннис с Медведевым Рублевым @exileshow @paradeev1ch и @vladragovski 😱🔞🏆\", 0], [\"bratishkinoff\", true, \"НАКОНЕЦ ПАСХАЛКИ 👽 !пасхалки\", 0], [\"egorkreed\", true, \"91% ВСЕ БЛИЗИТСЯ К ФИНАЛУ GTA6. Марафон ДЕНЬ 9 🏎️💨\", 0], [\"bysl4m\", true, \"Aurora [0:1] NiP | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 2 | @bySL4M @WorldEdit @hooch\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 4. НИЧЕГО НЕ ОЧЕВИДНО !cock !насрал https://t.me/fakerstream\", 0], [\"dota2_paragon_ru\", true, \"LGD Gaming [0:0] Team Liquid | DreamLeague S30: Group Stage | BO3 | @Mr_Zais & @ArsZeeqq\", 0], [\"stintik\", true, \"плс, ростелеком, не выключайте стрим\", 0], [\"dunduk\", true, \"!насрал день 4 !нога\", 0], [\"recrent\", true, \"[1440p] Апаем этернуса | !pari !ggsel !tg !мерч\", 0], [\"melharucos\", true, \"4ый ДЕНЬ НАСРАЛА\", 0], [\"morphe_ya\", true, \"Новое место. Холоу найт дэй 5 | !tg !winline !мышки\", 0], [\"daxak\", true, \"[NO DELAY] 1ПВЕ>Дримлига с @misolo3 | !фонбет !ставка !сундук\", 0], [\"praden\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"silvername\", false, \"\", 0], [\"raythis\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"wildanimalhs\", false, \"\", 0]]"
  },
  "clips": [
   {
