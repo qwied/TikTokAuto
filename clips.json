@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T23:25:22Z",
+ "updated": "2026-12-03T23:26:06Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,108 +15,92 @@
     "name": "bratishkinoff",
     "display": "twitch.tv/bratishkinoff",
     "platform": "twitch",
-    "live": true,
-    "viewers": 10116,
-    "title": "НАКОНЕЦ ПАСХАЛКИ 👽 !пасхалки"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "dawgonosik",
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
-    "live": true,
-    "viewers": 6343,
-    "title": "NASRAL ДЕНЬ 3 Я ПРОСПАЛ"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": true,
-    "viewers": 6056,
-    "title": "NASRAL 2026. День 4. НИЧЕГО НЕ ОЧЕВИДНО !cock !насрал https://t.me/fakerstream"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "deko",
     "display": "twitch.tv/deko",
     "platform": "twitch",
-    "live": true,
-    "viewers": 4192,
-    "title": "prem w/ @lavieoubourse | !bb"
-   },
-   {
-    "name": "silvername",
-    "display": "twitch.tv/silvername",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 2641,
-    "title": "Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ // DROPS ON // !forever !wowinfo !мета !аддоны !гильдия !тг"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "melharucos",
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
-    "live": true,
-    "viewers": 2764,
-    "title": "4ый ДЕНЬ НАСРАЛА"
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "silvername",
+    "display": "twitch.tv/silvername",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "leva2k",
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
-    "live": true,
-    "viewers": 2244,
-    "title": "ПОТЕМКИ 3 начало 00:30 | ИЗОЛЯЦИЯ ДЕНЬ 19 | !tg !donate !winline !ggse"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "stray228",
     "display": "twitch.tv/stray228",
     "platform": "twitch",
-    "live": true,
-    "viewers": 1955,
-    "title": "Полное погружение в ВайсСити !tg !bb !wow !воппер"
-   },
-   {
-    "name": "rejiboi",
-    "display": "twitch.tv/rejiboi",
-    "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "dima зимний !tg"
+    "title": ""
    },
    {
     "name": "znat51",
     "display": "twitch.tv/znat51",
     "platform": "twitch",
-    "live": true,
-    "viewers": 1452,
-    "title": "пока все хайпят на гта , мы играем на фасике - !тг !vip !дс !донат !музыка"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "blackrabbit342",
     "display": "twitch.tv/blackrabbit342",
     "platform": "twitch",
-    "live": true,
-    "viewers": 1098,
-    "title": "И вновь продолжается гринд... !bb"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "chopperinho",
     "display": "twitch.tv/chopperinho",
     "platform": "twitch",
-    "live": true,
-    "viewers": 791,
-    "title": "Какой-то день прохождения Тёмных Душ Три | !bb !tg !yt"
-   },
-   {
-    "name": "ramzes",
-    "display": "twitch.tv/ramzes",
-    "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "mm | !tg !win !ggsel"
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"bratishkinoff\", true, \"НАКОНЕЦ ПАСХАЛКИ 👽 !пасхалки\", 10125], [\"dawgonosik\", true, \"NASRAL ДЕНЬ 3 Я ПРОСПАЛ\", 6350], [\"mistafaker\", true, \"NASRAL 2026. День 4. НИЧЕГО НЕ ОЧЕВИДНО !cock !насрал https://t.me/fakerstream\", 6050], [\"deko\", true, \"prem w/ @lavieoubourse | !bb\", 4200], [\"silvername\", true, \"Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ // DROPS ON // !forever !wowinfo !мета !аддоны !гильдия !тг\", 2650], [\"melharucos\", true, \"4ый ДЕНЬ НАСРАЛА\", 2775], [\"leva2k\", true, \"ПОТЕМКИ 3 начало 00:30 | ИЗОЛЯЦИЯ ДЕНЬ 19 | !tg !donate !winline !ggse\", 2250], [\"stray228\", true, \"Полное погружение в ВайсСити !tg !bb !wow !воппер\", 1950], [\"rejiboi\", false, \"dima зимний !tg\", 0], [\"znat51\", true, \"пока все хайпят на гта , мы играем на фасике - !тг !vip !дс !донат !музыка\", 1450], [\"blackrabbit342\", true, \"И вновь продолжается гринд... !bb\", 1100], [\"chopperinho\", true, \"Какой-то день прохождения Тёмных Душ Три | !bb !tg !yt\", 800], [\"ramzes\", false, \"mm | !tg !win !ggsel\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"deko\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"silvername\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"stray228\", false, \"\", 0], [\"znat51\", false, \"\", 0], [\"blackrabbit342\", false, \"\", 0], [\"chopperinho\", false, \"\", 0]]"
  },
  "clips": [
   {
