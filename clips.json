@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T18:46:38Z",
+ "updated": "2026-12-03T18:48:38Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,9 +15,9 @@
     "name": "ramzes",
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "Team Yandex [0:0] PlayTime | DreamLeague S30: Group Stage | bo3 | \\w @afoninje @icebergdoto !tg !win !ggsel"
+    "title": ""
    },
    {
     "name": "zubarefff",
@@ -25,119 +25,79 @@
     "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "Дело не в том, откуда ты, а в том — где ты 🔥 Смотрим «Шаг вперёд 2: Улицы» 👟"
-   },
-   {
-    "name": "sasavot",
-    "display": "twitch.tv/sasavot",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "ОПА/ДОТКА"
+    "title": ""
    },
    {
     "name": "bratishkinoff",
     "display": "twitch.tv/bratishkinoff",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "НАКОНЕЦ ПАСХАЛКИ 👽 !пасхалки"
-   },
-   {
-    "name": "dota2_paragon_ru",
-    "display": "twitch.tv/dota2_paragon_ru",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "Team Yandex [0:0] PlayTime | DreamLeague S30: Group Stage | BO3 | @maelstorm & @Grayne"
-   },
-   {
-    "name": "buster",
-    "display": "twitch.tv/buster",
     "platform": "twitch",
     "live": false,
     "viewers": 0,
     "title": ""
    },
    {
-    "name": "ravshann",
-    "display": "twitch.tv/ravshann",
+    "name": "sasavot",
+    "display": "twitch.tv/sasavot",
     "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "🔴 ВЫЕЗЖАЮ В АПШЕРОНСК !тг !бб !yota"
+    "title": ""
    },
    {
     "name": "dawgonosik",
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "NASRAL ДЕНЬ 3 Я ПРОСПАЛ"
+    "title": ""
    },
    {
     "name": "egorkreed",
     "display": "twitch.tv/egorkreed",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "ФИНАЛ GTA6?! Марафон ДЕНЬ 9 🏎️💨"
+    "title": ""
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "NASRAL 2026. День 4. НИЧЕГО НЕ ОЧЕВИДНО !cock !насрал https://t.me/fakerstream"
-   },
-   {
-    "name": "dunduk",
-    "display": "twitch.tv/dunduk",
-    "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "!насрал день 4 !нога"
-   },
-   {
-    "name": "recrent",
-    "display": "twitch.tv/recrent",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "[1440p] Апаем этернуса | !pari !ggsel !tg !мерч"
-   },
-   {
-    "name": "melharucos",
-    "display": "twitch.tv/melharucos",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "4ый ДЕНЬ НАСРАЛА"
-   },
-   {
-    "name": "deko",
-    "display": "twitch.tv/deko",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "prem w/ @lavieoubourse | !bb"
+    "title": ""
    },
    {
     "name": "lenagol0vach",
     "display": "twitch.tv/lenagol0vach",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐"
+    "title": ""
    },
    {
-    "name": "chopperinho",
-    "display": "twitch.tv/chopperinho",
+    "name": "recrent",
+    "display": "twitch.tv/recrent",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "ДЕМКА FALCONS - 1W | !bb !tg !yt"
+    "title": ""
+   },
+   {
+    "name": "deko",
+    "display": "twitch.tv/deko",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "melharucos",
+    "display": "twitch.tv/melharucos",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "daxak",
@@ -145,82 +105,98 @@
     "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "[NO DELAY] Дримлига с @misolo3 | !фонбет !ставка !сундук"
+    "title": ""
+   },
+   {
+    "name": "chopperinho",
+    "display": "twitch.tv/chopperinho",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "filshtein",
     "display": "twitch.tv/filshtein",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "Faceit! Поднимает Возвращаем ЛВЛ"
-   },
-   {
-    "name": "praden",
-    "display": "twitch.tv/praden",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "Гарри Поттер✨ NASRAL 2026✨ День 4"
+    "title": ""
    },
    {
     "name": "leva2k",
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "СЫТЫЕ ИГРЫ ПРИКВЕЛ НАЧАЛО 21:05 | ИЗОЛ Д18 | !tg !donate !winline !ggsel"
+    "title": ""
    },
    {
-    "name": "ghostik",
-    "display": "twitch.tv/ghostik",
+    "name": "praden",
+    "display": "twitch.tv/praden",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "NAVI vs 1пабєда (1-1) bo3 на Dreamleague Season 30"
+    "title": ""
    },
    {
     "name": "silvername",
     "display": "twitch.tv/silvername",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ // DROPS ON // !forever !wowinfo !мета !аддоны !гильдия !тг"
+    "title": ""
+   },
+   {
+    "name": "ghostik",
+    "display": "twitch.tv/ghostik",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "mainfinitytv",
     "display": "twitch.tv/mainfinitytv",
     "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "Приходится учиться фармить голду Q_Q,  готовимся к первым рейдам."
-   },
-   {
-    "name": "wildanimalhs",
-    "display": "twitch.tv/wildanimalhs",
-    "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "Играем героические потасовки  !телега !колоды !плейлист !donate !обучение !промокод !заказдеки !brawl"
-   },
-   {
-    "name": "amor_ed",
-    "display": "twitch.tv/amor_ed",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "Здесь лучшее место для отдыха (БЕЗ ВОДЫ И ЛИШНИХ СЛОВ) !pl"
+    "title": ""
    },
    {
     "name": "stray228",
     "display": "twitch.tv/stray228",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "Полное погружение в ВайсСити !tg !bb !wow !воппер"
+    "title": ""
+   },
+   {
+    "name": "amor_ed",
+    "display": "twitch.tv/amor_ed",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "dota2_paragon_ru",
+    "display": "twitch.tv/dota2_paragon_ru",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "sh0kerix",
+    "display": "twitch.tv/sh0kerix",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Yandex [0:0] PlayTime | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @icebergdoto !tg !win !ggsel\", 0], [\"zubarefff\", false, \"Дело не в том, откуда ты, а в том — где ты 🔥 Смотрим «Шаг вперёд 2: Улицы» 👟\", 0], [\"sasavot\", true, \"ОПА/ДОТКА\", 0], [\"bratishkinoff\", true, \"НАКОНЕЦ ПАСХАЛКИ 👽 !пасхалки\", 0], [\"dota2_paragon_ru\", true, \"Team Yandex [0:0] PlayTime | DreamLeague S30: Group Stage | BO3 | @maelstorm & @Grayne\", 0], [\"buster\", false, \"\", 0], [\"ravshann\", false, \"🔴 ВЫЕЗЖАЮ В АПШЕРОНСК !тг !бб !yota\", 0], [\"dawgonosik\", true, \"NASRAL ДЕНЬ 3 Я ПРОСПАЛ\", 0], [\"egorkreed\", true, \"ФИНАЛ GTA6?! Марафон ДЕНЬ 9 🏎️💨\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 4. НИЧЕГО НЕ ОЧЕВИДНО !cock !насрал https://t.me/fakerstream\", 0], [\"dunduk\", false, \"!насрал день 4 !нога\", 0], [\"recrent\", true, \"[1440p] Апаем этернуса | !pari !ggsel !tg !мерч\", 0], [\"melharucos\", true, \"4ый ДЕНЬ НАСРАЛА\", 0], [\"deko\", true, \"prem w/ @lavieoubourse | !bb\", 0], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 0], [\"chopperinho\", true, \"ДЕМКА FALCONS - 1W | !bb !tg !yt\", 0], [\"daxak\", false, \"[NO DELAY] Дримлига с @misolo3 | !фонбет !ставка !сундук\", 0], [\"filshtein\", true, \"Faceit! Поднимает Возвращаем ЛВЛ\", 0], [\"praden\", true, \"Гарри Поттер✨ NASRAL 2026✨ День 4\", 0], [\"leva2k\", true, \"СЫТЫЕ ИГРЫ ПРИКВЕЛ НАЧАЛО 21:05 | ИЗОЛ Д18 | !tg !donate !winline !ggsel\", 0], [\"ghostik\", true, \"NAVI vs 1пабєда (1-1) bo3 на Dreamleague Season 30\", 0], [\"silvername\", true, \"Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ // DROPS ON // !forever !wowinfo !мета !аддоны !гильдия !тг\", 0], [\"mainfinitytv\", true, \"Приходится учиться фармить голду Q_Q,  готовимся к первым рейдам.\", 0], [\"wildanimalhs\", false, \"Играем героические потасовки  !телега !колоды !плейлист !donate !обучение !промокод !заказдеки !brawl\", 0], [\"amor_ed\", true, \"Здесь лучшее место для отдыха (БЕЗ ВОДЫ И ЛИШНИХ СЛОВ) !pl\", 0], [\"stray228\", true, \"Полное погружение в ВайсСити !tg !bb !wow !воппер\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"zubarefff\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"sasavot\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"egorkreed\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"lenagol0vach\", false, \"\", 0], [\"recrent\", false, \"\", 0], [\"deko\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"daxak\", false, \"\", 0], [\"chopperinho\", false, \"\", 0], [\"filshtein\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"silvername\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"stray228\", false, \"\", 0], [\"amor_ed\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0], [\"sh0kerix\", false, \"\", 0]]"
  },
  "clips": [
   {
