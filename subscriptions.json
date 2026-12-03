@@ -4,11 +4,13 @@
   "https://www.twitch.tv/honeymad"
  ],
  "auto_channels": [
+  "https://www.twitch.tv/strogo",
   "https://www.twitch.tv/mistafaker",
-  "https://www.twitch.tv/silvername",
+  "https://www.twitch.tv/skywhywalker",
   "https://www.twitch.tv/dunduk",
-  "https://www.twitch.tv/leva2k",
-  "https://www.twitch.tv/dmitry_lixxx"
+  "https://www.twitch.tv/silvername",
+  "https://www.twitch.tv/dmitry_lixxx",
+  "https://www.twitch.tv/leva2k"
  ],
- "auto_updated": "2026-12-03T03:45:25Z"
+ "auto_updated": "2026-12-03T04:00:37Z"
 }
