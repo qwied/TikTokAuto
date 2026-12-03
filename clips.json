@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T01:28:14Z",
+ "updated": "2026-12-03T01:30:11Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -55,6 +55,54 @@
   "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream\", 4800], [\"dawgonosik\", true, \"NASRAL ПОРАЖЕНИЕ. Со мной воюет САТАНА\", 4300], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 18 | !tg !donate !winline !ggsel\", 1700], [\"silvername\", true, \"Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ  // !forever !wowinfo !мета !аддоны !гильдия !тг\", 1325], [\"syslov171\", false, \"Легий вечер проехал 38 кругов\", 0]]"
  },
  "clips": [
+  {
+   "id": "2026-12-03_01-25-20_leva2k",
+   "file": "2026-12-03_01-25-20_leva2k.mp4",
+   "url": "https://github.com/qwied/TikTokAuto/releases/download/clips-2026-12-03/2026-12-03_01-25-20_leva2k.mp4",
+   "preview": "https://qwied.github.io/TikTokAuto/preview/2026-12-03_01-25-20_leva2k.mp4",
+   "raw": "https://raw.githubusercontent.com/qwied/TikTokAuto/assets/2026-12-03_01-25-20_leva2k.mp4",
+   "thumb": "data:image/jpeg;base64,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",
+   "size": 31090186,
+   "duration": 68.3,
+   "channel": "leva2k",
+   "display": "twitch.tv/leva2k",
+   "platform": "twitch",
+   "title": "ИЗОЛЯЦИЯ ДЕНЬ 18 | !tg !donate !winline !ggsel",
+   "score": 98.0,
+   "hashtags": [
+    "#leva2k",
+    "#twitch",
+    "#рек",
+    "#рекомендации",
+    "#fyp",
+    "#foryou",
+    "#viral",
+    "#прикол",
+    "#смешно",
+    "#хайп",
+    "#стрим",
+    "#клипы",
+    "#стример"
+   ],
+   "caption": "«ты вечно услой. Я же и так, оплатить тебе покупки, но ты почему -то» — twitch.tv/leva2k",
+   "subs": {
+    "lang": "ru",
+    "words": 42,
+    "aligned": true,
+    "lip_gate": true,
+    "lip_speech_pct": 44,
+    "speech_pct": 60,
+    "ok": true,
+    "hook": "ты вечно услой. Я же и так, оплатить тебе покупки, но ты почему -то",
+    "peakcut": true,
+    "laugh_pct": 0,
+    "laugh_peak": 0.0
+   },
+   "src": "",
+   "start": 0,
+   "created": 1796261374,
+   "gh": true
+  },
   {
    "id": "2026-12-03_01-21-01_silvername",
    "file": "2026-12-03_01-21-01_silvername.mp4",
