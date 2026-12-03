@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:02:14Z",
+ "updated": "2026-12-03T16:02:29Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,49 +15,49 @@
     "name": "ramzes",
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Team Liquid [0:0] LGD Gaming | DreamLeague S30: Group Stage | bo3 | \\w @afoninje @icebergdoto !tg !win !ggsel"
    },
    {
     "name": "ravshann",
     "display": "twitch.tv/ravshann",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "🔴 ЧЕСТНЫЙ ТЕСТ-ДРАЙВ \"LADA AZIMUT\" w/ @steel !тг !бб !yota"
    },
    {
     "name": "sasavot",
     "display": "twitch.tv/sasavot",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ОПА/ДОТКА"
    },
    {
     "name": "buster",
     "display": "twitch.tv/buster",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Теннис с Медведевым Рублевым @exileshow @paradeev1ch и @vladragovski 😱🔞🏆"
    },
    {
     "name": "bratishkinoff",
     "display": "twitch.tv/bratishkinoff",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "НАКОНЕЦ ПАСХАЛКИ 👽 !пасхалки"
    },
    {
     "name": "egorkreed",
     "display": "twitch.tv/egorkreed",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "91% ВСЕ БЛИЗИТСЯ К ФИНАЛУ GTA6. Марафон ДЕНЬ 9 🏎️💨"
    },
    {
     "name": "bysl4m",
@@ -188,7 +188,7 @@
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"ravshann\", false, \"\", 0], [\"sasavot\", false, \"\", 0], [\"buster\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"egorkreed\", false, \"\", 0], [\"bysl4m\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0], [\"stintik\", false, \"\", 0], [\"dunduk\", false, \"\", 0], [\"recrent\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"morphe_ya\", false, \"\", 0], [\"daxak\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"silvername\", false, \"\", 0], [\"raythis\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"wildanimalhs\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Liquid [0:0] LGD Gaming | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @icebergdoto !tg !win !ggsel\", 0], [\"ravshann\", true, \"🔴 ЧЕСТНЫЙ ТЕСТ-ДРАЙВ \\\"LADA AZIMUT\\\" w/ @steel !тг !бб !yota\", 0], [\"sasavot\", true, \"ОПА/ДОТКА\", 0], [\"buster\", true, \"Теннис с Медведевым Рублевым @exileshow @paradeev1ch и @vladragovski 😱🔞🏆\", 0], [\"bratishkinoff\", true, \"НАКОНЕЦ ПАСХАЛКИ 👽 !пасхалки\", 0], [\"egorkreed\", true, \"91% ВСЕ БЛИЗИТСЯ К ФИНАЛУ GTA6. Марафон ДЕНЬ 9 🏎️💨\", 0], [\"bysl4m\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0], [\"stintik\", false, \"\", 0], [\"dunduk\", false, \"\", 0], [\"recrent\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"morphe_ya\", false, \"\", 0], [\"daxak\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"silvername\", false, \"\", 0], [\"raythis\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"wildanimalhs\", false, \"\", 0]]"
  },
  "clips": [
   {
