@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T06:47:13Z",
+ "updated": "2026-12-03T06:47:28Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,100 +15,100 @@
     "name": "strogo",
     "display": "twitch.tv/strogo",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 29018,
+    "title": "🔴FUT 0:0 G2 | PGL Major Singapore 2026 Stage 3 | !бот"
    },
    {
     "name": "bysl4m",
     "display": "twitch.tv/bysl4m",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 11015,
+    "title": "FUT [0:0] G2 | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 2 | @FANAT_ROCKA @xryst_t"
    },
    {
     "name": "cs2_paragon_ru",
     "display": "twitch.tv/cs2_paragon_ru",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5579,
+    "title": "[RU] REDZONE | FUT ESPORTS [0:0] G2 Esports | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @Lampaaa & @cybercracken"
    },
    {
     "name": "skywhywalker",
     "display": "twitch.tv/skywhywalker",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 6101,
+    "title": "🏆 FUT [0:0] G2 | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet"
    },
    {
     "name": "lasqa",
     "display": "twitch.tv/lasqa",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 4047,
+    "title": "⚡️ NASRAL 2026 🎮 ДЕНЬ 3 🔥 Blade of Darkness ⚔️"
    },
    {
     "name": "dmitry_lixxx",
     "display": "twitch.tv/dmitry_lixxx",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 3361,
+    "title": "[MAJOR] MOUZ [1:1] 100T | BO3 | PGL Major Singapore 2026 Stage 3 | !tg !winline !ЯО !ВТБ !avan"
    },
    {
     "name": "dunduk",
     "display": "twitch.tv/dunduk",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 3531,
+    "title": "!насрал день 4 !нога"
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 1973,
+    "title": "NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream"
    },
    {
     "name": "followkudes",
     "display": "twitch.tv/followkudes",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 808,
+    "title": "🔴[ПАТЧ] УРА 2-ой АКТ! !TG !WINLINE"
    },
    {
     "name": "leva2k",
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 687,
+    "title": "ИЗОЛЯЦИЯ ДЕНЬ 18 | !tg !donate !winline !ggsel"
    },
    {
     "name": "keliencs",
     "display": "twitch.tv/keliencs",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 968,
+    "title": "MOUZ [1:1] 100 Thieves | PGL Major Singapore 2026 Stage 3 | !розыгрыш !tg !fonbet"
    },
    {
     "name": "hibako",
     "display": "twitch.tv/hibako",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 487,
+    "title": "ОБНОВА ГОДА ЗАХОДИ ОЧЕНЬ БЫСТРО! ДА ЭТО БАЙТ НАЗВАНИЕ! ВСЕ РАВНО КРАСАВА! !hibako !tg #Update442 #PUBGPartner"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", false, \"\", 0], [\"bysl4m\", false, \"\", 0], [\"cs2_paragon_ru\", false, \"\", 0], [\"skywhywalker\", false, \"\", 0], [\"lasqa\", false, \"\", 0], [\"dmitry_lixxx\", false, \"\", 0], [\"dunduk\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"followkudes\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"keliencs\", false, \"\", 0], [\"hibako\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴FUT 0:0 G2 | PGL Major Singapore 2026 Stage 3 | !бот\", 29025], [\"bysl4m\", true, \"FUT [0:0] G2 | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 2 | @FANAT_ROCKA @xryst_t\", 11025], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | FUT ESPORTS [0:0] G2 Esports | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @Lampaaa & @cybercracken\", 5575], [\"skywhywalker\", true, \"🏆 FUT [0:0] G2 | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 6100], [\"lasqa\", true, \"⚡️ NASRAL 2026 🎮 ДЕНЬ 3 🔥 Blade of Darkness ⚔️\", 4050], [\"dmitry_lixxx\", true, \"[MAJOR] MOUZ [1:1] 100T | BO3 | PGL Major Singapore 2026 Stage 3 | !tg !winline !ЯО !ВТБ !avan\", 3350], [\"dunduk\", true, \"!насрал день 4 !нога\", 3525], [\"mistafaker\", true, \"NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream\", 1975], [\"followkudes\", true, \"🔴[ПАТЧ] УРА 2-ой АКТ! !TG !WINLINE\", 800], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 18 | !tg !donate !winline !ggsel\", 675], [\"keliencs\", true, \"MOUZ [1:1] 100 Thieves | PGL Major Singapore 2026 Stage 3 | !розыгрыш !tg !fonbet\", 975], [\"hibako\", true, \"ОБНОВА ГОДА ЗАХОДИ ОЧЕНЬ БЫСТРО! ДА ЭТО БАЙТ НАЗВАНИЕ! ВСЕ РАВНО КРАСАВА! !hibako !tg #Update442 #PUBGPartner\", 475]]"
  },
  "clips": [
   {
