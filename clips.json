@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T14:11:24Z",
+ "updated": "2026-12-03T14:11:39Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -71,73 +71,73 @@
     "name": "cs2_paragon_ru",
     "display": "twitch.tv/cs2_paragon_ru",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "[RU] REDZONE | FURIA [1:1] Natus Vincere | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @siberiancaster, @Roma_roo & @nastyamulla"
    },
    {
     "name": "stintik",
     "display": "twitch.tv/stintik",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "плс, ростелеком, не выключайте стрим"
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "NASRAL 2026. День 4. НИЧЕГО НЕ ОЧЕВИДНО !cock !насрал https://t.me/fakerstream"
    },
    {
     "name": "dunduk",
     "display": "twitch.tv/dunduk",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "!насрал день 4 !нога"
    },
    {
     "name": "melharucos",
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "4ый ДЕНЬ НАСРАЛА"
    },
    {
     "name": "recrent",
     "display": "twitch.tv/recrent",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "[1440p] НОВЫЙ ДВИЖОК В ТАРКОВЕ | !pari !ggsel !tg !мерч"
    },
    {
     "name": "daxak",
     "display": "twitch.tv/daxak",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "[NO DELAY] DreamLeague | do konca : one jay))  | !фонбет !ставка !сундук"
    },
    {
     "name": "praden",
     "display": "twitch.tv/praden",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Гарри Поттер✨ NASRAL 2026✨ День 4"
    },
    {
     "name": "rostikfacekid",
     "display": "twitch.tv/rostikfacekid",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "PVE -> OG [1:1] DO KONCA | BO3 | 😶‍🌫️ 😶‍🌫️ 😶‍🌫️ w/ @blindzonexgod @obscurelxght @sovietmedicina @reinseele"
    },
    {
     "name": "leva2k",
@@ -212,7 +212,7 @@
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴FURIA 1:1 NaVi | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот !скидка\", 0], [\"bysl4m\", true, \"FURIA [1:1] NAVI | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 2 | @bySL4M @WorldEdit @hooch\", 0], [\"ramzes\", true, \"OG [1:1] DO KONCA  | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje !tg !win !ggsel\", 0], [\"ravshann\", true, \"🔴 ЧЕСТНЫЙ ТЕСТ-ДРАЙВ \\\"LADA AZIMUT\\\" w/ @steel !тг !бб !yota\", 0], [\"skywhywalker\", true, \"🏆 FURIA [1:1] NaVi | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 0], [\"gadjiev57\", true, \"ЧИВИЛЯ ПРОПАЛ В ТАЙЛНАДЕ , чивиля на свидании , Ищем\", 0], [\"dota2_paragon_ru\", true, \"OG [1:1] DO KONCA | DreamLeague S30: Group Stage | BO3 | @Eiritel & @BLACKARHANGEL\", 0], [\"cs2_paragon_ru\", false, \"\", 0], [\"stintik\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"dunduk\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"recrent\", false, \"\", 0], [\"daxak\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"rostikfacekid\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"murzofix\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"raythis\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"alohadancetv\", false, \"\", 0], [\"hibako\", false, \"\", 0], [\"morphe_ya\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴FURIA 1:1 NaVi | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот !скидка\", 0], [\"bysl4m\", true, \"FURIA [1:1] NAVI | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 2 | @bySL4M @WorldEdit @hooch\", 0], [\"ramzes\", true, \"OG [1:1] DO KONCA  | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje !tg !win !ggsel\", 0], [\"ravshann\", true, \"🔴 ЧЕСТНЫЙ ТЕСТ-ДРАЙВ \\\"LADA AZIMUT\\\" w/ @steel !тг !бб !yota\", 0], [\"skywhywalker\", true, \"🏆 FURIA [1:1] NaVi | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 0], [\"gadjiev57\", true, \"ЧИВИЛЯ ПРОПАЛ В ТАЙЛНАДЕ , чивиля на свидании , Ищем\", 0], [\"dota2_paragon_ru\", true, \"OG [1:1] DO KONCA | DreamLeague S30: Group Stage | BO3 | @Eiritel & @BLACKARHANGEL\", 0], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | FURIA [1:1] Natus Vincere | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @siberiancaster, @Roma_roo & @nastyamulla\", 0], [\"stintik\", true, \"плс, ростелеком, не выключайте стрим\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 4. НИЧЕГО НЕ ОЧЕВИДНО !cock !насрал https://t.me/fakerstream\", 0], [\"dunduk\", true, \"!насрал день 4 !нога\", 0], [\"melharucos\", true, \"4ый ДЕНЬ НАСРАЛА\", 0], [\"recrent\", true, \"[1440p] НОВЫЙ ДВИЖОК В ТАРКОВЕ | !pari !ggsel !tg !мерч\", 0], [\"daxak\", true, \"[NO DELAY] DreamLeague | do konca : one jay))  | !фонбет !ставка !сундук\", 0], [\"praden\", true, \"Гарри Поттер✨ NASRAL 2026✨ День 4\", 0], [\"rostikfacekid\", true, \"PVE -> OG [1:1] DO KONCA | BO3 | 😶‍🌫️ 😶‍🌫️ 😶‍🌫️ w/ @blindzonexgod @obscurelxght @sovietmedicina @reinseele\", 0], [\"leva2k\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"murzofix\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"raythis\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"alohadancetv\", false, \"\", 0], [\"hibako\", false, \"\", 0], [\"morphe_ya\", false, \"\", 0]]"
  },
  "clips": [
   {
