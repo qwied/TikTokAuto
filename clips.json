@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T04:00:39Z",
+ "updated": "2026-12-03T04:00:54Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,60 +15,60 @@
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 3284,
+    "title": "NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream"
    },
    {
     "name": "silvername",
     "display": "twitch.tv/silvername",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 1467,
+    "title": "Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ  // !forever !wowinfo !мета !аддоны !гильдия !тг"
    },
    {
     "name": "dunduk",
     "display": "twitch.tv/dunduk",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 2014,
+    "title": "!насрал день 4 !нога"
    },
    {
     "name": "leva2k",
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 841,
+    "title": "ИЗОЛЯЦИЯ ДЕНЬ 18 | !tg !donate !winline !ggsel"
    },
    {
     "name": "dmitry_lixxx",
     "display": "twitch.tv/dmitry_lixxx",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 1222,
+    "title": "[MAJOR] SPIRIT [0:0] NEMIGA | BO3 | PGL Major Singapore 2026 Stage 3 w/ @overdrivezzz | !tg !winline !ЯО !ВТБ !avan"
    },
    {
     "name": "strogo",
     "display": "twitch.tv/strogo",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5832,
+    "title": "🔴Spirit 0:0 Nemiga | PGL Major Singapore 2026 Stage 3 | !бот"
    },
    {
     "name": "skywhywalker",
     "display": "twitch.tv/skywhywalker",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 2089,
+    "title": "🏆 Spirit [0:0] Nemiga | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"silvername\", false, \"\", 0], [\"dunduk\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"dmitry_lixxx\", false, \"\", 0], [\"strogo\", false, \"\", 0], [\"skywhywalker\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream\", 3275], [\"silvername\", true, \"Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ  // !forever !wowinfo !мета !аддоны !гильдия !тг\", 1475], [\"dunduk\", true, \"!насрал день 4 !нога\", 2025], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 18 | !tg !donate !winline !ggsel\", 850], [\"dmitry_lixxx\", true, \"[MAJOR] SPIRIT [0:0] NEMIGA | BO3 | PGL Major Singapore 2026 Stage 3 w/ @overdrivezzz | !tg !winline !ЯО !ВТБ !avan\", 1225], [\"strogo\", true, \"🔴Spirit 0:0 Nemiga | PGL Major Singapore 2026 Stage 3 | !бот\", 5825], [\"skywhywalker\", true, \"🏆 Spirit [0:0] Nemiga | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 2100]]"
  },
  "clips": [
   {
