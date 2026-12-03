@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:39:55Z",
+ "updated": "2026-12-03T20:40:10Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -79,68 +79,68 @@
     "name": "leva2k",
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ИЗОЛЯЦИЯ ДЕНЬ 18 | !tg !donate !winline !ggsel"
    },
    {
     "name": "recrent",
     "display": "twitch.tv/recrent",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "[1440p] Изучаю патч | !pari !ggsel !tg !мерч"
    },
    {
     "name": "rejiboi",
     "display": "twitch.tv/rejiboi",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "dima зимний !tg"
    },
    {
     "name": "praden",
     "display": "twitch.tv/praden",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Аукшн ✨ NASRAL 2026✨ День 4"
    },
    {
     "name": "stray228",
     "display": "twitch.tv/stray228",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Полное погружение в ВайсСити !tg !bb !wow !воппер"
    },
    {
     "name": "blackrabbit342",
     "display": "twitch.tv/blackrabbit342",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "И вновь продолжается гринд... !bb"
    },
    {
     "name": "silvername",
     "display": "twitch.tv/silvername",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ // DROPS ON // !forever !wowinfo !мета !аддоны !гильдия !тг"
    },
    {
     "name": "mainfinitytv",
     "display": "twitch.tv/mainfinitytv",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Смотрим \"Титаны\" 10 серия."
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Yandex [1:0] PlayTime | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @icebergdoto !tg !win !ggsel\", 0], [\"bratishkinoff\", true, \"НАКОНЕЦ ПАСХАЛКИ 👽 !пасхалки\", 0], [\"dawgonosik\", true, \"NASRAL ДЕНЬ 3 Я ПРОСПАЛ\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 4. НИЧЕГО НЕ ОЧЕВИДНО !cock !насрал https://t.me/fakerstream\", 0], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 0], [\"deko\", true, \"prem w/ @lavieoubourse | !bb\", 0], [\"melharucos\", true, \"4ый ДЕНЬ НАСРАЛА\", 0], [\"chopperinho\", true, \"ДЕМКА FALCONS - 1W | !bb !tg !yt\", 0], [\"leva2k\", false, \"\", 0], [\"recrent\", false, \"\", 0], [\"rejiboi\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"stray228\", false, \"\", 0], [\"blackrabbit342\", false, \"\", 0], [\"silvername\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Yandex [1:0] PlayTime | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @icebergdoto !tg !win !ggsel\", 0], [\"bratishkinoff\", true, \"НАКОНЕЦ ПАСХАЛКИ 👽 !пасхалки\", 0], [\"dawgonosik\", true, \"NASRAL ДЕНЬ 3 Я ПРОСПАЛ\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 4. НИЧЕГО НЕ ОЧЕВИДНО !cock !насрал https://t.me/fakerstream\", 0], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 0], [\"deko\", true, \"prem w/ @lavieoubourse | !bb\", 0], [\"melharucos\", true, \"4ый ДЕНЬ НАСРАЛА\", 0], [\"chopperinho\", true, \"ДЕМКА FALCONS - 1W | !bb !tg !yt\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 18 | !tg !donate !winline !ggsel\", 0], [\"recrent\", true, \"[1440p] Изучаю патч | !pari !ggsel !tg !мерч\", 0], [\"rejiboi\", true, \"dima зимний !tg\", 0], [\"praden\", true, \"Аукшн ✨ NASRAL 2026✨ День 4\", 0], [\"stray228\", true, \"Полное погружение в ВайсСити !tg !bb !wow !воппер\", 0], [\"blackrabbit342\", true, \"И вновь продолжается гринд... !bb\", 0], [\"silvername\", true, \"Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ // DROPS ON // !forever !wowinfo !мета !аддоны !гильдия !тг\", 0], [\"mainfinitytv\", true, \"Смотрим \\\"Титаны\\\" 10 серия.\", 0]]"
  },
  "clips": [
   {
