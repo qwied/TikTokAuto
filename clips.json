@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T04:48:09Z",
+ "updated": "2026-12-03T04:48:39Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -49,7 +49,7 @@
     "platform": "twitch",
     "live": true,
     "viewers": 2365,
-    "title": "[MAJOR] SPIRIT [1:0] NEMIGA | BO3 | PGL Major Singapore 2026 Stage 3 w/ @overdrivezzz | !tg !winline !ЯО !ВТБ !avan"
+    "title": "[MAJOR] SPIRIT [1:0] NEMIGA | BO3 | PGL Major Singapore 2026 Stage 3 | !tg !winline !ЯО !ВТБ !avan"
    },
    {
     "name": "strogo",
@@ -73,7 +73,7 @@
     "platform": "twitch",
     "live": true,
     "viewers": 10951,
-    "title": "Spirit [0:0] Nemiga | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 2 | @FANAT_ROCKA @xryst_t"
+    "title": "Spirit [1:0] Nemiga | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 2 | @FANAT_ROCKA @xryst_t"
    },
    {
     "name": "cs2_paragon_ru",
@@ -92,7 +92,7 @@
     "title": "MOUZ [0:0] 100 Thieves | PGL Major Singapore 2026 Stage 3 | !розыгрыш !tg !fonbet"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream\", 2175], [\"silvername\", true, \"Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ  // !forever !wowinfo !мета !аддоны !гильдия !тг\", 1550], [\"dunduk\", true, \"!насрал день 4 !нога\", 2625], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 18 | !tg !donate !winline !ggsel\", 700], [\"dmitry_lixxx\", true, \"[MAJOR] SPIRIT [1:0] NEMIGA | BO3 | PGL Major Singapore 2026 Stage 3 w/ @overdrivezzz | !tg !winline !ЯО !ВТБ !avan\", 2375], [\"strogo\", true, \"🔴Spirit 1:0 Nemiga | PGL Major Singapore 2026 Stage 3 | !бот\", 27675], [\"skywhywalker\", true, \"🏆 MOUZ [0:0] 100 Thieves | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 5900], [\"bysl4m\", true, \"Spirit [0:0] Nemiga | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 2 | @FANAT_ROCKA @xryst_t\", 10950], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Team Spirit [1:0] Nemiga Gaming | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @Lampaaa & @cybercracken\", 6075], [\"keliencs\", true, \"MOUZ [0:0] 100 Thieves | PGL Major Singapore 2026 Stage 3 | !розыгрыш !tg !fonbet\", 475]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream\", 2175], [\"silvername\", true, \"Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ  // !forever !wowinfo !мета !аддоны !гильдия !тг\", 1550], [\"dunduk\", true, \"!насрал день 4 !нога\", 2625], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 18 | !tg !donate !winline !ggsel\", 700], [\"dmitry_lixxx\", true, \"[MAJOR] SPIRIT [1:0] NEMIGA | BO3 | PGL Major Singapore 2026 Stage 3 | !tg !winline !ЯО !ВТБ !avan\", 2375], [\"strogo\", true, \"🔴Spirit 1:0 Nemiga | PGL Major Singapore 2026 Stage 3 | !бот\", 27675], [\"skywhywalker\", true, \"🏆 MOUZ [0:0] 100 Thieves | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 5900], [\"bysl4m\", true, \"Spirit [1:0] Nemiga | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 2 | @FANAT_ROCKA @xryst_t\", 10950], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Team Spirit [1:0] Nemiga Gaming | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @Lampaaa & @cybercracken\", 6075], [\"keliencs\", true, \"MOUZ [0:0] 100 Thieves | PGL Major Singapore 2026 Stage 3 | !розыгрыш !tg !fonbet\", 475]]"
  },
  "clips": [
   {
