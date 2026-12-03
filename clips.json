@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:28:50Z",
+ "updated": "2026-12-03T20:28:58Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -28,6 +28,14 @@
     "title": "НАКОНЕЦ ПАСХАЛКИ 👽 !пасхалки"
    },
    {
+    "name": "sasavot",
+    "display": "twitch.tv/sasavot",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": "ОПА/ДОТКА"
+   },
+   {
     "name": "dawgonosik",
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
@@ -36,20 +44,20 @@
     "title": "NASRAL ДЕНЬ 3 Я ПРОСПАЛ"
    },
    {
-    "name": "sasavot",
-    "display": "twitch.tv/sasavot",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "mistafaker",
-    "display": "twitch.tv/mistafaker",
+    "name": "dota2_paragon_ru",
+    "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
     "live": true,
     "viewers": 0,
-    "title": "NASRAL 2026. День 4. НИЧЕГО НЕ ОЧЕВИДНО !cock !насрал https://t.me/fakerstream"
+    "title": "PlayTime [0:1] Team Yandex | DreamLeague S30: Group Stage | BO3 | @maelstorm & @Grayne"
+   },
+   {
+    "name": "egorkreed",
+    "display": "twitch.tv/egorkreed",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": "ФИНАЛ GTA6?! Марафон ДЕНЬ 9 🏎️💨"
    },
    {
     "name": "deko",
@@ -58,6 +66,14 @@
     "live": true,
     "viewers": 0,
     "title": "prem w/ @lavieoubourse | !bb"
+   },
+   {
+    "name": "mistafaker",
+    "display": "twitch.tv/mistafaker",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 0,
+    "title": "NASRAL 2026. День 4. НИЧЕГО НЕ ОЧЕВИДНО !cock !насрал https://t.me/fakerstream"
    },
    {
     "name": "lenagol0vach",
@@ -76,64 +92,64 @@
     "title": "4ый ДЕНЬ НАСРАЛА"
    },
    {
-    "name": "recrent",
-    "display": "twitch.tv/recrent",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
     "name": "chopperinho",
     "display": "twitch.tv/chopperinho",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ДЕМКА FALCONS - 1W | !bb !tg !yt"
    },
    {
-    "name": "rejiboi",
-    "display": "twitch.tv/rejiboi",
+    "name": "recrent",
+    "display": "twitch.tv/recrent",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "[1440p] Изучаю патч | !pari !ggsel !tg !мерч"
    },
    {
     "name": "leva2k",
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "СЫТЫЕ ИГРЫ ПРИКВЕЛ НАЧАЛО 21:05 | ИЗОЛ Д18 | !tg !donate !winline !ggsel"
    },
    {
     "name": "praden",
     "display": "twitch.tv/praden",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Аукшн ✨ NASRAL 2026✨ День 4"
    },
    {
     "name": "stray228",
     "display": "twitch.tv/stray228",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Полное погружение в ВайсСити !tg !bb !wow !воппер"
    },
    {
     "name": "silvername",
     "display": "twitch.tv/silvername",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ // DROPS ON // !forever !wowinfo !мета !аддоны !гильдия !тг"
    },
    {
     "name": "blackrabbit342",
     "display": "twitch.tv/blackrabbit342",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 0,
+    "title": "И вновь продолжается гринд... !bb"
+   },
+   {
+    "name": "ghostik",
+    "display": "twitch.tv/ghostik",
     "platform": "twitch",
     "live": false,
     "viewers": 0,
@@ -143,20 +159,28 @@
     "name": "mainfinitytv",
     "display": "twitch.tv/mainfinitytv",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Смотрим \"Титаны\" 10 серия."
    },
    {
     "name": "sh0kerix",
     "display": "twitch.tv/sh0kerix",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "❄️DROPS❄️TERRIFIANT | ОБКАТКА ТА ТЕСТ В РАНДОМІ"
+   },
+   {
+    "name": "rejiboi",
+    "display": "twitch.tv/rejiboi",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 0,
+    "title": "dima зимний !tg"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Yandex [1:0] PlayTime | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @icebergdoto !tg !win !ggsel\", 0], [\"bratishkinoff\", true, \"НАКОНЕЦ ПАСХАЛКИ 👽 !пасхалки\", 0], [\"dawgonosik\", true, \"NASRAL ДЕНЬ 3 Я ПРОСПАЛ\", 0], [\"sasavot\", false, \"\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 4. НИЧЕГО НЕ ОЧЕВИДНО !cock !насрал https://t.me/fakerstream\", 0], [\"deko\", true, \"prem w/ @lavieoubourse | !bb\", 0], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 0], [\"melharucos\", true, \"4ый ДЕНЬ НАСРАЛА\", 0], [\"recrent\", false, \"\", 0], [\"chopperinho\", false, \"\", 0], [\"rejiboi\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"stray228\", false, \"\", 0], [\"silvername\", false, \"\", 0], [\"blackrabbit342\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"sh0kerix\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Yandex [1:0] PlayTime | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @icebergdoto !tg !win !ggsel\", 0], [\"bratishkinoff\", true, \"НАКОНЕЦ ПАСХАЛКИ 👽 !пасхалки\", 0], [\"sasavot\", false, \"ОПА/ДОТКА\", 0], [\"dawgonosik\", true, \"NASRAL ДЕНЬ 3 Я ПРОСПАЛ\", 0], [\"dota2_paragon_ru\", true, \"PlayTime [0:1] Team Yandex | DreamLeague S30: Group Stage | BO3 | @maelstorm & @Grayne\", 0], [\"egorkreed\", false, \"ФИНАЛ GTA6?! Марафон ДЕНЬ 9 🏎️💨\", 0], [\"deko\", true, \"prem w/ @lavieoubourse | !bb\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 4. НИЧЕГО НЕ ОЧЕВИДНО !cock !насрал https://t.me/fakerstream\", 0], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 0], [\"melharucos\", true, \"4ый ДЕНЬ НАСРАЛА\", 0], [\"chopperinho\", true, \"ДЕМКА FALCONS - 1W | !bb !tg !yt\", 0], [\"recrent\", true, \"[1440p] Изучаю патч | !pari !ggsel !tg !мерч\", 0], [\"leva2k\", true, \"СЫТЫЕ ИГРЫ ПРИКВЕЛ НАЧАЛО 21:05 | ИЗОЛ Д18 | !tg !donate !winline !ggsel\", 0], [\"praden\", true, \"Аукшн ✨ NASRAL 2026✨ День 4\", 0], [\"stray228\", true, \"Полное погружение в ВайсСити !tg !bb !wow !воппер\", 0], [\"silvername\", true, \"Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ // DROPS ON // !forever !wowinfo !мета !аддоны !гильдия !тг\", 0], [\"blackrabbit342\", true, \"И вновь продолжается гринд... !bb\", 0], [\"ghostik\", false, \"\", 0], [\"mainfinitytv\", true, \"Смотрим \\\"Титаны\\\" 10 серия.\", 0], [\"sh0kerix\", true, \"❄️DROPS❄️TERRIFIANT | ОБКАТКА ТА ТЕСТ В РАНДОМІ\", 0], [\"rejiboi\", true, \"dima зимний !tg\", 0]]"
  },
  "clips": [
   {
