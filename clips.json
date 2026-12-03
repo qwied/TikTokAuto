@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:42:45Z",
+ "updated": "2026-12-03T07:43:00Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,57 +15,57 @@
     "name": "strogo",
     "display": "twitch.tv/strogo",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "🔴FUT 1:0 G2 | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот"
    },
    {
     "name": "bysl4m",
     "display": "twitch.tv/bysl4m",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "FUT [1:0] G2 | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 2 | @FANAT_ROCKA @xryst_t"
    },
    {
     "name": "cs2_paragon_ru",
     "display": "twitch.tv/cs2_paragon_ru",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "[RU] REDZONE | BB TEAM [0:0] Legacy | PGL Major Singapore 2026: Stage 3 | BO3 | @Tsun4m1_csgo, @Lampaaa & @cybercracken"
    },
    {
     "name": "skywhywalker",
     "display": "twitch.tv/skywhywalker",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "🏆 FUT [1:0] G2 | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet"
    },
    {
     "name": "filshtein",
     "display": "twitch.tv/filshtein",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Faceit! Поднимает Возвращаем ЛВЛ"
    },
    {
     "name": "dunduk",
     "display": "twitch.tv/dunduk",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "!насрал день 4 !нога"
    },
    {
     "name": "dmitry_lixxx",
     "display": "twitch.tv/dmitry_lixxx",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "[MAJOR] BB [0:0] Legacy | BO3 | PGL Major Singapore 2026 Stage 3 | !tg !winline !ЯО !ВТБ !avan"
    },
    {
     "name": "melharucos",
@@ -132,7 +132,7 @@
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", false, \"\", 0], [\"bysl4m\", false, \"\", 0], [\"cs2_paragon_ru\", false, \"\", 0], [\"skywhywalker\", false, \"\", 0], [\"filshtein\", false, \"\", 0], [\"dunduk\", false, \"\", 0], [\"dmitry_lixxx\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"keliencs\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"hibako\", false, \"\", 0], [\"followkudes\", false, \"\", 0], [\"tpabomah\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴FUT 1:0 G2 | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот\", 0], [\"bysl4m\", true, \"FUT [1:0] G2 | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 2 | @FANAT_ROCKA @xryst_t\", 0], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | BB TEAM [0:0] Legacy | PGL Major Singapore 2026: Stage 3 | BO3 | @Tsun4m1_csgo, @Lampaaa & @cybercracken\", 0], [\"skywhywalker\", true, \"🏆 FUT [1:0] G2 | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 0], [\"filshtein\", true, \"Faceit! Поднимает Возвращаем ЛВЛ\", 0], [\"dunduk\", true, \"!насрал день 4 !нога\", 0], [\"dmitry_lixxx\", true, \"[MAJOR] BB [0:0] Legacy | BO3 | PGL Major Singapore 2026 Stage 3 | !tg !winline !ЯО !ВТБ !avan\", 0], [\"melharucos\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"keliencs\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"hibako\", false, \"\", 0], [\"followkudes\", false, \"\", 0], [\"tpabomah\", false, \"\", 0]]"
  },
  "clips": [
   {
