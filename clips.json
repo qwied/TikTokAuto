@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:56:49Z",
+ "updated": "2026-12-03T16:57:41Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,49 +15,41 @@
     "name": "ramzes",
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "Aurora Gaming [1:0] HULIGANI  | DreamLeague S30: Group Stage | bo3 | \\w @afoninje @icebergdoto !tg !win !ggsel"
+    "title": ""
    },
    {
-    "name": "ravshann",
-    "display": "twitch.tv/ravshann",
+    "name": "zubarefff",
+    "display": "twitch.tv/zubarefff",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "🔴 ОБЗОР НИВЫ ТЕНГО w/ @steel !тг !бб !yota"
+    "title": ""
    },
    {
     "name": "sasavot",
     "display": "twitch.tv/sasavot",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "ОПА/ДОТКА"
+    "title": ""
    },
    {
-    "name": "buster",
-    "display": "twitch.tv/buster",
+    "name": "ravshann",
+    "display": "twitch.tv/ravshann",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "Теннис с Медведевым Рублевым @exileshow @paradeev1ch и @vladragovski 😱🔞🏆"
+    "title": ""
    },
    {
     "name": "bratishkinoff",
     "display": "twitch.tv/bratishkinoff",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "НАКОНЕЦ ПАСХАЛКИ 👽 !пасхалки"
-   },
-   {
-    "name": "egorkreed",
-    "display": "twitch.tv/egorkreed",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "ФИНАЛ GTA6?! Марафон ДЕНЬ 9 🏎️💨"
+    "title": ""
    },
    {
     "name": "bysl4m",
@@ -65,154 +57,154 @@
     "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "Aurora [1:2] NiP | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 2 | @bySL4M @WorldEdit @hooch"
+    "title": ""
    },
    {
-    "name": "mistafaker",
-    "display": "twitch.tv/mistafaker",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "NASRAL 2026. День 4. НИЧЕГО НЕ ОЧЕВИДНО !cock !насрал https://t.me/fakerstream"
-   },
-   {
-    "name": "dota2_paragon_ru",
-    "display": "twitch.tv/dota2_paragon_ru",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "LGD Gaming [0:1] Team Liquid | DreamLeague S30: Group Stage | BO3 | @Mr_Zais & @ArsZeeqq"
-   },
-   {
-    "name": "stintik",
-    "display": "twitch.tv/stintik",
+    "name": "buster",
+    "display": "twitch.tv/buster",
     "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "плс, ростелеком, не выключайте стрим"
+    "title": ""
    },
    {
-    "name": "dunduk",
-    "display": "twitch.tv/dunduk",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "!насрал день 4 !нога"
-   },
-   {
-    "name": "recrent",
-    "display": "twitch.tv/recrent",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "[1440p] Апаем этернуса | !pari !ggsel !tg !мерч"
-   },
-   {
-    "name": "melharucos",
-    "display": "twitch.tv/melharucos",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "4ый ДЕНЬ НАСРАЛА"
-   },
-   {
-    "name": "morphe_ya",
-    "display": "twitch.tv/morphe_ya",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "Новое место. Холоу найт дэй 5 | !tg !winline !мышки"
-   },
-   {
-    "name": "daxak",
-    "display": "twitch.tv/daxak",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "[NO DELAY] Дримлига с @misolo3 | !фонбет !ставка !сундук"
-   },
-   {
-    "name": "praden",
-    "display": "twitch.tv/praden",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "Гарри Поттер✨ NASRAL 2026✨ День 4"
-   },
-   {
-    "name": "leva2k",
-    "display": "twitch.tv/leva2k",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "АУК НА ЕДУ | ИЗОЛЯЦИЯ ДЕНЬ 18 | !tg !donate !winline !ggsel"
-   },
-   {
-    "name": "ghostik",
-    "display": "twitch.tv/ghostik",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "NAVI vs 1пабєда (1-0) bo3 на Dreamleague Season 30"
-   },
-   {
-    "name": "silvername",
-    "display": "twitch.tv/silvername",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ // DROPS ON // !forever !wowinfo !мета !аддоны !гильдия !тг"
-   },
-   {
-    "name": "raythis",
-    "display": "twitch.tv/raythis",
+    "name": "egorkreed",
+    "display": "twitch.tv/egorkreed",
     "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "ЭНХ Шама в 8 к ХП! ПУШ Р9 Продолжается! WoW Forever! Новый WoW ● РЭЙВИС"
-   },
-   {
-    "name": "mainfinitytv",
-    "display": "twitch.tv/mainfinitytv",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "Приходится учиться фармить голду Q_Q,  готовимся к первым рейдам."
-   },
-   {
-    "name": "wildanimalhs",
-    "display": "twitch.tv/wildanimalhs",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "Играем героические потасовки  !телега !колоды !плейлист !donate !обучение !промокод !заказдеки !brawl"
-   },
-   {
-    "name": "zubarefff",
-    "display": "twitch.tv/zubarefff",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "Дело не в том, откуда ты, а в том — где ты 🔥 Смотрим «Шаг вперёд 2: Улицы» 👟"
+    "title": ""
    },
    {
     "name": "dawgonosik",
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "NASRAL ДЕНЬ 3 Я ПРОСПАЛ"
+    "title": ""
+   },
+   {
+    "name": "mistafaker",
+    "display": "twitch.tv/mistafaker",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "dunduk",
+    "display": "twitch.tv/dunduk",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "recrent",
+    "display": "twitch.tv/recrent",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "melharucos",
+    "display": "twitch.tv/melharucos",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "deko",
     "display": "twitch.tv/deko",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
-    "title": "prem w/ @lavieoubourse | !bb"
+    "title": ""
+   },
+   {
+    "name": "morphe_ya",
+    "display": "twitch.tv/morphe_ya",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "daxak",
+    "display": "twitch.tv/daxak",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "praden",
+    "display": "twitch.tv/praden",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "ghostik",
+    "display": "twitch.tv/ghostik",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "leva2k",
+    "display": "twitch.tv/leva2k",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "silvername",
+    "display": "twitch.tv/silvername",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "mainfinitytv",
+    "display": "twitch.tv/mainfinitytv",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "wildanimalhs",
+    "display": "twitch.tv/wildanimalhs",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "dota2_paragon_ru",
+    "display": "twitch.tv/dota2_paragon_ru",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "chopperinho",
+    "display": "twitch.tv/chopperinho",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Aurora Gaming [1:0] HULIGANI  | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @icebergdoto !tg !win !ggsel\", 0], [\"ravshann\", true, \"🔴 ОБЗОР НИВЫ ТЕНГО w/ @steel !тг !бб !yota\", 0], [\"sasavot\", true, \"ОПА/ДОТКА\", 0], [\"buster\", true, \"Теннис с Медведевым Рублевым @exileshow @paradeev1ch и @vladragovski 😱🔞🏆\", 0], [\"bratishkinoff\", true, \"НАКОНЕЦ ПАСХАЛКИ 👽 !пасхалки\", 0], [\"egorkreed\", true, \"ФИНАЛ GTA6?! Марафон ДЕНЬ 9 🏎️💨\", 0], [\"bysl4m\", false, \"Aurora [1:2] NiP | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 2 | @bySL4M @WorldEdit @hooch\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 4. НИЧЕГО НЕ ОЧЕВИДНО !cock !насрал https://t.me/fakerstream\", 0], [\"dota2_paragon_ru\", true, \"LGD Gaming [0:1] Team Liquid | DreamLeague S30: Group Stage | BO3 | @Mr_Zais & @ArsZeeqq\", 0], [\"stintik\", false, \"плс, ростелеком, не выключайте стрим\", 0], [\"dunduk\", true, \"!насрал день 4 !нога\", 0], [\"recrent\", true, \"[1440p] Апаем этернуса | !pari !ggsel !tg !мерч\", 0], [\"melharucos\", true, \"4ый ДЕНЬ НАСРАЛА\", 0], [\"morphe_ya\", true, \"Новое место. Холоу найт дэй 5 | !tg !winline !мышки\", 0], [\"daxak\", true, \"[NO DELAY] Дримлига с @misolo3 | !фонбет !ставка !сундук\", 0], [\"praden\", true, \"Гарри Поттер✨ NASRAL 2026✨ День 4\", 0], [\"leva2k\", true, \"АУК НА ЕДУ | ИЗОЛЯЦИЯ ДЕНЬ 18 | !tg !donate !winline !ggsel\", 0], [\"ghostik\", true, \"NAVI vs 1пабєда (1-0) bo3 на Dreamleague Season 30\", 0], [\"silvername\", true, \"Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ // DROPS ON // !forever !wowinfo !мета !аддоны !гильдия !тг\", 0], [\"raythis\", false, \"ЭНХ Шама в 8 к ХП! ПУШ Р9 Продолжается! WoW Forever! Новый WoW ● РЭЙВИС\", 0], [\"mainfinitytv\", true, \"Приходится учиться фармить голду Q_Q,  готовимся к первым рейдам.\", 0], [\"wildanimalhs\", true, \"Играем героические потасовки  !телега !колоды !плейлист !donate !обучение !промокод !заказдеки !brawl\", 0], [\"zubarefff\", true, \"Дело не в том, откуда ты, а в том — где ты 🔥 Смотрим «Шаг вперёд 2: Улицы» 👟\", 0], [\"dawgonosik\", true, \"NASRAL ДЕНЬ 3 Я ПРОСПАЛ\", 0], [\"deko\", true, \"prem w/ @lavieoubourse | !bb\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"zubarefff\", false, \"\", 0], [\"sasavot\", false, \"\", 0], [\"ravshann\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"bysl4m\", false, \"\", 0], [\"buster\", false, \"\", 0], [\"egorkreed\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"dunduk\", false, \"\", 0], [\"recrent\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"deko\", false, \"\", 0], [\"morphe_ya\", false, \"\", 0], [\"daxak\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"silvername\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"wildanimalhs\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0], [\"chopperinho\", false, \"\", 0]]"
  },
  "clips": [
   {
