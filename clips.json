@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T02:09:45Z",
+ "updated": "2026-12-03T02:09:59Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,9 +15,9 @@
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 4676,
+    "title": "NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream"
    },
    {
     "name": "dawgonosik",
@@ -31,28 +31,28 @@
     "name": "leva2k",
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 1222,
+    "title": "ИЗОЛЯЦИЯ ДЕНЬ 18 | !tg !donate !winline !ggsel"
    },
    {
     "name": "silvername",
     "display": "twitch.tv/silvername",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 1346,
+    "title": "Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ  // !forever !wowinfo !мета !аддоны !гильдия !тг"
    },
    {
     "name": "lasqa",
     "display": "twitch.tv/lasqa",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 4415,
+    "title": "⚡️ NASRAL 2026 🎮 ДЕНЬ 3 🔥 Need for Speed: Most Wanted 🚗💨"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"silvername\", false, \"\", 0], [\"lasqa\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream\", 4675], [\"dawgonosik\", false, \"\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 18 | !tg !donate !winline !ggsel\", 1225], [\"silvername\", true, \"Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ  // !forever !wowinfo !мета !аддоны !гильдия !тг\", 1350], [\"lasqa\", true, \"⚡️ NASRAL 2026 🎮 ДЕНЬ 3 🔥 Need for Speed: Most Wanted 🚗💨\", 4425]]"
  },
  "clips": [
   {
