@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T14:11:09Z",
+ "updated": "2026-12-03T14:11:24Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,57 +15,57 @@
     "name": "strogo",
     "display": "twitch.tv/strogo",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "🔴FURIA 1:1 NaVi | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот !скидка"
    },
    {
     "name": "bysl4m",
     "display": "twitch.tv/bysl4m",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "FURIA [1:1] NAVI | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 2 | @bySL4M @WorldEdit @hooch"
    },
    {
     "name": "ramzes",
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "OG [1:1] DO KONCA  | DreamLeague S30: Group Stage | bo3 | \\w @afoninje !tg !win !ggsel"
    },
    {
     "name": "ravshann",
     "display": "twitch.tv/ravshann",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "🔴 ЧЕСТНЫЙ ТЕСТ-ДРАЙВ \"LADA AZIMUT\" w/ @steel !тг !бб !yota"
    },
    {
     "name": "skywhywalker",
     "display": "twitch.tv/skywhywalker",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "🏆 FURIA [1:1] NaVi | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet"
    },
    {
     "name": "gadjiev57",
     "display": "twitch.tv/gadjiev57",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ЧИВИЛЯ ПРОПАЛ В ТАЙЛНАДЕ , чивиля на свидании , Ищем"
    },
    {
     "name": "dota2_paragon_ru",
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "OG [1:1] DO KONCA | DreamLeague S30: Group Stage | BO3 | @Eiritel & @BLACKARHANGEL"
    },
    {
     "name": "cs2_paragon_ru",
@@ -212,7 +212,7 @@
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", false, \"\", 0], [\"bysl4m\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"ravshann\", false, \"\", 0], [\"skywhywalker\", false, \"\", 0], [\"gadjiev57\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0], [\"cs2_paragon_ru\", false, \"\", 0], [\"stintik\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"dunduk\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"recrent\", false, \"\", 0], [\"daxak\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"rostikfacekid\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"murzofix\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"raythis\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"alohadancetv\", false, \"\", 0], [\"hibako\", false, \"\", 0], [\"morphe_ya\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴FURIA 1:1 NaVi | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот !скидка\", 0], [\"bysl4m\", true, \"FURIA [1:1] NAVI | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 2 | @bySL4M @WorldEdit @hooch\", 0], [\"ramzes\", true, \"OG [1:1] DO KONCA  | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje !tg !win !ggsel\", 0], [\"ravshann\", true, \"🔴 ЧЕСТНЫЙ ТЕСТ-ДРАЙВ \\\"LADA AZIMUT\\\" w/ @steel !тг !бб !yota\", 0], [\"skywhywalker\", true, \"🏆 FURIA [1:1] NaVi | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 0], [\"gadjiev57\", true, \"ЧИВИЛЯ ПРОПАЛ В ТАЙЛНАДЕ , чивиля на свидании , Ищем\", 0], [\"dota2_paragon_ru\", true, \"OG [1:1] DO KONCA | DreamLeague S30: Group Stage | BO3 | @Eiritel & @BLACKARHANGEL\", 0], [\"cs2_paragon_ru\", false, \"\", 0], [\"stintik\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"dunduk\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"recrent\", false, \"\", 0], [\"daxak\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"rostikfacekid\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"murzofix\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"raythis\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"alohadancetv\", false, \"\", 0], [\"hibako\", false, \"\", 0], [\"morphe_ya\", false, \"\", 0]]"
  },
  "clips": [
   {
