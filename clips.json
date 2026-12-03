@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T01:14:14Z",
+ "updated": "2026-12-03T01:14:29Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,44 +15,44 @@
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5006,
+    "title": "NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream"
    },
    {
     "name": "dawgonosik",
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 4338,
+    "title": "NASRAL ПОРАЖЕНИЕ. Со мной воюет САТАНА"
    },
    {
     "name": "leva2k",
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 1773,
+    "title": "ИЗОЛЯЦИЯ ДЕНЬ 18 | !tg !donate !winline !ggsel"
    },
    {
     "name": "silvername",
     "display": "twitch.tv/silvername",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 1348,
+    "title": "Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ  // !forever !wowinfo !мета !аддоны !гильдия !тг"
    },
    {
     "name": "syslov171",
     "display": "twitch.tv/syslov171",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 821,
+    "title": "Легий вечер проехал 38 кругов"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"silvername\", false, \"\", 0], [\"syslov171\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream\", 5000], [\"dawgonosik\", true, \"NASRAL ПОРАЖЕНИЕ. Со мной воюет САТАНА\", 4350], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 18 | !tg !donate !winline !ggsel\", 1775], [\"silvername\", true, \"Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ  // !forever !wowinfo !мета !аддоны !гильдия !тг\", 1350], [\"syslov171\", true, \"Легий вечер проехал 38 кругов\", 825]]"
  },
  "clips": [
   {
