@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T00:36:12Z",
+ "updated": "2026-12-03T00:36:26Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -10,6 +10,14 @@
     "live": false,
     "viewers": 0,
     "title": ""
+   },
+   {
+    "name": "lizok_ssk",
+    "display": "twitch.tv/lizok_ssk",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 7517,
+    "title": "ТРАЙХАРД  10К ММР, 139IQ PLAY, МИКРО МАКРО ИНТЕЛЛЕКТ"
    },
    {
     "name": "bratishkinoff",
@@ -41,7 +49,7 @@
     "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": ""
+    "title": "Скорбим по Ворнеру Баферу, мид игрок !tg !bb !wow !воппер"
    },
    {
     "name": "leva2k",
@@ -52,22 +60,6 @@
     "title": "ИЗОЛЯЦИЯ ДЕНЬ 18 | !tg !donate !winline !ggsel"
    },
    {
-    "name": "syslov171",
-    "display": "twitch.tv/syslov171",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 1013,
-    "title": "Легий вечер проехал 38 кругов"
-   },
-   {
-    "name": "kopsteep",
-    "display": "twitch.tv/kopsteep",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
     "name": "silvername",
     "display": "twitch.tv/silvername",
     "platform": "twitch",
@@ -76,23 +68,15 @@
     "title": "Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ  // !forever !wowinfo !мета !аддоны !гильдия !тг"
    },
    {
-    "name": "chopperinho",
-    "display": "twitch.tv/chopperinho",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "lizok_ssk",
-    "display": "twitch.tv/lizok_ssk",
+    "name": "syslov171",
+    "display": "twitch.tv/syslov171",
     "platform": "twitch",
     "live": true,
-    "viewers": 7517,
-    "title": "ТРАЙХАРД  10К ММР, 139IQ PLAY, МИКРО МАКРО ИНТЕЛЛЕКТ"
+    "viewers": 1013,
+    "title": "Легий вечер проехал 38 кругов"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"bratishkinoff\", true, \"Я НАШЕЛ В ГТА 6 СИДЖЕЯ ИЗ GTA SA! ЭКСКЛЮЗИВ! I !пасхалки\", 7875], [\"mistafaker\", true, \"NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream\", 4875], [\"dawgonosik\", true, \"NASRAL ПОРАЖЕНИЕ. Со мной воюет САТАНА\", 4175], [\"stray228\", false, \"\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 18 | !tg !donate !winline !ggsel\", 1875], [\"syslov171\", true, \"Легий вечер проехал 38 кругов\", 1025], [\"kopsteep\", false, \"\", 0], [\"silvername\", true, \"Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ  // !forever !wowinfo !мета !аддоны !гильдия !тг\", 1300], [\"chopperinho\", false, \"\", 0], [\"lizok_ssk\", true, \"ТРАЙХАРД  10К ММР, 139IQ PLAY, МИКРО МАКРО ИНТЕЛЛЕКТ\", 7525]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"lizok_ssk\", true, \"ТРАЙХАРД  10К ММР, 139IQ PLAY, МИКРО МАКРО ИНТЕЛЛЕКТ\", 7525], [\"bratishkinoff\", true, \"Я НАШЕЛ В ГТА 6 СИДЖЕЯ ИЗ GTA SA! ЭКСКЛЮЗИВ! I !пасхалки\", 7875], [\"mistafaker\", true, \"NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream\", 4875], [\"dawgonosik\", true, \"NASRAL ПОРАЖЕНИЕ. Со мной воюет САТАНА\", 4175], [\"stray228\", false, \"Скорбим по Ворнеру Баферу, мид игрок !tg !bb !wow !воппер\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 18 | !tg !donate !winline !ggsel\", 1875], [\"silvername\", true, \"Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ  // !forever !wowinfo !мета !аддоны !гильдия !тг\", 1300], [\"syslov171\", true, \"Легий вечер проехал 38 кругов\", 1025]]"
  },
  "clips": [
   {
