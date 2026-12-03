@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:10:13Z",
+ "updated": "2026-12-03T07:11:13Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -24,7 +24,7 @@
     "display": "twitch.tv/bysl4m",
     "platform": "twitch",
     "live": true,
-    "viewers": 12417,
+    "viewers": 10573,
     "title": "FUT [1:0] G2 | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 2 | @FANAT_ROCKA @xryst_t"
    },
    {
@@ -32,7 +32,7 @@
     "display": "twitch.tv/cs2_paragon_ru",
     "platform": "twitch",
     "live": true,
-    "viewers": 6276,
+    "viewers": 5724,
     "title": "[RU] REDZONE | BB TEAM [0:0] Legacy | PGL Major Singapore 2026: Stage 3 | BO3 | @Tsun4m1_csgo, @Lampaaa & @cybercracken"
    },
    {
@@ -88,7 +88,7 @@
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
     "live": true,
-    "viewers": 660,
+    "viewers": 630,
     "title": "ИЗОЛЯЦИЯ ДЕНЬ 18 | !tg !donate !winline !ggsel"
    },
    {
@@ -96,7 +96,7 @@
     "display": "twitch.tv/keliencs",
     "platform": "twitch",
     "live": true,
-    "viewers": 451,
+    "viewers": 520,
     "title": "BETBOOM [0:0] Legacy | PGL Major Singapore 2026 Stage 3 | !розыгрыш !tg !fonbet"
    },
    {
@@ -104,7 +104,7 @@
     "display": "twitch.tv/hibako",
     "platform": "twitch",
     "live": true,
-    "viewers": 553,
+    "viewers": 575,
     "title": "ОБНОВА ГОДА ЗАХОДИ ОЧЕНЬ БЫСТРО! ДА ЭТО БАЙТ НАЗВАНИЕ! ВСЕ РАВНО КРАСАВА! !hibako !tg #Update442 #PUBGPartner"
    },
    {
@@ -112,11 +112,11 @@
     "display": "twitch.tv/praden",
     "platform": "twitch",
     "live": true,
-    "viewers": 1544,
+    "viewers": 1770,
     "title": "ГЕЙМИНГ 🪓 Варкрафт 3 🪓 Первое Прохождение 🪓 NASRAL 2026 🪓 День 4"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴FUT 1:0 G2 | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот\", 32550], [\"bysl4m\", true, \"FUT [1:0] G2 | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 2 | @FANAT_ROCKA @xryst_t\", 12425], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | BB TEAM [0:0] Legacy | PGL Major Singapore 2026: Stage 3 | BO3 | @Tsun4m1_csgo, @Lampaaa & @cybercracken\", 6275], [\"skywhywalker\", true, \"🏆 FUT [1:0] G2 | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 6950], [\"lasqa\", true, \"⚡️ NASRAL 2026 🎮 ДЕНЬ 3 🔥 Blade of Darkness ⚔️\", 3750], [\"dmitry_lixxx\", true, \"[MAJOR] BB [0:0] Legacy | BO3 | PGL Major Singapore 2026 Stage 3 | !tg !winline !ЯО !ВТБ !avan\", 3075], [\"dunduk\", true, \"!насрал день 4 !нога\", 3700], [\"mistafaker\", true, \"NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream\", 1975], [\"followkudes\", true, \"🔴[ПАТЧ] УРА 2-ой АКТ! !TG !WINLINE\", 775], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 18 | !tg !donate !winline !ggsel\", 650], [\"keliencs\", true, \"BETBOOM [0:0] Legacy | PGL Major Singapore 2026 Stage 3 | !розыгрыш !tg !fonbet\", 450], [\"hibako\", true, \"ОБНОВА ГОДА ЗАХОДИ ОЧЕНЬ БЫСТРО! ДА ЭТО БАЙТ НАЗВАНИЕ! ВСЕ РАВНО КРАСАВА! !hibako !tg #Update442 #PUBGPartner\", 550], [\"praden\", true, \"ГЕЙМИНГ 🪓 Варкрафт 3 🪓 Первое Прохождение 🪓 NASRAL 2026 🪓 День 4\", 1550]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴FUT 1:0 G2 | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот\", 32550], [\"bysl4m\", true, \"FUT [1:0] G2 | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 2 | @FANAT_ROCKA @xryst_t\", 10575], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | BB TEAM [0:0] Legacy | PGL Major Singapore 2026: Stage 3 | BO3 | @Tsun4m1_csgo, @Lampaaa & @cybercracken\", 5725], [\"skywhywalker\", true, \"🏆 FUT [1:0] G2 | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 6950], [\"lasqa\", true, \"⚡️ NASRAL 2026 🎮 ДЕНЬ 3 🔥 Blade of Darkness ⚔️\", 3750], [\"dmitry_lixxx\", true, \"[MAJOR] BB [0:0] Legacy | BO3 | PGL Major Singapore 2026 Stage 3 | !tg !winline !ЯО !ВТБ !avan\", 3075], [\"dunduk\", true, \"!насрал день 4 !нога\", 3700], [\"mistafaker\", true, \"NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream\", 1975], [\"followkudes\", true, \"🔴[ПАТЧ] УРА 2-ой АКТ! !TG !WINLINE\", 775], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 18 | !tg !donate !winline !ggsel\", 625], [\"keliencs\", true, \"BETBOOM [0:0] Legacy | PGL Major Singapore 2026 Stage 3 | !розыгрыш !tg !fonbet\", 525], [\"hibako\", true, \"ОБНОВА ГОДА ЗАХОДИ ОЧЕНЬ БЫСТРО! ДА ЭТО БАЙТ НАЗВАНИЕ! ВСЕ РАВНО КРАСАВА! !hibako !tg #Update442 #PUBGPartner\", 575], [\"praden\", true, \"ГЕЙМИНГ 🪓 Варкрафт 3 🪓 Первое Прохождение 🪓 NASRAL 2026 🪓 День 4\", 1775]]"
  },
  "clips": [
   {
