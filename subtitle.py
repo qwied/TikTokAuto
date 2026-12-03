@@ -1236,6 +1236,44 @@ def make_subtitles_meta(video_path, workdir, sub_cfg, language, chat_messages,
     if words:
         if style == "classic":
             build_classic_ass(segs or [], ass_path, width=width, height=height, font=font)
+        elif style == "title":
+            # ЗАГОЛОВОК ВМЕСТО СУБТИТРОВ (2026-12-04, «не надо субтитров»):
+            # караоке-строк нет вовсе; в середине кадра — тематическая плашка
+            # (peakcut.write_title_ass: тёмный полупрозрачный бокс, белый
+            # жирный текст, золотая полоска). Текст берём из СМЫСЛА момента:
+            # LLM-заголовок по транскрипту (ai_caption.make_title), без LLM —
+            # выжимка из транскрипта; совсем пусто — первая фраза стримера.
+            # Плашка СКРЫТА на время показов рекламного баннера
+            # (skip_intervals) — не конкурирует с RubUP за центр кадра.
+            title_txt = ""
+            try:
+                import ai_caption as _ac
+                title_txt = _ac.make_title(_ac.transcript_of(workdir),
+                                           fallback=str(smeta.get("hook") or ""),
+                                           max_len=48) or ""
+            except Exception:
+                log.exception("AI-заголовок плашки не удался — выжимка")
+                title_txt = ""
+            if not title_txt:
+                title_txt = str(smeta.get("hook") or "")[:48]
+            built = False
+            try:
+                import peakcut as _pk
+                built = _pk.write_title_ass(
+                    ass_path, title_txt, width=width, height=height,
+                    skip=skip_intervals,
+                    duration=float(duration or 60.0)) is not None
+            except Exception:
+                log.exception("Плашка-заголовок не удалась — клип без неё")
+                built = False
+            smeta["subtitles"] = False        # караоке-строк в клипе нет
+            if built:
+                smeta["peakcut_title"] = True
+                smeta["title"] = title_txt
+                log.info("Плашка-заголовок: %r (караоке-субтитров нет, "
+                         "стиль title)", title_txt)
+                return ass_path, smeta
+            return None, smeta
         elif style == "peakcut":
             # PeakCut-субтитры (порт PeakCut, MIT, см. peakcut.py): поп-караоке —
             # активное слово красится и «выпрыгивает», слова положены по одному

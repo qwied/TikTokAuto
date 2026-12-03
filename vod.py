@@ -599,7 +599,7 @@ def _rerank_by_transcript(audio_path, wins, workdir, chat_present=False):
     log.info("AI-отбор: транскриптирую %d окно-кандидатов (Whisper small, "
              "~1-3 мин)", len(cands))
     scored = []
-    texts = []                      # транскрипты окон -> moments.json (PeakCut)
+    texts = []              # транскрипты окон -> moments.json (PeakCut)
     for i, (s, e, sc) in enumerate(cands):
         wav = os.path.join(str(workdir), "ai_win_%02d.wav" % i)
         try:
@@ -611,7 +611,7 @@ def _rerank_by_transcript(audio_path, wins, workdir, chat_present=False):
             if subprocess.run(cmd, capture_output=True,
                               timeout=180).returncode != 0:
                 scored.append((s, e, sc, 0.0))
-                texts.append("")
+                texts.append({"text": "", "lines": []})
                 continue
             segs, _w = subtitle.transcribe(wav, language="ru",
                                            model_size="small", beam_size=1)
@@ -621,11 +621,17 @@ def _rerank_by_transcript(audio_path, wins, workdir, chat_present=False):
                                float(x.get("start", 0)))
                            for x in (segs or []))
             scored.append((s, e, sc, _text_score(txt, speech_s)))
-            texts.append(txt)
+            # Фразы С ТАЙМИНГАМИ (сек от начала окна): их читает peakcut.
+            # ai_moments — LLM называет границы ЗАКОНЧЕННОЙ истории (t0/t1),
+            # приём Prompt2Clip «never cut mid-sentence».
+            lines = [{"t": round(float(x.get("start") or 0), 1),
+                      "text": " ".join(str(x.get("text") or "").split())[:120]}
+                     for x in (segs or []) if (x.get("text") or "").strip()]
+            texts.append({"text": txt, "lines": lines})
         except Exception:
             log.exception("AI-отбор: окно %d не обработано — без текста", i)
             scored.append((s, e, sc, 0.0))
-            texts.append("")
+            texts.append({"text": "", "lines": []})
         finally:
             try:
                 os.remove(wav)
@@ -641,11 +647,14 @@ def _rerank_by_transcript(audio_path, wins, workdir, chat_present=False):
              "теперь на %d с (оценка %.2f)", weight, reranked[0][0],
              reranked[0][2])
     # Транскрипты окон в moments.json: их читает PeakCut-отбор моментов
-    # (peakcut.ai_moments — LLM выбирает лучшие окна и пишет крючки).
+    # (peakcut.ai_moments — LLM выбирает лучшие окна, границы истории t0/t1
+    # и пишет крючки).
     try:
         _moments = {"windows": [
             {"i": i, "s": int(s), "e": int(e),
-             "score": round(float(sc), 3), "text": str(tx or "")}
+             "score": round(float(sc), 3),
+             "text": str((tx or {}).get("text") or ""),
+             "lines": list((tx or {}).get("lines") or [])}
             for i, (s, e, sc, tx) in enumerate(scored)]}
         with open(os.path.join(str(workdir), "moments.json"), "w",
                   encoding="utf-8") as _mf:

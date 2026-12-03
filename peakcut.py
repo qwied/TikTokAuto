@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
-"""PeakCut-движок для StreamClipper: субтитры-«караоке» с поп-анимацией слов,
-крючок-заголовок в белой плашке, AI-отбор моментов и хэштеги.
+"""PeakCut-движок для StreamClipper: плашка-заголовок в середине кадра,
+субтитры-«караоке» (legacy), AI-отбор моментов с границами истории и хэштеги.
 
 Портировано из открытого проекта PeakCut
 (https://github.com/haziqahmedqasmi/PeakCut, лицензия MIT) и адаптировано:
@@ -9,11 +9,17 @@
   * русский язык в подсветке ключевых слов и в стоп-словах хэштегов;
   * AI-отбор моментов крутится на ЛОКАЛЬНОЙ Qwen 2.5 1.5B (ai_caption) —
     бесплатно, без ключей и без регистрации, как просил пользователь.
+  * ГРАНИЦЫ ИСТОРИИ (2026-12-04, «нарезка должна быть логичной»): LLM
+    читает транскрипт окна С ТАЙМИНГАМИ фраз и возвращает t0/t1 — начало
+    завязки и конец развязки; клип вырезается по ним (приём «smart clip
+    boundaries — never cut mid-sentence» из Prompt2Clip, MIT). Прежние
+    приёмы: контекст-паддинг перед пиком (auto-clip-tool) и резка по
+    паузам речи (auto-editor).
 
-Субтитры: три стиля (bounce/hype/clean), активное слово красится и
-«выпрыгивает» (\t scale), слова кладутся ПО ОДНОМУ точной геометрией —
-выделенное слово растёт, не толкая соседей. Плашка-крючок сверху: тёмный
-текст в белом скруглённом боксе, две сбалансированные строки.
+Стиль title (по умолчанию с 2026-12-04): караоке-субтитров НЕТ вовсе —
+в середине кадра тематическая плашка-заголовок (write_title_ass),
+скрытая на время рекламного баннера. Legacy-караоке (bounce/hype/clean)
+и белый крючок сохранены для отката через config.
 """
 import json
 import logging
@@ -40,6 +46,19 @@ STYLES = {
 }
 HOOK = {"font": "Montserrat ExtraBold", "size": 96, "ink": "14100E",
         "box": "FFFFFF", "pad_x": 36, "pad_y": 22, "radius": 26, "max_w": 900}
+# --- ПЛАШКА-ЗАГОЛОВОК (стиль title): караоке-субтитров НЕТ -------------------
+# Просьба пользователя (2026-12-04): «не надо субтитров — просто заголовки
+# под тематику нарезки, в середину экрана, красиво, чтобы не загораживала
+# баннер и нарезку». Приёмы взяты из открытых клипперов (OpenShorts,
+# clipmint, reelforge — «hook card» поверх кадра, MIT): полупрозрачная тёмная
+# плашка со скруглениями, белый жирный текст в 1-2 строки, акцентная
+# полоска снизу, мягкое появление \fad. Пока идёт рекламный баннер (RubUP,
+# центр кадра), плашка скрыта — заголовок не конкурирует с баннером.
+# Цвета ASS — &HBBGGRR.
+TITLE = {"font": "Montserrat ExtraBold", "size": 84, "ink": "FFFFFF",
+         "box": "241A16", "box_a": "5A",   # #161A24, непрозрачность ~65%
+         "accent": "3CC4FF",               # #FFC43C, золотистый
+         "pad_x": 42, "pad_y": 26, "radius": 30, "max_w": 860}
 FONT_NAMES = ("Montserrat-ExtraBold.ttf",)
 CAP_MAX_W = 960            # субтитры никогда не шире этого
 CAPTION_LEAD = 0.0
@@ -149,8 +168,147 @@ def _groups(words, per):
     return out
 
 
+def _round_rect(x0, y0, x1, y1, r):
+    """Путь ASS (\\p1): скруглённый прямоугольник с углом r."""
+    n = lambda v: "%.0f" % v                                # noqa: E731
+    return (f"m {n(x0 + r)} {n(y0)} l {n(x1 - r)} {n(y0)} "
+            f"b {n(x1)} {n(y0)} {n(x1)} {n(y0)} {n(x1)} {n(y0 + r)} "
+            f"l {n(x1)} {n(y1 - r)} b {n(x1)} {n(y1)} {n(x1)} {n(y1)} "
+            f"{n(x1 - r)} {n(y1)} l {n(x0 + r)} {n(y1)} "
+            f"b {n(x0)} {n(y1)} {n(x0)} {n(y1)} {n(x0)} {n(y1 - r)} "
+            f"l {n(x0)} {n(y0 + r)} b {n(x0)} {n(y0)} {n(x0)} {n(y0)} "
+            f"{n(x0 + r)} {n(y0)}")
+
+
+def _split_title_lines(title, size):
+    """Заголовок в 1-2 сбалансированные строки под максимальную ширину."""
+    f = _Font.get()
+    words = _clean(title).split()
+    if not words:
+        return [], size
+    lines = [" ".join(words)]
+    if f.width(lines[0], size) > TITLE["max_w"] and len(words) > 1:
+        cut = min(range(1, len(words)),
+                  key=lambda i: max(f.width(" ".join(words[:i]), size),
+                                    f.width(" ".join(words[i:]), size)))
+        lines = [" ".join(words[:cut]), " ".join(words[cut:])]
+    widest = max(f.width(l, size) for l in lines)
+    if widest > TITLE["max_w"]:
+        size = max(40, int(size * TITLE["max_w"] / widest))
+    return lines, size
+
+
+def _visible_spans(dur, skip):
+    """Отрезки [(a, b)], когда БАННЕР НЕ играет — плашка видна только там.
+
+    skip — показы рекламного баннера [(s, e)] (banner.plan_intervals):
+    пока нарезка стоит на паузе и RubUP занимает центр кадра, заголовок
+    скрыт (просьба «чтобы не загораживала баннер»). Короткие хвосты <1 c
+    не показываем — мигание только мешает."""
+    dur = max(0.5, float(dur or 0))
+    ivs = []
+    for s, e in (skip or ()):                # noqa: B007
+        try:
+            s, e = max(0.0, float(s)), min(float(e), dur)
+        except (TypeError, ValueError):
+            continue
+        if e - s > 0.05:
+            ivs.append((s, e))
+    if not ivs:
+        return [(0.0, dur)]
+    ivs.sort()
+    spans, t = [], 0.0
+    for s, e in ivs:
+        if s - t >= 1.0:
+            spans.append((t, min(s, dur)))
+        t = max(t, e)
+    if dur - t >= 1.0:
+        spans.append((t, dur))
+    return spans
+
+
+def title_y(w=W, h=H):
+    """Центр плашки по вертикали: СЕРЕДИНА экрана, без лица и без баннера.
+
+    Вертикальный клип (макет split): полоса камеры 0..36% кадра, разделитель
+    на ~691 — плашка чуть ниже него (38.5% кадра), в верхней части игровой
+    зоны; центр кадра (там RubUP) не трогаем. Горизонтальный клип — ниже
+    центра. Точная зона баннера скрыта по времени (_visible_spans)."""
+    w, h = int(w or W), int(h or H)
+    return int(h * 0.385) if h > w else int(h * 0.55)
+
+
+def _title_events(title, dur, y, skip=()):
+    """События плашки-заголовка: тёмный полупрозрачный бокс со скруглением,
+    золотая полоска-акцент и 1-2 строки белого текста; мягкое появление."""
+    lines, size = _split_title_lines(title, TITLE["size"])
+    if not lines:
+        return []
+    f = _Font.get()
+    line_h = f.em(size) * 1.18
+    bw = max(f.width(l, size) for l in lines) + 2 * TITLE["pad_x"]
+    bh = line_h * len(lines) + 2 * TITLE["pad_y"]
+    y0 = y - bh / 2.0
+    y1 = y0 + bh
+    r = min(TITLE["radius"], bh / 2.0)
+    box = _round_rect((W - bw) / 2.0, y0, (W + bw) / 2.0, y1, r)
+    n = lambda v: "%.0f" % v                                # noqa: E731
+    aw = min(200.0, bw * 0.28)               # акцентная полоска под текстом
+    ay = y1 - TITLE["pad_y"] * 0.42
+    bar = (f"m {n((W - aw) / 2)} {n(ay - 5)} l {n((W + aw) / 2)} {n(ay - 5)} "
+           f"l {n((W + aw) / 2)} {n(ay + 5)} l {n((W - aw) / 2)} {n(ay + 5)}")
+    ev = []
+    for a, b in _visible_spans(dur, skip):
+        span = "%s,%s" % (_ts(a), _ts(b))
+        ev.append(f"Dialogue: 3,{span},Title,,0,0,0,,{{\\an7\\pos(0,0)"
+                  f"\\fad(220,220)\\c&H{TITLE['box']}&"
+                  f"\\alpha&H{TITLE['box_a']}&\\p1}}{box}{{\\p0}}")
+        ev.append(f"Dialogue: 4,{span},Title,,0,0,0,,{{\\an7\\pos(0,0)"
+                  f"\\fad(220,220)\\c&H{TITLE['accent']}&\\alpha&H20&"
+                  f"\\p1}}{bar}{{\\p0}}")
+        for i, line in enumerate(lines):
+            cy = y - line_h * (len(lines) - 1) / 2 + i * line_h \
+                - f.cap_shift(size)
+            ev.append(f"Dialogue: 5,{span},Title,,0,0,0,,"
+                      f"{{\\an5\\pos({W // 2},{cy:.0f})\\fad(220,180)"
+                      f"\\fs{size}}}{line}")
+    return ev
+
+
+def _title_head(w, h):
+    return f"""[Script Info]
+ScriptType: v4.00+
+PlayResX: {w}
+PlayResY: {h}
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,{TITLE['font']},{TITLE['size']},&H00{TITLE['ink']},&H00{TITLE['ink']},&H00101018,&H00000000,0,0,0,0,100,100,0,0,1,4,2,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+"""
+
+
+def write_title_ass(path, title, width=W, height=H, skip=(), duration=60.0):
+    """ASS БЕЗ караоке-субтитров: только тематическая плашка-заголовок.
+
+    Плашка стоит в середине кадра (title_y), скрыта на время показов
+    рекламного баннера (skip — интервалы banner.plan_intervals).
+    duration — длительность готового клипа (сек)."""
+    global W, H
+    W, H = int(width), int(height)
+    y = title_y(W, H)
+    ev = _title_events(title, float(duration or 60.0), y, skip)
+    with open(path, "w", encoding="utf-8") as fh:
+        fh.write(_title_head(W, H) + "\n".join(ev) + "\n")
+    return path
+
+
 def _hook_events(hook, dur, y):
-    """Крючок: тёмный текст в белом скруглённом боксе, 1-2 ровные строки."""
+    """Крючок (legacy-караоке): тёмный текст в белом скруглённом боксе."""
     f, size = _Font.get(), HOOK["size"]
     words = _clean(hook).split()
     if not words:
@@ -169,14 +327,7 @@ def _hook_events(hook, dur, y):
     bw, bh = widest + 2 * HOOK["pad_x"], line_h * len(lines) + 2 * HOOK["pad_y"]
     x0, y0, r = (W - bw) / 2, y - bh / 2, min(HOOK["radius"], bh / 2)
     x1, y1 = x0 + bw, y0 + bh
-    n = lambda v: "%.0f" % v                                # noqa: E731
-    box = (f"m {n(x0 + r)} {n(y0)} l {n(x1 - r)} {n(y0)} "
-           f"b {n(x1)} {n(y0)} {n(x1)} {n(y0)} {n(x1)} {n(y0 + r)} "
-           f"l {n(x1)} {n(y1 - r)} b {n(x1)} {n(y1)} {n(x1)} {n(y1)} "
-           f"{n(x1 - r)} {n(y1)} l {n(x0 + r)} {n(y1)} "
-           f"b {n(x0)} {n(y1)} {n(x0)} {n(y1)} {n(x0)} {n(y1 - r)} "
-           f"l {n(x0)} {n(y0 + r)} b {n(x0)} {n(y0)} {n(x0)} {n(y0)} "
-           f"{n(x0 + r)} {n(y0)}")
+    box = _round_rect(x0, y0, x1, y1, r)
     span = "%s,%s" % (_ts(0), _ts(dur))
     ev = [f"Dialogue: 3,{span},Hook,,0,0,0,,{{\\an7\\pos(0,0)\\fad(160,0)"
           f"\\c&H{HOOK['box']}&\\p1}}{box}{{\\p0}}"]
@@ -301,24 +452,51 @@ def _mmss(t):
 
 BRAIN_HEAD = (
     "Ты редактор вирусных шортсов по записям стримов (TikTok, Shorts, Reels). "
-    "Ниже — нумерованные окна видео с транскриптом (время от начала ОКНА). "
-    "Выбери окна, которые зацепят зрителя, никогда не видевшего этот стрим: "
-    "смешной момент со смехом, фейл, клатч, рэж, шок, ССОРА/КОНФЛИКТ/"
-    "разборки, ЗАНОС/ЗАВОЗ (крупный выигрыш, казино/ставки, камбэк в игре), "
-    "горячее мнение или история с развязкой. Скучные диалоги, "
-    "паузы, реклама — score 0.\n"
+    "Ниже — нумерованные окна с транскриптом: строки вида [м:сс] — время от "
+    "НАЧАЛА ОКНА. В каждом окне найди ЛУЧШУЮ ЗАКОНЧЕННУЮ ИСТОРИЮ, которая "
+    "зацепит зрителя, никогда не видевшего этот стрим: смешной момент со "
+    "смехом, фейл, клатч, рэж, шок, ССОРА/КОНФЛИКТ/разборки, ЗАНОС/ЗАВОЗ "
+    "(крупный выигрыш, казино/ставки, камбэк в игре), горячее мнение или "
+    "история с развязкой. Скучные диалоги, паузы, реклама — score 0.\n"
+    "ГРАНИЦЫ ИСТОРИИ (t0/t1 в секундах ОТ НАЧАЛА ОКНА): t0 — начало ЗАВЯЗКИ "
+    "(фраза, с которой тема становится понятной, без обрыва середины "
+    "предложения), t1 — конец РАЗВЯЗКИ/пунчлайна, когда эмоция улеглась. "
+    "Зритель должен понять, с чего история началась и чем закончилась.\n"
     "Ответ: ТОЛЬКО JSON-массив вида "
-    '[{"i": номер_окна, "score": 0-100, "hook": "крючок до 55 знаков"}] '
+    '[{"i": номер_окна, "score": 0-100, "hook": "крючок до 55 знаков", '
+    '"t0": 0.0, "t1": 60.0}] '
     "для ЛУЧШИХ окон (не более {n}).\n"
 )
 
 
-def ai_moments(workdir, wins, ask_fn=None, max_windows=MAX_LLM_WINDOWS):
-    """Переупорядочить окна [(s, e, score)] по смыслу транскрипта.
+def _window_text(w):
+    """Транскрипт окна для LLM: строки с таймингами [м:сс], если они есть
+    (vod._rerank_by_transcript пишет "lines"); старый формат — голый текст."""
+    lines = w.get("lines") or [] if isinstance(w, dict) else []
+    if not lines:
+        raw = w.get("text") if isinstance(w, dict) else w
+        return " ".join(str(raw or "").split())
+    parts = []
+    for l in lines:
+        try:
+            t = _mmss(float(l.get("t") or 0))
+        except (TypeError, ValueError):
+            t = _mmss(0)
+        txt = " ".join(str(l.get("text") or "").split())
+        if txt:
+            parts.append("[%s] %s" % (t, txt))
+    return " ".join(parts)
 
-    moments.json (пишет vod._rerank_by_transcript) содержит транскрипты окон.
-    Локальная Qwen читает их и возвращает score+hook. Любая ошибка — окна
-    остаются как были (fail-open, нарезка не падает).
+
+def ai_moments(workdir, wins, ask_fn=None, max_windows=MAX_LLM_WINDOWS):
+    """Отбор окон по смыслу + ГРАНИЦЫ ИСТОРИИ (t0/t1).
+
+    moments.json (пишет vod._rerank_by_transcript) содержит транскрипты
+    окон с таймингами фраз. Локальная Qwen читает их и возвращает score,
+    крючок и границы законченной истории (t0 — завязка, t1 — развязка,
+    секунды от начала окна). Окно обрезается по t0/t1 — клип начинает
+    логично и заканчивается логично, а не «с середины и в середину».
+    Любая ошибка / кривой JSON — окна остаются как были (fail-open).
     """
     path = os.path.join(str(workdir), "moments.json")
     try:
@@ -341,11 +519,11 @@ def ai_moments(workdir, wins, ask_fn=None, max_windows=MAX_LLM_WINDOWS):
             if i >= min(len(wins), max_windows):
                 break
             s, e, sc = wins[i][0], wins[i][1], float(wins[i][2])
-            txt = " ".join(str(w.get("text") or "").split())[:MAX_TEXT_CHARS]
+            txt = _window_text(w)[:MAX_TEXT_CHARS]
             loud = " (LOUD)" if sc >= 0.6 * hi else ""
             cands.append({"i": i + 1, "s": s, "e": e, "sc": sc,
-                          "line": "%d. [%s]%s %s"
-                                  % (i + 1, _mmss(s), loud, txt)})
+                          "line": "%d. [%s..%s]%s %s"
+                                  % (i + 1, _mmss(s), _mmss(e), loud, txt)})
         prompt = BRAIN_HEAD.replace("{n}", str(min(6, len(cands)))) \
             + "\n".join(c["line"] for c in cands)
         raw = ""
@@ -363,23 +541,42 @@ def ai_moments(workdir, wins, ask_fn=None, max_windows=MAX_LLM_WINDOWS):
             return wins
         boost = {}
         hooks = {}
+        bounds = {}                     # idx -> (t0, t1) — границы истории
         for p in picks:
             try:
                 idx = int(p.get("i")) - 1
                 if 0 <= idx < len(wins):
                     boost[idx] = max(0.0, min(100.0, float(p.get("score") or 0)))
                     hooks[idx] = _clean(p.get("hook") or "")[:80]
+                    b0, b1 = p.get("t0"), p.get("t1")
+                    if b0 is not None and b1 is not None:
+                        b0, b1 = float(b0), float(b1)
+                        if 0.0 <= b0 < b1:
+                            bounds[idx] = (b0, b1)
             except Exception:
                 continue
         if not boost:
             log.info("PeakCut-отбор: LLM не выбрала ни одного окна — как было")
             return wins
         ranked = []
+        cut_n = 0
         for i, (s, e, sc) in enumerate(wins):
             ai = boost.get(i)
             ns = (5.0 + ai / 100.0 * 95.0) if ai is not None \
                 else max(0.0, float(sc)) * 0.6
-            ranked.append((s, e, ns))
+            s2, e2 = float(s), float(e)
+            b = bounds.get(i)
+            if b is not None:
+                # Обрезка окна до законченной истории (t0 завязка, t1 развязка).
+                # Минимум 20 c истории; если LLM назвала границы, совпадающие
+                # со всем окном, — окно не трогаем.
+                dur = e2 - s2
+                t0 = min(max(0.0, b[0]), max(0.0, dur - 20.0))
+                t1 = min(max(t0 + 20.0, b[1]), dur)
+                if dur >= 25.0 and (t0 >= 0.5 or t1 <= dur - 0.5):
+                    s2, e2 = s2 + t0, s2 + t1
+                    cut_n += 1
+            ranked.append((int(s2), int(e2), ns))
         ranked.sort(key=lambda x: -float(x[2]))
         if hooks:
             for i, h in hooks.items():
@@ -389,8 +586,8 @@ def ai_moments(workdir, wins, ask_fn=None, max_windows=MAX_LLM_WINDOWS):
             with open(path, "w", encoding="utf-8") as fh:
                 json.dump(meta, fh, ensure_ascii=False)
         log.info("PeakCut-отбор: LLM выбрала окна %s — порядок обновлён, "
-                 "лучшее теперь на %d c",
-                 sorted(i + 1 for i in boost), ranked[0][0])
+                 "лучшее теперь на %d c; история вырезана по t0/t1 в %d окнах",
+                 sorted(i + 1 for i in boost), ranked[0][0], cut_n)
         return ranked
     except Exception:
         log.exception("PeakCut-отбор упал — окна как были")

@@ -1111,7 +1111,9 @@ class Pipeline:
         self._make_thumb(out_path)
 
         caption = self._caption(st, ev, out_path, dur_real)
-        if smeta.get("ok"):
+        if smeta.get("title"):
+            caption += f"\nЗаголовок: {smeta['title']}"
+        elif smeta.get("ok"):
             caption += (f"\nСубтитры: {smeta.get('lang') or '?'} · "
                         f"{smeta.get('words', 0)} слов · речи {smeta.get('speech_pct', 0)}%")
         else:

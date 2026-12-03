@@ -1018,6 +1018,8 @@ def feedback_channel_bias(items, channel):
 def subs_caption(subs):
     """Мета субтитров -> строка для уведомления."""
     s = dict(subs or {})
+    if s.get("title"):
+        return f"Заголовок: {s['title']} (субтитров нет, стиль title)"
     if s.get("ok"):
         return (f"Субтитры: {s.get('lang') or '?'} · {s.get('words', 0)} слов · "
                 f"речи {s.get('speech_pct', 0)}%")
