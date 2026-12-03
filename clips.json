@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T12:20:13Z",
+ "updated": "2026-12-03T12:20:28Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,89 +15,89 @@
     "name": "strogo",
     "display": "twitch.tv/strogo",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "🔴FURIA 0:1 NaVi | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот !скидка"
    },
    {
     "name": "anarabdullaev",
     "display": "twitch.tv/anarabdullaev",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Шанхай, музей Криштиану Роналду, Санта клаус, старый Китай /w @kerimch1k @kasanofff Огр Эксити Лера Вика"
    },
    {
     "name": "bysl4m",
     "display": "twitch.tv/bysl4m",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "FURIA [0:1] NAVI | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 2 | @bySL4M @WorldEdit @hooch"
    },
    {
     "name": "ramzes",
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "OG [0:0] DO KONCA | DreamLeague S30: Group Stage | bo3 | \\w @afoninje !tg !win !ggsel"
    },
    {
     "name": "skywhywalker",
     "display": "twitch.tv/skywhywalker",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "🏆 Vitality [1:0] Astralis | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet"
    },
    {
     "name": "gadjiev57",
     "display": "twitch.tv/gadjiev57",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ЧИВИЛЯ ПРОПАЛ В ТАЙЛНАДЕ , чивиля на свидании , Ищем"
    },
    {
     "name": "cs2_paragon_ru",
     "display": "twitch.tv/cs2_paragon_ru",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "[RU] REDZONE | FURIA [0:1] Natus Vincere | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @siberiancaster & @Roma_roo"
    },
    {
     "name": "dunduk",
     "display": "twitch.tv/dunduk",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "!насрал день 4 !нога"
    },
    {
     "name": "dota2_paragon_ru",
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "DO KONCA [0:0] OG | DreamLeague S30: Group Stage | BO3 | @Eiritel & @BLACKARHANGEL"
    },
    {
     "name": "melharucos",
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "4ый ДЕНЬ НАСРАЛА"
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "NASRAL 2026. День 4. НИЧЕГО НЕ ОЧЕВИДНО !cock !насрал https://t.me/fakerstream"
    },
    {
     "name": "stintik",
@@ -252,7 +252,7 @@
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", false, \"\", 0], [\"anarabdullaev\", false, \"\", 0], [\"bysl4m\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"skywhywalker\", false, \"\", 0], [\"gadjiev57\", false, \"\", 0], [\"cs2_paragon_ru\", false, \"\", 0], [\"dunduk\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"stintik\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"daxak\", false, \"\", 0], [\"dmitry_lixxx\", false, \"\", 0], [\"welovegames\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"keliencs\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"alohadancetv\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"sh0kerix\", false, \"\", 0], [\"hibako\", false, \"\", 0], [\"followkudes\", false, \"\", 0], [\"vovapain\", false, \"\", 0], [\"exigent_wires\", false, \"\", 0], [\"zloyn\", false, \"\", 0], [\"wildanimalhs\", false, \"\", 0], [\"rostikfacekid\", false, \"\", 0], [\"oleg_insec\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴FURIA 0:1 NaVi | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот !скидка\", 0], [\"anarabdullaev\", true, \"Шанхай, музей Криштиану Роналду, Санта клаус, старый Китай /w @kerimch1k @kasanofff Огр Эксити Лера Вика\", 0], [\"bysl4m\", true, \"FURIA [0:1] NAVI | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 2 | @bySL4M @WorldEdit @hooch\", 0], [\"ramzes\", true, \"OG [0:0] DO KONCA | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje !tg !win !ggsel\", 0], [\"skywhywalker\", true, \"🏆 Vitality [1:0] Astralis | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 0], [\"gadjiev57\", true, \"ЧИВИЛЯ ПРОПАЛ В ТАЙЛНАДЕ , чивиля на свидании , Ищем\", 0], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | FURIA [0:1] Natus Vincere | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @siberiancaster & @Roma_roo\", 0], [\"dunduk\", true, \"!насрал день 4 !нога\", 0], [\"dota2_paragon_ru\", true, \"DO KONCA [0:0] OG | DreamLeague S30: Group Stage | BO3 | @Eiritel & @BLACKARHANGEL\", 0], [\"melharucos\", true, \"4ый ДЕНЬ НАСРАЛА\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 4. НИЧЕГО НЕ ОЧЕВИДНО !cock !насрал https://t.me/fakerstream\", 0], [\"stintik\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"daxak\", false, \"\", 0], [\"dmitry_lixxx\", false, \"\", 0], [\"welovegames\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"keliencs\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"alohadancetv\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"sh0kerix\", false, \"\", 0], [\"hibako\", false, \"\", 0], [\"followkudes\", false, \"\", 0], [\"vovapain\", false, \"\", 0], [\"exigent_wires\", false, \"\", 0], [\"zloyn\", false, \"\", 0], [\"wildanimalhs\", false, \"\", 0], [\"rostikfacekid\", false, \"\", 0], [\"oleg_insec\", false, \"\", 0]]"
  },
  "clips": [
   {
