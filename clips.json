@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T18:49:37Z",
+ "updated": "2026-12-03T18:52:07Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -175,7 +175,7 @@
     "name": "amor_ed",
     "display": "twitch.tv/amor_ed",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
     "title": "Здесь лучшее место для отдыха (БЕЗ ВОДЫ И ЛИШНИХ СЛОВ) !pl"
    },
@@ -196,7 +196,7 @@
     "title": "❄️DROPS❄️TERRIFIANT | ОБКАТКА ТА ТЕСТ В РАНДОМІ"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Yandex [0:0] PlayTime | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @icebergdoto !tg !win !ggsel\", 0], [\"zubarefff\", true, \"Неформальные разборки на NOVA ⭐️\", 0], [\"bratishkinoff\", true, \"НАКОНЕЦ ПАСХАЛКИ 👽 !пасхалки\", 0], [\"sasavot\", true, \"ОПА/ДОТКА\", 0], [\"dawgonosik\", true, \"NASRAL ДЕНЬ 3 Я ПРОСПАЛ\", 0], [\"egorkreed\", true, \"ФИНАЛ GTA6?! Марафон ДЕНЬ 9 🏎️💨\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 4. НИЧЕГО НЕ ОЧЕВИДНО !cock !насрал https://t.me/fakerstream\", 0], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 0], [\"recrent\", true, \"[1440p] Апаем этернуса | !pari !ggsel !tg !мерч\", 0], [\"deko\", true, \"prem w/ @lavieoubourse | !bb\", 0], [\"melharucos\", true, \"4ый ДЕНЬ НАСРАЛА\", 0], [\"daxak\", false, \"\", 0], [\"chopperinho\", true, \"ДЕМКА FALCONS - 1W | !bb !tg !yt\", 0], [\"filshtein\", true, \"Faceit! Поднимает Возвращаем ЛВЛ\", 0], [\"leva2k\", true, \"СЫТЫЕ ИГРЫ ПРИКВЕЛ НАЧАЛО 21:05 | ИЗОЛ Д18 | !tg !donate !winline !ggsel\", 0], [\"praden\", true, \"Бросаем кубики✨ NASRAL 2026✨ День 4\", 0], [\"silvername\", true, \"Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ // DROPS ON // !forever !wowinfo !мета !аддоны !гильдия !тг\", 0], [\"ghostik\", true, \"NAVI vs 1пабєда (1-1) bo3 на Dreamleague Season 30\", 0], [\"mainfinitytv\", true, \"Приходится учиться фармить голду Q_Q,  готовимся к первым рейдам.\", 0], [\"stray228\", true, \"Полное погружение в ВайсСити !tg !bb !wow !воппер\", 0], [\"amor_ed\", true, \"Здесь лучшее место для отдыха (БЕЗ ВОДЫ И ЛИШНИХ СЛОВ) !pl\", 0], [\"dota2_paragon_ru\", true, \"Team Yandex [0:0] PlayTime | DreamLeague S30: Group Stage | BO3 | @maelstorm & @Grayne\", 0], [\"sh0kerix\", true, \"❄️DROPS❄️TERRIFIANT | ОБКАТКА ТА ТЕСТ В РАНДОМІ\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Yandex [0:0] PlayTime | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @icebergdoto !tg !win !ggsel\", 0], [\"zubarefff\", true, \"Неформальные разборки на NOVA ⭐️\", 0], [\"bratishkinoff\", true, \"НАКОНЕЦ ПАСХАЛКИ 👽 !пасхалки\", 0], [\"sasavot\", true, \"ОПА/ДОТКА\", 0], [\"dawgonosik\", true, \"NASRAL ДЕНЬ 3 Я ПРОСПАЛ\", 0], [\"egorkreed\", true, \"ФИНАЛ GTA6?! Марафон ДЕНЬ 9 🏎️💨\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 4. НИЧЕГО НЕ ОЧЕВИДНО !cock !насрал https://t.me/fakerstream\", 0], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 0], [\"recrent\", true, \"[1440p] Апаем этернуса | !pari !ggsel !tg !мерч\", 0], [\"deko\", true, \"prem w/ @lavieoubourse | !bb\", 0], [\"melharucos\", true, \"4ый ДЕНЬ НАСРАЛА\", 0], [\"daxak\", false, \"\", 0], [\"chopperinho\", true, \"ДЕМКА FALCONS - 1W | !bb !tg !yt\", 0], [\"filshtein\", true, \"Faceit! Поднимает Возвращаем ЛВЛ\", 0], [\"leva2k\", true, \"СЫТЫЕ ИГРЫ ПРИКВЕЛ НАЧАЛО 21:05 | ИЗОЛ Д18 | !tg !donate !winline !ggsel\", 0], [\"praden\", true, \"Бросаем кубики✨ NASRAL 2026✨ День 4\", 0], [\"silvername\", true, \"Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ // DROPS ON // !forever !wowinfo !мета !аддоны !гильдия !тг\", 0], [\"ghostik\", true, \"NAVI vs 1пабєда (1-1) bo3 на Dreamleague Season 30\", 0], [\"mainfinitytv\", true, \"Приходится учиться фармить голду Q_Q,  готовимся к первым рейдам.\", 0], [\"stray228\", true, \"Полное погружение в ВайсСити !tg !bb !wow !воппер\", 0], [\"amor_ed\", false, \"Здесь лучшее место для отдыха (БЕЗ ВОДЫ И ЛИШНИХ СЛОВ) !pl\", 0], [\"dota2_paragon_ru\", true, \"Team Yandex [0:0] PlayTime | DreamLeague S30: Group Stage | BO3 | @maelstorm & @Grayne\", 0], [\"sh0kerix\", true, \"❄️DROPS❄️TERRIFIANT | ОБКАТКА ТА ТЕСТ В РАНДОМІ\", 0]]"
  },
  "clips": [
   {
