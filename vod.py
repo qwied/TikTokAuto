@@ -1131,7 +1131,8 @@ def process_clip(src_video, clips_dir, workdir, cfg, display, platform,
         ass, smeta = subtitle.make_subtitles_meta(
             cur, str(workdir), sub_cfg,
             str(cfg.get("speech_language", "ru")), [],
-            duration=dur, skip_intervals=intervals, lip_intervals=lip_iv)
+            duration=dur, skip_intervals=intervals, lip_intervals=lip_iv,
+            title_fallback=str(display or ""))
     except Exception:
         log.exception("Субтитры не собрались — клип будет без них")
 

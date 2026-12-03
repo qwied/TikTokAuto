@@ -1100,13 +1100,16 @@ def make_subtitles(video_path, workdir, sub_cfg, language, chat_messages,
 
 
 def make_subtitles_meta(video_path, workdir, sub_cfg, language, chat_messages,
-                        duration=60.0, skip_intervals=None, lip_intervals=None):
+                        duration=60.0, skip_intervals=None, lip_intervals=None,
+                        title_fallback=""):
     """То же, что make_subtitles, но возвращает (путь_к_.ass, мета_речи).
 
     мета = {"lang": "ru", "words": 56, "speech_pct": 62, "ok": True|False} —
     идёт на сайт (бейдж на карточке клипа) и в уведомление: сразу видно,
     что субтитры реально получились, а не «в моменте просто не говорили».
     lip_intervals — интервалы говорения по губам (см. lipsync.py).
+    title_fallback — тема последнего шанса для плашки (стиль title), когда
+    речи нет вовсе: название стрима из канала (pipeline) или канала (vod).
     """
     sub_cfg = sub_cfg or {}
     smeta = {"lang": "", "words": 0, "speech_pct": 0, "ok": False}
@@ -1233,30 +1236,33 @@ def make_subtitles_meta(video_path, workdir, sub_cfg, language, chat_messages,
         except Exception:
             smeta["hook"] = ""
 
-    if words:
-        if style == "classic":
-            build_classic_ass(segs or [], ass_path, width=width, height=height, font=font)
-        elif style == "title":
-            # ЗАГОЛОВОК ВМЕСТО СУБТИТРОВ (2026-12-04, «не надо субтитров»):
-            # караоке-строк нет вовсе; в середине кадра — тематическая плашка
-            # (peakcut.write_title_ass: тёмный полупрозрачный бокс, белый
-            # жирный текст, золотая полоска). Текст берём из СМЫСЛА момента:
-            # LLM-заголовок по транскрипту (ai_caption.make_title), без LLM —
-            # выжимка из транскрипта; совсем пусто — первая фраза стримера.
-            # Плашка СКРЫТА на время показов рекламного баннера
-            # (skip_intervals) — не конкурирует с RubUP за центр кадра.
+    if style == "title":
+        # ЗАГОЛОВОК ВМЕСТО СУБТИТРОВ (2026-12-04, «не надо субтитров»):
+        # караоке-строк нет вовсе; в середине кадра — тематическая плашка
+        # (peakcut.write_title_ass: тёмный полупрозрачный бокс, белый
+        # жирный текст, золотая полоска). Работает и БЕЗ распознанной речи
+        # (прод 2026-12-03: bratishkinoff без слов остался вовсе без
+        # плашки) — тогда тема берётся из названия стрима (title_fallback).
+        # Текст берём из СМЫСЛА момента: LLM-заголовок по транскрипту
+        # (ai_caption.make_title), без LLM — выжимка из транскрипта;
+        # совсем пусто — первая фраза стримера / название стрима.
+        # Плашка СКРЫТА на время показов рекламного баннера
+        # (skip_intervals) — не конкурирует с RubUP за центр кадра.
+        title_txt = ""
+        try:
+            import ai_caption as _ac
+            title_txt = _ac.make_title(_ac.transcript_of(workdir),
+                                       fallback=str(smeta.get("hook") or
+                                                 title_fallback or ""),
+                                       max_len=48) or ""
+        except Exception:
+            log.exception("AI-заголовок плашки не удался — выжимка")
             title_txt = ""
-            try:
-                import ai_caption as _ac
-                title_txt = _ac.make_title(_ac.transcript_of(workdir),
-                                           fallback=str(smeta.get("hook") or ""),
-                                           max_len=48) or ""
-            except Exception:
-                log.exception("AI-заголовок плашки не удался — выжимка")
-                title_txt = ""
-            if not title_txt:
-                title_txt = str(smeta.get("hook") or "")[:48]
-            built = False
+        if not title_txt:
+            title_txt = str(smeta.get("hook") or title_fallback or "")[:48]
+        title_txt = title_txt.strip()
+        built = False
+        if title_txt:
             try:
                 import peakcut as _pk
                 built = _pk.write_title_ass(
@@ -1266,14 +1272,18 @@ def make_subtitles_meta(video_path, workdir, sub_cfg, language, chat_messages,
             except Exception:
                 log.exception("Плашка-заголовок не удалась — клип без неё")
                 built = False
-            smeta["subtitles"] = False        # караоке-строк в клипе нет
-            if built:
-                smeta["peakcut_title"] = True
-                smeta["title"] = title_txt
-                log.info("Плашка-заголовок: %r (караоке-субтитров нет, "
-                         "стиль title)", title_txt)
-                return ass_path, smeta
-            return None, smeta
+        smeta["subtitles"] = False        # караоке-строк в клипе нет
+        if built:
+            smeta["peakcut_title"] = True
+            smeta["title"] = title_txt
+            log.info("Плашка-заголовок: %r (караоке-субтитров нет, стиль title)",
+                     title_txt)
+            return ass_path, smeta
+        return None, smeta
+
+    if words:
+        if style == "classic":
+            build_classic_ass(segs or [], ass_path, width=width, height=height, font=font)
         elif style == "peakcut":
             # PeakCut-субтитры (порт PeakCut, MIT, см. peakcut.py): поп-караоке —
             # активное слово красится и «выпрыгивает», слова положены по одному

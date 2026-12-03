@@ -1063,7 +1063,8 @@ class Pipeline:
             ass, smeta = subtitle.make_subtitles_meta(
                 raw_ts, workdir, sub_cfg, self.speech_language,
                 chat_msgs, duration=dur_est, skip_intervals=intervals,
-                lip_intervals=lip_iv)
+                lip_intervals=lip_iv,
+                title_fallback=str(st.ch.title or st.ch.display() or ""))
         except Exception:
             log.exception("Ошибка построения субтитров — клип будет без них")
             ass, smeta = None, {}
