@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T10:15:00Z",
+ "updated": "2026-12-03T10:16:00Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -119,7 +119,7 @@
     "name": "leva2k",
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
-    "live": true,
+    "live": false,
     "viewers": 0,
     "title": "ИЗОЛЯЦИЯ ДЕНЬ 18 | !tg !donate !winline !ggsel"
    },
@@ -180,7 +180,7 @@
     "title": "🔴 НЮХАО 👃 | !tg !bb !бк !лига"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴Falcons 0:1 1w | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот !скидка\", 0], [\"bysl4m\", true, \"Falcons [0:1] The One | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 2 | @bySL4M @WorldEdit\", 0], [\"skywhywalker\", true, \"🏆 Falcons [0:1] 1win | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 0], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Team Falcons [0:1] The One | PGL Major Singapore 2026: Stage 3 | BO3 | @Tsun4m1_csgo, @Lampaaa & @cybercracken\", 0], [\"melharucos\", true, \"4ый ДЕНЬ НАСРАЛА\", 0], [\"dunduk\", true, \"!насрал день 4 !нога\", 0], [\"dmitry_lixxx\", true, \"[MAJOR] Falcons [0:1] 1W | BO3 | PGL Major Singapore 2026 Stage 3 /w @Aunkere | !tg !winline !ЯО !ВТБ !avan\", 0], [\"tpabomah\", true, \"АБУЗИМ ЛИЧНОСТИ🔥!дримлига !угадай !руинер !тг\", 0], [\"praden\", true, \"ГЕЙМИНГ 🪓 Варкрафт 3 🪓 Первое Прохождение 🪓 NASRAL 2026 🪓 День 4\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream\", 0], [\"filshtein\", true, \"Faceit! Поднимает Возвращаем ЛВЛ\", 0], [\"keliencs\", true, \"BETBOOM [1:1] Legacy | PGL Major Singapore 2026 Stage 3 | !розыгрыш !tg !fonbet\", 0], [\"followkudes\", true, \"🔴[ПАТЧ] УРА 2-ой АКТ! !TG !WINLINE\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 18 | !tg !donate !winline !ggsel\", 0], [\"hibako\", true, \"ОБНОВА ГОДА СРОЧНО ЗАХОДИ ОЧЕНЬ БЫСТРО! ДА ЭТО БАЙТ НАЗВАНИЕ! ВСЕ РАВНО КРАСАВА! !hibako !tg #Update442 #PUBGPartner\", 0], [\"exigent_wires\", true, \"тарков -> ведьмак (гвинт + девки)\", 0], [\"wildanimalhs\", true, \"Играем героические потасовки  !телега !колоды !плейлист !donate !обучение !промокод !заказдеки !brawl\", 0], [\"sh0kerix\", true, \"❄️DROPS❄️WZ-219 | ЩО ТАМ ПО РАНДОМУ?\", 0], [\"watchfultv\", true, \"[RU 2K] BETBOOM vs Legacy | PGL Major Singapore | Telegram: @watchfulTV\", 0], [\"fc_dynamo\", true, \"🔥*NEW* DROPS🔥E 50 M - ГОТОВИМСЯ К 11ЛВЛ\", 0], [\"vovapain\", true, \"🔴 НЮХАО 👃 | !tg !bb !бк !лига\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴Falcons 0:1 1w | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот !скидка\", 0], [\"bysl4m\", true, \"Falcons [0:1] The One | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 2 | @bySL4M @WorldEdit\", 0], [\"skywhywalker\", true, \"🏆 Falcons [0:1] 1win | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 0], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Team Falcons [0:1] The One | PGL Major Singapore 2026: Stage 3 | BO3 | @Tsun4m1_csgo, @Lampaaa & @cybercracken\", 0], [\"melharucos\", true, \"4ый ДЕНЬ НАСРАЛА\", 0], [\"dunduk\", true, \"!насрал день 4 !нога\", 0], [\"dmitry_lixxx\", true, \"[MAJOR] Falcons [0:1] 1W | BO3 | PGL Major Singapore 2026 Stage 3 /w @Aunkere | !tg !winline !ЯО !ВТБ !avan\", 0], [\"tpabomah\", true, \"АБУЗИМ ЛИЧНОСТИ🔥!дримлига !угадай !руинер !тг\", 0], [\"praden\", true, \"ГЕЙМИНГ 🪓 Варкрафт 3 🪓 Первое Прохождение 🪓 NASRAL 2026 🪓 День 4\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 3. НЕ БАНИМСЯ !cock !насрал https://t.me/fakerstream\", 0], [\"filshtein\", true, \"Faceit! Поднимает Возвращаем ЛВЛ\", 0], [\"keliencs\", true, \"BETBOOM [1:1] Legacy | PGL Major Singapore 2026 Stage 3 | !розыгрыш !tg !fonbet\", 0], [\"followkudes\", true, \"🔴[ПАТЧ] УРА 2-ой АКТ! !TG !WINLINE\", 0], [\"leva2k\", false, \"ИЗОЛЯЦИЯ ДЕНЬ 18 | !tg !donate !winline !ggsel\", 0], [\"hibako\", true, \"ОБНОВА ГОДА СРОЧНО ЗАХОДИ ОЧЕНЬ БЫСТРО! ДА ЭТО БАЙТ НАЗВАНИЕ! ВСЕ РАВНО КРАСАВА! !hibako !tg #Update442 #PUBGPartner\", 0], [\"exigent_wires\", true, \"тарков -> ведьмак (гвинт + девки)\", 0], [\"wildanimalhs\", true, \"Играем героические потасовки  !телега !колоды !плейлист !donate !обучение !промокод !заказдеки !brawl\", 0], [\"sh0kerix\", true, \"❄️DROPS❄️WZ-219 | ЩО ТАМ ПО РАНДОМУ?\", 0], [\"watchfultv\", true, \"[RU 2K] BETBOOM vs Legacy | PGL Major Singapore | Telegram: @watchfulTV\", 0], [\"fc_dynamo\", true, \"🔥*NEW* DROPS🔥E 50 M - ГОТОВИМСЯ К 11ЛВЛ\", 0], [\"vovapain\", true, \"🔴 НЮХАО 👃 | !tg !bb !бк !лига\", 0]]"
  },
  "clips": [
   {
