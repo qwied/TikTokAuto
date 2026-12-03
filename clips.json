@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:57:41Z",
+ "updated": "2026-12-03T16:57:56Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,41 +15,41 @@
     "name": "ramzes",
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Aurora Gaming [1:0] HULIGANI  | DreamLeague S30: Group Stage | bo3 | \\w @afoninje @icebergdoto !tg !win !ggsel"
    },
    {
     "name": "zubarefff",
     "display": "twitch.tv/zubarefff",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Дело не в том, откуда ты, а в том — где ты 🔥 Смотрим «Шаг вперёд 2: Улицы» 👟"
    },
    {
     "name": "sasavot",
     "display": "twitch.tv/sasavot",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ОПА/ДОТКА"
    },
    {
     "name": "ravshann",
     "display": "twitch.tv/ravshann",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "🔴 ОБЗОР НИВЫ ТЕНГО w/ @steel !тг !бб !yota"
    },
    {
     "name": "bratishkinoff",
     "display": "twitch.tv/bratishkinoff",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "НАКОНЕЦ ПАСХАЛКИ 👽 !пасхалки"
    },
    {
     "name": "bysl4m",
@@ -63,33 +63,33 @@
     "name": "buster",
     "display": "twitch.tv/buster",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Теннис с Медведевым Рублевым @exileshow @paradeev1ch и @vladragovski 😱🔞🏆"
    },
    {
     "name": "egorkreed",
     "display": "twitch.tv/egorkreed",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ФИНАЛ GTA6?! Марафон ДЕНЬ 9 🏎️💨"
    },
    {
     "name": "dawgonosik",
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "NASRAL ДЕНЬ 3 Я ПРОСПАЛ"
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "NASRAL 2026. День 4. НИЧЕГО НЕ ОЧЕВИДНО !cock !насрал https://t.me/fakerstream"
    },
    {
     "name": "dunduk",
@@ -204,7 +204,7 @@
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"zubarefff\", false, \"\", 0], [\"sasavot\", false, \"\", 0], [\"ravshann\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"bysl4m\", false, \"\", 0], [\"buster\", false, \"\", 0], [\"egorkreed\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"dunduk\", false, \"\", 0], [\"recrent\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"deko\", false, \"\", 0], [\"morphe_ya\", false, \"\", 0], [\"daxak\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"silvername\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"wildanimalhs\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0], [\"chopperinho\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Aurora Gaming [1:0] HULIGANI  | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @icebergdoto !tg !win !ggsel\", 0], [\"zubarefff\", true, \"Дело не в том, откуда ты, а в том — где ты 🔥 Смотрим «Шаг вперёд 2: Улицы» 👟\", 0], [\"sasavot\", true, \"ОПА/ДОТКА\", 0], [\"ravshann\", true, \"🔴 ОБЗОР НИВЫ ТЕНГО w/ @steel !тг !бб !yota\", 0], [\"bratishkinoff\", true, \"НАКОНЕЦ ПАСХАЛКИ 👽 !пасхалки\", 0], [\"bysl4m\", false, \"\", 0], [\"buster\", true, \"Теннис с Медведевым Рублевым @exileshow @paradeev1ch и @vladragovski 😱🔞🏆\", 0], [\"egorkreed\", true, \"ФИНАЛ GTA6?! Марафон ДЕНЬ 9 🏎️💨\", 0], [\"dawgonosik\", true, \"NASRAL ДЕНЬ 3 Я ПРОСПАЛ\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 4. НИЧЕГО НЕ ОЧЕВИДНО !cock !насрал https://t.me/fakerstream\", 0], [\"dunduk\", false, \"\", 0], [\"recrent\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"deko\", false, \"\", 0], [\"morphe_ya\", false, \"\", 0], [\"daxak\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"ghostik\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"silvername\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0], [\"wildanimalhs\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0], [\"chopperinho\", false, \"\", 0]]"
  },
  "clips": [
   {
