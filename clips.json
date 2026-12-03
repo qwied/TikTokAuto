@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:39:40Z",
+ "updated": "2026-12-03T20:39:55Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,65 +15,65 @@
     "name": "ramzes",
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Team Yandex [1:0] PlayTime | DreamLeague S30: Group Stage | bo3 | \\w @afoninje @icebergdoto !tg !win !ggsel"
    },
    {
     "name": "bratishkinoff",
     "display": "twitch.tv/bratishkinoff",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "НАКОНЕЦ ПАСХАЛКИ 👽 !пасхалки"
    },
    {
     "name": "dawgonosik",
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "NASRAL ДЕНЬ 3 Я ПРОСПАЛ"
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "NASRAL 2026. День 4. НИЧЕГО НЕ ОЧЕВИДНО !cock !насрал https://t.me/fakerstream"
    },
    {
     "name": "lenagol0vach",
     "display": "twitch.tv/lenagol0vach",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐"
    },
    {
     "name": "deko",
     "display": "twitch.tv/deko",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "prem w/ @lavieoubourse | !bb"
    },
    {
     "name": "melharucos",
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "4ый ДЕНЬ НАСРАЛА"
    },
    {
     "name": "chopperinho",
     "display": "twitch.tv/chopperinho",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "ДЕМКА FALCONS - 1W | !bb !tg !yt"
    },
    {
     "name": "leva2k",
@@ -140,7 +140,7 @@
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"lenagol0vach\", false, \"\", 0], [\"deko\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"chopperinho\", false, \"\", 0], [\"leva2k\", false, \"\", 0], [\"recrent\", false, \"\", 0], [\"rejiboi\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"stray228\", false, \"\", 0], [\"blackrabbit342\", false, \"\", 0], [\"silvername\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Yandex [1:0] PlayTime | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @icebergdoto !tg !win !ggsel\", 0], [\"bratishkinoff\", true, \"НАКОНЕЦ ПАСХАЛКИ 👽 !пасхалки\", 0], [\"dawgonosik\", true, \"NASRAL ДЕНЬ 3 Я ПРОСПАЛ\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 4. НИЧЕГО НЕ ОЧЕВИДНО !cock !насрал https://t.me/fakerstream\", 0], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 0], [\"deko\", true, \"prem w/ @lavieoubourse | !bb\", 0], [\"melharucos\", true, \"4ый ДЕНЬ НАСРАЛА\", 0], [\"chopperinho\", true, \"ДЕМКА FALCONS - 1W | !bb !tg !yt\", 0], [\"leva2k\", false, \"\", 0], [\"recrent\", false, \"\", 0], [\"rejiboi\", false, \"\", 0], [\"praden\", false, \"\", 0], [\"stray228\", false, \"\", 0], [\"blackrabbit342\", false, \"\", 0], [\"silvername\", false, \"\", 0], [\"mainfinitytv\", false, \"\", 0]]"
  },
  "clips": [
   {
