@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:51:41Z",
+ "updated": "2026-12-04T18:51:56Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,25 +15,25 @@
     "name": "deepins02",
     "display": "twitch.tv/deepins02",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 21137,
+    "title": "[вы сами хотите чтобы я ЭТО смотрел] | !tg"
    },
    {
     "name": "ramzes",
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 18806,
+    "title": "Team Yandex [0:0] PARIVISION | DreamLeague S30: Group Stage | bo3 | \\w  @vtunedota  !tg !win !ggsel"
    },
    {
     "name": "sasavot",
     "display": "twitch.tv/sasavot",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 14516,
+    "title": "ПЯТНИЦА/ЛЕТНАЯ"
    },
    {
     "name": "zubarefff",
@@ -47,60 +47,60 @@
     "name": "bratishkinoff",
     "display": "twitch.tv/bratishkinoff",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 11303,
+    "title": "ДОМАШНЯЯ РАСПРОДАЖА | @Recrent @derzko69 @Sorabi_ | !пей !rostics"
    },
    {
     "name": "dota2_paragon_ru",
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 11380,
+    "title": "Team Yandex [0:0] PARIVISION | DreamLeague S30: Group Stage | BO3 | @Maelstorm & @ArsZeeqq"
    },
    {
     "name": "mafanyaking",
     "display": "twitch.tv/mafanyaking",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 7189,
+    "title": "ку / !тг !донат !предложка"
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5400,
+    "title": "NASRAL 2026. День 5. ПРИБЛИЖАЕМСЯ К ЭКВАТОРУ !cock !насрал https://t.me/fakerstream"
    },
    {
     "name": "melharucos",
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 6413,
+    "title": "5ый ДЕНЬ НАСРАЛА"
    },
    {
     "name": "dawgonosik",
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5884,
+    "title": "NASRAL МНЕ ХОЛОДНО"
    },
    {
     "name": "lenagol0vach",
     "display": "twitch.tv/lenagol0vach",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5508,
+    "title": "🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"sasavot\", false, \"\", 0], [\"zubarefff\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0], [\"mafanyaking\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"lenagol0vach\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", true, \"[вы сами хотите чтобы я ЭТО смотрел] | !tg\", 21125], [\"ramzes\", true, \"Team Yandex [0:0] PARIVISION | DreamLeague S30: Group Stage | bo3 | \\\\w  @vtunedota  !tg !win !ggsel\", 18800], [\"sasavot\", true, \"ПЯТНИЦА/ЛЕТНАЯ\", 14525], [\"zubarefff\", false, \"\", 0], [\"bratishkinoff\", true, \"ДОМАШНЯЯ РАСПРОДАЖА | @Recrent @derzko69 @Sorabi_ | !пей !rostics\", 11300], [\"dota2_paragon_ru\", true, \"Team Yandex [0:0] PARIVISION | DreamLeague S30: Group Stage | BO3 | @Maelstorm & @ArsZeeqq\", 11375], [\"mafanyaking\", true, \"ку / !тг !донат !предложка\", 7200], [\"mistafaker\", true, \"NASRAL 2026. День 5. ПРИБЛИЖАЕМСЯ К ЭКВАТОРУ !cock !насрал https://t.me/fakerstream\", 5400], [\"melharucos\", true, \"5ый ДЕНЬ НАСРАЛА\", 6425], [\"dawgonosik\", true, \"NASRAL МНЕ ХОЛОДНО\", 5875], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 5500]]"
  },
  "clips": [
   {
