@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T09:36:40Z",
+ "updated": "2026-12-04T09:36:55Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,44 +15,44 @@
     "name": "strogo",
     "display": "twitch.tv/strogo",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 62618,
+    "title": "🔴Falcons 0:1 NIP | PGL Major Singapore 2026 Stage 3 | @m3wsu  !бот !скидка"
    },
    {
     "name": "bysl4m",
     "display": "twitch.tv/bysl4m",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 17785,
+    "title": "NAVI [1:1] Vitality | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 3 | @FANAT_ROCKA @xryst_t"
    },
    {
     "name": "skywhywalker",
     "display": "twitch.tv/skywhywalker",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 10303,
+    "title": "🏆 Falcons [0:1] NiP | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet"
    },
    {
     "name": "cs2_paragon_ru",
     "display": "twitch.tv/cs2_paragon_ru",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 8668,
+    "title": "[RU] REDZONE | Natus Vincere [1:1] Team Vitality | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @Lampaaa & @cybercracken"
    },
    {
     "name": "dmitry_lixxx",
     "display": "twitch.tv/dmitry_lixxx",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 4690,
+    "title": "[MAJOR] Natus Vincere [1:1] Vitality | BO3 | PGL Major Singapore 2026 Stage 3 | !tg !winline !ЯО !ВТБ !avan"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", false, \"\", 0], [\"bysl4m\", false, \"\", 0], [\"skywhywalker\", false, \"\", 0], [\"cs2_paragon_ru\", false, \"\", 0], [\"dmitry_lixxx\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴Falcons 0:1 NIP | PGL Major Singapore 2026 Stage 3 | @m3wsu  !бот !скидка\", 62625], [\"bysl4m\", true, \"NAVI [1:1] Vitality | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 3 | @FANAT_ROCKA @xryst_t\", 17775], [\"skywhywalker\", true, \"🏆 Falcons [0:1] NiP | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 10300], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Natus Vincere [1:1] Team Vitality | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @Lampaaa & @cybercracken\", 8675], [\"dmitry_lixxx\", true, \"[MAJOR] Natus Vincere [1:1] Vitality | BO3 | PGL Major Singapore 2026 Stage 3 | !tg !winline !ЯО !ВТБ !avan\", 4700]]"
  },
  "clips": [
   {
