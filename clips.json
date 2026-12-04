@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:39:22Z",
+ "updated": "2026-12-04T05:39:34Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -71,20 +71,20 @@
     "name": "cs2_paragon_ru",
     "display": "twitch.tv/cs2_paragon_ru",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 4807,
+    "title": "[RU] REDZONE | MOUZ [1:0] Nemiga Gaming | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @Lampaaa & @cybercracken"
    },
    {
     "name": "followkudes",
     "display": "twitch.tv/followkudes",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 400,
+    "title": "🔴[ПАТЧ] УРА 2-ой АКТ! !TG !WINLINE"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴MOUZ 1:0 Nemiga | PGL Major Singapore 2026 Stage 3 | !бот !скидка\", 23325], [\"bysl4m\", true, \"MOUZ [1:0] Nemiga | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 3 | @FANAT_ROCKA @xryst_t\", 8600], [\"dawgonosik\", true, \"NASRAL ДЕНЬ 3 Я ПРОСПАЛ\", 4300], [\"mistafaker\", true, \"NASRAL 2026. День 4. НИЧЕГО НЕ ОЧЕВИДНО !cock !насрал https://t.me/fakerstream\", 3075], [\"dmitry_lixxx\", true, \"[MAJOR] MOUZ [1:0] NEMIGA | BO3 | PGL Major Singapore 2026 Stage 3 | !tg !winline !ЯО !ВТБ !avan\", 2225], [\"keliencs\", true, \"G2 [0:1] Legacy | PGL Major Singapore 2026 Stage 3 | !розыгрыш !tg !fonbet\", 1050], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 19 | !tg !donate !winline !ggse\", 625], [\"cs2_paragon_ru\", false, \"\", 0], [\"followkudes\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴MOUZ 1:0 Nemiga | PGL Major Singapore 2026 Stage 3 | !бот !скидка\", 23325], [\"bysl4m\", true, \"MOUZ [1:0] Nemiga | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 3 | @FANAT_ROCKA @xryst_t\", 8600], [\"dawgonosik\", true, \"NASRAL ДЕНЬ 3 Я ПРОСПАЛ\", 4300], [\"mistafaker\", true, \"NASRAL 2026. День 4. НИЧЕГО НЕ ОЧЕВИДНО !cock !насрал https://t.me/fakerstream\", 3075], [\"dmitry_lixxx\", true, \"[MAJOR] MOUZ [1:0] NEMIGA | BO3 | PGL Major Singapore 2026 Stage 3 | !tg !winline !ЯО !ВТБ !avan\", 2225], [\"keliencs\", true, \"G2 [0:1] Legacy | PGL Major Singapore 2026 Stage 3 | !розыгрыш !tg !fonbet\", 1050], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 19 | !tg !donate !winline !ggse\", 625], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | MOUZ [1:0] Nemiga Gaming | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @Lampaaa & @cybercracken\", 4800], [\"followkudes\", true, \"🔴[ПАТЧ] УРА 2-ой АКТ! !TG !WINLINE\", 400]]"
  },
  "clips": [
   {
