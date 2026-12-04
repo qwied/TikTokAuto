@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:02:25Z",
+ "updated": "2026-12-04T21:02:41Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -74,9 +74,17 @@
     "live": true,
     "viewers": 8347,
     "title": "Обучаю тащить мид на любом герое в новом патче, задавай вопросы !tg !bb !wow !воппер"
+   },
+   {
+    "name": "dota2_paragon_ru2",
+    "display": "twitch.tv/dota2_paragon_ru2",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"Team Yandex [2:0] PARIVISION | DreamLeague S30: Group Stage | BO3 | @Maelstorm & @ArsZeeqq\", 0], [\"egorkreed\", true, \"ФИНАЛЬНАЯ МИССИЯ ГТА6! Марафон ДЕНЬ 10🏎️💨\", 10975], [\"deepins02\", true, \"[реп майн] | !winline !tg\", 11425], [\"sasavot\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL МНЕ ХОЛОДНО\", 9300], [\"mistafaker\", true, \"NASRAL 2026. День 5. ПРИБЛИЖАЕМСЯ К ЭКВАТОРУ !cock !насрал https://t.me/fakerstream\", 6525], [\"stray228\", true, \"Обучаю тащить мид на любом герое в новом патче, задавай вопросы !tg !bb !wow !воппер\", 8350]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"Team Yandex [2:0] PARIVISION | DreamLeague S30: Group Stage | BO3 | @Maelstorm & @ArsZeeqq\", 0], [\"egorkreed\", true, \"ФИНАЛЬНАЯ МИССИЯ ГТА6! Марафон ДЕНЬ 10🏎️💨\", 10975], [\"deepins02\", true, \"[реп майн] | !winline !tg\", 11425], [\"sasavot\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL МНЕ ХОЛОДНО\", 9300], [\"mistafaker\", true, \"NASRAL 2026. День 5. ПРИБЛИЖАЕМСЯ К ЭКВАТОРУ !cock !насрал https://t.me/fakerstream\", 6525], [\"stray228\", true, \"Обучаю тащить мид на любом герое в новом патче, задавай вопросы !tg !bb !wow !воппер\", 8350], [\"dota2_paragon_ru2\", false, \"\", 0]]"
  },
  "clips": [
   {
