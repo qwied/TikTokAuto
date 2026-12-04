@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T16:18:15Z",
+ "updated": "2026-12-04T16:19:54Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -95,6 +95,56 @@
   "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", false, \"\", 0], [\"ramzes\", true, \"Team Liquid [1:0] OG | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @icebergdoto   !tg !win !ggsel\", 17000], [\"bysl4m\", false, \"FURIA [2:0] The One  | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 3 | @bySL4M @WorldEdit @hooch\", 0], [\"bratishkinoff\", true, \"ДОМАШНЯЯ РАСПРОДАЖА | @Recrent @derzko69 @Sorabi_ | !пей !rostics\", 13650], [\"skywhywalker\", false, \"🏆 FURIA [2:0] 1win | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 0], [\"dota2_paragon_ru\", true, \"OG [0:1] Team Liquid | DreamLeague S30: Group Stage | BO3 | @Jamclub & @Mr_Zais\", 9650], [\"sasavot\", true, \"ПЯТНИЦА/ЛЕТНАЯ\", 13925], [\"cs2_paragon_ru\", false, \"\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 5. ПРИБЛИЖАЕМСЯ К ЭКВАТОРУ !cock !насрал https://t.me/fakerstream\", 5350], [\"shadowkekw\", true, \"САМЫЙ УМНЫЙ 2026: @shadowkekw @deko @quickhuntik vs @gaechkatm @iceicell @irbitka 👉 тг !betboom !торнадо !РО !yota\", 16125]]"
  },
  "clips": [
+  {
+   "id": "2026-12-04_16-15-25_sasavot",
+   "file": "2026-12-04_16-15-25_sasavot.mp4",
+   "url": "https://github.com/qwied/TikTokAuto/releases/download/clips-2026-12-04/2026-12-04_16-15-25_sasavot.mp4",
+   "preview": "",
+   "raw": "https://raw.githubusercontent.com/qwied/TikTokAuto/assets/2026-12-04_16-15-25_sasavot.mp4",
+   "thumb": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAgAAAQABAAD//gAQTGF2YzYyLjExLjEwMAD/2wBDAAgODhAOEBMTExMTExYVFhcXFxYWFhYXFxcZGRkdHR0ZGRkXFxkZHBwdHSAhIB4eHR4hISMjIyoqKCgxMTI8PEj/xACeAAACAwEBAQAAAAAAAAAAAAADBAIBBQAGBwEBAQEBAQEAAAAAAAAAAAAAAAECAwQFEAACAQIEBAIGCAUCBAcBAAAAAQIRAyEEEjEFE0FRImEycRSB00IVI1SUkZNSBrEz0aHURCTh8FOjgqJkchY0Q2IRAQEAAgECBQIFBQEBAAAAAAABEQIDEiFRQWExBBNx0ZFCoYGxwSKSYlLS/8AAEQgB4AEOAwEiAAIRAAMRAP/aAAwDAQACEQMRAD8A+BHHFFaPQYSQpBj5mhVhYEmiUTDJ5bBQSCo2qRIo4qrLKOAkURrQ6qAs4A7iQPmoBo4BrROqAmUUcEWcUcFWcUcBxxxwFEKBDgFWgLjUcBNgZzgA0j8xbSzAULDSiAxAoos46Ikh+DM4cgzKnSo7kahoEQ0izkSKrizjiizjgUpUAHNiDky5VYSMQEMWRozV5ZzikQZi1F65IbpUHK2BFXmgqvCziwTwINmNxMYPPKTQ7C9Qo1DgammEKOOOKAs444CiFAhEoC4gKDhFogRcRdxNKgOhMDHIllGsIoPACEi8SK00NQFYYj0VQgIcWziiyzgABW6CLrJh2BAkooMhcKBNugi6yY2SoAptsRpRDdDmqgZjbYHQzQnRAE0QJ6WRaaH210Baa7kC6m4jsLwrJLoA2KN5TTCnn1Joche7lGsUQUkwgFFEigKOOOKKI0JkCDz7IkyJUUWijiDStSxNdOpgW2bUHgVRSyJYEgIUCyATYMmRoBxLUXQEyiesnzIpCLTBNMg0ObEnrElFE26ATueJGXLAYc2BpUASbTD8yoFpnaaGQzgLN1I1YWEKhAKF0HmlEBRyKKjccR+F/uZTRQV6NSTJnn4XHEeV6rA0jhRXFUYqiiZBkwbAwmQCNFGkQKLKMgsTctbGAjZssKdOKbKqBMEyVSIFUI0GQYEaYC6WI03gJ1xKC0AtEqlAQRGhxZACUKlaA9TqkQJtRFWnIZlRnKpFJuLRSk0OuLFHBoAsfE8Q8uyM9YD9t1KjlaL5Q+VQDJdtgaNG20AlBMKyqsMrjqVKFAWwRqq6GcjHrVh3IgGRCEDoiBRIiyNOQ9aeJnh4OjCNqRCpSdUUyKnqLqUgiCKqVUlQqgVEGGoRoVF6QLQxqaBPEigkUXJA0BNi7DMXZBOEajyiBtRH6EaAoQcajZKhFefuW6MAm0zduwqjCaoyste3KqGqGFGdGbUJakVBAbQUiyjPuIXmsB2eIg5ALl1InVIGSqBGQNshFEygqAxBAkgywIHYB2KJ4jRBJEyKJoKs444DijjgiiLJkQE5AYuoywCjRhRAHUZB0xMh+CwGAUdjiNI1xCLEhTEJWgVFmNcg6m08QelMI8640GLc9I1dgjLNRHoVKpIxrdymA9qZUEdBG4kSc8StwM4oLJUYII1ZW5Loxdpn0Z2IvoJTycXsaV4XSySges9iRnXctKG2JBjUoQbGJJoBQAqHBOI0tiIMgiBoIgLOOOAo4osCiiyLAAA1YhmAccSgxAkdQwDqQeonRjSI2LUgD1HaiZVKpOtEAW5UpVAVuupnOg7JeYpJJFARqNygqUbczblqI6mgSZdQrpOoInJkAj7Ii2icUFoVsnpAygn0H2gbQRgXMrGRjXMk1se0cSGioMPnjszg9ike9laT6GNdyqeKCMJBArtSj0BkRxxxwHFFlBVEWSIsIXOOOAobhEBFVY+sCVUWkLSdA8mB3ObRUJQmooJVEaQigNxaRrUipLUjSMOTYEYuYAqGmEKEQhdCoEWUUUWUWUB9t6kymgpXQIjQMUAu0dQJQlQIXaAuI3QEwEJW0ZN3Lp7HodNSLgB42NqTdAtyw4Kp6ZW0sTMzGKDLzxxMjQCJFkiDIgQImTSqyBiCogoRRogLeJlsGQAaYHAyqaWAFh3LAASq4Y6CwWpIUjNeIhyxmmJI7uZN2wTjQeqBkqkGeRGHEXAo44sqPuLJIz1xThT+bOfk2vjB1xDhn683+Ta+MVvJwGwX0hwz9Wb/ACrfxivbuGv583+Ta+MDIhYH27hn683+Ta+MRef4Yvnzf5Nr4wEmyqC/0jwv9ec/JtfGL+keF/rzn5Nr4xGjSQNqoP6R4X+rOfk2vjEPpHha+fOfk2vjFQRrARlbTG4yjm7GczGWuSVvK24S03bSU5uVarw3GorDB4jEcnele4fa50P99ad2vKf1dI6qU1+LtXA8O3yuHS7TbbF1zntf06dd8v8Az3R5i5leqMi5CUD6JlMs8yriVrNXJWrs7c5W7dpW3pk14XcvRbdMXHoYeYv8LtzlbuvPQnF0lGVi0mmu65x315ePe2a762yS2SzMz4z3iPGOYFzPY2cpkM3bvXbTz04WI67r5VhaI4445ir2ew4uEZaUrEVDiDlmYcyyo2bD1ww8WGY8KxVdVDsw+eagsZUZ7vOcMynDXFZqPELWuun6mxKLp2lG+1Xy3M2FrhWYuQtWrmdc5yUYx5NnGUnRLG/QisZ3VpMzXrme3nwfLxWZq88vZKe0fU5f6uu3+px/8NRtft9WrHtMrfEeVp1auRY1KO9XD2jWlTGtBgy8RIAbzlwl/wD7Z77vZ+ObEeF5aUMvNPPOOalosPlZf6ySdKf/AGMPfQxitZjxRR9CscDjmLl23ahn5zsy0XPqsuoxkvl1vMaW/JMx7uV4fYuytXbmft3Iukoyy9pNf9/8GMVrMeUJHop2uFQpW/ncf/T2vjgdPCf+vnfu9n45ZqxdowgVas9Fp4T/ANfO/d7Pxwat8JX+ozv3ez8c6Yrn1TxYLFpSPRyXCPtGe+72fjgNHB/tGe+72f8AIL07eDWY802CPUcvg/2jPfdrP+QVyuD/AGjPfdrP+QOjbwpl5cs9NyuD/aM992s/5B3K4P8AaM992s/5BenbwplmQNFGZbNNGFFRIiiRQNugnKYeYg9zDrrhPcIcimw1anU5i2onqKy9twjO5LL5bPZfNSuwWZjCKduGppLVXy6nro8Y4JG9kbvNzVclbduC5SpNOOmssd/UfF2zfXBs/K5YtKy3PM23csrVDxwSrq9Kiw70Z8fl+Bx82+2125Z1ZzNdpJ306L+m++vZvtPOPYW+McOv2VZzE8zZVnN3MxbnZjXmKU5SSkq4PE8bxPintnE5Zy3BJaoOEZpOuhKmtbOtMV7guV4FxLOwnOzlpzjCTi3WMVqjg1HVJamn2qeduWpWpShOLjKLalFqjTW6aZ6OL4nHw73fXqz3kluZOqy3H3s88+jF+72ln9zZqF25OVjKTjdtcm5a5Wi3ONW8VFrHxPHse1X7nySvZSXLlGCyc8teVqGjkueh/U1eKjppvsfI7GRzF6xezFuGq1YpzZVj4dW2DdX7kzVXB+IO9asrLydy9bV23FOLrbfztp0iv/c0fRcuzc4pxHJy4dl+H5SV+9C1dd2V6+qSq9Xhiu3ixMSzxjM2MvbsQhl0rc4zjc5Uebqjc5i8e+/9sBfO8OzfDpKGZsytOSrGtGpeqUW06dcTMsWLmZvQs2o67k3pjGqVX2xohlMPqH/yS1mMnn43svZtX8wrel2bcvrZR3d1uT8kveas/wBw8OV+7xBe1vM3MtyfZWlyU++rbT/zQ+YfR2chDMTdp6crPl3nWPgm3Sm9Xj2qaN7gvErGX9ouZW5G3SrfhrFd5RT1JetYGhi5HPXeHXJTtwszco6WrttXIrGuCez8z2fD/wByysyy9vM2MvctWr7uqfLbnZ1ycpcpKSSpV6cMD5tJo3Y8JzsvZqWX/u6ux4ofWUVX82GH6qGbXSazzuH0GXG+G52Gay9+eZs25Z15q1dsx8Uk/lmt0/8Ah2PGcc4nDiefnmLcJQhpjbjq9JqPzSp1f8AGW4FxPNyuqzl5S5U5Qm6xilOO8U5SSbXlU8/dt3cvclauxcJwdJRkqNPzLC6ye1y6d1yon0IgXiqhEdNXk3TOKKOjgUnuDGpYlK20PqYe7XW2eH3LHBmUm+hn6vo69HqEWH0vyKo+xr6s8E6P+oNbNNGXbNSJ52BkTIIIQDaF3AaYGoUPQDlAPUsBDQytDNE4Lk3keIX+Hq4rduxPmUrzrUblKV9Gu2+J7jhX7l5FzKrOWLMoZe3K3G/G25X4x00UY+KnZN02Pnp2AR9IscZ4dds5WGZlmrMslmJ3bfJjWN5ObklLHB9HXzxxPHZjN3s/xS7nMvl3KXMVyNvRzElGiWuKwdaY9KmM0VazN/KycrNyVttUbj1W9Dnvdum9OM+Wc4/nHdHurXE+LwlfcuHW7kL8IwuWXlpxtPRWj0xpji69z2MuLRnmYt5TORtXMh7LddqxOMrMqt1tp/Kq4Y9j4/8ATHEvtd3+39CvpjiX2u7/AG/oeLq+V4cH58n/AMnb1ey4tN38lk8jlMvnbtvLOUnevWpKUnKuCVNlX+Bl2c1xexasW4ZJLkThOE/ZXzKwlVap0q09n3RjLi3En/q7v9v6DH0nxH7Xe/t/QufleHB+fJ+C9vV9C+lr13JZtXOHStZi7es3Yq1l7mm64XIybuydcXSg/e4jZU85mrWX4lPMZvLqz7PctS5Vt6aVrSjXq8+58x+kuI/bL3/l/od9JcR+13v7f0Ln5Xhwf7cn4GJ6/sQyOczHDJ3dNuy5OkZK/aU9NPKWz7ns+GfuN2ZZWGZs2LlrLylpu8tu9ajKtVbpKnltseHcJ3pTnOeqUpapSlu33IPL3Ok4/gev/P0/s6Y0x6vpS4zw7M2nZzE81YjaztzNWp2Y/wAyMrkpqM1un4v+J4fjGdjxXiF3MqDtxnpUE/SpCKVZU6ulTHuWrtKVixfxJ49C3OKk6ZZ5/cRwo9/cRcE3gS1EmpuPhTqcZdp4u16dvfBZxaIteVRxQkt0zNnze0kvUembW9q8101neCYr9Mf4gLsk2qMFolSpDFKgBdEqVBqTiasJx079NjMcHUCtVXV4hnNNL5adhdxaIBDts1YmTbNWIDCJkEWFSIaSZwA9JekmSMqhpO0hizSAaTtIwcAq4iMka8jNmShFogHYE5MjRY9ESgjVgjcWKoXQZoSobUm0dRj6iiWmNAMSTaFhq7uJnLYcOQuzSwYj1GYKoiHedc8iXOn2RJW69QnKOqlJTcuiAUXY0uUwcrdCDMkovaNAelGg4ITmtLM1Q1GKeI4rWXoIsNDxCUZ1n0jYRi2fSNlG2R0VLY5ApsKahjbIpl2v5b95BAR5i7ElJNigaKxRA6cUU9iiZYskBlGblg6ImWsNESlHxAPrYbyIucurM5i4QuYbUE6jbTYoSudGjIfjNiaWAzA1A6pjKdUI0HI7G1FJAyRBjXniI1GrzxEzlUWNQdBWgaO4ZPq/5BPaPIz0SbSOrbQ9o8gUsxXoZalK46QVRxWIQ/mSq+yAi79dkCeuXyv8Bl3Ix9GKX8ROV+QVdJdjk5R6CrvSI85hA7Xpo2kYdv00baDI4pJ4sbEpdQrRs/y2QROx/LkQQUAJ1QHqF6oBsiWcAk3LU6MJG4uoGXpsrpQ5ZjpbMepiTi1RCLWIwoSXvAyTjuZ2SeqDw8wTqyfmQqlgac6PHCPcuGE/WVCr9QG3/N9TNjYGY7CnQFavuWFKGlahIGjnJUYGJdxYsMz3AnKsoBERRJvTiRFuSiAprfidEAq5scUMMfwOjoOrlFSGC8t2DdepaiU0hlS8pIDQJTEnIy2VpUpIKXQKXh6SNtGFH0l6zdR0cBxR7jQqBoZf0ZA0Tyz9NAtSW7QULqErsQwZJ0QDZxFNMsKTarNhFCnUA5KNx17BVch3p6zniZWDY+TFL3QYrXZpid94r1Bq+yEd+wKVNWIWL040TF7r8WHcORqOCw3O0cuj69RVSSxC6sKbtYmoHm/CwEU4yX4gYT1RlTsFUsYb+ityVqNJzeyEW307jTcReTS2xKpWRXQtldDnXOqQtN6nTogsnpiCtx1OnvZqLDFuPWgx6wvShFxK6FniU3gHoDaIAHMPQi0RQWiqEySIrNW6NxGEjcR2cRW8AKISbJx2YHa+XCfnQyF43uP3dhOS0tEaHVbbwxNa3CVyKkZ79J+pMNblJRwbpUzGq0+VJEtE6MVU5d2S1y7s2wX9nvY7V9Zyy97uhjVLuztUu7JiVQXl7vRoBKxcSVaD2p92LznJPdkxEA0NYC8oeY23V4gLkVGeFSM0polLYfWXvLGiq1vUBGUkxnXco8WJVgUbU4OjoNci5VOi/Eim3TEYUpd2VU+S+wOVuSWwXVLuyEpOm7KpFgmyTF225JHNkKfpGhajSPmzPo3L3m1FURtqKJganVI0JgQ01CJDSWAUlSgNqo2QYRntFpDOkoisA247IxDXttaUdHIWfQtYEJPFEolFSVUvWZ84PFmq8ImfNN+9HO+7pJ2Rg6v3D1vZGZBbmlF4DLJvBF4ClWUZ6kaKiS0gIT6DZ0zkQ0gJwo6jgtOldse5Qm1isAV1eLsFT8SqSv4ywZlCsHVjuAjGrfkaSEVDUuwTVEEqEqI0guqJCUlQrAFcaisQE2wLVKvyBua6FSlWKVeuxnAuCo1Ko0rjxM/Z4OoRCusPphUL7jCModQy/REosO2HSKoDJtnUCI0I6QoVRBh40tFHHR5x6oJH3gEGqGknKnVlanQEdUA62Ya28MRWMg0KqTqcq1fY1rXXANQUaqVtszHZJqbHYPBGO59GzTtOqN6mMHCEiZI7IxZwf/O4JySWI9PYzbkXJpVMIuNyEccR2F6EsKmeob1IRttSWJRtLZgasNHYTeESqlOelGVKbm8Tpy1MqKqBaRDdknVMMoeiwL5TruXTA2421QTcfS8mStSlosnXE5RJ6Tm0NF4h9yChiORtsOsgUYhXgW3pwFqtvAiibjeyCWsvJ4jnssmFmtfODjjjs8SyVSBIKs6pEsCSYxB1fuFBm0sTN9lNkS5V6EdJ53SUGmJr2VRCKiMxdDpKl2y0ySBJ1RM7MM6W+wvJUkh6lGQzG8CDHnJ40wLtS8STGVbUp4kOXpueRM98K0k0jPuuiJXPSRnz7FQMcghVGhAoWmvEONeGIC7g0y9eAGrGdEDe78xRTK14lGpYgp6hzkUE8nLxSR6eKTONerWZjGhoTxCynFbD1zL1xRlSt6XRmW8WCRtxm8Wjbt2bUdqGFyvMXalF4SKS48ntKxXYg7iPKxjefzHorVjUtzGHom1vk+THHFnpfIUWUWBxxbTW6a9ZEKknQdtuuIG0ouXi2HqJOkdjFWJnUJos4YRAkUSNyA6i6bklDzL1YElI7qg0BzLpyw1QWZg5qNApPW1LCmBz1PxLT5g3CT6OpfJlKmDXcy1fYW5jEynualxOMUjNpVmnNOKH4icRlMK66qoTSNHdA9ICdSuo3oO0AGy0tN1eeB7ODPDtacex6yzPVFPyMbPRpXoYYlXMtG4heEqD0ZnnfQmKwJZOS2YWGVpvib+BI11L9OM5WlEasulQcpIinQi4kfHyyjTyubuZXmaFB82DhLUq+F70xwbWFex6nw2fpl2f4H0v9t8SymRWYjmlGMqasvOVl3NNyjUq6YuW1KdNzLtZvOZxwi+TFRuwvVadXKHop41p5eZ6C1lM/GdyanlnzLjuaZRk1GTTT041xT2qZzI9GvDvvMyZ/mT+taPF+M5TNcOlBOF/ON6VJZeUXG1LGVXKEVXDDT5HxjTLs+nR9dvxPq9rJ8QsXLlyF6xGdxaXKkm0lDQqVb2XeuIHMZ/iOWkpf7aTWjaMlTRSmDlR7LfFY03Y6pWrwcmszZ+8/F8wjF1xTNOyk61ezojVzXFMznU4Xo2knNT8EWsUmkkq6Vu9lXZVokYVuNK17ledp0h3L+r7iyiS0hB62y9UAOkvSVRtcex3MX6QegnoA7m//wAhpz0xTpuLaQs8YryAHzpdkU70vIpRFrypEIXuXeZ7gMaLdFUoGS2CoSpuiGoYlbrsItNAaEWHMyLNO3Cc9ot+pFEXOMdwLvrovxGbuXutehL8CVjJXJ3EpRaQAI8y6sI4dzbyqcFpZ6K3lKKlKCtyw7eJG4YixpMzoscRwr3a04pHOQAKjm9c2JteJklgFuLqjO5rTxizbnbh80CxQND9uFTu+NjLWy13lnq48QotzxvLYJ1Rjs9evJtq90+IeZiZi9zDzyk6mnC25IuF25trGVKOJKI5O24iuxt5DCJg0wgEiyJdQJkgVS9QFlS2I1LewEUDuR1I7VQE51JlCT3GEthdLFj0YSlsmywdQBOFTetZSct/D/E2rXD7Vayq/WVWZk8haUYymtTePkeuhbhBeHwh4240pTAi46H5fwDQqa60AzsxbUohXFNF238r9wVCjiK5uHhqa1AN2GqDRGo8hsxyLIONUBVUcXo9j6YBzZBSBsjpk2qs7THqxCVVs2D5Wr5mabky+fI9DlkmedNG1d0nR8yXD2sbaaELtlGfHNkpZjUYsbyuFrE9JahFI85C5iaKvYGdctbYGvwT2PK3PCzdnewPN3Z1Z2cE4zGUzMgaUQLqVUkyAVZVTqlFE0w79EVQw/RZAlixu1l53nhgu5r5XJ646pe5HoY21GiSM4TDMs5K1HpV+ZtRtxitidKB6G2w1FdBqLi8HuBoXSoU7sTktSEayj6huE6hS8fD4TpRe63QaSoyqgHhLWvPqT6CdOoyq4VCsm7b0yr3/iZk4dUeonFSRlyhp80ctp5u2t8mAcP3LNcUZklJGVswnRg9EyGtolzTRNnz04446PCJFj8WZo5BgPB1MXJINB3JMzmaMkLuIAIjykJNUJJmkN6ixWoVMAhMDUpMy0OtzWs29bSexmwVWeky8MUBvQWCQ4kLxGkVVMlDsS3B7MKK0QoEZwVSxIUoS2CPFAE3VSNCoPGhPZ0AW8mPLGIrJVLtz6MimUyLiXQsoSdteoVll69jUZAxhrqrCllJeQs8qemOoMJl8HOOONPO4agKjEAHwiBIIg0kQYQoBCYJD0og1AQDLoM6QmlFClGTUWN0RNIgLZgeosxpQx7KPQQWxVPIOhdbhw0KUyBIC3siaAvYLECpB1sLzDR2Cq2YxPFJi8hiLrEAYvJUxQXYutQOjINURfhfkHTIo5RGpKpRxBskAbIPhhxxwcFhYkCSCtBBUBiFQVKpVTjqAWcXQugFFkqEqARCRWJwxBYlGrZRsozrSHwpyIcDHYJUNJlkCwOewWIsnWoaAEphEAn0DIAjLtsoEnRhRZbkAzI0AhSqBJ6XRhCpKqAMSFYsOiC2JXJUGmZV6WJR8gOOOI4ilE0XQKZiMIXiHCiFHHEFkiBZQQkDKbKJahq06syJSNDL7geptjaE4bDkdwHkWDJBoQ4gWAKD3GoCsevrGYgXLdBkLPcYQUQH1JEAGUVXEiiPUC2RTCMEAN4MNFkXigSdAo0jFl4pM07kvCZ1tVqwj5McccRyHiHoAiMhUohSCJgECJEUECuoQoEOAALykNtCEwgNas3MsjAjuemyyKrfgPRQpAdQUUuoMsAhVSigqluxlCb3TGUBbDoWDJ4AEOIlBRyHUjUoKaIHIoIoE2FYhOQAbkq4BYKiBxjUY2IP/9k=",
+   "size": 14783743,
+   "duration": 34.2,
+   "channel": "sasavot",
+   "display": "twitch.tv/sasavot",
+   "platform": "twitch",
+   "title": "ПЯТНИЦА/ЛЕТНАЯ",
+   "score": 47.6,
+   "hashtags": [
+    "#sasavot",
+    "#twitch",
+    "#рек",
+    "#рекомендации",
+    "#fyp",
+    "#foryou",
+    "#viral",
+    "#прикол",
+    "#смешно",
+    "#хайп",
+    "#стрим",
+    "#клипы",
+    "#стример"
+   ],
+   "caption": "«-шо -чо -чо -чо -чо -чо -чо -чо... Конвертик и Что это? это? Статуэтка,» — twitch.tv/sasavot",
+   "subs": {
+    "lang": "ru",
+    "words": 14,
+    "aligned": true,
+    "lip_gate": true,
+    "lip_speech_pct": 34,
+    "speech_pct": 68,
+    "ok": true,
+    "hook": "-шо -чо -чо -чо -чо -чо -чо -чо... Конвертик и Что это? это? Статуэтка,",
+    "subtitles": false,
+    "peakcut_title": true,
+    "title": "Шо -чо -чо -чо -чо -чо -чо -чо",
+    "laugh_pct": 0,
+    "laugh_peak": 0.0
+   },
+   "src": "",
+   "start": 0,
+   "created": 1796401173,
+   "gh": true
+  },
   {
    "id": "2026-12-04_16-11-41_shadowkekw",
    "file": "2026-12-04_16-11-41_shadowkekw.mp4",
