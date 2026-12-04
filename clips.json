@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:56:09Z",
+ "updated": "2026-12-04T17:56:24Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,76 +15,76 @@
     "name": "ramzes",
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 23528,
+    "title": "Team Liquid [1:1] OG | DreamLeague S30: Group Stage | bo3 | \\w @icebergdoto   !tg !win !ggsel"
    },
    {
     "name": "deepins02",
     "display": "twitch.tv/deepins02",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 21806,
+    "title": "[вы сами хотите чтобы я ЭТО смотрел] | !tg"
    },
    {
     "name": "sasavot",
     "display": "twitch.tv/sasavot",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 16782,
+    "title": "ПЯТНИЦА/ЛЕТНАЯ"
    },
    {
     "name": "dota2_paragon_ru",
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 13982,
+    "title": "OG [1:1] Team Liquid | DreamLeague S30: Group Stage | BO3 | @Jamclub & @Mr_Zais"
    },
    {
     "name": "zubarefff",
     "display": "twitch.tv/zubarefff",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 13507,
+    "title": "Некоторые рождены для танца 🔥 Смотрим «Шаг вперед 3D» 🕺"
    },
    {
     "name": "bratishkinoff",
     "display": "twitch.tv/bratishkinoff",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 13243,
+    "title": "ДОМАШНЯЯ РАСПРОДАЖА | @Recrent @derzko69 @Sorabi_ | !пей !rostics"
    },
    {
     "name": "mafanyaking",
     "display": "twitch.tv/mafanyaking",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 7991,
+    "title": "ку / !тг !донат !предложка"
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5707,
+    "title": "NASRAL 2026. День 5. ПРИБЛИЖАЕМСЯ К ЭКВАТОРУ !cock !насрал https://t.me/fakerstream"
    },
    {
     "name": "melharucos",
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5477,
+    "title": "4ый ДЕНЬ НАСРАЛА"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"deepins02\", false, \"\", 0], [\"sasavot\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0], [\"zubarefff\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"mafanyaking\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"melharucos\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Liquid [1:1] OG | DreamLeague S30: Group Stage | bo3 | \\\\w @icebergdoto   !tg !win !ggsel\", 23525], [\"deepins02\", true, \"[вы сами хотите чтобы я ЭТО смотрел] | !tg\", 21800], [\"sasavot\", true, \"ПЯТНИЦА/ЛЕТНАЯ\", 16775], [\"dota2_paragon_ru\", true, \"OG [1:1] Team Liquid | DreamLeague S30: Group Stage | BO3 | @Jamclub & @Mr_Zais\", 13975], [\"zubarefff\", true, \"Некоторые рождены для танца 🔥 Смотрим «Шаг вперед 3D» 🕺\", 13500], [\"bratishkinoff\", true, \"ДОМАШНЯЯ РАСПРОДАЖА | @Recrent @derzko69 @Sorabi_ | !пей !rostics\", 13250], [\"mafanyaking\", true, \"ку / !тг !донат !предложка\", 8000], [\"mistafaker\", true, \"NASRAL 2026. День 5. ПРИБЛИЖАЕМСЯ К ЭКВАТОРУ !cock !насрал https://t.me/fakerstream\", 5700], [\"melharucos\", true, \"4ый ДЕНЬ НАСРАЛА\", 5475]]"
  },
  "clips": [
   {
