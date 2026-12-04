@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T10:43:36Z",
+ "updated": "2026-12-04T10:44:06Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -16,7 +16,7 @@
     "display": "twitch.tv/strogo",
     "platform": "twitch",
     "live": true,
-    "viewers": 63030,
+    "viewers": 53933,
     "title": "🔴Spirit 0:0 FUT | PGL Major Singapore 2026 Stage 3 | @m3wsu  !бот !скидка"
    },
    {
@@ -40,7 +40,7 @@
     "display": "twitch.tv/skywhywalker",
     "platform": "twitch",
     "live": true,
-    "viewers": 10111,
+    "viewers": 9789,
     "title": "🏆 Spirit [0:0] FUT | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet"
    },
    {
@@ -56,11 +56,11 @@
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
     "live": true,
-    "viewers": 4827,
+    "viewers": 4887,
     "title": "4ый ДЕНЬ НАСРАЛА"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴Spirit 0:0 FUT | PGL Major Singapore 2026 Stage 3 | @m3wsu  !бот !скидка\", 63025], [\"bysl4m\", true, \"NAVI [1:1] Vitality | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 3 | @FANAT_ROCKA @xryst_t\", 25900], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Natus Vincere [1:2] Team Vitality | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @Lampaaa & @cybercracken\", 12025], [\"skywhywalker\", true, \"🏆 Spirit [0:0] FUT | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 10100], [\"dmitry_lixxx\", true, \"[MAJOR] FUT [0:0] Spirit | BO3 | PGL Major Singapore 2026 Stage 3 | !tg !winline !ЯО !ВТБ !avan\", 5550], [\"melharucos\", true, \"4ый ДЕНЬ НАСРАЛА\", 4825]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴Spirit 0:0 FUT | PGL Major Singapore 2026 Stage 3 | @m3wsu  !бот !скидка\", 53925], [\"bysl4m\", true, \"NAVI [1:1] Vitality | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 3 | @FANAT_ROCKA @xryst_t\", 25900], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Natus Vincere [1:2] Team Vitality | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @Lampaaa & @cybercracken\", 12025], [\"skywhywalker\", true, \"🏆 Spirit [0:0] FUT | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 9800], [\"dmitry_lixxx\", true, \"[MAJOR] FUT [0:0] Spirit | BO3 | PGL Major Singapore 2026 Stage 3 | !tg !winline !ЯО !ВТБ !avan\", 5550], [\"melharucos\", true, \"4ый ДЕНЬ НАСРАЛА\", 4875]]"
  },
  "clips": [
   {
