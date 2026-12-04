@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T09:45:10Z",
+ "updated": "2026-12-04T09:46:10Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -16,7 +16,7 @@
     "display": "twitch.tv/strogo",
     "platform": "twitch",
     "live": true,
-    "viewers": 65360,
+    "viewers": 51672,
     "title": "🔴Vitality 1:1 NaVi | PGL Major Singapore 2026 Stage 3 | @m3wsu  !бот !скидка"
    },
    {
@@ -24,7 +24,7 @@
     "display": "twitch.tv/bysl4m",
     "platform": "twitch",
     "live": true,
-    "viewers": 18891,
+    "viewers": 19150,
     "title": "NAVI [1:1] Vitality | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 3 | @FANAT_ROCKA @xryst_t"
    },
    {
@@ -52,7 +52,7 @@
     "title": "[MAJOR] Natus Vincere [1:1] Vitality | BO3 | PGL Major Singapore 2026 Stage 3 | !tg !winline !ЯО !ВТБ !avan"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴Vitality 1:1 NaVi | PGL Major Singapore 2026 Stage 3 | @m3wsu  !бот !скидка\", 65350], [\"bysl4m\", true, \"NAVI [1:1] Vitality | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 3 | @FANAT_ROCKA @xryst_t\", 18900], [\"skywhywalker\", true, \"🏆 Vitality [1:1] NaVi | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 9825], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Natus Vincere [1:1] Team Vitality | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @Lampaaa & @cybercracken\", 9300], [\"dmitry_lixxx\", true, \"[MAJOR] Natus Vincere [1:1] Vitality | BO3 | PGL Major Singapore 2026 Stage 3 | !tg !winline !ЯО !ВТБ !avan\", 4900]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴Vitality 1:1 NaVi | PGL Major Singapore 2026 Stage 3 | @m3wsu  !бот !скидка\", 51675], [\"bysl4m\", true, \"NAVI [1:1] Vitality | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 3 | @FANAT_ROCKA @xryst_t\", 19150], [\"skywhywalker\", true, \"🏆 Vitality [1:1] NaVi | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 9825], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Natus Vincere [1:1] Team Vitality | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @Lampaaa & @cybercracken\", 9300], [\"dmitry_lixxx\", true, \"[MAJOR] Natus Vincere [1:1] Vitality | BO3 | PGL Major Singapore 2026 Stage 3 | !tg !winline !ЯО !ВТБ !avan\", 4900]]"
  },
  "clips": [
   {
