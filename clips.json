@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T01:11:34Z",
+ "updated": "2026-12-04T01:12:19Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -16,7 +16,7 @@
     "display": "twitch.tv/bratishkinoff",
     "platform": "twitch",
     "live": true,
-    "viewers": 7556,
+    "viewers": 7466,
     "title": "НАКОНЕЦ ПАСХАЛКИ 👽 !пасхалки"
    },
    {
@@ -48,7 +48,7 @@
     "display": "twitch.tv/stray228",
     "platform": "twitch",
     "live": true,
-    "viewers": 1733,
+    "viewers": 1703,
     "title": "Полное погружение в ВайсСити !tg !bb !wow !воппер"
    },
    {
@@ -68,7 +68,7 @@
     "title": "И вновь продолжается гринд... !bb"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"bratishkinoff\", true, \"НАКОНЕЦ ПАСХАЛКИ 👽 !пасхалки\", 7550], [\"dawgonosik\", true, \"NASRAL ДЕНЬ 3 Я ПРОСПАЛ\", 5600], [\"mistafaker\", true, \"NASRAL 2026. День 4. НИЧЕГО НЕ ОЧЕВИДНО !cock !насрал https://t.me/fakerstream\", 3750], [\"silvername\", true, \"Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ // DROPS ON // !forever !wowinfo !мета !аддоны !гильдия !тг\", 1875], [\"stray228\", true, \"Полное погружение в ВайсСити !tg !bb !wow !воппер\", 1725], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 19 | !tg !donate !winline !ggse\", 1550], [\"blackrabbit342\", true, \"И вновь продолжается гринд... !bb\", 950]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"bratishkinoff\", true, \"НАКОНЕЦ ПАСХАЛКИ 👽 !пасхалки\", 7475], [\"dawgonosik\", true, \"NASRAL ДЕНЬ 3 Я ПРОСПАЛ\", 5600], [\"mistafaker\", true, \"NASRAL 2026. День 4. НИЧЕГО НЕ ОЧЕВИДНО !cock !насрал https://t.me/fakerstream\", 3750], [\"silvername\", true, \"Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ // DROPS ON // !forever !wowinfo !мета !аддоны !гильдия !тг\", 1875], [\"stray228\", true, \"Полное погружение в ВайсСити !tg !bb !wow !воппер\", 1700], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 19 | !tg !donate !winline !ggse\", 1550], [\"blackrabbit342\", true, \"И вновь продолжается гринд... !bb\", 950]]"
  },
  "clips": []
 }
