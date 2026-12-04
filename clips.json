@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:47:06Z",
+ "updated": "2026-12-04T19:47:21Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,76 +15,76 @@
     "name": "ramzes",
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 19060,
+    "title": "Team Yandex [1:0] PARIVISION | DreamLeague S30: Group Stage | bo3 | \\w  @vtunedota  !tg !win !ggsel"
    },
    {
     "name": "deepins02",
     "display": "twitch.tv/deepins02",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 16481,
+    "title": "[вы сами хотите чтобы я ЭТО смотрел] | !tg"
    },
    {
     "name": "dota2_paragon_ru",
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 10297,
+    "title": "Team Yandex [1:0] PARIVISION | DreamLeague S30: Group Stage | BO3 | @Maelstorm & @ArsZeeqq"
    },
    {
     "name": "egorkreed",
     "display": "twitch.tv/egorkreed",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 14491,
+    "title": "ФИНАЛЬНАЯ МИССИЯ ГТА6! Марафон ДЕНЬ 10🏎️💨"
    },
    {
     "name": "sasavot",
     "display": "twitch.tv/sasavot",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 12132,
+    "title": "ПЯТНИЦА/ЛЕТНАЯ"
    },
    {
     "name": "bratishkinoff",
     "display": "twitch.tv/bratishkinoff",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 10597,
+    "title": "ДОМАШНЯЯ РАСПРОДАЖА | @Recrent @derzko69 @Sorabi_ | !пей !rostics"
    },
    {
     "name": "mafanyaking",
     "display": "twitch.tv/mafanyaking",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 6899,
+    "title": "ку / !тг !донат !предложка"
    },
    {
     "name": "dawgonosik",
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 6826,
+    "title": "NASRAL МНЕ ХОЛОДНО"
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 6030,
+    "title": "NASRAL 2026. День 5. ПРИБЛИЖАЕМСЯ К ЭКВАТОРУ !cock !насрал https://t.me/fakerstream"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"deepins02\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0], [\"egorkreed\", false, \"\", 0], [\"sasavot\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"mafanyaking\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"mistafaker\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Yandex [1:0] PARIVISION | DreamLeague S30: Group Stage | bo3 | \\\\w  @vtunedota  !tg !win !ggsel\", 19050], [\"deepins02\", true, \"[вы сами хотите чтобы я ЭТО смотрел] | !tg\", 16475], [\"dota2_paragon_ru\", true, \"Team Yandex [1:0] PARIVISION | DreamLeague S30: Group Stage | BO3 | @Maelstorm & @ArsZeeqq\", 10300], [\"egorkreed\", true, \"ФИНАЛЬНАЯ МИССИЯ ГТА6! Марафон ДЕНЬ 10🏎️💨\", 14500], [\"sasavot\", true, \"ПЯТНИЦА/ЛЕТНАЯ\", 12125], [\"bratishkinoff\", true, \"ДОМАШНЯЯ РАСПРОДАЖА | @Recrent @derzko69 @Sorabi_ | !пей !rostics\", 10600], [\"mafanyaking\", true, \"ку / !тг !донат !предложка\", 6900], [\"dawgonosik\", true, \"NASRAL МНЕ ХОЛОДНО\", 6825], [\"mistafaker\", true, \"NASRAL 2026. День 5. ПРИБЛИЖАЕМСЯ К ЭКВАТОРУ !cock !насрал https://t.me/fakerstream\", 6025]]"
  },
  "clips": [
   {
