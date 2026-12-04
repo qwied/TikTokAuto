@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:49:29Z",
+ "updated": "2026-12-04T15:49:47Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -98,9 +98,17 @@
     "live": true,
     "viewers": 11882,
     "title": "ДОМАШНЯЯ РАСПРОДАЖА | @Recrent @derzko69 @Sorabi_ | !пей !rostics"
+   },
+   {
+    "name": "sasavot",
+    "display": "twitch.tv/sasavot",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴FURIA 1:0 1w | PGL Major Singapore 2026 Stage 3 | @m3wsu  !бот !скидка\", 42900], [\"akkerqq\", true, \"МАРАФОН ДОНАТОН | !тг !донатон\", 0], [\"bysl4m\", true, \"FURIA [1:0] The One  | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 3 | @bySL4M @WorldEdit @hooch\", 17400], [\"ramzes\", true, \"Team Liquid [1:0] OG | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @icebergdoto   !tg !win !ggsel\", 19875], [\"skywhywalker\", true, \"🏆 FURIA [1:0] 1win | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 9475], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | FURIA [1:0] The One | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @siberiancaster & @Roma_roo\", 7850], [\"dota2_paragon_ru\", true, \"Team Liquid [1:0] OG | DreamLeague S30: Group Stage | BO3 | @Jamclub & @Mr_Zais\", 9275], [\"mistafaker\", true, \"NASRAL 2026. День 5. ПРИБЛИЖАЕМСЯ К ЭКВАТОРУ !cock !насрал https://t.me/fakerstream\", 5300], [\"melharucos\", true, \"4ый ДЕНЬ НАСРАЛА\", 4900], [\"dunduk\", true, \"!насрал день 5 !нога\", 4650], [\"bratishkinoff\", true, \"ДОМАШНЯЯ РАСПРОДАЖА | @Recrent @derzko69 @Sorabi_ | !пей !rostics\", 11875]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴FURIA 1:0 1w | PGL Major Singapore 2026 Stage 3 | @m3wsu  !бот !скидка\", 42900], [\"akkerqq\", true, \"МАРАФОН ДОНАТОН | !тг !донатон\", 0], [\"bysl4m\", true, \"FURIA [1:0] The One  | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 3 | @bySL4M @WorldEdit @hooch\", 17400], [\"ramzes\", true, \"Team Liquid [1:0] OG | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @icebergdoto   !tg !win !ggsel\", 19875], [\"skywhywalker\", true, \"🏆 FURIA [1:0] 1win | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 9475], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | FURIA [1:0] The One | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @siberiancaster & @Roma_roo\", 7850], [\"dota2_paragon_ru\", true, \"Team Liquid [1:0] OG | DreamLeague S30: Group Stage | BO3 | @Jamclub & @Mr_Zais\", 9275], [\"mistafaker\", true, \"NASRAL 2026. День 5. ПРИБЛИЖАЕМСЯ К ЭКВАТОРУ !cock !насрал https://t.me/fakerstream\", 5300], [\"melharucos\", true, \"4ый ДЕНЬ НАСРАЛА\", 4900], [\"dunduk\", true, \"!насрал день 5 !нога\", 4650], [\"bratishkinoff\", true, \"ДОМАШНЯЯ РАСПРОДАЖА | @Recrent @derzko69 @Sorabi_ | !пей !rostics\", 11875], [\"sasavot\", false, \"\", 0]]"
  },
  "clips": [
   {
