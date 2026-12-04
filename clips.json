@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T12:22:57Z",
+ "updated": "2026-12-04T12:23:12Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,60 +15,60 @@
     "name": "strogo",
     "display": "twitch.tv/strogo",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 58281,
+    "title": "🔴Spirit 0:1 FUT | PGL Major Singapore 2026 Stage 3 | @m3wsu  !бот !скидка"
    },
    {
     "name": "bysl4m",
     "display": "twitch.tv/bysl4m",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 22355,
+    "title": "FUT [1:0] Spirit | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 3 | @bySL4M @WorldEdit @hooch"
    },
    {
     "name": "skywhywalker",
     "display": "twitch.tv/skywhywalker",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 11245,
+    "title": "🏆 Spirit [0:1] FUT | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet"
    },
    {
     "name": "ramzes",
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 12959,
+    "title": "DO KONCA [0:1] Xtreme Gaming | DreamLeague S30: Group Stage | bo3 | \\w @afoninje !tg !win !ggsel"
    },
    {
     "name": "cs2_paragon_ru",
     "display": "twitch.tv/cs2_paragon_ru",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 10062,
+    "title": "[RU] REDZONE | Team Spirit [0:1] FUT ESPORTS | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @siberiancaster & @Roma_roo"
    },
    {
     "name": "dota2_paragon_ru",
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 6920,
+    "title": "Team Spirit [0:1] Natus Vincere | DreamLeague S30: Group Stage | BO3 | @Jamclub & @Blackarhangel"
    },
    {
     "name": "t2x2",
     "display": "twitch.tv/t2x2",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 6622,
+    "title": "༼ ºل͟º༼ ºل͟º( ͡° ͜ʖ ͡°)ºل͟º ༽ºل͟º ༽ | Тг: t.me/t2xtwitch"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", false, \"\", 0], [\"bysl4m\", false, \"\", 0], [\"skywhywalker\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"cs2_paragon_ru\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0], [\"t2x2\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴Spirit 0:1 FUT | PGL Major Singapore 2026 Stage 3 | @m3wsu  !бот !скидка\", 58275], [\"bysl4m\", true, \"FUT [1:0] Spirit | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 3 | @bySL4M @WorldEdit @hooch\", 22350], [\"skywhywalker\", true, \"🏆 Spirit [0:1] FUT | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 11250], [\"ramzes\", true, \"DO KONCA [0:1] Xtreme Gaming | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje !tg !win !ggsel\", 12950], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Team Spirit [0:1] FUT ESPORTS | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @siberiancaster & @Roma_roo\", 10050], [\"dota2_paragon_ru\", true, \"Team Spirit [0:1] Natus Vincere | DreamLeague S30: Group Stage | BO3 | @Jamclub & @Blackarhangel\", 6925], [\"t2x2\", true, \"༼ ºل͟º༼ ºل͟º( ͡° ͜ʖ ͡°)ºل͟º ༽ºل͟º ༽ | Тг: t.me/t2xtwitch\", 6625]]"
  },
  "clips": [
   {
