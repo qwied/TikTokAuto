@@ -1321,14 +1321,14 @@ def auto_discover(gh, cfg, top_fn=None, probe_fn=None):
     log.info("Автопоиск: %d живых русскоязычных (топ+проба)", len(fetch))
     urls = discovery_urls(fetch, min_viewers=min_viewers, count=count,
                           exclude=exclude)
-    if len(urls) < min(8, count) and min_viewers > DISCOVERY_FALLBACK_VIEWERS:
-        # Русских топов с 2000+ зрителями сейчас не набралось — опускаем
-        # планку, чтобы слежка не осталась полупустой (качество моментов
-        # всё равно отсекает скучные клипы после нарезки).
-        log.info("Русскоязычных с %d+ зрителями мало (%d) — опускаю планку до %d",
-                 min_viewers, len(urls), DISCOVERY_FALLBACK_VIEWERS)
-        urls = discovery_urls(fetch, min_viewers=DISCOVERY_FALLBACK_VIEWERS,
-                              count=count, exclude=exclude)
+    # ПОРЯД ПОЛЬЗОВАТЕЛЯ (2026-12-04): «не режь стримеров меньше 5000
+    # онлайна». Прежний фоллбэк опускал планку до 500, если русских с
+    # высоким онлайном мало, — малые эфиры снова попадали в слежку и
+    # нарезались. Фоллбэк УБРАН: лучше меньше каналов в слежке, чем
+    # нарезать эфиры ниже порога monitor.min_viewers.
+    if len(urls) < min(8, count):
+        log.info("Русскоязычных с %d+ зрителями мало (%d) — планку НЕ опускаю "
+                 "(порядок «не резать малые эфиры»)", min_viewers, len(urls))
     if set(urls) == set(old_auto):
         if urls:
             log.info("Топ Twitch без изменений (%d каналов) — коммит не нужен",
@@ -1883,10 +1883,23 @@ def run_check(max_probe=PROBE_WAIT):
         except Exception:
             log.exception("Очередь нарезки: не удалось обновить")
     if live:
-        if gh_workflow_monitor_in_progress():
-            log.info("Monitor уже работает — не запускаю второй")
+        # ПОРЯД ПОЛЬЗОВАТЕЛЯ (2026-12-04): Monitor не запускаем вовсе, если
+        # ВСЕ эфиры ниже monitor.min_viewers (минуты раннера не жжём).
+        gate = int((cfg.get("monitor") or {}).get("min_viewers") or 0)
+        live_ok = [m for m in live
+                   if not gate or int(m.get("viewers") or 0) == 0
+                   or int(m.get("viewers") or 0) >= gate]
+        if gate and len(live_ok) < len(live):
+            log.info("ПОРОГ ЗРИТЕЛЕЙ: ниже %d — пропускаю %s",
+                     gate, ", ".join(m["display"] for m in live
+                                     if m not in live_ok) or "—")
+        if live_ok:
+            if gh_workflow_monitor_in_progress():
+                log.info("Monitor уже работает — не запускаю второй")
+            else:
+                gh_trigger_monitor(live_ok[0]["name"])
         else:
-            gh_trigger_monitor(live[0]["name"])
+            log.info("Все эфиры ниже порога %d зрителей — Monitor не нужен", gate)
     return 0
 
 
@@ -2184,6 +2197,36 @@ def run_monitor(channel="", max_minutes=280):
         except Exception:
             pass
         return 0
+
+    # ПОРЯД ПОЛЬЗОВАТЕЛЯ (2026-12-04): «не режь стримеров, у которых меньше
+    # 5000 онлайна» — гейт по зрителям на ЗАПИСЬ (config monitor.min_viewers,
+    # 0 = фильтр выключен). Эфир с меньшим онлайном не записывается вовсе:
+    # ни автопоиск, ни ручные подписки не исключение. На сайте канал
+    # остаётся (статус виден), запись к нему не подключается. 0 зрителей —
+    # «неизвестно» (эфир только начался): не блокируем, следующий Check
+    # отфильтрует, иначе порог отрубал бы и крупные эфиры в первые минуты.
+    gate = int((cfg.get("monitor") or {}).get("min_viewers") or 0)
+    if gate > 0:
+        skip = set()
+        for platform, name, is_live, _t, viewers in snap:
+            v = int(viewers or 0)
+            if is_live and 0 < v < gate:
+                skip.add((platform, name))
+                log.info("ПОРОГ ЗРИТЕЛЕЙ: %s — %d < %d, запись не включаю",
+                         name, v, gate)
+        if skip:
+            refs = [r for r in refs
+                    if (r.platform, r.short_id()) not in skip]
+            live_left = [(p, n) for p, n, is_live, _t, _v in snap
+                         if is_live and (p, n) not in skip]
+            if not live_left:
+                log.info("Все эфиры ниже порога %d зрителей — записывать "
+                         "некого, жду следующей проверки", gate)
+                try:
+                    pub.update_channels_meta(meta)
+                except Exception:
+                    pass
+                return 0
 
     # ГЛАВНЫЙ ФИКС: Pipeline берёт каналы ТОЛЬКО из config.yaml (channels) и
     # links.txt — в GitHub-режиме оба пусты, и он следил за 0 каналами

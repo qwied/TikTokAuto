@@ -49,16 +49,26 @@ HOOK = {"font": "Montserrat ExtraBold", "size": 96, "ink": "14100E",
 # --- ПЛАШКА-ЗАГОЛОВОК (стиль title): караоке-субтитров НЕТ -------------------
 # Просьба пользователя (2026-12-04): «не надо субтитров — просто заголовки
 # под тематику нарезки, в середину экрана, красиво, чтобы не загораживала
-# баннер и нарезку». Приёмы взяты из открытых клипперов (OpenShorts,
-# clipmint, reelforge — «hook card» поверх кадра, MIT): полупрозрачная тёмная
-# плашка со скруглениями, белый жирный текст в 1-2 строки, акцентная
-# полоска снизу, мягкое появление \fad. Пока идёт рекламный баннер (RubUP,
-# центр кадра), плашка скрыта — заголовок не конкурирует с баннером.
+# баннер и нарезку». Уточнение (2026-12-04, после прод-превью): «почему белое
+# на чёрном, а не белый текст с жёлтым как было» — ТЁМНЫЙ БОКС УБРАН вовсе:
+# белый жирный текст с тёмной обводкой (читается на любом фоне, как старое
+# караоке), КЛЮЧЕВОЕ СЛОВО заголовка — ЖЁЛТЫМ (привычный акцент старого
+# караоке «белый текст с жёлтым»), под текстом жёлтая полоска. Пока идёт
+# рекламный баннер (RubUP, центр кадра), плашка скрыта.
 # Цвета ASS — &HBBGGRR.
 TITLE = {"font": "Montserrat ExtraBold", "size": 84, "ink": "FFFFFF",
-         "box": "241A16", "box_a": "5A",   # #161A24, непрозрачность ~65%
-         "accent": "3CC4FF",               # #FFC43C, золотистый
-         "pad_x": 42, "pad_y": 26, "radius": 30, "max_w": 860}
+         "hot": "00FFFF",                  # #FFFF00 — жёлтое ключевое слово
+         "accent": "00FFFF",               # #FFFF00 — жёлтая полоска снизу
+         "pad_y": 30, "max_w": 860}
+# Слова-маркеры темы: такое слово красим жёлтым (первое попавшееся).
+_HOT_RE = re.compile(
+    r"(не\s+ожидал|невероятн\w*|нереальн\w*|зан[оё]с\w*|зав[оё]з\w*|джекпо\w*|"
+    r"шок\w*|жесть|прикол\w*|смех\w*|ору\w*|ржу\w*|лол|космос|огонь|"
+    r"скандал\w*|ссор\w*|драк\w*|мат\w*|фейл\w*|клатч\w*|камбэк\w*|"
+    r"легендарн\w*|историческ\w*|взорвал\w*|порвал\w*|разнёс\w*|"
+    r"провал\w*|побед\w*|выигрыш\w*|проигрыш\w*|банк\w*|хайп\w*|"
+    r"мега\w*|топ\w*|изол\w*|максимал\w*|жёстк\w*|жестк\w*|безумн\w*|"
+    r"не\s+поверишь|да\s+ладно|в\s+шоке|в\s+истери\w*)", re.I)
 FONT_NAMES = ("Montserrat-ExtraBold.ttf",)
 CAP_MAX_W = 960            # субтитры никогда не шире этого
 CAPTION_LEAD = 0.0
@@ -238,44 +248,70 @@ def title_y(w=W, h=H):
     return int(h * 0.385) if h > w else int(h * 0.55)
 
 
+def _hot_word_in(title):
+    """Ключевое слово для жёлтого акцента (пользователь: «белый текст
+    с жёлтым как было» — так в старом караоке подсвечивалось активное
+    слово). Приоритет: слово из маркеров темы (_HOT_RE), затем слово,
+    набранное КАПСОМ (уже кричащее), затем самое длинное слово. Возвращает
+    слово в исходной форме или "" — красить нечего."""
+    words = _clean(title).split()
+    if not words:
+        return ""
+    for w in words:
+        if _HOT_RE.search(w):
+            return w
+    for w in words:
+        core = re.sub(r"[^A-Za-zА-Яа-яЁё0-9]", "", w)
+        if len(core) >= 3 and core.isupper():
+            return w
+    return max(words, key=lambda w: len(re.sub(r"[^A-Za-zА-Яа-яЁё0-9]", "", w)))
+
+
 def _title_events(title, dur, y, skip=()):
-    """События плашки-заголовка: тёмный полупрозрачный бокс со скруглением,
-    золотая полоска-акцент и 1-2 строки белого текста; мягкое появление."""
+    """События плашки-заголовка (стиль прод-правки 2026-12-04): БЕЗ тёмного
+    бокса — белый жирный текст с тёмной обводкой (читается на любом фоне,
+    как старое караоке), ключевое слово — ЖЁЛТЫМ, под текстом жёлтая
+    полоска; мягкое появление \fad."""
     lines, size = _split_title_lines(title, TITLE["size"])
     if not lines:
         return []
     f = _Font.get()
     line_h = f.em(size) * 1.18
-    bw = max(f.width(l, size) for l in lines) + 2 * TITLE["pad_x"]
-    bh = line_h * len(lines) + 2 * TITLE["pad_y"]
-    y0 = y - bh / 2.0
-    y1 = y0 + bh
-    r = min(TITLE["radius"], bh / 2.0)
-    box = _round_rect((W - bw) / 2.0, y0, (W + bw) / 2.0, y1, r)
+    # полоска-акцент строго по ширине текста, на 0.55 строки ниже текста
+    widest = max(f.width(l, size) for l in lines)
     n = lambda v: "%.0f" % v                                # noqa: E731
-    aw = min(200.0, bw * 0.28)               # акцентная полоска под текстом
-    ay = y1 - TITLE["pad_y"] * 0.42
+    aw = min(240.0, max(160.0, widest * 0.42))   # жёлтая полоска под текстом
+    ay = y + line_h * (len(lines) - 1) / 2.0 + TITLE["pad_y"]
     bar = (f"m {n((W - aw) / 2)} {n(ay - 5)} l {n((W + aw) / 2)} {n(ay - 5)} "
            f"l {n((W + aw) / 2)} {n(ay + 5)} l {n((W - aw) / 2)} {n(ay + 5)}")
+    hot = _hot_word_in(title)
+
+    def colored(line):
+        # слово -> жёлтое; перед и после — явный сброс к белому (\1c),
+        # чтобы обводка/тень не окрашивались. Теги ASS — одиночные {}:
+        # двойные {{}} libass съел бы как «тег + пустой тег» — грязь.
+        if not hot or hot not in line:
+            return line
+        return line.replace(hot, "{\\1c&H%s&}%s{\\1c&H%s&}"
+                            % (TITLE["hot"], hot, TITLE["ink"]), 1)
+
     ev = []
     for a, b in _visible_spans(dur, skip):
         span = "%s,%s" % (_ts(a), _ts(b))
         ev.append(f"Dialogue: 3,{span},Title,,0,0,0,,{{\\an7\\pos(0,0)"
-                  f"\\fad(220,220)\\c&H{TITLE['box']}&"
-                  f"\\alpha&H{TITLE['box_a']}&\\p1}}{box}{{\\p0}}")
-        ev.append(f"Dialogue: 4,{span},Title,,0,0,0,,{{\\an7\\pos(0,0)"
-                  f"\\fad(220,220)\\c&H{TITLE['accent']}&\\alpha&H20&"
+                  f"\\fad(220,220)\\c&H{TITLE['accent']}&\\alpha&H30&"
                   f"\\p1}}{bar}{{\\p0}}")
         for i, line in enumerate(lines):
             cy = y - line_h * (len(lines) - 1) / 2 + i * line_h \
                 - f.cap_shift(size)
             ev.append(f"Dialogue: 5,{span},Title,,0,0,0,,"
                       f"{{\\an5\\pos({W // 2},{cy:.0f})\\fad(220,180)"
-                      f"\\fs{size}}}{line}")
+                      f"\\fs{size}}}{colored(line)}")
     return ev
 
 
 def _title_head(w, h):
+    # Обводка 5 + тень 2 — читаемость без бокса (как у старого караоке)
     return f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {w}
@@ -285,7 +321,7 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Title,{TITLE['font']},{TITLE['size']},&H00{TITLE['ink']},&H00{TITLE['ink']},&H00101018,&H00000000,0,0,0,0,100,100,0,0,1,4,2,5,0,0,0,1
+Style: Title,{TITLE['font']},{TITLE['size']},&H00{TITLE['ink']},&H00{TITLE['ink']},&H00201A14,&H78000000,0,0,0,0,100,100,0,0,1,5,2,5,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -295,9 +331,11 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 def write_title_ass(path, title, width=W, height=H, skip=(), duration=60.0):
     """ASS БЕЗ караоке-субтитров: только тематическая плашка-заголовок.
 
-    Плашка стоит в середине кадра (title_y), скрыта на время показов
-    рекламного баннера (skip — интервалы banner.plan_intervals).
-    duration — длительность готового клипа (сек)."""
+    Стиль (прод-правка 2026-12-04): БЕЗ тёмного бокса — белый жирный текст
+    с тёмной обводкой, ключевое слово ЖЁЛТЫМ («белый текст с жёлтым как
+    было»), под текстом жёлтая полоска. Плашка стоит в середине кадра
+    (title_y), скрыта на время показов рекламного баннера (skip —
+    интервалы banner.plan_intervals). duration — длительность клипа (сек)."""
     global W, H
     W, H = int(width), int(height)
     y = title_y(W, H)
@@ -441,8 +479,10 @@ def write_ass(words, path, width=W, height=H, hook="", style="bounce",
 # --- AI-ОТБОР МОМЕНТОВ (порт brain.py PeakCut на локальную Qwen) ------------
 
 LOUD_MARK_MIN = 1.0        # окно с score заметно выше среднего помечается (LOUD)
-MAX_TEXT_CHARS = 320       # обрезок транскрипта окна: контекст LLM всего 1024
+MAX_TEXT_CHARS = 560       # обрезок транскрипта окна: контекст LLM 4096 (n_ctx)
 MAX_LLM_WINDOWS = 10
+SNAP_MAX_MOVE = 6.0        # макс сдвиг границы к фразе (сек) — не переписать окно
+EDGE_TRIM_MAX = 15.0       # трим мёртвой тишины по краям окна — не больше
 
 
 def _mmss(t):
@@ -459,14 +499,87 @@ BRAIN_HEAD = (
     "(крупный выигрыш, казино/ставки, камбэк в игре), горячее мнение или "
     "история с развязкой. Скучные диалоги, паузы, реклама — score 0.\n"
     "ГРАНИЦЫ ИСТОРИИ (t0/t1 в секундах ОТ НАЧАЛА ОКНА): t0 — начало ЗАВЯЗКИ "
-    "(фраза, с которой тема становится понятной, без обрыва середины "
-    "предложения), t1 — конец РАЗВЯЗКИ/пунчлайна, когда эмоция улеглась. "
-    "Зритель должен понять, с чего история началась и чем закончилась.\n"
+    "(фраза, с которой тема становится понятной), t1 — конец РАЗВЯЗКИ/"
+    "пунчлайна, когда эмоция улеглась. Зритель должен понять, с чего история "
+    "началась и чем закончилась. ПРИВЯЗЫВАЙ t0 к времени [м:сс] ФРАЗЫ "
+    "завязки, а t1 — к концу фразы развязки (конец фразы = начало следующей "
+    "строки): история не должна начинаться и обрываться СЕРЕДИНЫ фразы.\n"
     "Ответ: ТОЛЬКО JSON-массив вида "
     '[{"i": номер_окна, "score": 0-100, "hook": "крючок до 55 знаков", '
     '"t0": 0.0, "t1": 60.0}] '
     "для ЛУЧШИХ окон (не более {n}).\n"
 )
+
+
+def _phrase_bounds(lines, dur):
+    """Интервалы фраз [(a, b)] по таймингам Whisper (сек от начала окна):
+    конец фразы = начало следующей; последняя — до конца окна (речь может
+    тянуться). База для «никогда не резать середину фразы» (Prompt2Clip)."""
+    ts = []
+    for l in (lines or []):
+        try:
+            t = float(l.get("t") or 0)
+        except (TypeError, ValueError):
+            continue
+        if " ".join(str(l.get("text") or "").split()):
+            ts.append(max(0.0, t))
+    if not ts:
+        return []
+    dur = max(1.0, float(dur or 0))
+    ts.sort()
+    ivs = []
+    for i, a in enumerate(ts):
+        b = ts[i + 1] if i + 1 < len(ts) else min(dur, a + 8.0)
+        if b > a:
+            ivs.append((a, b))
+    return ivs
+
+
+def _snap_bound(t0, t1, dur, lines):
+    """Снап границ LLM к границам ФРАЗ: t0 — к началу фразы-контейнера,
+    t1 — к её концу. Гарантия «клип начинается и заканчивается по фразам»
+    даже когда мелкая LLM назвала границу на глаз. Сдвиг безграничным не
+    бывает: граничный случай — фраза длинная, тогда сдвиг до её края всё
+    равно меньше, чем оборванная мысль в клипе."""
+    ivs = _phrase_bounds(lines, dur)
+    if not ivs:
+        return t0, t1
+    for a, b in ivs:                       # t0 внутрь фразы — к её началу
+        if a <= t0 < b:
+            if t0 - a <= SNAP_MAX_MOVE:
+                t0 = a
+            break
+    for a, b in ivs:                       # t1 внутрь фразы — к её концу
+        if a < t1 <= b:
+            if b - t1 <= SNAP_MAX_MOVE:
+                t1 = b
+            break
+    return max(0.0, t0), min(float(dur), t1)
+
+
+def _edge_trim(s, e, lines):
+    """Детерминированный трим мёртвой тишины по краям окна (окно 60 c,
+    стример заговорил на 6-й секунде и замолчал за 5 с до конца):
+    клип начинается с ПЕРВОЙ фразы и заканчивается в конце ПОСЛЕДНЕЙ —
+    начало и развязка не теряются, тишина по краям уходит. Трим
+    ограничен EDGE_TRIM_MAX; короче 20 с историю не делаем."""
+    dur = float(e) - float(s)
+    if dur < 25.0:
+        return s, e
+    ivs = _phrase_bounds(lines, dur)
+    if not ivs:
+        return s, e
+    first, last_end = ivs[0][0], ivs[-1][1]
+    s2, e2 = s, e
+    lead = first
+    if EDGE_TRIM_MAX >= lead >= 0.5:
+        s2 = s + lead
+    tail = dur - last_end
+    if EDGE_TRIM_MAX >= tail >= 0.5:
+        e2 = s + last_end
+    if e2 - s2 < 20.0:                     # не сделать историю короче 20 c
+        return s, e
+    return s2, e2
 
 
 def _window_text(w):
@@ -488,15 +601,32 @@ def _window_text(w):
     return " ".join(parts)
 
 
+def _fail_open(wins, texts, max_windows):
+    """БЕЗ LLM: окна как были, но мёртвую тишину по краям детерминированно
+    тримим (клип начинается с первой фразы, заканчивается в конце последней
+    — начало истории и развязка не теряются). Порядок не трогаем."""
+    out = []
+    for i, (s, e, sc) in enumerate(wins):
+        s2, e2 = float(s), float(e)
+        if i < max_windows and i < len(texts):
+            s2, e2 = _edge_trim(s2, e2, (texts[i] or {}).get("lines"))
+        out.append((int(s2), int(e2), float(sc)))
+    return out
+
+
 def ai_moments(workdir, wins, ask_fn=None, max_windows=MAX_LLM_WINDOWS):
     """Отбор окон по смыслу + ГРАНИЦЫ ИСТОРИИ (t0/t1).
 
     moments.json (пишет vod._rerank_by_transcript) содержит транскрипты
     окон с таймингами фраз. Локальная Qwen читает их и возвращает score,
     крючок и границы законченной истории (t0 — завязка, t1 — развязка,
-    секунды от начала окна). Окно обрезается по t0/t1 — клип начинает
-    логично и заканчивается логично, а не «с середины и в середину».
-    Любая ошибка / кривой JSON — окна остаются как были (fail-open).
+    секунды от начала окна). Окно обрезается по t0/t1, затем ГРАНИЦЫ
+    СНАПЯТСЯ К ГРАНИЦАМ ФРАЗ (_snap_bound) и края окна тримятся от мёртвой
+    тишины (_edge_trim) — клип начинает с начала фразы и заканчивается в
+    конце фразы: «начатое и законченное» не зависит от точности мелкой
+    LLM (прод 2026-12-04: «нарезаются моменты без смысла законченного и
+    начатого»). Любая ошибка / кривой JSON — окна без LLM, но с тримом
+    краёв (fail-open).
     """
     path = os.path.join(str(workdir), "moments.json")
     try:
@@ -507,12 +637,15 @@ def ai_moments(workdir, wins, ask_fn=None, max_windows=MAX_LLM_WINDOWS):
         texts = meta.get("windows") or []
         if not texts:
             return wins
+        have_llm = True
         if ask_fn is None:
             try:
                 import ai_caption
                 ask_fn = ai_caption.ask
             except Exception:
-                return wins
+                have_llm = False
+        if not have_llm:
+            return _fail_open(wins, texts, max_windows)
         hi = max(float(w[2]) for w in wins) or 1.0
         cands = []
         for i, w in enumerate(texts):
@@ -524,21 +657,21 @@ def ai_moments(workdir, wins, ask_fn=None, max_windows=MAX_LLM_WINDOWS):
             cands.append({"i": i + 1, "s": s, "e": e, "sc": sc,
                           "line": "%d. [%s..%s]%s %s"
                                   % (i + 1, _mmss(s), _mmss(e), loud, txt)})
-        prompt = BRAIN_HEAD.replace("{n}", str(min(6, len(cands)))) \
+        prompt = BRAIN_HEAD.replace("{n}", str(min(8, len(cands)))) \
             + "\n".join(c["line"] for c in cands)
         raw = ""
         try:
-            raw = str(ask_fn(prompt, max_tokens=200) or "")
+            raw = str(ask_fn(prompt, max_tokens=320) or "")
         except Exception:
             raw = ""
         m = re.search(r"\[.*\]", raw, re.S)
         if not m:
-            log.info("PeakCut-отбор: LLM без JSON (%s...) — окна как были",
+            log.info("PeakCut-отбор: LLM без JSON (%s...) — трим краёв",
                      (raw[:60] or "пусто").replace("\n", " "))
-            return wins
+            return _fail_open(wins, texts, max_windows)
         picks = json.loads(m.group(0))
         if not isinstance(picks, list):
-            return wins
+            return _fail_open(wins, texts, max_windows)
         boost = {}
         hooks = {}
         bounds = {}                     # idx -> (t0, t1) — границы истории
@@ -556,26 +689,36 @@ def ai_moments(workdir, wins, ask_fn=None, max_windows=MAX_LLM_WINDOWS):
             except Exception:
                 continue
         if not boost:
-            log.info("PeakCut-отбор: LLM не выбрала ни одного окна — как было")
-            return wins
+            log.info("PeakCut-отбор: LLM не выбрала ни одного окна — трим краёв")
+            return _fail_open(wins, texts, max_windows)
         ranked = []
-        cut_n = 0
+        cut_n = snap_n = trim_n = 0
         for i, (s, e, sc) in enumerate(wins):
             ai = boost.get(i)
             ns = (5.0 + ai / 100.0 * 95.0) if ai is not None \
                 else max(0.0, float(sc)) * 0.6
             s2, e2 = float(s), float(e)
+            lines_i = (texts[i] or {}).get("lines") \
+                if i < len(texts) else []
             b = bounds.get(i)
             if b is not None:
-                # Обрезка окна до законченной истории (t0 завязка, t1 развязка).
-                # Минимум 20 c истории; если LLM назвала границы, совпадающие
-                # со всем окном, — окно не трогаем.
+                # Обрезка окна до законченной истории (t0 завязка, t1 развязка)
+                # со СНАПОМ к границам фраз: история начинается с начала фразы
+                # и заканчивается в конце фразы — никогда посреди предложения.
                 dur = e2 - s2
                 t0 = min(max(0.0, b[0]), max(0.0, dur - 20.0))
                 t1 = min(max(t0 + 20.0, b[1]), dur)
-                if dur >= 25.0 and (t0 >= 0.5 or t1 <= dur - 0.5):
-                    s2, e2 = s2 + t0, s2 + t1
+                t0s, t1s = _snap_bound(t0, t1, dur, lines_i)
+                if (t0s, t1s) != (t0, t1):
+                    snap_n += 1
+                if dur >= 25.0 and (t0s >= 0.5 or t1s <= dur - 0.5):
+                    s2, e2 = s2 + t0s, s2 + t1s
                     cut_n += 1
+            else:
+                s3, e3 = _edge_trim(s2, e2, lines_i)
+                if (s3, e3) != (s2, e2):
+                    s2, e2 = s3, e3
+                    trim_n += 1
             ranked.append((int(s2), int(e2), ns))
         ranked.sort(key=lambda x: -float(x[2]))
         if hooks:
@@ -586,8 +729,10 @@ def ai_moments(workdir, wins, ask_fn=None, max_windows=MAX_LLM_WINDOWS):
             with open(path, "w", encoding="utf-8") as fh:
                 json.dump(meta, fh, ensure_ascii=False)
         log.info("PeakCut-отбор: LLM выбрала окна %s — порядок обновлён, "
-                 "лучшее теперь на %d c; история вырезана по t0/t1 в %d окнах",
-                 sorted(i + 1 for i in boost), ranked[0][0], cut_n)
+                 "лучшее теперь на %d c; история вырезана по t0/t1 в %d "
+                 "окнах (снап к фразам: %d, трим краёв: %d)",
+                 sorted(i + 1 for i in boost), ranked[0][0], cut_n,
+                 snap_n, trim_n)
         return ranked
     except Exception:
         log.exception("PeakCut-отбор упал — окна как были")

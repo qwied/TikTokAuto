@@ -414,12 +414,12 @@ def test_auto_discover_preserves_user_channels_and_dedups():
     cfg = {"discovery": {"enabled": True, "count": 3, "min_viewers": 2000}}
     urls = gh_run.auto_discover(gh, cfg, top_fn=lambda n: TOP, probe_fn=lambda: [])
     # big1 уже у человека — в авто-список не попадает, дубли не заводятся.
-    # Фолбэк зрителей теперь 500 (запрос «каналов как можно больше»):
-    # "small" (500 зрителей) попадает в список, когда больших не хватает.
+    # Порядок «не резать стримеров меньше порога» (2026-12-04): фоллбэк,
+    # опускавший планку до 500 (туда попадал "small"), УДАЛЁН — малые
+    # эфиры в слежку больше не доливаются, даже когда больших не хватает.
     # (YouTube-каналы удалены 2026-11-30 — в слежке только Twitch.)
     assert urls == ["https://www.twitch.tv/caseoh_",
-                    "https://www.twitch.tv/big2",
-                    "https://www.twitch.tv/small"]
+                    "https://www.twitch.tv/big2"]
     data = json.loads(gh.store[gh_run.SUBS_JSON][0].decode("utf-8"))
     assert data["channels"] == ["https://www.twitch.tv/big1"]
     assert data["auto_channels"] == urls

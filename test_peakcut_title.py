@@ -86,11 +86,53 @@ def test_ai_moments_story_bounds(tmp_path):
                 '"t0": 10.0, "t1": 50.0}]')
 
     out = peakcut.ai_moments(str(tmp_path), wins, ask_fn=ask)
-    # окно обрезано по границам истории: 100+10 .. 100+50
-    assert out[0][0] == 110 and out[0][1] == 150
+    # окно обрезано по границам истории: t0=10 как назвала LLM (сдвиг к
+    # началу фразы (0,12) невозможен — 10 c > SNAP_MAX_MOVE), t1=50 СНАПНУТ
+    # к концу фразы (45..53) — клип не обрывается посреди фразы: 100+10..153
+    assert out[0][0] == 110 and out[0][1] == 153
     assert "[0:12]" in seen["p"]        # тайминги фраз дошли до LLM
     meta2 = json.load(open(tmp_path / "moments.json", encoding="utf-8"))
     assert meta2["windows"][0]["hook"] == "Вот это занос"
+
+
+def test_ai_moments_snap_to_phrase(tmp_path):
+    # LLM назвала границу посреди фразы: t0 снапится к НАЧАЛУ фразы,
+    # t1 — к её КОНЦУ (клип «начат и закончен», не «с середины»)
+    wins = [(100.0, 160.0, 1.0)]
+    meta = {"windows": [{"i": 0, "s": 100, "e": 160, "score": 1.0,
+                         "text": "",
+                         "lines": [{"t": 0.0, "text": "Смотрите"},
+                                   {"t": 10.0, "text": "Он занёс"},
+                                   {"t": 40.0, "text": "Все в шоке"}]}]}
+    with open(tmp_path / "moments.json", "w", encoding="utf-8") as fh:
+        json.dump(meta, fh, ensure_ascii=False)
+
+    def ask(prompt, max_tokens=200):
+        return '[{"i": 1, "score": 90, "hook": "х", "t0": 12.0, "t1": 44.0}]'
+
+    out = peakcut.ai_moments(str(tmp_path), wins, ask_fn=ask)
+    # t0=12 внутри фразы (10,40) -> снап к 10; t1=44 внутри (40,48) -> к 48
+    assert out[0][0] == 110 and out[0][1] == 148
+
+
+def test_ai_moments_edge_trim_no_llm(tmp_path):
+    # LLM недоступна/без JSON: детерминированный трим мёртвой тишины —
+    # окно начинается с ПЕРВОЙ фразы и заканчивается в конце последней
+    wins = [(100.0, 160.0, 1.0)]
+    meta = {"windows": [{"i": 0, "s": 100, "e": 160, "score": 1.0,
+                         "text": "",
+                         "lines": [{"t": 6.0, "text": "Начало темы"},
+                                   {"t": 30.0, "text": "Развязка"}]}]}
+    with open(tmp_path / "moments.json", "w", encoding="utf-8") as fh:
+        json.dump(meta, fh, ensure_ascii=False)
+
+    def ask(prompt, max_tokens=200):
+        return "не JSON вовсе"
+
+    out = peakcut.ai_moments(str(tmp_path), wins, ask_fn=ask)
+    # первая фраза на 6 c -> старт 106; конец последней фразы 30+8=38 -> хвост
+    # тишины 22 c > EDGE_TRIM_MAX(15) -> НЕ тримим (только старт подрезан)
+    assert out[0][0] == 106 and out[0][1] == 160
 
 
 def test_ai_moments_bad_bounds_kept(tmp_path):
@@ -116,10 +158,14 @@ def test_window_text_legacy_and_lines():
 
 
 if __name__ == "__main__":
+    import pathlib
     import tempfile
     for name, fn in sorted({k: v for k, v in globals().items()
                             if k.startswith("test_")}.items()):
         with tempfile.TemporaryDirectory() as td:
-            fn(td)
+            try:
+                fn(pathlib.Path(td))       # тесты с tmp_path
+            except TypeError:
+                fn()                       # тесты без аргументов
         print("OK", name)
     print("all ok")

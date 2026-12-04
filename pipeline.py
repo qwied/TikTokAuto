@@ -656,6 +656,21 @@ class Pipeline:
     def _on_live(self, ch):
         """Монитор сообщил о выходе в эфир. Защита от дублей: подключение
         может начаться, только если оно ещё не идёт и сессии ещё нет."""
+        # ПОРЯД ПОЛЬЗОВАТЕЛЯ (2026-12-04): «не режь стримеров меньше 5000
+        # онлайна» — порог зрителей на подключение записи (config
+        # monitor.min_viewers, 0 = фильтр выключен). 0 зрителей = «неизвестно»
+        # (эфир только начался/сбой API): НЕ блокируем, иначе порог отрубал
+        # бы и крупные эфиры в первые минуты; следующий Check отфильтрует.
+        try:
+            mv = int((self.cfg.get("monitor") or {}).get("min_viewers") or 0)
+            v = int(getattr(ch, "viewers", 0) or 0)
+        except Exception:
+            mv = v = 0
+        if mv and v and v < mv:
+            log.info("%s: %d зрителей < %d — запись не включаю "
+                     "(порядок «не резать малые эфиры»)",
+                     ch.short_id(), v, mv)
+            return
         with self._lock:
             if (self._stop.is_set() or not self.monitor.has_channel(ch.key)
                     or ch.key in self.active or ch.key in self._connecting):

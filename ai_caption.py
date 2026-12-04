@@ -40,7 +40,23 @@ _KICK_RE = re.compile(
     r"(смешно|прикол|жесть|ого|вау|вот это|не поверишь|невероятно|нереально|"
     r"шок|капец|блин|лол|ору|ржу|ржач|никогда|серьёзно|серьезно|залип|"
     r"не ожидал|да ладно|жесть|топ)", re.I)
-_CYR_RE = re.compile(r"[а-яёА-ЯЁ]")
+_CYR_RE = re.compile(r"[а-яёА-ЯЁё]")
+
+
+def cyr_ratio(text):
+    """Доля кириллицы среди букв (без пробелов/цифр). 0..1; без букв — 0.
+
+    Жалоба пользователя (прод 2026-12-04): «тема на английском». Мелкая
+    Qwen регулярно отвечает англицизмами/полукорявым переводом — проверяем
+    ЯЗЫК у каждого кандидата, не только «есть хоть одна буква»."""
+    t = str(text or "")
+    letters = re.findall(r"[а-яёА-ЯЁa-zA-Z]", t)
+    if not letters:
+        return 0.0
+    cyr = sum(1 for c in letters if "а" <= c.lower() <= "я" or c.lower() == "ё")
+    return cyr / float(len(letters))
+
+
 _JUNK_RE = re.compile(
     r"^(субтитры|смотри до конца|подпишись|ставь лайк|привет|друзья)\b", re.I)
 
@@ -97,7 +113,9 @@ def _load_llm():
             return None
         try:
             from llama_cpp import Llama
-            _llm = Llama(model_path=p, n_ctx=2048, n_gpu_layers=0,
+            # n_ctx 4096: PeakCut-отбор читает транскрипты 10 окон
+            # (до ~560 знаков каждое) — 2048 не вмещал, JSON обрезался
+            _llm = Llama(model_path=p, n_ctx=4096, n_gpu_layers=0,
                          n_threads=max(2, (os.cpu_count() or 2) // 2),
                          verbose=False)
             log.info("AI-заголовки: LLM загружена (%s)", os.path.basename(p))
@@ -108,37 +126,109 @@ def _load_llm():
 
 
 def _gen_title(llm, transcript, max_len=TITLE_MAX):
-    """Одна фаза генерации; возвращает "" при любом мусоре."""
+    """До две фазы генерации: худший враг — полуанглийский ответ мелкой Qwen
+    (прод 2026-12-04: «Стример работает, а Nemiga — это настоящий»).
+    Каждый кандидат проходит языковой гейт; слабый — ретрай с более строгим
+    напоминанием. Возвращает "" при любом мусоре."""
     snippet = _clean(transcript, 700)
     if not _CYR_RE.search(snippet):
         return ""
-    out = llm.create_chat_completion(
-        messages=[
-            {"role": "system",
-             "content": ("Ты редактор вирусных TikTok-клипов русских "
-                         "стримеров. Придумай ОДИН цепляющий заголовок на "
-                         "русском языке по реплике стримера. Правила: "
-                         "максимум 55 знаков и ЗАКОНЧЕННОЕ предложение; "
-                         "ТОЛЬКО заголовок — без кавычек, без хэштегов, "
-                         "без пояснений; живой разговорный тон, интрига "
-                         "или эмоция; без мата. Примеры хороших "
-                         "заголовков: «Он не ожидал ТАКОГО от неё», "
-                         "«Такого ещё не было за весь стрим», "
-                         "«Вы не поверите, что он сделал дальше».")},
-            {"role": "user",
-             "content": "Реплика стримера: %s" % snippet},
-        ],
-        temperature=0.75, top_p=0.9, max_tokens=44, stop=["\n"],
-    )
-    raw = (out.get("choices") or [{}])[0].get("message", {}).get("content", "")
-    return _clean(raw, max_len + 10)
+    raw = ""
+    for attempt, temp in ((0, 0.7), (1, 0.55)):
+        extra = ("\nВАЖНО: отвечай ТОЛЬКО на русском языке, латиница — только "
+                 "названия игр/команд. Никаких английских фраз и дословного "
+                 "перевода." if attempt else "")
+        out = llm.create_chat_completion(
+            messages=[
+                {"role": "system",
+                 "content": ("Ты редактор вирусных TikTok-клипов русских "
+                             "стримеров. Придумай ОДИН цепляющий заголовок на "
+                             "русском языке по реплике стримера. Правила: "
+                             "максимум 55 знаков и ЗАКОНЧЕННОЕ предложение; "
+                             "ТОЛЬКО заголовок — без кавычек, без хэштегов, "
+                             "без пояснений; живой разговорный тон, интрига "
+                             "или эмоция; без мата; простая грамматика без "
+                             "незавершённых оборотов. Примеры хороших "
+                             "заголовков: «Он не ожидал ТАКОГО от неё», "
+                             "«Такого ещё не было за весь стрим», "
+                             "«Вы не поверите, что он сделал дальше», "
+                             "«Вот это занос на х1000»." + extra)},
+                {"role": "user",
+                 "content": "Реплика стримера: %s" % snippet},
+            ],
+            temperature=temp, top_p=0.9, max_tokens=48, stop=["\n"],
+        )
+        raw = (out.get("choices") or [{}])[0].get("message", {}).get("content", "")
+        cand = _clean(raw, max_len + 10)
+        if _ok_llm_title(cand):
+            return cand
+    return ""
+
+
+def _ok_llm_title(t):
+    """Языковой гейт кандидата LLM: преимущественно русский, цельный,
+    без обрывов. Незаконченный оборот или латинская каша — брак."""
+    t = _clean(t)
+    if len(t) < 12 or len(t) > 60:
+        return False
+    if cyr_ratio(t) < 0.6:            # доминирует латиница — не наш ответ
+        return False
+    if re.search(r"\b(the|and|you|what|this|is|was|stream|clip|moment|"
+                 r"with|from|have|has)\b", t, re.I):
+        return False                  # английские служебные слова — перевод
+    if re.search(r"\s(а|и|но|что|как|это|чтобы|который|которая|которые)$",
+                 t, re.I):
+        return False                  # оборванный оборот
+    return True
+
+
+def clean_stream_title(t, max_len=48):
+    """Название стрима -> чистая тема плашки без мусора.
+
+    Прод 2026-12-04: на плашку попадало «ИЗОЛЯЦИЯ ДЕНЬ 19 | !tg !donate
+    !winline !ggse» и «[MAJOR] MOUZ [1:0] NEMIGA | BO3 | PGL Major…».
+    Сначала ссылки (иначе // -разрез съест адрес до «https:»), затем режем
+    по «|», выкидываем !команды, счёт, эмодзи/декор; дальше всё равно
+    требует кириллицы — латинские названия турниров до зрителя не доедут."""
+    t = str(t or "")
+    t = re.sub(r"https?://\S+", " ", t)             # ссылки — ДО разреза по «//»
+    t = t.split("|")[0].split("//")[0]
+    t = re.sub(r"!\S+", " ", t)                     # !бот !donate и пр.
+    t = re.sub(r"\b\d{1,2}:\d{1,2}\b", " ", t)      # счёт 1:0
+    t = re.sub(r"[\U0001F300-\U0001FAFF\U00002600-\U000027BF\U0000FE0F]",
+               " ", t)                               # эмодзи/декор
+    t = re.sub(r"[\[\](){}«»\"']", " ", t)           # скобки-декор
+    t = re.sub(r"\s+", " ", t).strip(" —–-:.!?")
+    if len(t) > max_len:
+        cut = t[:max_len]
+        sp = cut.rfind(" ")
+        t = (cut[:sp] if sp > 20 else cut).rstrip(" ,.;:—–-")
+    return t.strip()
+
+
+_HANGING_RE = re.compile(
+    r"\s+(и|а|но|что|как|это|за|в|на|с|к|по|у|о|об|от|до|из|под|для|же|ли|"
+    r"бы|не|мой|моя|свой|уже|уже|вот|типа|короче|даже|который|которая|"
+    r"которые|чтобы|если|когда)$", re.I)
+
+
+def _trim_hanging(t):
+    """Оборванный хвост («занёс на», «а Nemiga — это») — дотираем: висячий
+    предлог/союз/местоимение на конце выглядит как баг и режет доверие."""
+    prev = None
+    while prev != t:
+        prev = t
+        t = _HANGING_RE.sub("", t).rstrip(" ,.;:—–-")
+    return t
 
 
 def extractive_hook(text, max_len=TITLE_MAX):
-    """Заголовок БЕЗ нейросети: самая сочная фраза транскрипта.
+    """Заголовок БЕЗ нейросети: самая сочная РУССКАЯ фраза транскрипта —
+    то, что стример реально сказал (заголовок точно по теме нарезки).
 
-    Порядок: фраза с «взрывным» словом -> любая фраза 25..70 знаков ->
-    ужимок первой фразы по границе слова. Пусто — транскрипта не было.
+    Порядок: короткая фраза с «взрывным» словом (18..48 знаков — идеально
+    для плашки) -> фраза с «взрывным» словом до max_len -> фраза 25..70 ->
+    ужимка первой фразы по границе слова. Пусто — транскрипта не было.
     """
     t = _mask_profanity(_clean(text))
     if not t or not _CYR_RE.search(t):
@@ -148,29 +238,37 @@ def extractive_hook(text, max_len=TITLE_MAX):
              if len(p) >= 12 and not _JUNK_RE.match(p)]
     if not parts:
         return ""
+    # идеал плашки — короткая (18..48) фраза с «взрывным» словом;
+    # длинные фразы (> 48) не обрываем посреди слова
+    juicy_short = [p for p in parts if 18 <= len(p) <= 48
+                   and _KICK_RE.search(p)]
+    if juicy_short:
+        return _trim_hanging(juicy_short[0])
     juicy = [p for p in parts if len(p) <= max_len and _KICK_RE.search(p)]
     if juicy:
-        return juicy[0][:max_len].rstrip(" ,.;:—–-")
+        return _trim_hanging(juicy[0])
     in_range = [p for p in parts if 25 <= len(p) <= max_len]
     if in_range:
-        return in_range[0][:max_len].rstrip(" ,.;:—–-")
+        return _trim_hanging(in_range[0])
     p0 = parts[0]
     if len(p0) <= max_len:
-        return p0
+        return _trim_hanging(p0)
     cut = p0[:max_len]
     sp = cut.rfind(" ")
-    return (cut[:sp] if sp > 20 else cut).rstrip(" ,.;:—–-")
+    return _trim_hanging((cut[:sp] if sp > 20 else cut).rstrip(" ,.;:—–-"))
 
 
 def _clean_title(title, max_len=TITLE_MAX):
-    """Финальный контроль AI-строки: мат, длина, кириллица, мусор.
+    """Финальный контроль AI-строки: мат, длина, КИРИЛЛИЦА ДОМИНИРУЕТ, мусор.
 
+    Прод 2026-12-04 (жалоба «тема на английском»): требуем cyr_ratio ≥ 0.5 —
+    полу-русские полупереводы и латинские каши больше не проходят.
     Обрезка — по границе ЗАКОНЧЕННОГО предложения (последнее .!? до
     лимита), иначе по границе слова: незаконченная фраза в описании
     выглядит как баг и режет досматриваемость.
     """
     t = _mask_profanity(_clean(title))     # БЕЗ обрезки: граница ниже
-    if not t or len(t) < 10 or not _CYR_RE.search(t):
+    if not t or len(t) < 10 or cyr_ratio(t) < 0.5:
         return ""
     if _JUNK_RE.match(t):
         return ""
@@ -189,6 +287,12 @@ def _clean_title(title, max_len=TITLE_MAX):
             cut = re.sub(r"\s+(и|а|но|что|как|за|в|на|с|к|по|у|о|об|от|до|"
                          r"из|под|для|же|ли|бы|не)$", "", cut, flags=re.I)
         t = cut.rstrip(" ,.;:—–-")
+    # висячий предлог/союз («момент за», «занёс на») — дотираем ВСЕГДА,
+    # не только при обрезке: незаконченный хвост выглядит как баг
+    t = _trim_hanging(t)
+    # заголовок плашки с большой буквы (Whisper отдаёт фразы строчными)
+    if t and t[0].islower():
+        t = t[0].upper() + t[1:]
     # незакрытая скобка/кавычка после обрезки — убираем хвост
     for a, b in (("(", ")"), ("«", "»"), ('"', '"')):
         if t.count(a) > t.count(b):
@@ -198,16 +302,55 @@ def _clean_title(title, max_len=TITLE_MAX):
     return t
 
 
+# Запасные ТЕМАТИЧЕСКИЕ русские заголовки (когда ни транскрипта, ни русского
+# названия стрима — латинский ник канала на плашку больше не попадает).
+# Вариант выбирается по хэшу текста — соседние клипы не повторяются.
+_GENERIC_TITLES = (
+    "Самый неожиданный момент стрима",
+    "Вот это развязка",
+    "Такого на стриме ещё не было",
+    "Он не ожидал такого финала",
+    "Момент, который чат не забудет",
+    "Вот так поворот событий",
+    "Это надо было видеть вживую",
+    "Самая жёсткая минута эфира",
+    "Легендарный момент этого стрима",
+    "Досмотри до конца — там всё главное",
+)
+
+
+def generic_title(seed="", max_len=48):
+    """Стабильный по seed тематический русский заголовок (не повторяется
+    на соседних клипах: вариант по md5(seed))."""
+    try:
+        import hashlib
+        h = int(hashlib.md5(str(seed or "x").encode("utf-8")).hexdigest(), 16)
+        return _GENERIC_TITLES[h % len(_GENERIC_TITLES)][:max_len]
+    except Exception:
+        return _GENERIC_TITLES[0][:max_len]
+
+
 def make_title(transcript, fallback="", max_len=TITLE_MAX):
     """Главный вход: транскрипт -> заголовок. Никогда не бросает исключений.
 
-    Порядок: LLM (если есть модель) -> выжимка из транскрипта -> fallback
-    (ник канала / название стрима) -> "".
-    """
+    Порядок (2026-12-04, «тема на английском, белое на чёрном»):
+      1) самая сочная ЦЕЛЬНАЯ РУССКАЯ фраза транскрипта (extractive_hook) —
+         она по определению по теме нарезки;
+      2) LLM с языковым гейтом (только преимущественно русские, цельные);
+      3) чистка названия стрима (без !команд/счёта/ссылок) — и только если
+         в нём доминирует кириллица;
+      4) запасной ТЕМАТИЧЕСКИЙ русский заголовок (generic_title).
+    Латинский ник канала на плашку и в описания больше не попадает."""
     try:
         text = _clean(transcript)
         title = ""
-        if text and available():
+        # 1) ФРАЗА СТРИМЕРА (extractive) — всегда цельная, русская и точно
+        # по теме нарезки; LLM-переписывание мелкой Qwen дало в проде
+        # «Стример работает, а Nemiga — это настоящий» — теперь LLM только
+        # ЗАПАСНОЙ план, когда в транскрипте нет ни одной цельной фразы.
+        if text:
+            title = extractive_hook(text, max_len)
+        if not title and text and available():
             m = _load_llm()
             if m is not None:
                 try:
@@ -215,18 +358,20 @@ def make_title(transcript, fallback="", max_len=TITLE_MAX):
                 except Exception as e:
                     log.warning("AI-заголовки: генерация упала (%s) — "
                                 "выжимка из транскрипта", e)
-        if not title:
-            title = extractive_hook(text, max_len)
         title = _clean_title(title, max_len)
         if not title:
-            # fallback проходит БЕЗ требования кириллицы: ник канала
-            # (dmitry_lixxx и пр.) — легитимный прежний заголовок
-            fb = _mask_profanity(_clean(fallback))
-            title = fb[:max_len] if fb else ""
+            # Название стрима: чистим от !команд/счёта/ссылок и требуем
+            # кириллицы — «ИЗОЛЯЦИЯ ДЕНЬ 19» пройдёт, «[MAJOR] MOUZ [1:0]
+            # NEMIGA | BO3…» — нет (жалоба «на английском»).
+            fb = clean_stream_title(fallback, max_len=max_len)
+            if fb and len(fb) >= 10 and cyr_ratio(fb) >= 0.5:
+                title = _mask_profanity(fb)
+        if not title:
+            title = generic_title(seed=text or fallback, max_len=max_len)
         return title or ""
     except Exception as e:
         log.warning("AI-заголовки: %s — вернул fallback", e)
-        return _clean(str(fallback or ""), max_len)
+        return generic_title(seed=str(fallback or ""), max_len=max_len)
 
 
 def transcript_of(workdir):
