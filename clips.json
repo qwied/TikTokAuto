@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T08:28:17Z",
+ "updated": "2026-12-04T08:28:32Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -33,7 +33,7 @@
     "platform": "twitch",
     "live": true,
     "viewers": 7384,
-    "title": "[RU] REDZONE | Natus Vincere [0:1] Team Vitality | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @Lampaaa & @cybercracken"
+    "title": "[RU] REDZONE | Team Falcons [0:0] Ninjas in Pyjamas | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @Lampaaa & @cybercracken"
    },
    {
     "name": "skywhywalker",
@@ -44,7 +44,7 @@
     "title": "🏆 Falcons [0:0] NiP | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴Falcons 0:0 NIP | PGL Major Singapore 2026 Stage 3 | @m3wsu  !бот !скидка\", 47500], [\"bysl4m\", true, \"NAVI [0:1] Vitality | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 3 | @FANAT_ROCKA @xryst_t\", 14975], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Natus Vincere [0:1] Team Vitality | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @Lampaaa & @cybercracken\", 7375], [\"skywhywalker\", true, \"🏆 Falcons [0:0] NiP | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 8875]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴Falcons 0:0 NIP | PGL Major Singapore 2026 Stage 3 | @m3wsu  !бот !скидка\", 47500], [\"bysl4m\", true, \"NAVI [0:1] Vitality | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 3 | @FANAT_ROCKA @xryst_t\", 14975], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Team Falcons [0:0] Ninjas in Pyjamas | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @Lampaaa & @cybercracken\", 7375], [\"skywhywalker\", true, \"🏆 Falcons [0:0] NiP | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 8875]]"
  },
  "clips": [
   {
