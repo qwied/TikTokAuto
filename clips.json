@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:11:42Z",
+ "updated": "2026-12-04T19:11:56Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -103,12 +103,12 @@
     "name": "egorkreed",
     "display": "twitch.tv/egorkreed",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 13252,
+    "title": "ФИНАЛЬНАЯ МИССИЯ ГТА6! Марафон ДЕНЬ 10🏎️💨"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", true, \"[вы сами хотите чтобы я ЭТО смотрел] | !tg\", 19800], [\"ramzes\", true, \"Team Yandex [0:0] PARIVISION | DreamLeague S30: Group Stage | bo3 | \\\\w  @vtunedota  !tg !win !ggsel\", 25575], [\"sasavot\", true, \"ПЯТНИЦА/ЛЕТНАЯ\", 14200], [\"zubarefff\", true, \"Битва банд на NOVA 🤜\", 3450], [\"bratishkinoff\", true, \"ДОМАШНЯЯ РАСПРОДАЖА | @Recrent @derzko69 @Sorabi_ | !пей !rostics\", 12050], [\"dota2_paragon_ru\", true, \"Team Yandex [0:0] PARIVISION | DreamLeague S30: Group Stage | BO3 | @Maelstorm & @ArsZeeqq\", 14750], [\"mafanyaking\", true, \"ку / !тг !донат !предложка\", 7000], [\"mistafaker\", true, \"NASRAL 2026. День 5. ПРИБЛИЖАЕМСЯ К ЭКВАТОРУ !cock !насрал https://t.me/fakerstream\", 5600], [\"melharucos\", true, \"5ый ДЕНЬ НАСРАЛА\", 4775], [\"dawgonosik\", true, \"NASRAL МНЕ ХОЛОДНО\", 6375], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 5475], [\"egorkreed\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", true, \"[вы сами хотите чтобы я ЭТО смотрел] | !tg\", 19800], [\"ramzes\", true, \"Team Yandex [0:0] PARIVISION | DreamLeague S30: Group Stage | bo3 | \\\\w  @vtunedota  !tg !win !ggsel\", 25575], [\"sasavot\", true, \"ПЯТНИЦА/ЛЕТНАЯ\", 14200], [\"zubarefff\", true, \"Битва банд на NOVA 🤜\", 3450], [\"bratishkinoff\", true, \"ДОМАШНЯЯ РАСПРОДАЖА | @Recrent @derzko69 @Sorabi_ | !пей !rostics\", 12050], [\"dota2_paragon_ru\", true, \"Team Yandex [0:0] PARIVISION | DreamLeague S30: Group Stage | BO3 | @Maelstorm & @ArsZeeqq\", 14750], [\"mafanyaking\", true, \"ку / !тг !донат !предложка\", 7000], [\"mistafaker\", true, \"NASRAL 2026. День 5. ПРИБЛИЖАЕМСЯ К ЭКВАТОРУ !cock !насрал https://t.me/fakerstream\", 5600], [\"melharucos\", true, \"5ый ДЕНЬ НАСРАЛА\", 4775], [\"dawgonosik\", true, \"NASRAL МНЕ ХОЛОДНО\", 6375], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 5475], [\"egorkreed\", true, \"ФИНАЛЬНАЯ МИССИЯ ГТА6! Марафон ДЕНЬ 10🏎️💨\", 13250]]"
  },
  "clips": [
   {
