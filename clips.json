@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:43:30Z",
+ "updated": "2026-12-04T23:44:37Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -39,6 +39,56 @@
   "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL МНЕ ХОЛОДНО\", 7025], [\"stray228\", true, \"Обучаю тащить мид на любом герое в новом патче, задавай вопросы !tg !bb !wow !воппер\", 5075], [\"mistafaker\", true, \"NASRAL 2026. День 5. ПРИБЛИЖАЕМСЯ К ЭКВАТОРУ !cock !насрал https://t.me/fakerstream\", 6325]]"
  },
  "clips": [
+  {
+   "id": "2026-12-04_23-42-38_dawgonosik",
+   "file": "2026-12-04_23-42-38_dawgonosik.mp4",
+   "url": "https://github.com/qwied/TikTokAuto/releases/download/clips-2026-12-04/2026-12-04_23-42-38_dawgonosik.mp4",
+   "preview": "https://qwied.github.io/TikTokAuto/preview/2026-12-04_23-42-38_dawgonosik.mp4",
+   "raw": "https://raw.githubusercontent.com/qwied/TikTokAuto/assets/2026-12-04_23-42-38_dawgonosik.mp4",
+   "thumb": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAgAAAQABAAD//gAQTGF2YzYyLjExLjEwMAD/2wBDAAgODhAOEBMTExMTExYVFhcXFxYWFhYXFxcZGRkdHR0ZGRkXFxkZHBwdHSAhIB4eHR4hISMjIyoqKCgxMTI8PEj/xACOAAADAQEBAQEAAAAAAAAAAAACAwABBAUGBwEBAQEBAQEAAAAAAAAAAAAAAQACAwQFEAEBAAEDBAEBBgUCBgMBAAAAAQIDEQQhEjEFE0EiFFFhFTKRVHHRBkKhQ7GBclIzwSMlFhEBAQACAQEFCAMBAAAAAAAAAAERAgMSISIEMUGSUdEUE7FTMlJhcXL/wAARCAHgAQ4DASIAAhEAAxEA/9oADAMBAAIRAxEAPwD8HTU5tNa2Q2Y7tOhZkMmENmCDMY68ZC5i6pOjUYre2N2g2NMl7EU4mstE2k7joCmSmFiCEzdjEhoLQhNAJpGLZjQWbM2g2JkqyFWdHRYXZ0AcNJrsuJFxZJJjNmluCaxoaYIUNkIDI68MW44/k68I0yyYwfbHRILZplz7QexgKkwFQEA0mmF1lFUBlAmgJgUBBYiRiAIBrWNCEJgmi0QREMWw2pgi4wjLGO8qxkx5thbusc+zLoSwdAwXTifPLcZ18OqTr4dAZi6YyQ1tgUaFqQaRXRSKiSxrEKAFGChQqgo6ColUs2gCCKJpLRME5hDCIkYgCaTWwIkwYIMaQJjRFtzVx3y9Kxz3H8mann0p3ZY/k5bHMvcxxrpmN3dGOHV0drqHPsGuik5FENi2Yg2kXyYVUikkkEFMCCRQm2A2JJYYxlAQ0EBrWINTEFkTQIg0wncZRogQRaMhkLhkQHsHYyCJceU6vNynV7Vjz8seqT6bGU7amYwypl59hFdtjnsRy5aGm0uoFUqmUCJbBMRYEbACqA2gqRLBBRYkhUgtYyGJMDDWsa0UbChlo6DJg90TobCIbCDxlQ0gNcdnV3EWJPppG1MLBNc9OpNKIpOR9KyZbc1LNpaIEJIhYPZJEUJtAk56A6lpATQspjGsDKY1BlNY0lCC0tjFACKNh0Ih8SMh5MNLNEHYQ9iMPdoDKAOZFJrpsJsLUc9JyOpWQdXPQGUCQdlsJJkOy2ExIqgNoEiKXTqVWUXQGUtJiSSSSSSSSSSSEIAk0dD45odKk6IYVDCDIfsTHRCXrokRcB0jI8jINRyZeScjsvJOSdSKAdCkxJJlMaxIFAOgqJdJptKoAKWcEEpDAEkkUkkgkkkkkkM6OeGwmuqU5zR0IQ/Hw6Y5sfDphad0GpDNmnJE5H0jJhRyZeScj75JpdXPQmUKQWNYkxjQhzDQDoCi6WcAVothgKySwjAiFCCQkkgmNYAkmLKyOGQmGxI+OlzR0tNH4+HVHJj4dUJevDAw1jLkVXNk6a5smlHLS6ZS6XUqlmUtCAY1iTAiYywAImNEDGsBDSqbS6EUEVCWkkmUFJJlBaEJJiTA4bCodE1D4cRDm2j46Y5I6Yg97Gw3ePOxyO7l0g61y5C3JtawCqXRUFDZdKMpaAWMCi1AQWG0KYSwKpYAi61lZJVAZQFMakEFjWJlBog1lAbE1smQ2FwyAmw0uGNRGR0Rzx0QsuzHI/dx40/d2YPBWtBdfJ4eehwuHy/kmU5WWePZ2bfHcbZPtd17t9vwj1+R6HnafK1dDQwvKmlNO5Z49mntc5vt256n/KuPj+153B0vi0s8MtKZd809TTx1O2273st8fW7der2s/c8a+/w9hPm+DHCY37F7t/jyx/Zv162OafO/pHsbr3jzi6nyzGZ3HfDaY5byW593ZN7LtN9+jxuToa3E1MtPX08tLPGb3HLzt+Ms3ln5yvpuF7DjzQ5/G5N5GGlzNTvx1tKb6mG2e8xyxvXts2/3ji9x7DT5+pofBjqfHxtCaOOWr/7NXb/Vl/D/AJguL9L53fMPu+W90fvE+1p7XSm325l3bXzOm+/Uiev5mX3fbQzt5MuWjJ23LPGde7t33xx2675bR+j8T/IuDwtHR4+OOpqYaXF1MLq56VuV1crL2Sb9NLzvPw2n0ck/yHiTncbm/Hq73i/duRpTD7Ol4vdo73azfeXHp0SfAcvgcvgXGcjRy0u/ftu+OWOW3nbLG3HefWb7n8T1XP52F1OPx89TCWzu3xxls8zHuyndZ+T1fb+x0eTpaHH42eWWlp55all42noY45ddu3s69d73dOvl26HsuBq8HicblZ8zj5cPPLLHLjf8WZW3z5xym/n/AH6o5fI6HD5HK1/u+lpZZa07t9O7Y5Ts/dL3WbWfg9LW9L7LQunjqcXUl1cuzCS4ZXLLa3b7OV26S3e9HgXLH5MssPkmPfcsbld9Tt3/ANVnnLby/VL7S33n6hpcbl6vGy0cdPppZzKS49c8J43n9esYu2uvnZP9sn3Xa+I1fS+x0dbR0dTj5aeWvnMNO243C5X8csblJtOt+u0en7L0/G9bx87lr8jV1pZjj28bPHj93dO7H5cptem+218vpsefjwNLj6HD4/sOVjp8v7zqZ6+lljZOsuGHTztfPjf+rs5PtJNPmfDh7Hl58nUwzx0dfRzmlx5jlvtPPT8NvwjH1eP+entT4rtfmmr6X2Whx/vGpxdTHSk7rl9nfGfjlhL3yf1nR6ul6eZ4aWGWHL+96ujnq6ejhjpXT1Mb/wCvU+Tu+xhJ++ZdbfD7XW9jo9/M5Wlx/ZZ8jl8f4fu+ell8Wne3bffbrJ+X5/i7dL3k0LwMcOJyttPSw0+Vq3j59/bp4bTTw6dZc+to+px/z09qfFdr8J+HV+b4ey3V77p9k63vl2uM289Xq8j1HP4vx/Nx8sPkymGN3xsuWXjG3G2S389nt8XLk8b2t5s4nIzw+fVz2+LKZXDUuXWbz90l3e1dPhTk6Wp/+tljOReRqd+jl2Y/6pj2bXe9207p9Hyubxe3HySa9O2nRnM71u3b3ezadPp5y5y6Sdj5LV9H7LQx7tTj3HHuxx3uentvllMZP3/W2Rw/pnM+XW0vhsz0Me7VluM7Mfxtt2/ptX2vI5metxufpZaPJ09Tm8vTy48z08scdu7Had16Y3p4ep73l5cfgaeGeM0+by8dLHk7ZS5dmjv1vbbPtXx+Tx6+L8V1aaXXiu3Jt0zGezE12u/7XOs70v8AchxP7fnF9VzsdXV0bo35NHT+XUx7sPs6f/l+7b+HUGPq+dlnoYY6GVy5GHyaUlx+1h57vPSf92z7Tj/5HhqTkXl6OljqanFy0ZraWnfk1MttsZne7aY/0ejo/wCScTQx9fhjjlvp6enp8nUuH2phhj1w0+vXuz629Oka28R4/XM+X1tnuzdbei3Oc+XV6efoMa+9+faHqOfyrqzS0LndHP49T7WE7cp9OuU3/wCix9P7DU5GfHx4+V1dOS5zfHbGZTeb5b9s3+nV9Lre14WPG1cNHLVupyOd941N8e2YaeOpvJPxtx26fju9PW956/lavsNLPLX09Dl/FcdbTx/+zG6eMllx38XZq+I8Zm2cPd9O5tmYukts6u957WazFvSsa+98D+k8/wC8/dfu+p823d2bT9v/AJb79vb+e+zoy9L7HDVy0suPlM8dO6tm+O3x4+cpl3bXb67Xd9x//Q8O610u3X+73iTi/P0+f/v23/8Anffq4+D7P1vA5VuGtzM9P7rlo/Jq4zK99ylnZhv9nGT6XpuPmfG9Nv0MWaSzXo2vVf8AZt3f+bLTie98RwdDQ5OpZrcnDjYY43K55Y3K3b/TjJ5y/wCr1fZ+tnrroXHWmtp8jT+TTy7bhlt0843rPPR3+y9hwuXqcLsmd+Hb59f4dPTz1Z3T/h4/Ztm1236PG9nyseZzdXVw1NXVwu0wy1ZJl2yeO3GSSb+NpHs49ufk5ePa9fHpddrtx7SWdlxO90yy39u2+XoOx5UOJh77EZHDyoaQzDy655cWn5dmPl1yzh1SCHIzIZRFKyHaRlWcoFKqtKtDS3BazcFrJW63AmQLd6eHsOdp4zHDlauOOMkxk22knieHlMY2003/AG112/6kv3L2f1T2P83rfxn9g/qnsf5vW/jP7PIDXL5fg/Fx+xr8DmvY/VfY/wA3rf7f2D+rex/m9b+M/s8YC+X4Pxcfsa/BZr2/1b2P83rfxn9l+rex/m9b+M/s8ND6HD+Lj9jX4LNehr83l8nGY62vqamMvdJlttv+Ph53nr5/r1YnXXXXSY1k1nukk+zIQjY2wWwSbbUEhIthsLhkCOjpc8dBRkO2KjohZJ0/Lsnlz4Tq6EXWDIPcC1ArImjypOVSKpQrSrU0wurcFrKSBu3dIbQtKEGiYEAIwpACMCCSQDGNYEFJro0JrGsgZkLNhJ0OKhqB0dMc0dUIHII6wOyRRdNrnyRLpWSyKySBS1QMkIBBQAJiRHBAgkhMYEoTAsAaBrEkxoUExiGGk1CWUhKDKUOgIbCjIcXDSyOOiOc3dJ61KddJpTkrlydWXhx5AufImmZFVEqgFQMpgUxJJJlCaBpTQoLSaxJkJIILQoLSYmNKMEwbCaIImkZDIXD4gOHBhrQCxtctvVF9XlSLVlSd22S8vDkydNc2TJcmRVPyKoac9LptKqQEkEkkwkxiKSSISTEmBQVgtCmkITRAIwBgaQmwexDY6cSpD8SBrdOfuJFlY4bepmWXVxXLqMtYfa5eCW2lbt5YZSKOk0Iqk02lUEilU2lVECSCTGhZSSRZSTEkFtAWmMSQQlBgISaihgHEjIZAQ2eUDIdC27k4Fa4rZuZcnBb1TWB5Xq5bW2lMNvrbmzucUyo5a6OTppVGDJAm0uioKkXStjQporZhgWUAIkEFNYWUxrEggHQNJN2bBhBg0ghNYItM2NmK2OkSUg/DWVBblXMGVrlyyoy2Zlm5bQ2gDSrEmS9nHI6Xq4cL1dWN6x0cHoQOUMg7CnDYXY67C7EnJYE6lJosJjNmUVsE0tILBJILGpMhDsNhZQmNBTWCRFsPZQzZppDQLUh3IFzc9ypVyoBlyc9oLkDdh1TEgUkknpYeXZj5jnw8uzHzHSPO74Ktja6Muak5HZE5MtEUsdYCWEwFZJYBgKCkgWMEwJgRMLnUII0Y0yQMOibahgaRVpFrMnPWUO0FoGMt4TGhSrUxqDUkG3oY3q6scurzJT5erq4PcmVFcnmzL8zO782jh0WlWldwLlAhWh3KtBukduDcrdbgjaEzYICN2W1QJ2R21DskUA6wuhFiDWknw0vHwakzcrdlJJBaSKgYpTBMrKyBjUQxqSaSYkDJRyktOTh198b3xyMWU6u+M745ksh0d0Z3QhLLWDtxbkDiyHZHZI4sfo9DHy0wZMaPspmJjbm5bjSbjXdXNQo5rCLHXXPWHRz2C2VEkdhOhuwcPBhTipDoyc7JIpZlKDTWMRYakg2kkkk1IsaxoKY1JMTUQkkChMYk68fo9LHy8rH6PRxvV0jlXo4mubGndzTCycuR2WTkyoajK56O0mosGA3ZlH4+BhwnQVKcGX1cx+X1crmQAawpqTU1hiag0wYRplNSAyWki2kkkkkkhBGgwIwpk2O7Hy4p9HfI6QOiZD7i5GpkOWRFo6TQWbsSSa6JCI6AT8Z0Vbj4VLDysvq5XZlPLk2ALYJgdokkGkkkkzdMLFFutwpMCSQdkkkkkxJrdwosi3aEyNMOnGdY9SYOLCdY9iRtkm4gsdlhViLhyjnsdmTmoJLDKEJsPIPCdGI6DEbTm8/LHy5O16Njl2ZdI4rCzqSy6JiSSSSCY1iFYmosCaky6iZWsoAEk0mNY1AZsAfjGoq7sPMexHmYTw9iR0cg5E3w6soRZ0RcGXhzV2ZTo5Ky0XQjYEE0swA7E0rE5pkiuZ12OZOkcGX1czqy+rlYbSSASSRSSQSakRpMZDApNBJqSY1JNHu3CdHM9TTxvbGg68MfHR6shGGN6O7ZtzIyjns6OzJz3wk87Pw48no5To48oC5qW6LCtkCzGGJk3E4GPh0SFlz3w5XfZ0cuybeTl5rldefmuNzbak0NoTGhIIgoJJJprExBCgRQsiZWhZLEjJK3BXVHt6P7Y8yR7mjPsR0Yejj4h7Z4aARkRfDppVhDz8nLk9HKOXKIOOk115To56moUYAwI/Dw6IRj4dMLAL4cjvvhyJp4efmuJ6GfmvPYaa0LWWjGMYEmJExqSDbEkWUmsRaxJAyOzHHw5sZ0erhj0hYromN2etpT7Mc8w6O/CdG2XZPCCHcgQdmytLLmyjkyj0K5MwXFnOjhyejn4cGUDTnHuCplp143o6ZXDjXTKRh0Xw5nR9CSHjZ+a856mc8vOsZRTGsSExiCa1jU6RqSZbf/2Q==",
+   "size": 13491717,
+   "duration": 35.7,
+   "channel": "dawgonosik",
+   "display": "twitch.tv/dawgonosik",
+   "platform": "twitch",
+   "title": "NASRAL МНЕ ХОЛОДНО",
+   "score": 66.7,
+   "hashtags": [
+    "#dawgonosik",
+    "#twitch",
+    "#рек",
+    "#рекомендации",
+    "#fyp",
+    "#foryou",
+    "#viral",
+    "#прикол",
+    "#смешно",
+    "#хайп",
+    "#стрим",
+    "#клипы",
+    "#стример"
+   ],
+   "caption": "«Каспер, привет! Что же с тобой случилось? Кто убил тебя? Покажи пальчикам, где они» — twitch.tv/dawgonosik",
+   "subs": {
+    "lang": "ru",
+    "words": 19,
+    "aligned": true,
+    "lip_gate": true,
+    "lip_speech_pct": 79,
+    "speech_pct": 30,
+    "ok": true,
+    "hook": "Каспер, привет! Что же с тобой случилось? Кто убил тебя? Покажи пальчикам, где они",
+    "subtitles": false,
+    "peakcut_title": true,
+    "title": "Что же с тобой случилось?",
+    "laugh_pct": 0,
+    "laugh_peak": 0.0
+   },
+   "src": "",
+   "start": 0,
+   "created": 1796427860,
+   "gh": true
+  },
   {
    "id": "2026-12-04_23-38-35_stray228",
    "file": "2026-12-04_23-38-35_stray228.mp4",
