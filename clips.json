@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T00:27:44Z",
+ "updated": "2026-12-04T00:27:49Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -36,36 +36,12 @@
     "title": "NASRAL 2026. День 4. НИЧЕГО НЕ ОЧЕВИДНО !cock !насрал https://t.me/fakerstream"
    },
    {
-    "name": "deko",
-    "display": "twitch.tv/deko",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "melharucos",
-    "display": "twitch.tv/melharucos",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
     "name": "silvername",
     "display": "twitch.tv/silvername",
     "platform": "twitch",
     "live": true,
     "viewers": 2107,
     "title": "Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ // DROPS ON // !forever !wowinfo !мета !аддоны !гильдия !тг"
-   },
-   {
-    "name": "leva2k",
-    "display": "twitch.tv/leva2k",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 1433,
-    "title": "ИЗОЛЯЦИЯ ДЕНЬ 19 | !tg !donate !winline !ggse"
    },
    {
     "name": "stray228",
@@ -76,12 +52,12 @@
     "title": "Полное погружение в ВайсСити !tg !bb !wow !воппер"
    },
    {
-    "name": "znat51",
-    "display": "twitch.tv/znat51",
+    "name": "leva2k",
+    "display": "twitch.tv/leva2k",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 1433,
+    "title": "ИЗОЛЯЦИЯ ДЕНЬ 19 | !tg !donate !winline !ggse"
    },
    {
     "name": "blackrabbit342",
@@ -90,17 +66,9 @@
     "live": true,
     "viewers": 1058,
     "title": "И вновь продолжается гринд... !bb"
-   },
-   {
-    "name": "chopperinho",
-    "display": "twitch.tv/chopperinho",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"bratishkinoff\", true, \"НАКОНЕЦ ПАСХАЛКИ 👽 !пасхалки\", 8525], [\"dawgonosik\", true, \"NASRAL ДЕНЬ 3 Я ПРОСПАЛ\", 5500], [\"mistafaker\", true, \"NASRAL 2026. День 4. НИЧЕГО НЕ ОЧЕВИДНО !cock !насрал https://t.me/fakerstream\", 3775], [\"deko\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"silvername\", true, \"Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ // DROPS ON // !forever !wowinfo !мета !аддоны !гильдия !тг\", 2100], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 19 | !tg !donate !winline !ggse\", 1425], [\"stray228\", true, \"Полное погружение в ВайсСити !tg !bb !wow !воппер\", 1825], [\"znat51\", false, \"\", 0], [\"blackrabbit342\", true, \"И вновь продолжается гринд... !bb\", 1050], [\"chopperinho\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"bratishkinoff\", true, \"НАКОНЕЦ ПАСХАЛКИ 👽 !пасхалки\", 8525], [\"dawgonosik\", true, \"NASRAL ДЕНЬ 3 Я ПРОСПАЛ\", 5500], [\"mistafaker\", true, \"NASRAL 2026. День 4. НИЧЕГО НЕ ОЧЕВИДНО !cock !насрал https://t.me/fakerstream\", 3775], [\"silvername\", true, \"Я НОВИЧОК, ОБУЧАЮСЬ ИГРЕ // DROPS ON // !forever !wowinfo !мета !аддоны !гильдия !тг\", 2100], [\"stray228\", true, \"Полное погружение в ВайсСити !tg !bb !wow !воппер\", 1825], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 19 | !tg !donate !winline !ggse\", 1425], [\"blackrabbit342\", true, \"И вновь продолжается гринд... !bb\", 1050]]"
  },
  "clips": [
   {
