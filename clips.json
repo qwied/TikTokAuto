@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:14:06Z",
+ "updated": "2026-12-04T14:14:21Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,76 +15,76 @@
     "name": "strogo",
     "display": "twitch.tv/strogo",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 42080,
+    "title": "🔴FURIA 0:0 1w | PGL Major Singapore 2026 Stage 3 | @m3wsu  !бот !скидка"
    },
    {
     "name": "bysl4m",
     "display": "twitch.tv/bysl4m",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 14062,
+    "title": "FURIA [0:0] The One  | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 3 | @bySL4M @WorldEdit @hooch"
    },
    {
     "name": "skywhywalker",
     "display": "twitch.tv/skywhywalker",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 9980,
+    "title": "🏆 FURIA [0:0] 1win | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet"
    },
    {
     "name": "cs2_paragon_ru",
     "display": "twitch.tv/cs2_paragon_ru",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 6389,
+    "title": "[RU] REDZONE | FURIA [0:0] The One | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @siberiancaster & @Roma_roo"
    },
    {
     "name": "ramzes",
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 13656,
+    "title": "Team Liquid [0:0] OG | DreamLeague S30: Group Stage | bo3 | \\w @afoninje @icebergdoto   !tg !win !ggsel"
    },
    {
     "name": "t2x2",
     "display": "twitch.tv/t2x2",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 10838,
+    "title": "༼ ºل͟º༼ ºل͟º( ͡° ͜ʖ ͡°)ºل͟º ༽ºل͟º ༽ | Тг: t.me/t2xtwitch"
    },
    {
     "name": "dmitry_lixxx",
     "display": "twitch.tv/dmitry_lixxx",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 3107,
+    "title": "[MAJOR] FURIA [0:0] 1W | BO3 | PGL Major Singapore 2026 Stage 3 /w @overdrivezzz @Aunkere | !tg !winline !ЯО !ВТБ !avan"
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5363,
+    "title": "NASRAL 2026. День 5. ПРИБЛИЖАЕМСЯ К ЭКВАТОРУ !cock !насрал https://t.me/fakerstream"
    },
    {
     "name": "dunduk",
     "display": "twitch.tv/dunduk",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5077,
+    "title": "!насрал день 5 !нога"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", false, \"\", 0], [\"bysl4m\", false, \"\", 0], [\"skywhywalker\", false, \"\", 0], [\"cs2_paragon_ru\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"t2x2\", false, \"\", 0], [\"dmitry_lixxx\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"dunduk\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴FURIA 0:0 1w | PGL Major Singapore 2026 Stage 3 | @m3wsu  !бот !скидка\", 42075], [\"bysl4m\", true, \"FURIA [0:0] The One  | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 3 | @bySL4M @WorldEdit @hooch\", 14050], [\"skywhywalker\", true, \"🏆 FURIA [0:0] 1win | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 9975], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | FURIA [0:0] The One | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @siberiancaster & @Roma_roo\", 6400], [\"ramzes\", true, \"Team Liquid [0:0] OG | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @icebergdoto   !tg !win !ggsel\", 13650], [\"t2x2\", true, \"༼ ºل͟º༼ ºل͟º( ͡° ͜ʖ ͡°)ºل͟º ༽ºل͟º ༽ | Тг: t.me/t2xtwitch\", 10850], [\"dmitry_lixxx\", true, \"[MAJOR] FURIA [0:0] 1W | BO3 | PGL Major Singapore 2026 Stage 3 /w @overdrivezzz @Aunkere | !tg !winline !ЯО !ВТБ !avan\", 3100], [\"mistafaker\", true, \"NASRAL 2026. День 5. ПРИБЛИЖАЕМСЯ К ЭКВАТОРУ !cock !насрал https://t.me/fakerstream\", 5375], [\"dunduk\", true, \"!насрал день 5 !нога\", 5075]]"
  },
  "clips": [
   {
