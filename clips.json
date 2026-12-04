@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:06:20Z",
+ "updated": "2026-12-04T04:06:28Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -28,20 +28,20 @@
     "title": "NASRAL 2026. День 4. НИЧЕГО НЕ ОЧЕВИДНО !cock !насрал https://t.me/fakerstream"
    },
    {
+    "name": "silvername",
+    "display": "twitch.tv/silvername",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
     "name": "stray228",
     "display": "twitch.tv/stray228",
     "platform": "twitch",
     "live": true,
     "viewers": 1440,
     "title": "Полное погружение в ВайсСити !tg !bb !wow !воппер"
-   },
-   {
-    "name": "blackrabbit342",
-    "display": "twitch.tv/blackrabbit342",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 895,
-    "title": "И вновь продолжается гринд... !bb"
    },
    {
     "name": "leva2k",
@@ -52,12 +52,12 @@
     "title": "ИЗОЛЯЦИЯ ДЕНЬ 19 | !tg !donate !winline !ggse"
    },
    {
-    "name": "dmitry_lixxx",
-    "display": "twitch.tv/dmitry_lixxx",
+    "name": "blackrabbit342",
+    "display": "twitch.tv/blackrabbit342",
     "platform": "twitch",
     "live": true,
-    "viewers": 1007,
-    "title": "[MAJOR] MOUZ [0:0] NEMIGA | BO3 | PGL Major Singapore 2026 Stage 3 | !tg !winline !ЯО !ВТБ !avan"
+    "viewers": 895,
+    "title": "И вновь продолжается гринд... !bb"
    },
    {
     "name": "strogo",
@@ -66,9 +66,17 @@
     "live": true,
     "viewers": 8493,
     "title": "🔴MOUZ 0:0 Nemiga | PGL Major Singapore 2026 Stage 3 | !бот !скидка"
+   },
+   {
+    "name": "dmitry_lixxx",
+    "display": "twitch.tv/dmitry_lixxx",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 1007,
+    "title": "[MAJOR] MOUZ [0:0] NEMIGA | BO3 | PGL Major Singapore 2026 Stage 3 | !tg !winline !ЯО !ВТБ !avan"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL ДЕНЬ 3 Я ПРОСПАЛ\", 3925], [\"mistafaker\", true, \"NASRAL 2026. День 4. НИЧЕГО НЕ ОЧЕВИДНО !cock !насрал https://t.me/fakerstream\", 3725], [\"stray228\", true, \"Полное погружение в ВайсСити !tg !bb !wow !воппер\", 1450], [\"blackrabbit342\", true, \"И вновь продолжается гринд... !bb\", 900], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 19 | !tg !donate !winline !ggse\", 825], [\"dmitry_lixxx\", true, \"[MAJOR] MOUZ [0:0] NEMIGA | BO3 | PGL Major Singapore 2026 Stage 3 | !tg !winline !ЯО !ВТБ !avan\", 1000], [\"strogo\", true, \"🔴MOUZ 0:0 Nemiga | PGL Major Singapore 2026 Stage 3 | !бот !скидка\", 8500]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL ДЕНЬ 3 Я ПРОСПАЛ\", 3925], [\"mistafaker\", true, \"NASRAL 2026. День 4. НИЧЕГО НЕ ОЧЕВИДНО !cock !насрал https://t.me/fakerstream\", 3725], [\"silvername\", false, \"\", 0], [\"stray228\", true, \"Полное погружение в ВайсСити !tg !bb !wow !воппер\", 1450], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 19 | !tg !donate !winline !ggse\", 825], [\"blackrabbit342\", true, \"И вновь продолжается гринд... !bb\", 900], [\"strogo\", true, \"🔴MOUZ 0:0 Nemiga | PGL Major Singapore 2026 Stage 3 | !бот !скидка\", 8500], [\"dmitry_lixxx\", true, \"[MAJOR] MOUZ [0:0] NEMIGA | BO3 | PGL Major Singapore 2026 Stage 3 | !tg !winline !ЯО !ВТБ !avan\", 1000]]"
  },
  "clips": [
   {
