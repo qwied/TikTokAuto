@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:50:21Z",
+ "updated": "2026-12-04T04:50:35Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -57,7 +57,7 @@
     "platform": "twitch",
     "live": true,
     "viewers": 1779,
-    "title": "[MAJOR] MOUZ [0:0] NEMIGA | BO3 | PGL Major Singapore 2026 Stage 3 | !tg !winline !ЯО !ВТБ !avan"
+    "title": "[MAJOR] MOUZ [1:0] NEMIGA | BO3 | PGL Major Singapore 2026 Stage 3 | !tg !winline !ЯО !ВТБ !avan"
    },
    {
     "name": "strogo",
@@ -65,7 +65,7 @@
     "platform": "twitch",
     "live": true,
     "viewers": 21289,
-    "title": "🔴MOUZ 0:0 Nemiga | PGL Major Singapore 2026 Stage 3 | !бот !скидка"
+    "title": "🔴MOUZ 1:0 Nemiga | PGL Major Singapore 2026 Stage 3 | !бот !скидка"
    },
    {
     "name": "bysl4m",
@@ -84,7 +84,7 @@
     "title": "G2 [0:0] Legacy | PGL Major Singapore 2026 Stage 3 | !розыгрыш !tg !fonbet"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL ДЕНЬ 3 Я ПРОСПАЛ\", 4050], [\"mistafaker\", true, \"NASRAL 2026. День 4. НИЧЕГО НЕ ОЧЕВИДНО !cock !насрал https://t.me/fakerstream\", 3150], [\"stray228\", false, \"Полное погружение в ВайсСити !tg !bb !wow !воппер\", 0], [\"blackrabbit342\", false, \"И вновь продолжается гринд... !bb\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 19 | !tg !donate !winline !ggse\", 675], [\"dmitry_lixxx\", true, \"[MAJOR] MOUZ [0:0] NEMIGA | BO3 | PGL Major Singapore 2026 Stage 3 | !tg !winline !ЯО !ВТБ !avan\", 1775], [\"strogo\", true, \"🔴MOUZ 0:0 Nemiga | PGL Major Singapore 2026 Stage 3 | !бот !скидка\", 21300], [\"bysl4m\", true, \"MOUZ [0:0] Nemiga | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 3 | @FANAT_ROCKA @xryst_t\", 7425], [\"keliencs\", true, \"G2 [0:0] Legacy | PGL Major Singapore 2026 Stage 3 | !розыгрыш !tg !fonbet\", 775]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL ДЕНЬ 3 Я ПРОСПАЛ\", 4050], [\"mistafaker\", true, \"NASRAL 2026. День 4. НИЧЕГО НЕ ОЧЕВИДНО !cock !насрал https://t.me/fakerstream\", 3150], [\"stray228\", false, \"Полное погружение в ВайсСити !tg !bb !wow !воппер\", 0], [\"blackrabbit342\", false, \"И вновь продолжается гринд... !bb\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 19 | !tg !donate !winline !ggse\", 675], [\"dmitry_lixxx\", true, \"[MAJOR] MOUZ [1:0] NEMIGA | BO3 | PGL Major Singapore 2026 Stage 3 | !tg !winline !ЯО !ВТБ !avan\", 1775], [\"strogo\", true, \"🔴MOUZ 1:0 Nemiga | PGL Major Singapore 2026 Stage 3 | !бот !скидка\", 21300], [\"bysl4m\", true, \"MOUZ [0:0] Nemiga | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 3 | @FANAT_ROCKA @xryst_t\", 7425], [\"keliencs\", true, \"G2 [0:0] Legacy | PGL Major Singapore 2026 Stage 3 | !розыгрыш !tg !fonbet\", 775]]"
  },
  "clips": [
   {
