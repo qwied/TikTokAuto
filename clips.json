@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T08:28:17Z",
+ "updated": "2026-12-05T08:28:49Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -28,14 +28,6 @@
     "title": "NAVI [0:0] BB Team | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 4 | @bySL4M @WorldEdit"
    },
    {
-    "name": "cs2_paragon_ru",
-    "display": "twitch.tv/cs2_paragon_ru",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 6168,
-    "title": "[RU] REDZONE | Natus Vincere [0:0] BB TEAM | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @little_cs & @Roma_roo"
-   },
-   {
     "name": "skywhywalker",
     "display": "twitch.tv/skywhywalker",
     "platform": "twitch",
@@ -44,7 +36,7 @@
     "title": "🏆 NaVi [0:0] BETBOOM | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴NAVI 0:0 BB | PGL Major Singapore 2026 Stage 3 | @m3wsu | !бот !скидка\", 32200], [\"bysl4m\", true, \"NAVI [0:0] BB Team | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 4 | @bySL4M @WorldEdit\", 12375], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Natus Vincere [0:0] BB TEAM | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @little_cs & @Roma_roo\", 6175], [\"skywhywalker\", true, \"🏆 NaVi [0:0] BETBOOM | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 7450]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴NAVI 0:0 BB | PGL Major Singapore 2026 Stage 3 | @m3wsu | !бот !скидка\", 32200], [\"bysl4m\", true, \"NAVI [0:0] BB Team | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 4 | @bySL4M @WorldEdit\", 12375], [\"skywhywalker\", true, \"🏆 NaVi [0:0] BETBOOM | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 7450]]"
  },
  "clips": [
   {
