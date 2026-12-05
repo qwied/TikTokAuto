@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:57:08Z",
+ "updated": "2026-12-05T17:57:17Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -28,52 +28,12 @@
     "title": "PARIVISION [0:0] 1W Team | DreamLeague S30: Group Stage | BO3 | @Maelstorm & @grayne"
    },
    {
-    "name": "kiryuhaa",
-    "display": "twitch.tv/kiryuhaa",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 4882,
-    "title": "!drops ВЫБИВАЕМ ЖЕТОН И СКИНЫ В ЧАСЫ СИЛЫ, ПОТОМ ИВЕНТ !розыгрыш !tg !ds !tt"
-   },
-   {
     "name": "recrent",
     "display": "twitch.tv/recrent",
     "platform": "twitch",
     "live": true,
     "viewers": 11631,
     "title": "[DROPS] ВЫБИВАЕМ ЖЕТОН + В 22:00 ИВЕНТ ПЕРЕД НОВОЙ ГЛАВОЙ | !pari !ggsel !tg !мерч"
-   },
-   {
-    "name": "formixyouknow",
-    "display": "twitch.tv/formixyouknow",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 3546,
-    "title": "НАРОДНЫЙ СТРИМЕР ГОДА💀w/ @sasavot @альфредо @вера !кэшбек"
-   },
-   {
-    "name": "morphe_ya",
-    "display": "twitch.tv/morphe_ya",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "mistafaker",
-    "display": "twitch.tv/mistafaker",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 5734,
-    "title": "NASRAL 2026. День 6. ЗАМЕС ВЫХОДНОГО ДНЯ !cock !насрал https://t.me/fakerstream"
-   },
-   {
-    "name": "melharucos",
-    "display": "twitch.tv/melharucos",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 4884,
-    "title": "Какой-то день Насрала"
    },
    {
     "name": "leva2k",
@@ -92,23 +52,47 @@
     "title": "СМОТРИМ/ИГРАЕМ"
    },
    {
+    "name": "kiryuhaa",
+    "display": "twitch.tv/kiryuhaa",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 4882,
+    "title": "!drops ВЫБИВАЕМ ЖЕТОН И СКИНЫ В ЧАСЫ СИЛЫ, ПОТОМ ИВЕНТ !розыгрыш !tg !ds !tt"
+   },
+   {
+    "name": "morphe_ya",
+    "display": "twitch.tv/morphe_ya",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": "тю уже декабрь | !tg !winline !мышки"
+   },
+   {
+    "name": "mistafaker",
+    "display": "twitch.tv/mistafaker",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 5734,
+    "title": "NASRAL 2026. День 6. ЗАМЕС ВЫХОДНОГО ДНЯ !cock !насрал https://t.me/fakerstream"
+   },
+   {
+    "name": "melharucos",
+    "display": "twitch.tv/melharucos",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 4884,
+    "title": "Какой-то день Насрала"
+   },
+   {
     "name": "mafanyaking",
     "display": "twitch.tv/mafanyaking",
     "platform": "twitch",
     "live": true,
     "viewers": 6086,
     "title": "ку / !тг !донат !предложка"
-   },
-   {
-    "name": "zxcursed",
-    "display": "twitch.tv/zxcursed",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 5545,
-    "title": "аккуратно превосходим других"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"1w Team [0:0] PARIVISION | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @icebergdoto !tg !win !ggsel\", 15200], [\"dota2_paragon_ru\", true, \"PARIVISION [0:0] 1W Team | DreamLeague S30: Group Stage | BO3 | @Maelstorm & @grayne\", 8875], [\"kiryuhaa\", true, \"!drops ВЫБИВАЕМ ЖЕТОН И СКИНЫ В ЧАСЫ СИЛЫ, ПОТОМ ИВЕНТ !розыгрыш !tg !ds !tt\", 4875], [\"recrent\", true, \"[DROPS] ВЫБИВАЕМ ЖЕТОН + В 22:00 ИВЕНТ ПЕРЕД НОВОЙ ГЛАВОЙ | !pari !ggsel !tg !мерч\", 11625], [\"formixyouknow\", true, \"НАРОДНЫЙ СТРИМЕР ГОДА💀w/ @sasavot @альфредо @вера !кэшбек\", 3550], [\"morphe_ya\", false, \"\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 6. ЗАМЕС ВЫХОДНОГО ДНЯ !cock !насрал https://t.me/fakerstream\", 5725], [\"melharucos\", true, \"Какой-то день Насрала\", 4875], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 20 @bondarenk01 | !tg !donate !winline !ggsel\", 4450], [\"sasavot\", true, \"СМОТРИМ/ИГРАЕМ\", 16000], [\"mafanyaking\", true, \"ку / !тг !донат !предложка\", 6075], [\"zxcursed\", true, \"аккуратно превосходим других\", 5550]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"1w Team [0:0] PARIVISION | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @icebergdoto !tg !win !ggsel\", 15200], [\"dota2_paragon_ru\", true, \"PARIVISION [0:0] 1W Team | DreamLeague S30: Group Stage | BO3 | @Maelstorm & @grayne\", 8875], [\"recrent\", true, \"[DROPS] ВЫБИВАЕМ ЖЕТОН + В 22:00 ИВЕНТ ПЕРЕД НОВОЙ ГЛАВОЙ | !pari !ggsel !tg !мерч\", 11625], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 20 @bondarenk01 | !tg !donate !winline !ggsel\", 4450], [\"sasavot\", true, \"СМОТРИМ/ИГРАЕМ\", 16000], [\"kiryuhaa\", true, \"!drops ВЫБИВАЕМ ЖЕТОН И СКИНЫ В ЧАСЫ СИЛЫ, ПОТОМ ИВЕНТ !розыгрыш !tg !ds !tt\", 4875], [\"morphe_ya\", false, \"тю уже декабрь | !tg !winline !мышки\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 6. ЗАМЕС ВЫХОДНОГО ДНЯ !cock !насрал https://t.me/fakerstream\", 5725], [\"melharucos\", true, \"Какой-то день Насрала\", 4875], [\"mafanyaking\", true, \"ку / !тг !донат !предложка\", 6075]]"
  },
  "clips": [
   {
