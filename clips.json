@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:20:51Z",
+ "updated": "2026-12-05T21:28:29Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,9 +15,9 @@
     "name": "ramzes",
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
-    "live": true,
-    "viewers": 19992,
-    "title": "1w Team [1:1] PARIVISION | DreamLeague S30: Group Stage | bo3 | \\w @afoninje @vtunedota @gpkdota21 !tg !win !ggsel"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "sasavot",
@@ -25,14 +25,14 @@
     "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "СМОТРИМ/ИГРАЕМ"
+    "title": ""
    },
    {
     "name": "recrent",
     "display": "twitch.tv/recrent",
     "platform": "twitch",
     "live": true,
-    "viewers": 9666,
+    "viewers": 9195,
     "title": "[1440p] ТУРНИР НА 3.000.000 ПО WARZONE | !pari !ggsel !tg !мерч"
    },
    {
@@ -40,7 +40,7 @@
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
     "live": true,
-    "viewers": 7431,
+    "viewers": 7788,
     "title": "NASRAL SKYRIM ЧЕРЕЗ ВЕДРО"
    },
    {
@@ -48,27 +48,35 @@
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
     "live": true,
-    "viewers": 5936,
+    "viewers": 5619,
     "title": "NASRAL 2026. День 6. ЗАМЕС ВЫХОДНОГО ДНЯ !cock !насрал https://t.me/fakerstream"
    },
    {
     "name": "zxcursed",
     "display": "twitch.tv/zxcursed",
     "platform": "twitch",
-    "live": true,
-    "viewers": 5684,
-    "title": "аккуратно превосходим других/ w @akumaqqe @uniquee @avice @mary_day"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "deko",
     "display": "twitch.tv/deko",
     "platform": "twitch",
     "live": true,
-    "viewers": 4434,
+    "viewers": 4223,
     "title": "prem w/ @lavieoubourse | !bb"
+   },
+   {
+    "name": "dota2_paragon_ru",
+    "display": "twitch.tv/dota2_paragon_ru",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 11029,
+    "title": "PARIVISION [1:2] 1W Team | DreamLeague S30: Group Stage | BO3 | @Maelstorm & @grayne"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"1w Team [1:1] PARIVISION | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @vtunedota @gpkdota21 !tg !win !ggsel\", 20000], [\"sasavot\", false, \"СМОТРИМ/ИГРАЕМ\", 0], [\"recrent\", true, \"[1440p] ТУРНИР НА 3.000.000 ПО WARZONE | !pari !ggsel !tg !мерч\", 9675], [\"dawgonosik\", true, \"NASRAL SKYRIM ЧЕРЕЗ ВЕДРО\", 7425], [\"mistafaker\", true, \"NASRAL 2026. День 6. ЗАМЕС ВЫХОДНОГО ДНЯ !cock !насрал https://t.me/fakerstream\", 5925], [\"zxcursed\", true, \"аккуратно превосходим других/ w @akumaqqe @uniquee @avice @mary_day\", 5675], [\"deko\", true, \"prem w/ @lavieoubourse | !bb\", 4425]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"sasavot\", false, \"\", 0], [\"recrent\", true, \"[1440p] ТУРНИР НА 3.000.000 ПО WARZONE | !pari !ggsel !tg !мерч\", 9200], [\"dawgonosik\", true, \"NASRAL SKYRIM ЧЕРЕЗ ВЕДРО\", 7800], [\"mistafaker\", true, \"NASRAL 2026. День 6. ЗАМЕС ВЫХОДНОГО ДНЯ !cock !насрал https://t.me/fakerstream\", 5625], [\"zxcursed\", false, \"\", 0], [\"deko\", true, \"prem w/ @lavieoubourse | !bb\", 4225], [\"dota2_paragon_ru\", true, \"PARIVISION [1:2] 1W Team | DreamLeague S30: Group Stage | BO3 | @Maelstorm & @grayne\", 11025]]"
  },
  "clips": [
   {
