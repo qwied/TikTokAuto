@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T06:15:05Z",
+ "updated": "2026-12-05T06:17:43Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -18,9 +18,25 @@
     "live": false,
     "viewers": 0,
     "title": "NASRAL МНЕ ХОЛОДНО"
+   },
+   {
+    "name": "strogo",
+    "display": "twitch.tv/strogo",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "bysl4m",
+    "display": "twitch.tv/bysl4m",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dawgonosik\", false, \"NASRAL МНЕ ХОЛОДНО\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dawgonosik\", false, \"NASRAL МНЕ ХОЛОДНО\", 0], [\"strogo\", false, \"\", 0], [\"bysl4m\", false, \"\", 0]]"
  },
  "clips": [
   {
