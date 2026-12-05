@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T12:24:11Z",
+ "updated": "2026-12-05T12:24:45Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -36,20 +36,28 @@
     "title": "🏆 Spirit [0:0] G2 | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet"
    },
    {
-    "name": "anarabdullaev",
-    "display": "twitch.tv/anarabdullaev",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 15449,
-    "title": "Гонконг Диснейленд - /w @kerimch1k @kasanofff Огр Эксити Вика , ласт стрим в Китае 🙂 Салют в 21:30"
-   },
-   {
     "name": "cs2_paragon_ru",
     "display": "twitch.tv/cs2_paragon_ru",
     "platform": "twitch",
     "live": true,
     "viewers": 12965,
     "title": "[RU] REDZONE | Team Spirit [0:0] G2 Esports | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @siberiancaster & @Roma_roo"
+   },
+   {
+    "name": "melharucos",
+    "display": "twitch.tv/melharucos",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 4267,
+    "title": "Какой-то день Насрала"
+   },
+   {
+    "name": "anarabdullaev",
+    "display": "twitch.tv/anarabdullaev",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 15449,
+    "title": "Гонконг Диснейленд - /w @kerimch1k @kasanofff Огр Эксити Вика , ласт стрим в Китае 🙂 Салют в 21:30"
    },
    {
     "name": "ramzes",
@@ -60,6 +68,14 @@
     "title": "OG [1:0] Aurora Gaming | DreamLeague S30: Group Stage | bo3 | \\w  @afoninje !tg !win !ggsel"
    },
    {
+    "name": "gaechkatm",
+    "display": "twitch.tv/gaechkatm",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 7491,
+    "title": "[БУБАКАСТ] G2 [0:0] SPIRIT | PGL Major Singapore 2026 Stage 3 | ЗАШЛО СТАВОК: 12 👉 !тг !гаечкабет !сериал"
+   },
+   {
     "name": "dmitry_lixxx",
     "display": "twitch.tv/dmitry_lixxx",
     "platform": "twitch",
@@ -68,7 +84,7 @@
     "title": "[MAJOR] Aurora [1:0] Falcons | BO3 | PGL Major Singapore 2026 Stage 3 /w @overdrivezzz | !tg !winline !ЯО !ВТБ !avan"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴FALCONS 0:1 AURORA | PGL Major Singapore 2026 Stage 3 | @m3wsu | !бот !скидка\", 59375], [\"bysl4m\", true, \"G2 [0:0] Spirit | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 4 | @bySL4M @WorldEdit\", 33125], [\"skywhywalker\", true, \"🏆 Spirit [0:0] G2 | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 4825], [\"anarabdullaev\", true, \"Гонконг Диснейленд - /w @kerimch1k @kasanofff Огр Эксити Вика , ласт стрим в Китае 🙂 Салют в 21:30\", 15450], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Team Spirit [0:0] G2 Esports | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @siberiancaster & @Roma_roo\", 12975], [\"ramzes\", true, \"OG [1:0] Aurora Gaming | DreamLeague S30: Group Stage | bo3 | \\\\w  @afoninje !tg !win !ggsel\", 8075], [\"dmitry_lixxx\", true, \"[MAJOR] Aurora [1:0] Falcons | BO3 | PGL Major Singapore 2026 Stage 3 /w @overdrivezzz | !tg !winline !ЯО !ВТБ !avan\", 5475]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴FALCONS 0:1 AURORA | PGL Major Singapore 2026 Stage 3 | @m3wsu | !бот !скидка\", 59375], [\"bysl4m\", true, \"G2 [0:0] Spirit | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 4 | @bySL4M @WorldEdit\", 33125], [\"skywhywalker\", true, \"🏆 Spirit [0:0] G2 | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 4825], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Team Spirit [0:0] G2 Esports | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @siberiancaster & @Roma_roo\", 12975], [\"melharucos\", true, \"Какой-то день Насрала\", 4275], [\"anarabdullaev\", true, \"Гонконг Диснейленд - /w @kerimch1k @kasanofff Огр Эксити Вика , ласт стрим в Китае 🙂 Салют в 21:30\", 15450], [\"ramzes\", true, \"OG [1:0] Aurora Gaming | DreamLeague S30: Group Stage | bo3 | \\\\w  @afoninje !tg !win !ggsel\", 8075], [\"gaechkatm\", true, \"[БУБАКАСТ] G2 [0:0] SPIRIT | PGL Major Singapore 2026 Stage 3 | ЗАШЛО СТАВОК: 12 👉 !тг !гаечкабет !сериал\", 7500], [\"dmitry_lixxx\", true, \"[MAJOR] Aurora [1:0] Falcons | BO3 | PGL Major Singapore 2026 Stage 3 /w @overdrivezzz | !tg !winline !ЯО !ВТБ !avan\", 5475]]"
  },
  "clips": [
   {
