@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T19:41:25Z",
+ "updated": "2026-12-05T19:41:53Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -12,14 +12,6 @@
     "title": ""
    },
    {
-    "name": "ramzes",
-    "display": "twitch.tv/ramzes",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 21538,
-    "title": "1w Team [1:0] PARIVISION | DreamLeague S30: Group Stage | bo3 | \\w @afoninje @vtunedota @gpkdota21 !tg !win !ggsel"
-   },
-   {
     "name": "sasavot",
     "display": "twitch.tv/sasavot",
     "platform": "twitch",
@@ -28,12 +20,12 @@
     "title": "СМОТРИМ/ИГРАЕМ"
    },
    {
-    "name": "dota2_paragon_ru",
-    "display": "twitch.tv/dota2_paragon_ru",
+    "name": "ramzes",
+    "display": "twitch.tv/ramzes",
     "platform": "twitch",
     "live": true,
-    "viewers": 13742,
-    "title": "PARIVISION [0:1] 1W Team | DreamLeague S30: Group Stage | BO3 | @Maelstorm & @grayne"
+    "viewers": 21538,
+    "title": "1w Team [1:0] PARIVISION | DreamLeague S30: Group Stage | bo3 | \\w @afoninje @vtunedota @gpkdota21 !tg !win !ggsel"
    },
    {
     "name": "recrent",
@@ -42,14 +34,6 @@
     "live": true,
     "viewers": 8799,
     "title": "[DROPS] КОНЦЕРТ DRAKE. ИВЕНТ ПЕРЕД НОВОЙ ГЛАВОЙ | !pari !ggsel !tg !мерч"
-   },
-   {
-    "name": "dawgonosik",
-    "display": "twitch.tv/dawgonosik",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 6924,
-    "title": "NASRAL SKYRIM ЧЕРЕЗ ВЕДРО"
    },
    {
     "name": "mafanyaking",
@@ -68,23 +52,31 @@
     "title": "NASRAL 2026. День 6. ЗАМЕС ВЫХОДНОГО ДНЯ !cock !насрал https://t.me/fakerstream"
    },
    {
-    "name": "deko",
-    "display": "twitch.tv/deko",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 5088,
-    "title": "prem w/ @lavieoubourse | !bb"
-   },
-   {
     "name": "zxcursed",
     "display": "twitch.tv/zxcursed",
     "platform": "twitch",
     "live": true,
     "viewers": 5480,
     "title": "аккуратно превосходим других/ w @akumaqqe @uniquee @avice @mary_day"
+   },
+   {
+    "name": "dawgonosik",
+    "display": "twitch.tv/dawgonosik",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 6924,
+    "title": "NASRAL SKYRIM ЧЕРЕЗ ВЕДРО"
+   },
+   {
+    "name": "deko",
+    "display": "twitch.tv/deko",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 5088,
+    "title": "prem w/ @lavieoubourse | !bb"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"1w Team [1:0] PARIVISION | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @vtunedota @gpkdota21 !tg !win !ggsel\", 21550], [\"sasavot\", true, \"СМОТРИМ/ИГРАЕМ\", 16600], [\"dota2_paragon_ru\", true, \"PARIVISION [0:1] 1W Team | DreamLeague S30: Group Stage | BO3 | @Maelstorm & @grayne\", 13750], [\"recrent\", true, \"[DROPS] КОНЦЕРТ DRAKE. ИВЕНТ ПЕРЕД НОВОЙ ГЛАВОЙ | !pari !ggsel !tg !мерч\", 8800], [\"dawgonosik\", true, \"NASRAL SKYRIM ЧЕРЕЗ ВЕДРО\", 6925], [\"mafanyaking\", true, \"обзор на фильм \\\"Сатанинское танго\\\", начало в 22:39 / !тг !донат !предложка\", 4800], [\"mistafaker\", true, \"NASRAL 2026. День 6. ЗАМЕС ВЫХОДНОГО ДНЯ !cock !насрал https://t.me/fakerstream\", 5775], [\"deko\", true, \"prem w/ @lavieoubourse | !bb\", 5100], [\"zxcursed\", true, \"аккуратно превосходим других/ w @akumaqqe @uniquee @avice @mary_day\", 5475]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"sasavot\", true, \"СМОТРИМ/ИГРАЕМ\", 16600], [\"ramzes\", true, \"1w Team [1:0] PARIVISION | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @vtunedota @gpkdota21 !tg !win !ggsel\", 21550], [\"recrent\", true, \"[DROPS] КОНЦЕРТ DRAKE. ИВЕНТ ПЕРЕД НОВОЙ ГЛАВОЙ | !pari !ggsel !tg !мерч\", 8800], [\"mafanyaking\", true, \"обзор на фильм \\\"Сатанинское танго\\\", начало в 22:39 / !тг !донат !предложка\", 4800], [\"mistafaker\", true, \"NASRAL 2026. День 6. ЗАМЕС ВЫХОДНОГО ДНЯ !cock !насрал https://t.me/fakerstream\", 5775], [\"zxcursed\", true, \"аккуратно превосходим других/ w @akumaqqe @uniquee @avice @mary_day\", 5475], [\"dawgonosik\", true, \"NASRAL SKYRIM ЧЕРЕЗ ВЕДРО\", 6925], [\"deko\", true, \"prem w/ @lavieoubourse | !bb\", 5100]]"
  },
  "clips": []
 }
