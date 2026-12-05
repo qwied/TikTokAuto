@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:58:44Z",
+ "updated": "2026-12-05T17:58:59Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,60 +15,60 @@
     "name": "sasavot",
     "display": "twitch.tv/sasavot",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 15994,
+    "title": "СМОТРИМ/ИГРАЕМ"
    },
    {
     "name": "ramzes",
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 14229,
+    "title": "1w Team [0:0] PARIVISION | DreamLeague S30: Group Stage | bo3 | \\w @afoninje @icebergdoto !tg !win !ggsel"
    },
    {
     "name": "recrent",
     "display": "twitch.tv/recrent",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 11631,
+    "title": "[DROPS] ВЫБИВАЕМ ЖЕТОН + В 22:00 ИВЕНТ ПЕРЕД НОВОЙ ГЛАВОЙ | !pari !ggsel !tg !мерч"
    },
    {
     "name": "mafanyaking",
     "display": "twitch.tv/mafanyaking",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 6086,
+    "title": "ку / !тг !донат !предложка"
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5734,
+    "title": "NASRAL 2026. День 6. ЗАМЕС ВЫХОДНОГО ДНЯ !cock !насрал https://t.me/fakerstream"
    },
    {
     "name": "zxcursed",
     "display": "twitch.tv/zxcursed",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5118,
+    "title": "аккуратно превосходим других/ w @akumaqqe @uniquee @avice @mary_day"
    },
    {
     "name": "dawgonosik",
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5034,
+    "title": "NASRAL SKYRIM ЧЕРЕЗ ВЕДРО"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"sasavot\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"recrent\", false, \"\", 0], [\"mafanyaking\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"zxcursed\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"sasavot\", true, \"СМОТРИМ/ИГРАЕМ\", 16000], [\"ramzes\", true, \"1w Team [0:0] PARIVISION | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @icebergdoto !tg !win !ggsel\", 14225], [\"recrent\", true, \"[DROPS] ВЫБИВАЕМ ЖЕТОН + В 22:00 ИВЕНТ ПЕРЕД НОВОЙ ГЛАВОЙ | !pari !ggsel !tg !мерч\", 11625], [\"mafanyaking\", true, \"ку / !тг !донат !предложка\", 6075], [\"mistafaker\", true, \"NASRAL 2026. День 6. ЗАМЕС ВЫХОДНОГО ДНЯ !cock !насрал https://t.me/fakerstream\", 5725], [\"zxcursed\", true, \"аккуратно превосходим других/ w @akumaqqe @uniquee @avice @mary_day\", 5125], [\"dawgonosik\", true, \"NASRAL SKYRIM ЧЕРЕЗ ВЕДРО\", 5025]]"
  },
  "clips": [
   {
