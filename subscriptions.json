@@ -4,12 +4,13 @@
   "https://www.twitch.tv/honeymad"
  ],
  "auto_channels": [
-  "https://www.twitch.tv/sasavot",
   "https://www.twitch.tv/ramzes",
+  "https://www.twitch.tv/sasavot",
   "https://www.twitch.tv/recrent",
   "https://www.twitch.tv/dawgonosik",
   "https://www.twitch.tv/mistafaker",
-  "https://www.twitch.tv/zxcursed"
+  "https://www.twitch.tv/zxcursed",
+  "https://www.twitch.tv/deko"
  ],
- "auto_updated": "2026-12-05T19:34:10Z"
+ "auto_updated": "2026-12-05T19:41:37Z"
 }
