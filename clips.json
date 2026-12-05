@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T15:11:06Z",
+ "updated": "2026-12-05T15:12:25Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -12,20 +12,20 @@
     "title": ""
    },
    {
-    "name": "strogo",
-    "display": "twitch.tv/strogo",
+    "name": "ramzes",
+    "display": "twitch.tv/ramzes",
     "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "🔴FALCONS 1:1 AURORA | PGL Major Singapore 2026 Stage 3 | @m3wsu | !бот !скидка"
+    "title": ""
    },
    {
-    "name": "bysl4m",
-    "display": "twitch.tv/bysl4m",
+    "name": "dota2_paragon_ru",
+    "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "Aurora [1:1] Falcons | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 4 | @bySL4M @WorldEdit"
+    "title": ""
    },
    {
     "name": "skywhywalker",
@@ -33,58 +33,50 @@
     "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "🏆 Falcons [1:2] Aurora | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet"
-   },
-   {
-    "name": "ramzes",
-    "display": "twitch.tv/ramzes",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 19295,
-    "title": "Team Spirit [0:0] LGD Gaming | DreamLeague S30: Group Stage | bo3 | \\w  @afoninje !tg !win !ggsel"
-   },
-   {
-    "name": "cs2_paragon_ru",
-    "display": "twitch.tv/cs2_paragon_ru",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": "[RU] REDZONE | Aurora Gaming [2:1] Team Falcons | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @siberiancaster & @Roma_roo"
-   },
-   {
-    "name": "mistafaker",
-    "display": "twitch.tv/mistafaker",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 6520,
-    "title": "NASRAL 2026. День 6. ЗАМЕС ВЫХОДНОГО ДНЯ !cock !насрал https://t.me/fakerstream"
+    "title": ""
    },
    {
     "name": "kiryuhaa",
     "display": "twitch.tv/kiryuhaa",
     "platform": "twitch",
-    "live": true,
-    "viewers": 10615,
-    "title": "!drops ЖДЁМ !ЧАСЫ СИЛЫ И ИВЕНТ, ВСЁ ЕЩЁ ПЫТАЮСЬ ВЫБИТЬ ЖЕТОН... !розыгрыш !tg !ds !tt"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
-    "name": "dota2_paragon_ru",
-    "display": "twitch.tv/dota2_paragon_ru",
+    "name": "mistafaker",
+    "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": true,
-    "viewers": 16804,
-    "title": "Team Spirit [0:0] LGD Gaming | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @ArsZeeqq"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "morphe_ya",
     "display": "twitch.tv/morphe_ya",
     "platform": "twitch",
-    "live": true,
-    "viewers": 5607,
-    "title": "тю декабрь уже  | !tg !winline !мышки"
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "recrent",
+    "display": "twitch.tv/recrent",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "melharucos",
+    "display": "twitch.tv/melharucos",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", false, \"🔴FALCONS 1:1 AURORA | PGL Major Singapore 2026 Stage 3 | @m3wsu | !бот !скидка\", 0], [\"bysl4m\", false, \"Aurora [1:1] Falcons | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 4 | @bySL4M @WorldEdit\", 0], [\"skywhywalker\", false, \"🏆 Falcons [1:2] Aurora | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 0], [\"ramzes\", true, \"Team Spirit [0:0] LGD Gaming | DreamLeague S30: Group Stage | bo3 | \\\\w  @afoninje !tg !win !ggsel\", 19300], [\"cs2_paragon_ru\", false, \"[RU] REDZONE | Aurora Gaming [2:1] Team Falcons | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @siberiancaster & @Roma_roo\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 6. ЗАМЕС ВЫХОДНОГО ДНЯ !cock !насрал https://t.me/fakerstream\", 6525], [\"kiryuhaa\", true, \"!drops ЖДЁМ !ЧАСЫ СИЛЫ И ИВЕНТ, ВСЁ ЕЩЁ ПЫТАЮСЬ ВЫБИТЬ ЖЕТОН... !розыгрыш !tg !ds !tt\", 10625], [\"dota2_paragon_ru\", true, \"Team Spirit [0:0] LGD Gaming | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @ArsZeeqq\", 16800], [\"morphe_ya\", true, \"тю декабрь уже  | !tg !winline !мышки\", 5600]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0], [\"skywhywalker\", false, \"\", 0], [\"kiryuhaa\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"morphe_ya\", false, \"\", 0], [\"recrent\", false, \"\", 0], [\"melharucos\", false, \"\", 0]]"
  },
  "clips": [
   {
