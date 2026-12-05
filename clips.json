@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T03:28:12Z",
+ "updated": "2026-12-05T03:34:12Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -16,11 +16,11 @@
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
     "live": true,
-    "viewers": 4980,
+    "viewers": 5031,
     "title": "NASRAL МНЕ ХОЛОДНО"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL МНЕ ХОЛОДНО\", 4975]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL МНЕ ХОЛОДНО\", 5025]]"
  },
  "clips": [
   {
