@@ -1,35 +1,11 @@
 {
- "updated": "2026-12-05T15:56:05Z",
+ "updated": "2026-12-05T15:56:10Z",
  "meta": {
   "mode": "github",
   "channels": [
    {
     "name": "honeymad",
     "display": "twitch.tv/honeymad",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "strogo",
-    "display": "twitch.tv/strogo",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "bysl4m",
-    "display": "twitch.tv/bysl4m",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "skywhywalker",
-    "display": "twitch.tv/skywhywalker",
     "platform": "twitch",
     "live": false,
     "viewers": 0,
@@ -44,28 +20,20 @@
     "title": "Team Spirit [0:0] LGD Gaming | DreamLeague S30: Group Stage | bo3 | \\w @afoninje @icebergdoto !tg !win !ggsel"
    },
    {
-    "name": "cs2_paragon_ru",
-    "display": "twitch.tv/cs2_paragon_ru",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "mistafaker",
-    "display": "twitch.tv/mistafaker",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 6049,
-    "title": "NASRAL 2026. День 6. ЗАМЕС ВЫХОДНОГО ДНЯ !cock !насрал https://t.me/fakerstream"
-   },
-   {
     "name": "dota2_paragon_ru",
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
     "live": true,
     "viewers": 19068,
     "title": "Team Spirit [0:0] LGD Gaming | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @ArsZeeqq"
+   },
+   {
+    "name": "skywhywalker",
+    "display": "twitch.tv/skywhywalker",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "kiryuhaa",
@@ -76,20 +44,12 @@
     "title": "!drops ЖДЁМ !ЧАСЫ СИЛЫ И ИВЕНТ, ВСЁ ЕЩЁ ПЫТАЮСЬ ВЫБИТЬ ЖЕТОН... !розыгрыш !tg !ds !tt"
    },
    {
-    "name": "recrent",
-    "display": "twitch.tv/recrent",
+    "name": "mistafaker",
+    "display": "twitch.tv/mistafaker",
     "platform": "twitch",
     "live": true,
-    "viewers": 10904,
-    "title": "[DROPS] ВЫБИВАЕМ ЖЕТОН + В 22:00 ИВЕНТ ПЕРЕД НОВОЙ ГЛАВОЙ | !pari !ggsel !tg !мерч"
-   },
-   {
-    "name": "formixyouknow",
-    "display": "twitch.tv/formixyouknow",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 9595,
-    "title": "НАРОДНЫЙ СТРИМЕР ГОДА💀 !кэшбек"
+    "viewers": 6049,
+    "title": "NASRAL 2026. День 6. ЗАМЕС ВЫХОДНОГО ДНЯ !cock !насрал https://t.me/fakerstream"
    },
    {
     "name": "morphe_ya",
@@ -100,12 +60,28 @@
     "title": "смотрим РЕЗИК начало 18:54 | !tg !winline !мышки"
    },
    {
+    "name": "recrent",
+    "display": "twitch.tv/recrent",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 10292,
+    "title": "[DROPS] ВЫБИВАЕМ ЖЕТОН + В 22:00 ИВЕНТ ПЕРЕД НОВОЙ ГЛАВОЙ | !pari !ggsel !tg !мерч"
+   },
+   {
     "name": "melharucos",
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
     "live": true,
     "viewers": 6072,
     "title": "Какой-то день Насрала"
+   },
+   {
+    "name": "formixyouknow",
+    "display": "twitch.tv/formixyouknow",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 9595,
+    "title": "НАРОДНЫЙ СТРИМЕР ГОДА💀 !кэшбек"
    },
    {
     "name": "leva2k",
@@ -116,7 +92,7 @@
     "title": "МУЖСКАЯ ТРЕНЯ @bondarenk01 | ИЗОЛ Д20 | !tg !donate !winline !ggsel"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", false, \"\", 0], [\"bysl4m\", false, \"\", 0], [\"skywhywalker\", false, \"\", 0], [\"ramzes\", true, \"Team Spirit [0:0] LGD Gaming | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @icebergdoto !tg !win !ggsel\", 27500], [\"cs2_paragon_ru\", false, \"\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 6. ЗАМЕС ВЫХОДНОГО ДНЯ !cock !насрал https://t.me/fakerstream\", 6050], [\"dota2_paragon_ru\", true, \"Team Spirit [0:0] LGD Gaming | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @ArsZeeqq\", 19075], [\"kiryuhaa\", true, \"!drops ЖДЁМ !ЧАСЫ СИЛЫ И ИВЕНТ, ВСЁ ЕЩЁ ПЫТАЮСЬ ВЫБИТЬ ЖЕТОН... !розыгрыш !tg !ds !tt\", 11200], [\"recrent\", true, \"[DROPS] ВЫБИВАЕМ ЖЕТОН + В 22:00 ИВЕНТ ПЕРЕД НОВОЙ ГЛАВОЙ | !pari !ggsel !tg !мерч\", 10900], [\"formixyouknow\", true, \"НАРОДНЫЙ СТРИМЕР ГОДА💀 !кэшбек\", 9600], [\"morphe_ya\", true, \"смотрим РЕЗИК начало 18:54 | !tg !winline !мышки\", 6100], [\"melharucos\", true, \"Какой-то день Насрала\", 6075], [\"leva2k\", true, \"МУЖСКАЯ ТРЕНЯ @bondarenk01 | ИЗОЛ Д20 | !tg !donate !winline !ggsel\", 5400]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Spirit [0:0] LGD Gaming | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @icebergdoto !tg !win !ggsel\", 27500], [\"dota2_paragon_ru\", true, \"Team Spirit [0:0] LGD Gaming | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @ArsZeeqq\", 19075], [\"skywhywalker\", false, \"\", 0], [\"kiryuhaa\", true, \"!drops ЖДЁМ !ЧАСЫ СИЛЫ И ИВЕНТ, ВСЁ ЕЩЁ ПЫТАЮСЬ ВЫБИТЬ ЖЕТОН... !розыгрыш !tg !ds !tt\", 11200], [\"mistafaker\", true, \"NASRAL 2026. День 6. ЗАМЕС ВЫХОДНОГО ДНЯ !cock !насрал https://t.me/fakerstream\", 6050], [\"morphe_ya\", true, \"смотрим РЕЗИК начало 18:54 | !tg !winline !мышки\", 6100], [\"recrent\", true, \"[DROPS] ВЫБИВАЕМ ЖЕТОН + В 22:00 ИВЕНТ ПЕРЕД НОВОЙ ГЛАВОЙ | !pari !ggsel !tg !мерч\", 10300], [\"melharucos\", true, \"Какой-то день Насрала\", 6075], [\"formixyouknow\", true, \"НАРОДНЫЙ СТРИМЕР ГОДА💀 !кэшбек\", 9600], [\"leva2k\", true, \"МУЖСКАЯ ТРЕНЯ @bondarenk01 | ИЗОЛ Д20 | !tg !donate !winline !ggsel\", 5400]]"
  },
  "clips": [
   {
