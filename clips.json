@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T00:53:46Z",
+ "updated": "2026-12-05T00:53:57Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -20,14 +20,6 @@
     "title": "NASRAL МНЕ ХОЛОДНО"
    },
    {
-    "name": "stray228",
-    "display": "twitch.tv/stray228",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 4757,
-    "title": "Обучаю тащить мид на любом герое в новом патче, задавай вопросы !tg !bb !wow !воппер"
-   },
-   {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
@@ -36,7 +28,7 @@
     "title": "NASRAL 2026. День 5. ПРИБЛИЖАЕМСЯ К ЭКВАТОРУ !cock !насрал https://t.me/fakerstream"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL МНЕ ХОЛОДНО\", 6700], [\"stray228\", true, \"Обучаю тащить мид на любом герое в новом патче, задавай вопросы !tg !bb !wow !воппер\", 4750], [\"mistafaker\", true, \"NASRAL 2026. День 5. ПРИБЛИЖАЕМСЯ К ЭКВАТОРУ !cock !насрал https://t.me/fakerstream\", 5425]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL МНЕ ХОЛОДНО\", 6700], [\"mistafaker\", true, \"NASRAL 2026. День 5. ПРИБЛИЖАЕМСЯ К ЭКВАТОРУ !cock !насрал https://t.me/fakerstream\", 5425]]"
  },
  "clips": [
   {
