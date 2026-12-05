@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:36:57Z",
+ "updated": "2026-12-05T14:37:11Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -63,28 +63,28 @@
     "name": "formixyouknow",
     "display": "twitch.tv/formixyouknow",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 9226,
+    "title": "НАРОДНЫЙ СТРИМЕР ГОДА💀 !кэшбек"
    },
    {
     "name": "kiryuhaa",
     "display": "twitch.tv/kiryuhaa",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 7469,
+    "title": "!drops ЖДЁМ !ЧАСЫ СИЛЫ И ИВЕНТ, ВСЁ ЕЩЁ ПЫТАЮСЬ ВЫБИТЬ ЖЕТОН... !розыгрыш !tg !ds !tt"
    },
    {
     "name": "dmitry_lixxx",
     "display": "twitch.tv/dmitry_lixxx",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5254,
+    "title": "[MAJOR] Aurora [1:1] Falcons | BO3 | PGL Major Singapore 2026 Stage 3 /w @aunkere @overdrivezzz | !tg !winline !ЯО !ВТБ !avan"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴FALCONS 1:1 AURORA | PGL Major Singapore 2026 Stage 3 | @m3wsu | !бот !скидка\", 76975], [\"bysl4m\", true, \"Aurora [1:1] Falcons | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 4 | @bySL4M @WorldEdit\", 25775], [\"skywhywalker\", true, \"🏆 Falcons [1:1] Aurora | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 15450], [\"ramzes\", true, \"Team Yandex [0:0] Natus Vincere | DreamLeague S30: Group Stage | bo3 | \\\\w  @afoninje !tg !win !ggsel\", 8925], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Aurora Gaming [1:1] Team Falcons | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @siberiancaster & @Roma_roo\", 9800], [\"mistafaker\", true, \"NASRAL 2026. День 6. ЗАМЕС ВЫХОДНОГО ДНЯ !cock !насрал https://t.me/fakerstream\", 5750], [\"formixyouknow\", false, \"\", 0], [\"kiryuhaa\", false, \"\", 0], [\"dmitry_lixxx\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴FALCONS 1:1 AURORA | PGL Major Singapore 2026 Stage 3 | @m3wsu | !бот !скидка\", 76975], [\"bysl4m\", true, \"Aurora [1:1] Falcons | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 4 | @bySL4M @WorldEdit\", 25775], [\"skywhywalker\", true, \"🏆 Falcons [1:1] Aurora | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 15450], [\"ramzes\", true, \"Team Yandex [0:0] Natus Vincere | DreamLeague S30: Group Stage | bo3 | \\\\w  @afoninje !tg !win !ggsel\", 8925], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Aurora Gaming [1:1] Team Falcons | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @siberiancaster & @Roma_roo\", 9800], [\"mistafaker\", true, \"NASRAL 2026. День 6. ЗАМЕС ВЫХОДНОГО ДНЯ !cock !насрал https://t.me/fakerstream\", 5750], [\"formixyouknow\", true, \"НАРОДНЫЙ СТРИМЕР ГОДА💀 !кэшбек\", 9225], [\"kiryuhaa\", true, \"!drops ЖДЁМ !ЧАСЫ СИЛЫ И ИВЕНТ, ВСЁ ЕЩЁ ПЫТАЮСЬ ВЫБИТЬ ЖЕТОН... !розыгрыш !tg !ds !tt\", 7475], [\"dmitry_lixxx\", true, \"[MAJOR] Aurora [1:1] Falcons | BO3 | PGL Major Singapore 2026 Stage 3 /w @aunkere @overdrivezzz | !tg !winline !ЯО !ВТБ !avan\", 5250]]"
  },
  "clips": [
   {
