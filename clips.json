@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T07:12:07Z",
+ "updated": "2026-12-05T07:13:08Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -26,9 +26,17 @@
     "live": true,
     "viewers": 9056,
     "title": "Nemiga [0:1] Legacy | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 4 | @FANAT_ROCKA @xryst_t"
+   },
+   {
+    "name": "skywhywalker",
+    "display": "twitch.tv/skywhywalker",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴Vitality 1:0 NIP | PGL Major Singapore 2026 Stage 3 | !бот !скидка\", 22475], [\"bysl4m\", true, \"Nemiga [0:1] Legacy | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 4 | @FANAT_ROCKA @xryst_t\", 9050]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴Vitality 1:0 NIP | PGL Major Singapore 2026 Stage 3 | !бот !скидка\", 22475], [\"bysl4m\", true, \"Nemiga [0:1] Legacy | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 4 | @FANAT_ROCKA @xryst_t\", 9050], [\"skywhywalker\", false, \"\", 0]]"
  },
  "clips": [
   {
