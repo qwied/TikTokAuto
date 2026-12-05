@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:16:56Z",
+ "updated": "2026-12-05T14:17:11Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,52 +15,52 @@
     "name": "strogo",
     "display": "twitch.tv/strogo",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 70376,
+    "title": "🔴FALCONS 1:1 AURORA | PGL Major Singapore 2026 Stage 3 | @m3wsu | !бот !скидка"
    },
    {
     "name": "bysl4m",
     "display": "twitch.tv/bysl4m",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 24207,
+    "title": "Aurora [1:1] Falcons | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 4 | @bySL4M @WorldEdit"
    },
    {
     "name": "skywhywalker",
     "display": "twitch.tv/skywhywalker",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 14650,
+    "title": "🏆 Falcons [1:1] Aurora | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet"
    },
    {
     "name": "ramzes",
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 10237,
+    "title": "~ 17:30 Team Yandex [0:0] Natus Vincere | DreamLeague S30: Group Stage | bo3 | \\w  @afoninje !tg !win !ggsel"
    },
    {
     "name": "cs2_paragon_ru",
     "display": "twitch.tv/cs2_paragon_ru",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 9094,
+    "title": "[RU] REDZONE | Aurora Gaming [1:1] Team Falcons | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @siberiancaster & @Roma_roo"
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5793,
+    "title": "NASRAL 2026. День 6. ЗАМЕС ВЫХОДНОГО ДНЯ !cock !насрал https://t.me/fakerstream"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", false, \"\", 0], [\"bysl4m\", false, \"\", 0], [\"skywhywalker\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"cs2_paragon_ru\", false, \"\", 0], [\"mistafaker\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴FALCONS 1:1 AURORA | PGL Major Singapore 2026 Stage 3 | @m3wsu | !бот !скидка\", 70375], [\"bysl4m\", true, \"Aurora [1:1] Falcons | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 4 | @bySL4M @WorldEdit\", 24200], [\"skywhywalker\", true, \"🏆 Falcons [1:1] Aurora | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 14650], [\"ramzes\", true, \"~ 17:30 Team Yandex [0:0] Natus Vincere | DreamLeague S30: Group Stage | bo3 | \\\\w  @afoninje !tg !win !ggsel\", 10225], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Aurora Gaming [1:1] Team Falcons | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @siberiancaster & @Roma_roo\", 9100], [\"mistafaker\", true, \"NASRAL 2026. День 6. ЗАМЕС ВЫХОДНОГО ДНЯ !cock !насрал https://t.me/fakerstream\", 5800]]"
  },
  "clips": [
   {
