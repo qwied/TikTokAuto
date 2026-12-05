@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T16:47:53Z",
+ "updated": "2026-12-05T16:48:06Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -87,12 +87,12 @@
     "name": "sasavot",
     "display": "twitch.tv/sasavot",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 9429,
+    "title": "СМОТРИМ/ИГРАЕМ"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Spirit [0:1] LGD Gaming | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @icebergdoto !tg !win !ggsel\", 21500], [\"dota2_paragon_ru\", true, \"Team Spirit [0:1] LGD Gaming | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @ArsZeeqq\", 16650], [\"kiryuhaa\", true, \"!drops ЖДЁМ !ЧАСЫ СИЛЫ И ИВЕНТ, ВСЁ ЕЩЁ ПЫТАЮСЬ ВЫБИТЬ ЖЕТОН... !розыгрыш !tg !ds !tt\", 8150], [\"recrent\", true, \"[DROPS] ВЫБИВАЕМ ЖЕТОН + В 22:00 ИВЕНТ ПЕРЕД НОВОЙ ГЛАВОЙ | !pari !ggsel !tg !мерч\", 12000], [\"formixyouknow\", true, \"НАРОДНЫЙ СТРИМЕР ГОДА💀 !кэшбек\", 5475], [\"morphe_ya\", true, \"смотрим РЕЗИК начало 18:54 | !tg !winline !мышки\", 7225], [\"mistafaker\", true, \"NASRAL 2026. День 6. ЗАМЕС ВЫХОДНОГО ДНЯ !cock !насрал https://t.me/fakerstream\", 6050], [\"melharucos\", true, \"Какой-то день Насрала\", 5850], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 20 @bondarenk01 | !tg !donate !winline !ggsel\", 9500], [\"sasavot\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Spirit [0:1] LGD Gaming | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @icebergdoto !tg !win !ggsel\", 21500], [\"dota2_paragon_ru\", true, \"Team Spirit [0:1] LGD Gaming | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @ArsZeeqq\", 16650], [\"kiryuhaa\", true, \"!drops ЖДЁМ !ЧАСЫ СИЛЫ И ИВЕНТ, ВСЁ ЕЩЁ ПЫТАЮСЬ ВЫБИТЬ ЖЕТОН... !розыгрыш !tg !ds !tt\", 8150], [\"recrent\", true, \"[DROPS] ВЫБИВАЕМ ЖЕТОН + В 22:00 ИВЕНТ ПЕРЕД НОВОЙ ГЛАВОЙ | !pari !ggsel !tg !мерч\", 12000], [\"formixyouknow\", true, \"НАРОДНЫЙ СТРИМЕР ГОДА💀 !кэшбек\", 5475], [\"morphe_ya\", true, \"смотрим РЕЗИК начало 18:54 | !tg !winline !мышки\", 7225], [\"mistafaker\", true, \"NASRAL 2026. День 6. ЗАМЕС ВЫХОДНОГО ДНЯ !cock !насрал https://t.me/fakerstream\", 6050], [\"melharucos\", true, \"Какой-то день Насрала\", 5850], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 20 @bondarenk01 | !tg !donate !winline !ggsel\", 9500], [\"sasavot\", true, \"СМОТРИМ/ИГРАЕМ\", 9425]]"
  },
  "clips": [
   {
