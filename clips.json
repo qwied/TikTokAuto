@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:04:23Z",
+ "updated": "2026-12-05T23:04:55Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -50,9 +50,17 @@
     "live": true,
     "viewers": 4078,
     "title": "gta | !bb"
+   },
+   {
+    "name": "gpkdota21",
+    "display": "twitch.tv/gpkdota21",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"recrent\", true, \"[1440p] ТУРНИР НА 3.000.000 ПО WARZONE | !pari !ggsel !tg !мерч\", 7400], [\"dunduk\", true, \"!насрал день 6 !нога\", 3875], [\"dawgonosik\", true, \"NASRAL SKYRIM ЧЕРЕЗ ВЕДРО\", 8275], [\"mistafaker\", true, \"NASRAL 2026. День 6. ЗАМЕС ВЫХОДНОГО ДНЯ !cock !насрал https://t.me/fakerstream\", 6175], [\"deko\", true, \"gta | !bb\", 4075]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"recrent\", true, \"[1440p] ТУРНИР НА 3.000.000 ПО WARZONE | !pari !ggsel !tg !мерч\", 7400], [\"dunduk\", true, \"!насрал день 6 !нога\", 3875], [\"dawgonosik\", true, \"NASRAL SKYRIM ЧЕРЕЗ ВЕДРО\", 8275], [\"mistafaker\", true, \"NASRAL 2026. День 6. ЗАМЕС ВЫХОДНОГО ДНЯ !cock !насрал https://t.me/fakerstream\", 6175], [\"deko\", true, \"gta | !bb\", 4075], [\"gpkdota21\", false, \"\", 0]]"
  },
  "clips": [
   {
