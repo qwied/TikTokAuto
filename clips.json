@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T08:06:32Z",
+ "updated": "2026-12-05T08:07:17Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -32,7 +32,7 @@
     "display": "twitch.tv/cs2_paragon_ru",
     "platform": "twitch",
     "live": true,
-    "viewers": 8320,
+    "viewers": 5825,
     "title": "[RU] REDZONE | The One [0:0] MOUZ | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @Lampaaa & @cybercracken"
    },
    {
@@ -44,7 +44,7 @@
     "title": "🏆 MOUZ [0:0] 1win | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴NAVI 0:0 BB | PGL Major Singapore 2026 Stage 3 | @m3wsu | !бот !скидка\", 29275], [\"bysl4m\", true, \"NAVI [0:0] BB Team | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 4 | @bySL4M @WorldEdit\", 11175], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | The One [0:0] MOUZ | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @Lampaaa & @cybercracken\", 8325], [\"skywhywalker\", true, \"🏆 MOUZ [0:0] 1win | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 6625]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴NAVI 0:0 BB | PGL Major Singapore 2026 Stage 3 | @m3wsu | !бот !скидка\", 29275], [\"bysl4m\", true, \"NAVI [0:0] BB Team | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 4 | @bySL4M @WorldEdit\", 11175], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | The One [0:0] MOUZ | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @Lampaaa & @cybercracken\", 5825], [\"skywhywalker\", true, \"🏆 MOUZ [0:0] 1win | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 6625]]"
  },
  "clips": [
   {
