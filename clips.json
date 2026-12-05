@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:54:10Z",
+ "updated": "2026-12-05T18:54:24Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,76 +15,76 @@
     "name": "ramzes",
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 22776,
+    "title": "1w Team [0:0] PARIVISION | DreamLeague S30: Group Stage | bo3 | \\w @gpkdota21 @afoninje @vtunedota @icebergdoto !tg !win !ggsel"
    },
    {
     "name": "sasavot",
     "display": "twitch.tv/sasavot",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 19260,
+    "title": "СМОТРИМ/ИГРАЕМ"
    },
    {
     "name": "dota2_paragon_ru",
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 14197,
+    "title": "PARIVISION [0:0] 1W Team | DreamLeague S30: Group Stage | BO3 | @Maelstorm & @grayne"
    },
    {
     "name": "recrent",
     "display": "twitch.tv/recrent",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 10019,
+    "title": "[DROPS] КОНЦЕРТ DRAKE. ИВЕНТ ПЕРЕД НОВОЙ ГЛАВОЙ | !pari !ggsel !tg !мерч"
    },
    {
     "name": "dawgonosik",
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 6419,
+    "title": "NASRAL SKYRIM ЧЕРЕЗ ВЕДРО"
    },
    {
     "name": "mafanyaking",
     "display": "twitch.tv/mafanyaking",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 6008,
+    "title": "ку / !тг !донат !предложка"
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5739,
+    "title": "NASRAL 2026. День 6. ЗАМЕС ВЫХОДНОГО ДНЯ !cock !насрал https://t.me/fakerstream"
    },
    {
     "name": "deko",
     "display": "twitch.tv/deko",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5193,
+    "title": "prem w/ @lavieoubourse | !bb"
    },
    {
     "name": "zxcursed",
     "display": "twitch.tv/zxcursed",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5235,
+    "title": "аккуратно превосходим других/ w @akumaqqe @uniquee @avice @mary_day"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"sasavot\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0], [\"recrent\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"mafanyaking\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"deko\", false, \"\", 0], [\"zxcursed\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"1w Team [0:0] PARIVISION | DreamLeague S30: Group Stage | bo3 | \\\\w @gpkdota21 @afoninje @vtunedota @icebergdoto !tg !win !ggsel\", 22775], [\"sasavot\", true, \"СМОТРИМ/ИГРАЕМ\", 19250], [\"dota2_paragon_ru\", true, \"PARIVISION [0:0] 1W Team | DreamLeague S30: Group Stage | BO3 | @Maelstorm & @grayne\", 14200], [\"recrent\", true, \"[DROPS] КОНЦЕРТ DRAKE. ИВЕНТ ПЕРЕД НОВОЙ ГЛАВОЙ | !pari !ggsel !tg !мерч\", 10025], [\"dawgonosik\", true, \"NASRAL SKYRIM ЧЕРЕЗ ВЕДРО\", 6425], [\"mafanyaking\", true, \"ку / !тг !донат !предложка\", 6000], [\"mistafaker\", true, \"NASRAL 2026. День 6. ЗАМЕС ВЫХОДНОГО ДНЯ !cock !насрал https://t.me/fakerstream\", 5750], [\"deko\", true, \"prem w/ @lavieoubourse | !bb\", 5200], [\"zxcursed\", true, \"аккуратно превосходим других/ w @akumaqqe @uniquee @avice @mary_day\", 5225]]"
  },
  "clips": [
   {
