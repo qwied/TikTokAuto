@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T11:30:26Z",
+ "updated": "2026-12-05T11:30:41Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,60 +15,60 @@
     "name": "strogo",
     "display": "twitch.tv/strogo",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 62236,
+    "title": "🔴FALCONS 0:0 AURORA | PGL Major Singapore 2026 Stage 3 | @m3wsu | !бот !скидка"
    },
    {
     "name": "bysl4m",
     "display": "twitch.tv/bysl4m",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 22490,
+    "title": "G2 [0:0] Spirit | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 4 | @bySL4M @WorldEdit"
    },
    {
     "name": "skywhywalker",
     "display": "twitch.tv/skywhywalker",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 12969,
+    "title": "🏆 Spirit [0:0] G2 | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet"
    },
    {
     "name": "anarabdullaev",
     "display": "twitch.tv/anarabdullaev",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 17611,
+    "title": "Гонконг Диснейленд - /w @kerimch1k @kasanofff Огр Эксити Вика , ласт стрим в Китае 🙂 Салют в 21:30"
    },
    {
     "name": "cs2_paragon_ru",
     "display": "twitch.tv/cs2_paragon_ru",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 8715,
+    "title": "[RU] REDZONE | Team Spirit [0:0] G2 Esports | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @siberiancaster & @Roma_roo"
    },
    {
     "name": "ramzes",
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 6735,
+    "title": "OG [0:0] Aurora Gaming | DreamLeague S30: Group Stage | bo3 | \\w  @afoninje !tg !win !ggsel"
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5073,
+    "title": "NASRAL 2026. День 6. ЗАМЕС ВЫХОДНОГО ДНЯ !cock !насрал https://t.me/fakerstream"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", false, \"\", 0], [\"bysl4m\", false, \"\", 0], [\"skywhywalker\", false, \"\", 0], [\"anarabdullaev\", false, \"\", 0], [\"cs2_paragon_ru\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"mistafaker\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴FALCONS 0:0 AURORA | PGL Major Singapore 2026 Stage 3 | @m3wsu | !бот !скидка\", 62225], [\"bysl4m\", true, \"G2 [0:0] Spirit | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 4 | @bySL4M @WorldEdit\", 22500], [\"skywhywalker\", true, \"🏆 Spirit [0:0] G2 | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 12975], [\"anarabdullaev\", true, \"Гонконг Диснейленд - /w @kerimch1k @kasanofff Огр Эксити Вика , ласт стрим в Китае 🙂 Салют в 21:30\", 17600], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Team Spirit [0:0] G2 Esports | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @siberiancaster & @Roma_roo\", 8725], [\"ramzes\", true, \"OG [0:0] Aurora Gaming | DreamLeague S30: Group Stage | bo3 | \\\\w  @afoninje !tg !win !ggsel\", 6725], [\"mistafaker\", true, \"NASRAL 2026. День 6. ЗАМЕС ВЫХОДНОГО ДНЯ !cock !насрал https://t.me/fakerstream\", 5075]]"
  },
  "clips": [
   {
