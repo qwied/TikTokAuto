@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T22:54:38Z",
+ "updated": "2026-12-05T22:55:23Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -16,7 +16,7 @@
     "display": "twitch.tv/recrent",
     "platform": "twitch",
     "live": true,
-    "viewers": 7580,
+    "viewers": 7494,
     "title": "[1440p] ТУРНИР НА 3.000.000 ПО WARZONE | !pari !ggsel !tg !мерч"
    },
    {
@@ -48,11 +48,11 @@
     "display": "twitch.tv/deko",
     "platform": "twitch",
     "live": true,
-    "viewers": 5445,
+    "viewers": 4753,
     "title": "gta | !bb"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"recrent\", true, \"[1440p] ТУРНИР НА 3.000.000 ПО WARZONE | !pari !ggsel !tg !мерч\", 7575], [\"dunduk\", true, \"!насрал день 6 !нога\", 3975], [\"dawgonosik\", true, \"NASRAL SKYRIM ЧЕРЕЗ ВЕДРО\", 8050], [\"mistafaker\", true, \"NASRAL 2026. День 6. ЗАМЕС ВЫХОДНОГО ДНЯ !cock !насрал https://t.me/fakerstream\", 6000], [\"deko\", true, \"gta | !bb\", 5450]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"recrent\", true, \"[1440p] ТУРНИР НА 3.000.000 ПО WARZONE | !pari !ggsel !tg !мерч\", 7500], [\"dunduk\", true, \"!насрал день 6 !нога\", 3975], [\"dawgonosik\", true, \"NASRAL SKYRIM ЧЕРЕЗ ВЕДРО\", 8050], [\"mistafaker\", true, \"NASRAL 2026. День 6. ЗАМЕС ВЫХОДНОГО ДНЯ !cock !насрал https://t.me/fakerstream\", 6000], [\"deko\", true, \"gta | !bb\", 4750]]"
  },
  "clips": [
   {
