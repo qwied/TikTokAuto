@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T10:54:59Z",
+ "updated": "2026-12-05T10:55:13Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -16,7 +16,7 @@
     "display": "twitch.tv/strogo",
     "platform": "twitch",
     "live": true,
-    "viewers": 52227,
+    "viewers": 46118,
     "title": "🔴FALCONS 0:0 AURORA | PGL Major Singapore 2026 Stage 3 | @m3wsu | !бот !скидка"
    },
    {
@@ -24,7 +24,7 @@
     "display": "twitch.tv/bysl4m",
     "platform": "twitch",
     "live": true,
-    "viewers": 23599,
+    "viewers": 24290,
     "title": "The One [1:1] MOUZ | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 4 | @bySL4M @WorldEdit"
    },
    {
@@ -40,7 +40,7 @@
     "display": "twitch.tv/cs2_paragon_ru",
     "platform": "twitch",
     "live": true,
-    "viewers": 9057,
+    "viewers": 9368,
     "title": "[RU] REDZONE | The One [1:1] MOUZ | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @siberiancaster & @Roma_roo"
    },
    {
@@ -55,12 +55,12 @@
     "name": "anarabdullaev",
     "display": "twitch.tv/anarabdullaev",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 12743,
+    "title": "Гонконг Диснейленд - /w @kerimch1k @kasanofff Огр Эксити Вика , ласт стрим в Китае 🙂 Салют в 21:30"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴FALCONS 0:0 AURORA | PGL Major Singapore 2026 Stage 3 | @m3wsu | !бот !скидка\", 52225], [\"bysl4m\", true, \"The One [1:1] MOUZ | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 4 | @bySL4M @WorldEdit\", 23600], [\"skywhywalker\", true, \"🏆 MOUZ [1:1] 1win | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 14675], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | The One [1:1] MOUZ | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @siberiancaster & @Roma_roo\", 9050], [\"melharucos\", true, \"Какой-то день Насрала\", 4975], [\"anarabdullaev\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴FALCONS 0:0 AURORA | PGL Major Singapore 2026 Stage 3 | @m3wsu | !бот !скидка\", 46125], [\"bysl4m\", true, \"The One [1:1] MOUZ | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 4 | @bySL4M @WorldEdit\", 24300], [\"skywhywalker\", true, \"🏆 MOUZ [1:1] 1win | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 14675], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | The One [1:1] MOUZ | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @siberiancaster & @Roma_roo\", 9375], [\"melharucos\", true, \"Какой-то день Насрала\", 4975], [\"anarabdullaev\", true, \"Гонконг Диснейленд - /w @kerimch1k @kasanofff Огр Эксити Вика , ласт стрим в Китае 🙂 Салют в 21:30\", 12750]]"
  },
  "clips": [
   {
