@@ -3,8 +3,6 @@
  "channels": [
   "https://www.twitch.tv/honeymad"
  ],
- "auto_channels": [
-  "https://www.twitch.tv/dawgonosik"
- ],
- "auto_updated": "2026-12-05T02:00:04Z"
+ "auto_channels": [],
+ "auto_updated": "2026-12-05T03:31:13Z"
 }
