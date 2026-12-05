@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T06:44:12Z",
+ "updated": "2026-12-05T06:45:12Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -24,7 +24,7 @@
     "display": "twitch.tv/strogo",
     "platform": "twitch",
     "live": true,
-    "viewers": 21856,
+    "viewers": 18504,
     "title": "🔴Vitality 1:0 NIP | PGL Major Singapore 2026 Stage 3 | !бот !скидка"
    },
    {
@@ -36,7 +36,7 @@
     "title": "Nemiga [0:0] Legacy | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 4 | @FANAT_ROCKA @xryst_t"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dawgonosik\", false, \"NASRAL МНЕ ХОЛОДНО\", 0], [\"strogo\", true, \"🔴Vitality 1:0 NIP | PGL Major Singapore 2026 Stage 3 | !бот !скидка\", 21850], [\"bysl4m\", true, \"Nemiga [0:0] Legacy | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 4 | @FANAT_ROCKA @xryst_t\", 8775]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dawgonosik\", false, \"NASRAL МНЕ ХОЛОДНО\", 0], [\"strogo\", true, \"🔴Vitality 1:0 NIP | PGL Major Singapore 2026 Stage 3 | !бот !скидка\", 18500], [\"bysl4m\", true, \"Nemiga [0:0] Legacy | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 4 | @FANAT_ROCKA @xryst_t\", 8775]]"
  },
  "clips": [
   {
