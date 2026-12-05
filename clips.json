@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T13:00:10Z",
+ "updated": "2026-12-05T13:00:25Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -79,12 +79,12 @@
     "name": "gadjiev57",
     "display": "twitch.tv/gadjiev57",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": "МЫ НА АКРАКЦИОННАХ  В ТАЙЛАНДЕ"
+    "title": "Мы на акттракционах в тайланде"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴FALCONS 0:1 AURORA | PGL Major Singapore 2026 Stage 3 | @m3wsu | !бот !скидка\", 67250], [\"bysl4m\", true, \"G2 [1:0] Spirit | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 4 | @bySL4M @WorldEdit\", 24525], [\"anarabdullaev\", true, \"Гонконг Диснейленд - /w @kerimch1k @kasanofff Огр Эксити Вика , ласт стрим в Китае 🙂 Салют в 21:30\", 13450], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Team Spirit [0:1] G2 Esports | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @siberiancaster & @Roma_roo\", 10100], [\"ramzes\", true, \"OG [1:0] Aurora Gaming | DreamLeague S30: Group Stage | bo3 | \\\\w  @afoninje !tg !win !ggsel\", 12050], [\"gaechkatm\", true, \"[БУБАКАСТ] G2 [1:0] SPIRIT | PGL Major Singapore 2026 Stage 3 | ЗАШЛО СТАВОК: 12 👉 !тг !гаечкабет !сериал\", 3300], [\"dmitry_lixxx\", true, \"[MAJOR] Aurora [1:0] Falcons | BO3 | PGL Major Singapore 2026 Stage 3 /w @overdrivezzz | !tg !winline !ЯО !ВТБ !avan\", 4850], [\"skywhywalker\", true, \"🏆 Falcons [0:1] Aurora | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 12075], [\"gadjiev57\", false, \"МЫ НА АКРАКЦИОННАХ  В ТАЙЛАНДЕ\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴FALCONS 0:1 AURORA | PGL Major Singapore 2026 Stage 3 | @m3wsu | !бот !скидка\", 67250], [\"bysl4m\", true, \"G2 [1:0] Spirit | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 4 | @bySL4M @WorldEdit\", 24525], [\"anarabdullaev\", true, \"Гонконг Диснейленд - /w @kerimch1k @kasanofff Огр Эксити Вика , ласт стрим в Китае 🙂 Салют в 21:30\", 13450], [\"cs2_paragon_ru\", true, \"[RU] REDZONE | Team Spirit [0:1] G2 Esports | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @siberiancaster & @Roma_roo\", 10100], [\"ramzes\", true, \"OG [1:0] Aurora Gaming | DreamLeague S30: Group Stage | bo3 | \\\\w  @afoninje !tg !win !ggsel\", 12050], [\"gaechkatm\", true, \"[БУБАКАСТ] G2 [1:0] SPIRIT | PGL Major Singapore 2026 Stage 3 | ЗАШЛО СТАВОК: 12 👉 !тг !гаечкабет !сериал\", 3300], [\"dmitry_lixxx\", true, \"[MAJOR] Aurora [1:0] Falcons | BO3 | PGL Major Singapore 2026 Stage 3 /w @overdrivezzz | !tg !winline !ЯО !ВТБ !avan\", 4850], [\"skywhywalker\", true, \"🏆 Falcons [0:1] Aurora | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 12075], [\"gadjiev57\", true, \"Мы на акттракционах в тайланде\", 0]]"
  },
  "clips": [
   {
