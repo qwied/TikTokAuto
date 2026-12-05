@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T19:14:12Z",
+ "updated": "2026-12-05T19:14:25Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -87,20 +87,20 @@
     "name": "buster",
     "display": "twitch.tv/buster",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 13689,
+    "title": "КОНЦЕРТ DRAKE В FORTNITE O_O Я ВЕРНУЛСЯ 😱🔞"
    },
    {
     "name": "melharucos",
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5067,
+    "title": "Какой-то день Насрала"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"1w Team [1:0] PARIVISION | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @vtunedota @gpkdota21 !tg !win !ggsel\", 18350], [\"sasavot\", true, \"СМОТРИМ/ИГРАЕМ\", 24250], [\"dota2_paragon_ru\", true, \"PARIVISION [0:1] 1W Team | DreamLeague S30: Group Stage | BO3 | @Maelstorm & @grayne\", 10650], [\"recrent\", true, \"[DROPS] КОНЦЕРТ DRAKE. ИВЕНТ ПЕРЕД НОВОЙ ГЛАВОЙ | !pari !ggsel !tg !мерч\", 11800], [\"dawgonosik\", true, \"NASRAL SKYRIM ЧЕРЕЗ ВЕДРО\", 6425], [\"mafanyaking\", true, \"ку / !тг !донат !предложка\", 4925], [\"mistafaker\", true, \"NASRAL 2026. День 6. ЗАМЕС ВЫХОДНОГО ДНЯ !cock !насрал https://t.me/fakerstream\", 5750], [\"deko\", true, \"prem w/ @lavieoubourse | !bb\", 5200], [\"zxcursed\", true, \"аккуратно превосходим других/ w @akumaqqe @uniquee @avice @mary_day\", 5225], [\"buster\", false, \"\", 0], [\"melharucos\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"1w Team [1:0] PARIVISION | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @vtunedota @gpkdota21 !tg !win !ggsel\", 18350], [\"sasavot\", true, \"СМОТРИМ/ИГРАЕМ\", 24250], [\"dota2_paragon_ru\", true, \"PARIVISION [0:1] 1W Team | DreamLeague S30: Group Stage | BO3 | @Maelstorm & @grayne\", 10650], [\"recrent\", true, \"[DROPS] КОНЦЕРТ DRAKE. ИВЕНТ ПЕРЕД НОВОЙ ГЛАВОЙ | !pari !ggsel !tg !мерч\", 11800], [\"dawgonosik\", true, \"NASRAL SKYRIM ЧЕРЕЗ ВЕДРО\", 6425], [\"mafanyaking\", true, \"ку / !тг !донат !предложка\", 4925], [\"mistafaker\", true, \"NASRAL 2026. День 6. ЗАМЕС ВЫХОДНОГО ДНЯ !cock !насрал https://t.me/fakerstream\", 5750], [\"deko\", true, \"prem w/ @lavieoubourse | !bb\", 5200], [\"zxcursed\", true, \"аккуратно превосходим других/ w @akumaqqe @uniquee @avice @mary_day\", 5225], [\"buster\", true, \"КОНЦЕРТ DRAKE В FORTNITE O_O Я ВЕРНУЛСЯ 😱🔞\", 13700], [\"melharucos\", true, \"Какой-то день Насрала\", 5075]]"
  },
  "clips": [
   {
