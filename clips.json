@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T08:32:09Z",
+ "updated": "2026-12-06T08:34:47Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -12,47 +12,39 @@
     "title": ""
    },
    {
-    "name": "iltw1",
-    "display": "twitch.tv/iltw1",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 843,
-    "title": "Ранкеды на чилле"
-   },
-   {
     "name": "strogo",
     "display": "twitch.tv/strogo",
     "platform": "twitch",
-    "live": true,
-    "viewers": 34655,
-    "title": "🔴Legacy 1:1 NIP | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот !скидка"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "bysl4m",
     "display": "twitch.tv/bysl4m",
     "platform": "twitch",
-    "live": true,
-    "viewers": 13296,
-    "title": "NiP [1:1] Legacy | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 5 | @FANAT_ROCKA @xryst_t"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "cs2_paragon_ru",
     "display": "twitch.tv/cs2_paragon_ru",
     "platform": "twitch",
-    "live": true,
-    "viewers": 8065,
-    "title": "[RU] Ninjas in Pyjamas [1:1] Legacy | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @Lampaaa & @cybercracken"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "melharucos",
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
-    "live": true,
-    "viewers": 5655,
-    "title": "Какой-то день Насрала"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"iltw1\", true, \"Ранкеды на чилле\", 850], [\"strogo\", true, \"🔴Legacy 1:1 NIP | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот !скидка\", 34650], [\"bysl4m\", true, \"NiP [1:1] Legacy | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 5 | @FANAT_ROCKA @xryst_t\", 13300], [\"cs2_paragon_ru\", true, \"[RU] Ninjas in Pyjamas [1:1] Legacy | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @Lampaaa & @cybercracken\", 8075], [\"melharucos\", true, \"Какой-то день Насрала\", 5650]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", false, \"\", 0], [\"bysl4m\", false, \"\", 0], [\"cs2_paragon_ru\", false, \"\", 0], [\"melharucos\", false, \"\", 0]]"
  },
  "clips": [
   {
