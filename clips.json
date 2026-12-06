@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T03:58:26Z",
+ "updated": "2026-12-06T06:08:35Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -10,9 +10,17 @@
     "live": false,
     "viewers": 0,
     "title": ""
+   },
+   {
+    "name": "strogo",
+    "display": "twitch.tv/strogo",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", false, \"\", 0]]"
  },
  "clips": [
   {
