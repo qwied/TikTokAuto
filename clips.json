@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T18:52:56Z",
+ "updated": "2026-12-06T18:52:59Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -12,59 +12,59 @@
     "title": ""
    },
    {
-    "name": "deepins02",
-    "display": "twitch.tv/deepins02",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 0,
-    "title": "[хоррор-фильм естественно с пауками (аналитика)] | !winline !tg"
-   },
-   {
-    "name": "ramzes",
-    "display": "twitch.tv/ramzes",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
     "name": "evelone2004",
     "display": "twitch.tv/evelone2004",
     "platform": "twitch",
     "live": true,
-    "viewers": 0,
+    "viewers": 64479,
     "title": "УДИВИ ЖЮРИ И ПОЛУЧИ 1.000$💰 w/ @exileshow @dangerlyoha"
    },
    {
-    "name": "ravshann",
-    "display": "twitch.tv/ravshann",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "dota2_paragon_ru",
-    "display": "twitch.tv/dota2_paragon_ru",
+    "name": "deepins02",
+    "display": "twitch.tv/deepins02",
     "platform": "twitch",
     "live": true,
-    "viewers": 0,
-    "title": "LGD Gaming [0:0] CyberHero | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @Maelstorm"
+    "viewers": 20637,
+    "title": "[хоррор-фильм естественно с пауками (аналитика)] | !winline !tg"
+   },
+   {
+    "name": "anarabdullaev",
+    "display": "twitch.tv/anarabdullaev",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 20140,
+    "title": "Ласт стрим с Азии Пхукет - мужской стак с трансформерами /w @kerimch1k @kasanofff Огр Эксити Вика"
+   },
+   {
+    "name": "nix",
+    "display": "twitch.tv/nix",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 13065,
+    "title": "Бегущий по острию 2017 (вся инфа в закрепе)"
    },
    {
     "name": "bratishkinoff",
     "display": "twitch.tv/bratishkinoff",
     "platform": "twitch",
     "live": true,
-    "viewers": 0,
+    "viewers": 12184,
     "title": "УЛЕТАЮ НА"
+   },
+   {
+    "name": "dota2_paragon_ru2",
+    "display": "twitch.tv/dota2_paragon_ru2",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 12842,
+    "title": "LEGION [0:1] Team Spirit | DreamLeague S30: Group Stage | BO3 | @mortalles & @KawaiiSocks"
    },
    {
     "name": "recrent",
     "display": "twitch.tv/recrent",
     "platform": "twitch",
     "live": true,
-    "viewers": 0,
+    "viewers": 8001,
     "title": "[DROPS] ПЕРВОЕ ЛИЦО В FORTNITE. НОВАЯ ГЛАВА | !pari !ggsel !tg !мерч"
    },
    {
@@ -72,67 +72,27 @@
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
     "live": true,
-    "viewers": 0,
+    "viewers": 8170,
     "title": "NASRAL КИТАЙСКАЯ СПИРАЛЬ SIFU"
    },
    {
-    "name": "melharucos",
-    "display": "twitch.tv/melharucos",
+    "name": "lenagol0vach",
+    "display": "twitch.tv/lenagol0vach",
     "platform": "twitch",
     "live": true,
-    "viewers": 0,
-    "title": "Какой-то день Насрала"
+    "viewers": 5711,
+    "title": "🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐"
    },
    {
     "name": "chopperinho",
     "display": "twitch.tv/chopperinho",
     "platform": "twitch",
     "live": true,
-    "viewers": 0,
+    "viewers": 4904,
     "title": "Обсуждаем Мажор | Демо MOUZ-SPIRIT | !bb !tg !yt"
-   },
-   {
-    "name": "imdankar",
-    "display": "twitch.tv/imdankar",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "anarabdullaev",
-    "display": "twitch.tv/anarabdullaev",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "nix",
-    "display": "twitch.tv/nix",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "dota2_paragon_ru2",
-    "display": "twitch.tv/dota2_paragon_ru2",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "lenagol0vach",
-    "display": "twitch.tv/lenagol0vach",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", true, \"[хоррор-фильм естественно с пауками (аналитика)] | !winline !tg\", 0], [\"ramzes\", false, \"\", 0], [\"evelone2004\", true, \"УДИВИ ЖЮРИ И ПОЛУЧИ 1.000$💰 w/ @exileshow @dangerlyoha\", 0], [\"ravshann\", false, \"\", 0], [\"dota2_paragon_ru\", true, \"LGD Gaming [0:0] CyberHero | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @Maelstorm\", 0], [\"bratishkinoff\", true, \"УЛЕТАЮ НА\", 0], [\"recrent\", true, \"[DROPS] ПЕРВОЕ ЛИЦО В FORTNITE. НОВАЯ ГЛАВА | !pari !ggsel !tg !мерч\", 0], [\"dawgonosik\", true, \"NASRAL КИТАЙСКАЯ СПИРАЛЬ SIFU\", 0], [\"melharucos\", true, \"Какой-то день Насрала\", 0], [\"chopperinho\", true, \"Обсуждаем Мажор | Демо MOUZ-SPIRIT | !bb !tg !yt\", 0], [\"imdankar\", false, \"\", 0], [\"anarabdullaev\", false, \"\", 0], [\"nix\", false, \"\", 0], [\"dota2_paragon_ru2\", false, \"\", 0], [\"lenagol0vach\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"evelone2004\", true, \"УДИВИ ЖЮРИ И ПОЛУЧИ 1.000$💰 w/ @exileshow @dangerlyoha\", 64475], [\"deepins02\", true, \"[хоррор-фильм естественно с пауками (аналитика)] | !winline !tg\", 20625], [\"anarabdullaev\", true, \"Ласт стрим с Азии Пхукет - мужской стак с трансформерами /w @kerimch1k @kasanofff Огр Эксити Вика\", 20150], [\"nix\", true, \"Бегущий по острию 2017 (вся инфа в закрепе)\", 13075], [\"bratishkinoff\", true, \"УЛЕТАЮ НА\", 12175], [\"dota2_paragon_ru2\", true, \"LEGION [0:1] Team Spirit | DreamLeague S30: Group Stage | BO3 | @mortalles & @KawaiiSocks\", 12850], [\"recrent\", true, \"[DROPS] ПЕРВОЕ ЛИЦО В FORTNITE. НОВАЯ ГЛАВА | !pari !ggsel !tg !мерч\", 8000], [\"dawgonosik\", true, \"NASRAL КИТАЙСКАЯ СПИРАЛЬ SIFU\", 8175], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 5700], [\"chopperinho\", true, \"Обсуждаем Мажор | Демо MOUZ-SPIRIT | !bb !tg !yt\", 4900]]"
  },
  "clips": [
   {
