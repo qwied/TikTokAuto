@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T09:53:09Z",
+ "updated": "2026-12-06T09:54:18Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -40,11 +40,11 @@
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
     "live": true,
-    "viewers": 6707,
+    "viewers": 6806,
     "title": "Какой-то день Насрала"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴NAVI 0:0 AURORA | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот !скидка\", 36725], [\"bysl4m\", true, \"NAVI [0:0] Aurora | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 5 | @bySL4M @WorldEdit\", 11950], [\"cs2_paragon_ru\", true, \"[RU] Natus Vincere [0:0] Aurora Gaming | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @Lampaaa & @cybercracken\", 7550], [\"melharucos\", true, \"Какой-то день Насрала\", 6700]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴NAVI 0:0 AURORA | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот !скидка\", 36725], [\"bysl4m\", true, \"NAVI [0:0] Aurora | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 5 | @bySL4M @WorldEdit\", 11950], [\"cs2_paragon_ru\", true, \"[RU] Natus Vincere [0:0] Aurora Gaming | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @Lampaaa & @cybercracken\", 7550], [\"melharucos\", true, \"Какой-то день Насрала\", 6800]]"
  },
  "clips": [
   {
