@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T20:33:44Z",
+ "updated": "2026-12-06T20:35:55Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -12,95 +12,87 @@
     "title": ""
    },
    {
-    "name": "evelone2004",
-    "display": "twitch.tv/evelone2004",
+    "name": "dota2_paragon_ru",
+    "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "УДИВИ ЖЮРИ И ПОЛУЧИ 1.000$💰 w/ @exileshow @dangerlyoha"
-   },
-   {
-    "name": "deepins02",
-    "display": "twitch.tv/deepins02",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 12087,
-    "title": "[зимний майн] | !winline !tg"
+    "title": ""
    },
    {
     "name": "nix",
     "display": "twitch.tv/nix",
     "platform": "twitch",
-    "live": true,
-    "viewers": 12756,
-    "title": "Бегущий по острию 2017 (вся инфа в закрепе)"
-   },
-   {
-    "name": "dota2_paragon_ru",
-    "display": "twitch.tv/dota2_paragon_ru",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 18836,
-    "title": "LGD Gaming [0:1] CyberHero | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @Maelstorm"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "bratishkinoff",
     "display": "twitch.tv/bratishkinoff",
     "platform": "twitch",
-    "live": true,
-    "viewers": 15225,
-    "title": "УЛЕТАЮ НА"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
-    "name": "dawgonosik",
-    "display": "twitch.tv/dawgonosik",
+    "name": "deepins02",
+    "display": "twitch.tv/deepins02",
     "platform": "twitch",
-    "live": true,
-    "viewers": 7594,
-    "title": "NASRAL КИТАЙСКАЯ СПИРАЛЬ SIFU"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "recrent",
     "display": "twitch.tv/recrent",
     "platform": "twitch",
-    "live": true,
-    "viewers": 7377,
-    "title": "[1440p] БАТЛ РОЯЛЬ В CS2 | !pari !ggsel !tg !мерч"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
-    "name": "chopperinho",
-    "display": "twitch.tv/chopperinho",
+    "name": "dawgonosik",
+    "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
-    "live": true,
-    "viewers": 4820,
-    "title": "Какой-то день прохождения Тёмных Душ Три | !bb !tg !yt"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "lenagol0vach",
     "display": "twitch.tv/lenagol0vach",
     "platform": "twitch",
-    "live": true,
-    "viewers": 5726,
-    "title": "🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "deko",
     "display": "twitch.tv/deko",
     "platform": "twitch",
-    "live": true,
-    "viewers": 5583,
-    "title": "solo faceit | !bb"
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "chopperinho",
+    "display": "twitch.tv/chopperinho",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": true,
-    "viewers": 5250,
-    "title": "NASRAL 2026. День 7. ЗАТИШЬЕ !cock !насрал https://t.me/fakerstream"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"evelone2004\", false, \"УДИВИ ЖЮРИ И ПОЛУЧИ 1.000$💰 w/ @exileshow @dangerlyoha\", 0], [\"deepins02\", true, \"[зимний майн] | !winline !tg\", 12075], [\"nix\", true, \"Бегущий по острию 2017 (вся инфа в закрепе)\", 12750], [\"dota2_paragon_ru\", true, \"LGD Gaming [0:1] CyberHero | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @Maelstorm\", 18825], [\"bratishkinoff\", true, \"УЛЕТАЮ НА\", 15225], [\"dawgonosik\", true, \"NASRAL КИТАЙСКАЯ СПИРАЛЬ SIFU\", 7600], [\"recrent\", true, \"[1440p] БАТЛ РОЯЛЬ В CS2 | !pari !ggsel !tg !мерч\", 7375], [\"chopperinho\", true, \"Какой-то день прохождения Тёмных Душ Три | !bb !tg !yt\", 4825], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 5725], [\"deko\", true, \"solo faceit | !bb\", 5575], [\"mistafaker\", true, \"NASRAL 2026. День 7. ЗАТИШЬЕ !cock !насрал https://t.me/fakerstream\", 5250]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0], [\"nix\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"deepins02\", false, \"\", 0], [\"recrent\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"lenagol0vach\", false, \"\", 0], [\"deko\", false, \"\", 0], [\"chopperinho\", false, \"\", 0], [\"mistafaker\", false, \"\", 0]]"
  },
  "clips": [
   {
