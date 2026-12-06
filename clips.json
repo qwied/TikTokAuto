@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T11:05:45Z",
+ "updated": "2026-12-06T11:05:58Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -55,20 +55,20 @@
     "name": "dota2_paragon_ru",
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5738,
+    "title": "Team Yandex [0:0] Team Liquid | DreamLeague S30: Group Stage | BO3 | @Jamclub & @Blackarhangel"
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5166,
+    "title": "NASRAL 2026. День 7. ЗАТИШЬЕ !cock !насрал https://t.me/fakerstream"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴NAVI 1:0 AURORA | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот !скидка\", 44925], [\"bysl4m\", true, \"NAVI [1:0] Aurora | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 5 | @bySL4M @WorldEdit\", 15150], [\"cs2_paragon_ru\", true, \"[RU] Natus Vincere [1:0] Aurora Gaming | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @Lampaaa & @cybercracken\", 8625], [\"skywhywalker\", true, \"🏆 NaVi [1:0] Aurora | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 10000], [\"melharucos\", true, \"Какой-то день Насрала\", 7350], [\"dota2_paragon_ru\", false, \"\", 0], [\"mistafaker\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴NAVI 1:0 AURORA | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот !скидка\", 44925], [\"bysl4m\", true, \"NAVI [1:0] Aurora | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 5 | @bySL4M @WorldEdit\", 15150], [\"cs2_paragon_ru\", true, \"[RU] Natus Vincere [1:0] Aurora Gaming | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @Lampaaa & @cybercracken\", 8625], [\"skywhywalker\", true, \"🏆 NaVi [1:0] Aurora | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 10000], [\"melharucos\", true, \"Какой-то день Насрала\", 7350], [\"dota2_paragon_ru\", true, \"Team Yandex [0:0] Team Liquid | DreamLeague S30: Group Stage | BO3 | @Jamclub & @Blackarhangel\", 5750], [\"mistafaker\", true, \"NASRAL 2026. День 7. ЗАТИШЬЕ !cock !насрал https://t.me/fakerstream\", 5175]]"
  },
  "clips": [
   {
