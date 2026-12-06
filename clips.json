@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T00:49:02Z",
+ "updated": "2026-12-06T00:49:15Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -24,11 +24,11 @@
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
     "live": true,
-    "viewers": 8690,
+    "viewers": 8433,
     "title": "NASRAL SKYRIM ЧЕРЕЗ ВЕДРО"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"gpkdota21\", true, \"Night chill pubs !tg\", 13050], [\"dawgonosik\", true, \"NASRAL SKYRIM ЧЕРЕЗ ВЕДРО\", 8700]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"gpkdota21\", true, \"Night chill pubs !tg\", 13050], [\"dawgonosik\", true, \"NASRAL SKYRIM ЧЕРЕЗ ВЕДРО\", 8425]]"
  },
  "clips": [
   {
