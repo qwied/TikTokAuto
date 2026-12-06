@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:22:27Z",
+ "updated": "2026-12-06T22:24:22Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -12,12 +12,28 @@
     "title": ""
    },
    {
+    "name": "dota2_paragon_ru",
+    "display": "twitch.tv/dota2_paragon_ru",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
     "name": "bratishkinoff",
     "display": "twitch.tv/bratishkinoff",
     "platform": "twitch",
     "live": true,
-    "viewers": 13119,
+    "viewers": 12929,
     "title": "УЛЕТАЮ НА"
+   },
+   {
+    "name": "nix",
+    "display": "twitch.tv/nix",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "deepins02",
@@ -28,12 +44,12 @@
     "title": ""
    },
    {
-    "name": "deko",
-    "display": "twitch.tv/deko",
+    "name": "dawgonosik",
+    "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
-    "live": true,
-    "viewers": 6117,
-    "title": "solo faceit | !bb"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "recrent",
@@ -49,7 +65,15 @@
     "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐"
+    "title": ""
+   },
+   {
+    "name": "deko",
+    "display": "twitch.tv/deko",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 6117,
+    "title": "solo faceit | !bb"
    },
    {
     "name": "mistafaker",
@@ -60,7 +84,7 @@
     "title": "NASRAL 2026. День 7. ЗАТИШЬЕ !cock !насрал https://t.me/fakerstream"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"bratishkinoff\", true, \"УЛЕТАЮ НА\", 13125], [\"deepins02\", false, \"\", 0], [\"deko\", true, \"solo faceit | !bb\", 6125], [\"recrent\", false, \"\", 0], [\"lenagol0vach\", false, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 7. ЗАТИШЬЕ !cock !насрал https://t.me/fakerstream\", 5250]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0], [\"bratishkinoff\", true, \"УЛЕТАЮ НА\", 12925], [\"nix\", false, \"\", 0], [\"deepins02\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"recrent\", false, \"\", 0], [\"lenagol0vach\", false, \"\", 0], [\"deko\", true, \"solo faceit | !bb\", 6125], [\"mistafaker\", true, \"NASRAL 2026. День 7. ЗАТИШЬЕ !cock !насрал https://t.me/fakerstream\", 5250]]"
  },
  "clips": [
   {
