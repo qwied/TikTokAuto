@@ -3,6 +3,8 @@
  "channels": [
   "https://www.twitch.tv/honeymad"
  ],
- "auto_channels": [],
- "auto_updated": "2026-12-06T03:46:54Z"
+ "auto_channels": [
+  "https://www.twitch.tv/strogo"
+ ],
+ "auto_updated": "2026-12-06T06:08:33Z"
 }
