@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T15:02:19Z",
+ "updated": "2026-12-06T15:03:00Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,84 +15,92 @@
     "name": "strogo",
     "display": "twitch.tv/strogo",
     "platform": "twitch",
-    "live": true,
-    "viewers": 106057,
-    "title": "🔴SPIRIT 1:1 MOUZ | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот !скидка"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "bysl4m",
     "display": "twitch.tv/bysl4m",
     "platform": "twitch",
-    "live": true,
-    "viewers": 44222,
-    "title": "MOUZ [1:1] Spirit | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 5 | @bySL4M @WorldEdit @chopperinho"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "skywhywalker",
     "display": "twitch.tv/skywhywalker",
     "platform": "twitch",
-    "live": true,
-    "viewers": 23681,
-    "title": "🏆 Spirit [1:1] MOUZ | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet"
-   },
-   {
-    "name": "nix",
-    "display": "twitch.tv/nix",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 13987,
-    "title": "Новый ивент /w Alagon, bow, xanni"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "cs2_paragon_ru",
     "display": "twitch.tv/cs2_paragon_ru",
     "platform": "twitch",
-    "live": true,
-    "viewers": 19055,
-    "title": "[RU] Team Spirit [1:1] MOUZ | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @siberiancaster & @Roma_roo"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
-    "name": "ramzes",
-    "display": "twitch.tv/ramzes",
+    "name": "nix",
+    "display": "twitch.tv/nix",
     "platform": "twitch",
-    "live": true,
-    "viewers": 9977,
-    "title": "1w [0:0] OG  | DreamLeague S30: Group Stage | bo3 | \\w @afoninje  !tg !win !ggsel"
-   },
-   {
-    "name": "recrent",
-    "display": "twitch.tv/recrent",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 7882,
-    "title": "[DROPS] ПЕРВОЕ ЛИЦО В FORTNITE. НОВАЯ ГЛАВА | !pari !ggsel !tg !мерч"
-   },
-   {
-    "name": "dmitry_lixxx",
-    "display": "twitch.tv/dmitry_lixxx",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 7635,
-    "title": "[MAJOR] MOUZ [1:1] Spirit | BO3 | PGL Major Singapore 2026 Stage 3 /w @Aunkere @overdrivezzz | !tg !winline !ЯО !ВТБ !avan"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "t2x2",
     "display": "twitch.tv/t2x2",
     "platform": "twitch",
-    "live": true,
-    "viewers": 10973,
-    "title": "༼ ºل͟º༼ ºل͟º( ͡° ͜ʖ ͡°)ºل͟º ༽ºل͟º ༽ | Тг: t.me/t2xtwitch"
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "recrent",
+    "display": "twitch.tv/recrent",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "ramzes",
+    "display": "twitch.tv/ramzes",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "dmitry_lixxx",
+    "display": "twitch.tv/dmitry_lixxx",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "kopsteep",
     "display": "twitch.tv/kopsteep",
     "platform": "twitch",
-    "live": true,
-    "viewers": 5024,
-    "title": "😺😸 мы ясние котики мяу мяу мур мур @dangerlyoha @morphe_ya @clean_killl !tg !bot"
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "mistafaker",
+    "display": "twitch.tv/mistafaker",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴SPIRIT 1:1 MOUZ | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот !скидка\", 106050], [\"bysl4m\", true, \"MOUZ [1:1] Spirit | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 5 | @bySL4M @WorldEdit @chopperinho\", 44225], [\"skywhywalker\", true, \"🏆 Spirit [1:1] MOUZ | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 23675], [\"nix\", true, \"Новый ивент /w Alagon, bow, xanni\", 13975], [\"cs2_paragon_ru\", true, \"[RU] Team Spirit [1:1] MOUZ | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @siberiancaster & @Roma_roo\", 19050], [\"ramzes\", true, \"1w [0:0] OG  | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje  !tg !win !ggsel\", 9975], [\"recrent\", true, \"[DROPS] ПЕРВОЕ ЛИЦО В FORTNITE. НОВАЯ ГЛАВА | !pari !ggsel !tg !мерч\", 7875], [\"dmitry_lixxx\", true, \"[MAJOR] MOUZ [1:1] Spirit | BO3 | PGL Major Singapore 2026 Stage 3 /w @Aunkere @overdrivezzz | !tg !winline !ЯО !ВТБ !avan\", 7625], [\"t2x2\", true, \"༼ ºل͟º༼ ºل͟º( ͡° ͜ʖ ͡°)ºل͟º ༽ºل͟º ༽ | Тг: t.me/t2xtwitch\", 10975], [\"kopsteep\", true, \"😺😸 мы ясние котики мяу мяу мур мур @dangerlyoha @morphe_ya @clean_killl !tg !bot\", 5025]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", false, \"\", 0], [\"bysl4m\", false, \"\", 0], [\"skywhywalker\", false, \"\", 0], [\"cs2_paragon_ru\", false, \"\", 0], [\"nix\", false, \"\", 0], [\"t2x2\", false, \"\", 0], [\"recrent\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"dmitry_lixxx\", false, \"\", 0], [\"kopsteep\", false, \"\", 0], [\"mistafaker\", false, \"\", 0]]"
  },
  "clips": [
   {
