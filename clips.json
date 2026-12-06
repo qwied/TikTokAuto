@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T00:55:47Z",
+ "updated": "2026-12-06T00:56:00Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -31,12 +31,12 @@
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5948,
+    "title": "NASRAL 2026. День 6. ЗАМЕС ВЫХОДНОГО ДНЯ !cock !насрал https://t.me/fakerstream"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"gpkdota21\", true, \"Night chill pubs !tg\", 12900], [\"dawgonosik\", false, \"NASRAL SKYRIM ЧЕРЕЗ ВЕДРО\", 0], [\"mistafaker\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"gpkdota21\", true, \"Night chill pubs !tg\", 12900], [\"dawgonosik\", false, \"NASRAL SKYRIM ЧЕРЕЗ ВЕДРО\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 6. ЗАМЕС ВЫХОДНОГО ДНЯ !cock !насрал https://t.me/fakerstream\", 5950]]"
  },
  "clips": [
   {
