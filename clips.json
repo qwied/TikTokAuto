@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:12:03Z",
+ "updated": "2026-12-06T13:12:18Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,100 +15,100 @@
     "name": "strogo",
     "display": "twitch.tv/strogo",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 72227,
+    "title": "🔴SPIRIT 0:1 MOUZ | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот !скидка"
    },
    {
     "name": "bysl4m",
     "display": "twitch.tv/bysl4m",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 36765,
+    "title": "MOUZ [1:0] Spirit | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 5 | @bySL4M @WorldEdit @chopperinho"
    },
    {
     "name": "skywhywalker",
     "display": "twitch.tv/skywhywalker",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 19525,
+    "title": "🏆 Spirit [0:1] MOUZ | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet"
    },
    {
     "name": "cs2_paragon_ru",
     "display": "twitch.tv/cs2_paragon_ru",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 12619,
+    "title": "[RU] Team Spirit [0:1] MOUZ | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @siberiancaster & @Roma_roo"
    },
    {
     "name": "nix",
     "display": "twitch.tv/nix",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 14783,
+    "title": "Новый ивент /w Alagon, bow, xanni"
    },
    {
     "name": "ramzes",
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 13684,
+    "title": "Team Liquid [0:1] Team Yandex | DreamLeague S30: Group Stage | bo3 | \\w @afoninje  !tg !win !ggsel"
    },
    {
     "name": "dota2_paragon_ru",
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 10822,
+    "title": "Team Liquid [0:1] Team Yandex | DreamLeague S30: Group Stage | BO3 | @Jamclub & @Blackarhangel"
    },
    {
     "name": "recrent",
     "display": "twitch.tv/recrent",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 7786,
+    "title": "[DROPS] ПЕРВОЕ ЛИЦО В FORTNITE. НОВАЯ ГЛАВА | !pari !ggsel !tg !мерч"
    },
    {
     "name": "dmitry_lixxx",
     "display": "twitch.tv/dmitry_lixxx",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 6408,
+    "title": "[MAJOR] MOUZ [1:0] Spirit | BO3 | PGL Major Singapore 2026 Stage 3 /w @Aunkere | !tg !winline !ЯО !ВТБ !avan"
    },
    {
     "name": "melharucos",
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 6314,
+    "title": "Какой-то день Насрала"
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 4696,
+    "title": "NASRAL 2026. День 7. ЗАТИШЬЕ !cock !насрал https://t.me/fakerstream"
    },
    {
     "name": "yaggoza",
     "display": "twitch.tv/yaggoza",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 11022,
+    "title": "💗24 ЧАСА СТРИМ без трусов |  !клип по-братски"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", false, \"\", 0], [\"bysl4m\", false, \"\", 0], [\"skywhywalker\", false, \"\", 0], [\"cs2_paragon_ru\", false, \"\", 0], [\"nix\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0], [\"recrent\", false, \"\", 0], [\"dmitry_lixxx\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"yaggoza\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴SPIRIT 0:1 MOUZ | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот !скидка\", 72225], [\"bysl4m\", true, \"MOUZ [1:0] Spirit | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 5 | @bySL4M @WorldEdit @chopperinho\", 36775], [\"skywhywalker\", true, \"🏆 Spirit [0:1] MOUZ | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 19525], [\"cs2_paragon_ru\", true, \"[RU] Team Spirit [0:1] MOUZ | PGL Major Singapore 2026: Stage 3 | BO3 | @little_cs, @siberiancaster & @Roma_roo\", 12625], [\"nix\", true, \"Новый ивент /w Alagon, bow, xanni\", 14775], [\"ramzes\", true, \"Team Liquid [0:1] Team Yandex | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje  !tg !win !ggsel\", 13675], [\"dota2_paragon_ru\", true, \"Team Liquid [0:1] Team Yandex | DreamLeague S30: Group Stage | BO3 | @Jamclub & @Blackarhangel\", 10825], [\"recrent\", true, \"[DROPS] ПЕРВОЕ ЛИЦО В FORTNITE. НОВАЯ ГЛАВА | !pari !ggsel !tg !мерч\", 7775], [\"dmitry_lixxx\", true, \"[MAJOR] MOUZ [1:0] Spirit | BO3 | PGL Major Singapore 2026 Stage 3 /w @Aunkere | !tg !winline !ЯО !ВТБ !avan\", 6400], [\"melharucos\", true, \"Какой-то день Насрала\", 6325], [\"mistafaker\", true, \"NASRAL 2026. День 7. ЗАТИШЬЕ !cock !насрал https://t.me/fakerstream\", 4700], [\"yaggoza\", true, \"💗24 ЧАСА СТРИМ без трусов |  !клип по-братски\", 11025]]"
  },
  "clips": [
   {
