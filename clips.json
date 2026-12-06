@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:40:26Z",
+ "updated": "2026-12-06T19:40:40Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,84 +15,84 @@
     "name": "evelone2004",
     "display": "twitch.tv/evelone2004",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 61260,
+    "title": "УДИВИ ЖЮРИ И ПОЛУЧИ 1.000$💰 w/ @exileshow @dangerlyoha"
    },
    {
     "name": "deepins02",
     "display": "twitch.tv/deepins02",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 16021,
+    "title": "[зимний майн] | !winline !tg"
    },
    {
     "name": "nix",
     "display": "twitch.tv/nix",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 13509,
+    "title": "Бегущий по острию 2017 (вся инфа в закрепе)"
    },
    {
     "name": "dota2_paragon_ru",
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 6654,
+    "title": "LGD Gaming [0:1] CyberHero | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @Maelstorm"
    },
    {
     "name": "bratishkinoff",
     "display": "twitch.tv/bratishkinoff",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 12084,
+    "title": "УЛЕТАЮ НА"
    },
    {
     "name": "dawgonosik",
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 9335,
+    "title": "NASRAL КИТАЙСКАЯ СПИРАЛЬ SIFU"
    },
    {
     "name": "recrent",
     "display": "twitch.tv/recrent",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 6565,
+    "title": "[1440p] БАТЛ РОЯЛЬ В CS2 | !pari !ggsel !tg !мерч"
    },
    {
     "name": "chopperinho",
     "display": "twitch.tv/chopperinho",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 4105,
+    "title": "Обсуждаем Мажор | Демо MOUZ-SPIRIT | !bb !tg !yt"
    },
    {
     "name": "lenagol0vach",
     "display": "twitch.tv/lenagol0vach",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5903,
+    "title": "🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐"
    },
    {
     "name": "dota2_paragon_ru2",
     "display": "twitch.tv/dota2_paragon_ru2",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 13896,
+    "title": "Team Spirit [1:0] LEGION | DreamLeague S30: Group Stage | BO3 | @mortalles & @KawaiiSocks"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"evelone2004\", false, \"\", 0], [\"deepins02\", false, \"\", 0], [\"nix\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"recrent\", false, \"\", 0], [\"chopperinho\", false, \"\", 0], [\"lenagol0vach\", false, \"\", 0], [\"dota2_paragon_ru2\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"evelone2004\", true, \"УДИВИ ЖЮРИ И ПОЛУЧИ 1.000$💰 w/ @exileshow @dangerlyoha\", 61250], [\"deepins02\", true, \"[зимний майн] | !winline !tg\", 16025], [\"nix\", true, \"Бегущий по острию 2017 (вся инфа в закрепе)\", 13500], [\"dota2_paragon_ru\", true, \"LGD Gaming [0:1] CyberHero | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @Maelstorm\", 6650], [\"bratishkinoff\", true, \"УЛЕТАЮ НА\", 12075], [\"dawgonosik\", true, \"NASRAL КИТАЙСКАЯ СПИРАЛЬ SIFU\", 9325], [\"recrent\", true, \"[1440p] БАТЛ РОЯЛЬ В CS2 | !pari !ggsel !tg !мерч\", 6575], [\"chopperinho\", true, \"Обсуждаем Мажор | Демо MOUZ-SPIRIT | !bb !tg !yt\", 4100], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 5900], [\"dota2_paragon_ru2\", true, \"Team Spirit [1:0] LEGION | DreamLeague S30: Group Stage | BO3 | @mortalles & @KawaiiSocks\", 13900]]"
  },
  "clips": [
   {
