@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:03:15Z",
+ "updated": "2026-12-06T07:04:02Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -28,15 +28,15 @@
     "title": "NiP [0:1] Legacy | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 5 | @FANAT_ROCKA @xryst_t"
    },
    {
-    "name": "cs2_paragon_ru",
-    "display": "twitch.tv/cs2_paragon_ru",
+    "name": "iltw1",
+    "display": "twitch.tv/iltw1",
     "platform": "twitch",
-    "live": true,
-    "viewers": 4665,
-    "title": "[RU] Ninjas in Pyjamas [0:1] Legacy | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @Lampaaa & @cybercracken"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴Legacy 1:0 NIP | PGL Major Singapore 2026 Stage 3 | !бот !скидка\", 18400], [\"bysl4m\", true, \"NiP [0:1] Legacy | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 5 | @FANAT_ROCKA @xryst_t\", 5700], [\"cs2_paragon_ru\", true, \"[RU] Ninjas in Pyjamas [0:1] Legacy | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @Lampaaa & @cybercracken\", 4675]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴Legacy 1:0 NIP | PGL Major Singapore 2026 Stage 3 | !бот !скидка\", 18400], [\"bysl4m\", true, \"NiP [0:1] Legacy | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 5 | @FANAT_ROCKA @xryst_t\", 5700], [\"iltw1\", false, \"\", 0]]"
  },
  "clips": [
   {
