@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T11:25:10Z",
+ "updated": "2026-12-06T11:26:10Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -16,7 +16,7 @@
     "display": "twitch.tv/strogo",
     "platform": "twitch",
     "live": true,
-    "viewers": 55192,
+    "viewers": 55970,
     "title": "🔴NAVI 1:0 AURORA | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот !скидка"
    },
    {
@@ -40,7 +40,7 @@
     "display": "twitch.tv/cs2_paragon_ru",
     "platform": "twitch",
     "live": true,
-    "viewers": 10364,
+    "viewers": 10592,
     "title": "[RU] Natus Vincere [1:0] Aurora Gaming | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @Lampaaa & @cybercracken"
    },
    {
@@ -72,11 +72,11 @@
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
     "live": true,
-    "viewers": 8388,
+    "viewers": 10366,
     "title": "Team Liquid [0:0] Team Yandex | DreamLeague S30: Group Stage | bo3 | \\w @afoninje  !tg !win !ggsel"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴NAVI 1:0 AURORA | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот !скидка\", 55200], [\"bysl4m\", true, \"NAVI [1:0] Aurora | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 5 | @bySL4M @WorldEdit\", 21925], [\"skywhywalker\", true, \"🏆 NaVi [1:0] Aurora | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 11600], [\"cs2_paragon_ru\", true, \"[RU] Natus Vincere [1:0] Aurora Gaming | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @Lampaaa & @cybercracken\", 10375], [\"melharucos\", true, \"Какой-то день Насрала\", 7750], [\"dota2_paragon_ru\", true, \"Team Yandex [0:0] Team Liquid | DreamLeague S30: Group Stage | BO3 | @Jamclub & @Blackarhangel\", 8625], [\"mistafaker\", true, \"NASRAL 2026. День 7. ЗАТИШЬЕ !cock !насрал https://t.me/fakerstream\", 5175], [\"ramzes\", true, \"Team Liquid [0:0] Team Yandex | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje  !tg !win !ggsel\", 8400]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴NAVI 1:0 AURORA | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот !скидка\", 55975], [\"bysl4m\", true, \"NAVI [1:0] Aurora | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 5 | @bySL4M @WorldEdit\", 21925], [\"skywhywalker\", true, \"🏆 NaVi [1:0] Aurora | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 11600], [\"cs2_paragon_ru\", true, \"[RU] Natus Vincere [1:0] Aurora Gaming | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @Lampaaa & @cybercracken\", 10600], [\"melharucos\", true, \"Какой-то день Насрала\", 7750], [\"dota2_paragon_ru\", true, \"Team Yandex [0:0] Team Liquid | DreamLeague S30: Group Stage | BO3 | @Jamclub & @Blackarhangel\", 8625], [\"mistafaker\", true, \"NASRAL 2026. День 7. ЗАТИШЬЕ !cock !насрал https://t.me/fakerstream\", 5175], [\"ramzes\", true, \"Team Liquid [0:0] Team Yandex | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje  !tg !win !ggsel\", 10375]]"
  },
  "clips": []
 }
