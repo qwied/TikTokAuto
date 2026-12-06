@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:04:25Z",
+ "updated": "2026-12-06T21:04:40Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -79,8 +79,8 @@
     "name": "chopperinho",
     "display": "twitch.tv/chopperinho",
     "platform": "twitch",
-    "live": true,
-    "viewers": 3714,
+    "live": false,
+    "viewers": 0,
     "title": "Какой-то день прохождения Тёмных Душ Три | !bb !tg !yt"
    },
    {
@@ -92,7 +92,7 @@
     "title": "NASRAL 2026. День 7. ЗАТИШЬЕ !cock !насрал https://t.me/fakerstream"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"LGD Gaming [0:2] CyberHero | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @Maelstorm\", 0], [\"nix\", true, \"Бегущий по острию 2017 (вся инфа в закрепе)\", 9675], [\"bratishkinoff\", true, \"УЛЕТАЮ НА\", 14850], [\"deepins02\", true, \"[зимний майн] | !winline !tg\", 10475], [\"recrent\", true, \"[1440p] БАТЛ РОЯЛЬ В CS2 | !pari !ggsel !tg !мерч\", 6875], [\"dawgonosik\", true, \"NASRAL КИТАЙСКАЯ СПИРАЛЬ SIFU\", 8125], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 5925], [\"deko\", true, \"solo faceit | !bb\", 6050], [\"chopperinho\", true, \"Какой-то день прохождения Тёмных Душ Три | !bb !tg !yt\", 3725], [\"mistafaker\", true, \"NASRAL 2026. День 7. ЗАТИШЬЕ !cock !насрал https://t.me/fakerstream\", 5350]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"LGD Gaming [0:2] CyberHero | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @Maelstorm\", 0], [\"nix\", true, \"Бегущий по острию 2017 (вся инфа в закрепе)\", 9675], [\"bratishkinoff\", true, \"УЛЕТАЮ НА\", 14850], [\"deepins02\", true, \"[зимний майн] | !winline !tg\", 10475], [\"recrent\", true, \"[1440p] БАТЛ РОЯЛЬ В CS2 | !pari !ggsel !tg !мерч\", 6875], [\"dawgonosik\", true, \"NASRAL КИТАЙСКАЯ СПИРАЛЬ SIFU\", 8125], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 5925], [\"deko\", true, \"solo faceit | !bb\", 6050], [\"chopperinho\", false, \"Какой-то день прохождения Тёмных Душ Три | !bb !tg !yt\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 7. ЗАТИШЬЕ !cock !насрал https://t.me/fakerstream\", 5350]]"
  },
  "clips": [
   {
