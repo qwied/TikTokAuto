@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T02:42:52Z",
+ "updated": "2026-12-06T03:42:14Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -10,9 +10,17 @@
     "live": false,
     "viewers": 0,
     "title": ""
+   },
+   {
+    "name": "hypetried",
+    "display": "twitch.tv/hypetried",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"hypetried\", false, \"\", 0]]"
  },
  "clips": [
   {
