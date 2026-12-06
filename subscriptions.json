@@ -4,15 +4,16 @@
   "https://www.twitch.tv/honeymad"
  ],
  "auto_channels": [
+  "https://www.twitch.tv/dota2_paragon_ru",
+  "https://www.twitch.tv/nix",
   "https://www.twitch.tv/bratishkinoff",
   "https://www.twitch.tv/deepins02",
-  "https://www.twitch.tv/nix",
-  "https://www.twitch.tv/dota2_paragon_ru2",
-  "https://www.twitch.tv/chopperinho",
   "https://www.twitch.tv/recrent",
   "https://www.twitch.tv/dawgonosik",
   "https://www.twitch.tv/lenagol0vach",
-  "https://www.twitch.tv/deko"
+  "https://www.twitch.tv/deko",
+  "https://www.twitch.tv/chopperinho",
+  "https://www.twitch.tv/mistafaker"
  ],
- "auto_updated": "2026-12-06T20:00:26Z"
+ "auto_updated": "2026-12-06T20:20:26Z"
 }
