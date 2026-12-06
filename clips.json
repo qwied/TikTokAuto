@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:40:15Z",
+ "updated": "2026-12-06T19:40:26Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,92 +15,84 @@
     "name": "evelone2004",
     "display": "twitch.tv/evelone2004",
     "platform": "twitch",
-    "live": true,
-    "viewers": 62123,
-    "title": "УДИВИ ЖЮРИ И ПОЛУЧИ 1.000$💰 w/ @exileshow @dangerlyoha"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "deepins02",
     "display": "twitch.tv/deepins02",
     "platform": "twitch",
-    "live": true,
-    "viewers": 16021,
-    "title": "[зимний майн] | !winline !tg"
-   },
-   {
-    "name": "anarabdullaev",
-    "display": "twitch.tv/anarabdullaev",
-    "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "Ласт стрим с Азии Пхукет - мужской стак с трансформерами /w @kerimch1k @kasanofff Огр Эксити Вика"
+    "title": ""
    },
    {
     "name": "nix",
     "display": "twitch.tv/nix",
     "platform": "twitch",
-    "live": true,
-    "viewers": 13509,
-    "title": "Бегущий по острию 2017 (вся инфа в закрепе)"
-   },
-   {
-    "name": "bratishkinoff",
-    "display": "twitch.tv/bratishkinoff",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 12374,
-    "title": "УЛЕТАЮ НА"
-   },
-   {
-    "name": "dota2_paragon_ru2",
-    "display": "twitch.tv/dota2_paragon_ru2",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 12894,
-    "title": "Team Spirit [1:0] LEGION | DreamLeague S30: Group Stage | BO3 | @mortalles & @KawaiiSocks"
-   },
-   {
-    "name": "recrent",
-    "display": "twitch.tv/recrent",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 6565,
-    "title": "[1440p] БАТЛ РОЯЛЬ В CS2 | !pari !ggsel !tg !мерч"
-   },
-   {
-    "name": "dawgonosik",
-    "display": "twitch.tv/dawgonosik",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 9199,
-    "title": "NASRAL КИТАЙСКАЯ СПИРАЛЬ SIFU"
-   },
-   {
-    "name": "lenagol0vach",
-    "display": "twitch.tv/lenagol0vach",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 5903,
-    "title": "🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐"
-   },
-   {
-    "name": "chopperinho",
-    "display": "twitch.tv/chopperinho",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 4105,
-    "title": "Обсуждаем Мажор | Демо MOUZ-SPIRIT | !bb !tg !yt"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "dota2_paragon_ru",
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
-    "live": true,
-    "viewers": 6654,
-    "title": "LGD Gaming [0:1] CyberHero | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @Maelstorm"
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "bratishkinoff",
+    "display": "twitch.tv/bratishkinoff",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "dawgonosik",
+    "display": "twitch.tv/dawgonosik",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "recrent",
+    "display": "twitch.tv/recrent",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "chopperinho",
+    "display": "twitch.tv/chopperinho",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "lenagol0vach",
+    "display": "twitch.tv/lenagol0vach",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "dota2_paragon_ru2",
+    "display": "twitch.tv/dota2_paragon_ru2",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"evelone2004\", true, \"УДИВИ ЖЮРИ И ПОЛУЧИ 1.000$💰 w/ @exileshow @dangerlyoha\", 62125], [\"deepins02\", true, \"[зимний майн] | !winline !tg\", 16025], [\"anarabdullaev\", false, \"Ласт стрим с Азии Пхукет - мужской стак с трансформерами /w @kerimch1k @kasanofff Огр Эксити Вика\", 0], [\"nix\", true, \"Бегущий по острию 2017 (вся инфа в закрепе)\", 13500], [\"bratishkinoff\", true, \"УЛЕТАЮ НА\", 12375], [\"dota2_paragon_ru2\", true, \"Team Spirit [1:0] LEGION | DreamLeague S30: Group Stage | BO3 | @mortalles & @KawaiiSocks\", 12900], [\"recrent\", true, \"[1440p] БАТЛ РОЯЛЬ В CS2 | !pari !ggsel !tg !мерч\", 6575], [\"dawgonosik\", true, \"NASRAL КИТАЙСКАЯ СПИРАЛЬ SIFU\", 9200], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 5900], [\"chopperinho\", true, \"Обсуждаем Мажор | Демо MOUZ-SPIRIT | !bb !tg !yt\", 4100], [\"dota2_paragon_ru\", true, \"LGD Gaming [0:1] CyberHero | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @Maelstorm\", 6650]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"evelone2004\", false, \"\", 0], [\"deepins02\", false, \"\", 0], [\"nix\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"recrent\", false, \"\", 0], [\"chopperinho\", false, \"\", 0], [\"lenagol0vach\", false, \"\", 0], [\"dota2_paragon_ru2\", false, \"\", 0]]"
  },
  "clips": [
   {
