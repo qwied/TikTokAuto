@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T06:42:20Z",
+ "updated": "2026-12-06T06:44:01Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,20 +15,28 @@
     "name": "strogo",
     "display": "twitch.tv/strogo",
     "platform": "twitch",
-    "live": true,
-    "viewers": 17305,
-    "title": "🔴Legacy 1:0 NIP | PGL Major Singapore 2026 Stage 3 | !бот !скидка"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "bysl4m",
     "display": "twitch.tv/bysl4m",
     "platform": "twitch",
-    "live": true,
-    "viewers": 6502,
-    "title": "NiP [0:0] Legacy | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 5 | @FANAT_ROCKA @xryst_t"
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "cs2_paragon_ru",
+    "display": "twitch.tv/cs2_paragon_ru",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴Legacy 1:0 NIP | PGL Major Singapore 2026 Stage 3 | !бот !скидка\", 17300], [\"bysl4m\", true, \"NiP [0:0] Legacy | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 5 | @FANAT_ROCKA @xryst_t\", 6500]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", false, \"\", 0], [\"bysl4m\", false, \"\", 0], [\"cs2_paragon_ru\", false, \"\", 0]]"
  },
  "clips": [
   {
