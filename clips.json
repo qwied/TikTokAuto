@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T03:42:14Z",
+ "updated": "2026-12-06T03:42:27Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,12 +15,12 @@
     "name": "hypetried",
     "display": "twitch.tv/hypetried",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5420,
+    "title": "✅5000 ЭЛО ( ПОЧТИ ) ✅ В ПРАЙМЕ ( НЕТ ) ✅ СНАЙПЕР WW TEAM ( НЕНАДОЛГО ) ✅ ТАЩУ СОЛО ( ТРОЛЮ ) ✅ СИМПЛ ДРОПАЛ АВП В ПРАЙМЕ"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"hypetried\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"hypetried\", true, \"✅5000 ЭЛО ( ПОЧТИ ) ✅ В ПРАЙМЕ ( НЕТ ) ✅ СНАЙПЕР WW TEAM ( НЕНАДОЛГО ) ✅ ТАЩУ СОЛО ( ТРОЛЮ ) ✅ СИМПЛ ДРОПАЛ АВП В ПРАЙМЕ\", 5425]]"
  },
  "clips": [
   {
