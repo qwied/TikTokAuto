@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T00:12:20Z",
+ "updated": "2026-12-06T00:15:45Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,28 +15,20 @@
     "name": "gpkdota21",
     "display": "twitch.tv/gpkdota21",
     "platform": "twitch",
-    "live": true,
-    "viewers": 64402,
-    "title": "Night chill pubs !tg"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "dawgonosik",
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
-    "live": true,
-    "viewers": 8069,
-    "title": "NASRAL SKYRIM ЧЕРЕЗ ВЕДРО"
-   },
-   {
-    "name": "mistafaker",
-    "display": "twitch.tv/mistafaker",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 3708,
-    "title": "NASRAL 2026. День 6. ЗАМЕС ВЫХОДНОГО ДНЯ !cock !насрал https://t.me/fakerstream"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"gpkdota21\", true, \"Night chill pubs !tg\", 64400], [\"dawgonosik\", true, \"NASRAL SKYRIM ЧЕРЕЗ ВЕДРО\", 8075], [\"mistafaker\", true, \"NASRAL 2026. День 6. ЗАМЕС ВЫХОДНОГО ДНЯ !cock !насрал https://t.me/fakerstream\", 3700]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"gpkdota21\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0]]"
  },
  "clips": [
   {
