@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:09:25Z",
+ "updated": "2026-12-06T21:09:55Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -55,8 +55,8 @@
     "name": "dawgonosik",
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
-    "live": true,
-    "viewers": 7535,
+    "live": false,
+    "viewers": 0,
     "title": "NASRAL КИТАЙСКАЯ СПИРАЛЬ SIFU"
    },
    {
@@ -92,7 +92,7 @@
     "title": "NASRAL 2026. День 7. ЗАТИШЬЕ !cock !насрал https://t.me/fakerstream"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"LGD Gaming [0:2] CyberHero | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @Maelstorm\", 0], [\"nix\", false, \"Бегущий по острию 2017 (вся инфа в закрепе)\", 0], [\"bratishkinoff\", true, \"УЛЕТАЮ НА\", 14675], [\"deepins02\", true, \"[зимний майн] | !winline !tg\", 10275], [\"recrent\", true, \"[1440p] БАТЛ РОЯЛЬ В CS2 | !pari !ggsel !tg !мерч\", 7150], [\"dawgonosik\", true, \"NASRAL КИТАЙСКАЯ СПИРАЛЬ SIFU\", 7525], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 5850], [\"deko\", true, \"solo faceit | !bb\", 8625], [\"chopperinho\", false, \"Какой-то день прохождения Тёмных Душ Три | !bb !tg !yt\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 7. ЗАТИШЬЕ !cock !насрал https://t.me/fakerstream\", 5100]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"LGD Gaming [0:2] CyberHero | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @Maelstorm\", 0], [\"nix\", false, \"Бегущий по острию 2017 (вся инфа в закрепе)\", 0], [\"bratishkinoff\", true, \"УЛЕТАЮ НА\", 14675], [\"deepins02\", true, \"[зимний майн] | !winline !tg\", 10275], [\"recrent\", true, \"[1440p] БАТЛ РОЯЛЬ В CS2 | !pari !ggsel !tg !мерч\", 7150], [\"dawgonosik\", false, \"NASRAL КИТАЙСКАЯ СПИРАЛЬ SIFU\", 0], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 5850], [\"deko\", true, \"solo faceit | !bb\", 8625], [\"chopperinho\", false, \"Какой-то день прохождения Тёмных Душ Три | !bb !tg !yt\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 7. ЗАТИШЬЕ !cock !насрал https://t.me/fakerstream\", 5100]]"
  },
  "clips": [
   {
