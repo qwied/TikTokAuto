@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T09:48:03Z",
+ "updated": "2026-12-06T09:49:18Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -40,7 +40,7 @@
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
     "live": true,
-    "viewers": 6780,
+    "viewers": 6707,
     "title": "Какой-то день Насрала"
    },
    {
@@ -48,11 +48,11 @@
     "display": "twitch.tv/dmitry_lixxx",
     "platform": "twitch",
     "live": true,
-    "viewers": 4357,
+    "viewers": 4443,
     "title": "[MAJOR] NAVI [0:0] AURORA | BO3 | PGL Major Singapore 2026 Stage 3 | !tg !winline !ЯО !ВТБ !avan"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴NAVI 0:0 AURORA | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот !скидка\", 36100], [\"bysl4m\", true, \"NAVI [0:0] Aurora | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 5 | @bySL4M @WorldEdit\", 11750], [\"cs2_paragon_ru\", true, \"[RU] Natus Vincere [0:0] Aurora Gaming | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @Lampaaa & @cybercracken\", 7325], [\"melharucos\", true, \"Какой-то день Насрала\", 6775], [\"dmitry_lixxx\", true, \"[MAJOR] NAVI [0:0] AURORA | BO3 | PGL Major Singapore 2026 Stage 3 | !tg !winline !ЯО !ВТБ !avan\", 4350]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴NAVI 0:0 AURORA | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот !скидка\", 36100], [\"bysl4m\", true, \"NAVI [0:0] Aurora | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 5 | @bySL4M @WorldEdit\", 11750], [\"cs2_paragon_ru\", true, \"[RU] Natus Vincere [0:0] Aurora Gaming | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @Lampaaa & @cybercracken\", 7325], [\"melharucos\", true, \"Какой-то день Насрала\", 6700], [\"dmitry_lixxx\", true, \"[MAJOR] NAVI [0:0] AURORA | BO3 | PGL Major Singapore 2026 Stage 3 | !tg !winline !ЯО !ВТБ !avan\", 4450]]"
  },
  "clips": [
   {
