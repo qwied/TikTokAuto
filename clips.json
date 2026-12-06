@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T06:29:54Z",
+ "updated": "2026-12-06T06:34:17Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -16,7 +16,7 @@
     "display": "twitch.tv/strogo",
     "platform": "twitch",
     "live": true,
-    "viewers": 16716,
+    "viewers": 17617,
     "title": "🔴Legacy 0:0 NIP | PGL Major Singapore 2026 Stage 3 | !бот !скидка"
    },
    {
@@ -24,11 +24,11 @@
     "display": "twitch.tv/bysl4m",
     "platform": "twitch",
     "live": true,
-    "viewers": 6593,
+    "viewers": 6941,
     "title": "NiP [0:0] Legacy | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 5 | @FANAT_ROCKA @xryst_t"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴Legacy 0:0 NIP | PGL Major Singapore 2026 Stage 3 | !бот !скидка\", 16725], [\"bysl4m\", true, \"NiP [0:0] Legacy | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 5 | @FANAT_ROCKA @xryst_t\", 6600]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴Legacy 0:0 NIP | PGL Major Singapore 2026 Stage 3 | !бот !скидка\", 17625], [\"bysl4m\", true, \"NiP [0:0] Legacy | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 5 | @FANAT_ROCKA @xryst_t\", 6950]]"
  },
  "clips": [
   {
