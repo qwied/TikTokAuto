@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T06:08:47Z",
+ "updated": "2026-12-06T06:09:32Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -17,10 +17,10 @@
     "platform": "twitch",
     "live": true,
     "viewers": 10015,
-    "title": "🔴Legacy 0:0 NIP | PGL Major Singapore 2026 Stage 3 | | !бот !скидка"
+    "title": "🔴Legacy 0:0 NIP | PGL Major Singapore 2026 Stage 3 | !бот !скидка"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴Legacy 0:0 NIP | PGL Major Singapore 2026 Stage 3 | | !бот !скидка\", 10025]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴Legacy 0:0 NIP | PGL Major Singapore 2026 Stage 3 | !бот !скидка\", 10025]]"
  },
  "clips": [
   {
