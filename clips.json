@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T00:16:16Z",
+ "updated": "2026-12-06T00:17:30Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -16,7 +16,7 @@
     "display": "twitch.tv/gpkdota21",
     "platform": "twitch",
     "live": true,
-    "viewers": 64402,
+    "viewers": 0,
     "title": "Night chill pubs !tg"
    },
    {
@@ -28,7 +28,7 @@
     "title": "NASRAL SKYRIM ЧЕРЕЗ ВЕДРО"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"gpkdota21\", true, \"Night chill pubs !tg\", 64400], [\"dawgonosik\", true, \"NASRAL SKYRIM ЧЕРЕЗ ВЕДРО\", 8075]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"gpkdota21\", true, \"Night chill pubs !tg\", 0], [\"dawgonosik\", true, \"NASRAL SKYRIM ЧЕРЕЗ ВЕДРО\", 8075]]"
  },
  "clips": [
   {
