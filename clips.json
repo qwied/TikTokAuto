@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:04:40Z",
+ "updated": "2026-12-06T21:05:25Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -24,7 +24,7 @@
     "display": "twitch.tv/nix",
     "platform": "twitch",
     "live": true,
-    "viewers": 9674,
+    "viewers": 9337,
     "title": "Бегущий по острию 2017 (вся инфа в закрепе)"
    },
    {
@@ -32,7 +32,7 @@
     "display": "twitch.tv/bratishkinoff",
     "platform": "twitch",
     "live": true,
-    "viewers": 14854,
+    "viewers": 14683,
     "title": "УЛЕТАЮ НА"
    },
    {
@@ -88,11 +88,11 @@
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
     "live": true,
-    "viewers": 5359,
+    "viewers": 5107,
     "title": "NASRAL 2026. День 7. ЗАТИШЬЕ !cock !насрал https://t.me/fakerstream"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"LGD Gaming [0:2] CyberHero | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @Maelstorm\", 0], [\"nix\", true, \"Бегущий по острию 2017 (вся инфа в закрепе)\", 9675], [\"bratishkinoff\", true, \"УЛЕТАЮ НА\", 14850], [\"deepins02\", true, \"[зимний майн] | !winline !tg\", 10475], [\"recrent\", true, \"[1440p] БАТЛ РОЯЛЬ В CS2 | !pari !ggsel !tg !мерч\", 6875], [\"dawgonosik\", true, \"NASRAL КИТАЙСКАЯ СПИРАЛЬ SIFU\", 8125], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 5925], [\"deko\", true, \"solo faceit | !bb\", 6050], [\"chopperinho\", false, \"Какой-то день прохождения Тёмных Душ Три | !bb !tg !yt\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 7. ЗАТИШЬЕ !cock !насрал https://t.me/fakerstream\", 5350]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"LGD Gaming [0:2] CyberHero | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @Maelstorm\", 0], [\"nix\", true, \"Бегущий по острию 2017 (вся инфа в закрепе)\", 9325], [\"bratishkinoff\", true, \"УЛЕТАЮ НА\", 14675], [\"deepins02\", true, \"[зимний майн] | !winline !tg\", 10475], [\"recrent\", true, \"[1440p] БАТЛ РОЯЛЬ В CS2 | !pari !ggsel !tg !мерч\", 6875], [\"dawgonosik\", true, \"NASRAL КИТАЙСКАЯ СПИРАЛЬ SIFU\", 8125], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 5925], [\"deko\", true, \"solo faceit | !bb\", 6050], [\"chopperinho\", false, \"Какой-то день прохождения Тёмных Душ Три | !bb !tg !yt\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 7. ЗАТИШЬЕ !cock !насрал https://t.me/fakerstream\", 5100]]"
  },
  "clips": [
   {
