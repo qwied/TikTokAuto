@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T20:04:03Z",
+ "updated": "2026-12-06T20:04:25Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -87,8 +87,8 @@
     "name": "dota2_paragon_ru2",
     "display": "twitch.tv/dota2_paragon_ru2",
     "platform": "twitch",
-    "live": true,
-    "viewers": 2096,
+    "live": false,
+    "viewers": 0,
     "title": "Team Spirit [2:0] LEGION | DreamLeague S30: Group Stage | BO3 | @mortalles & @KawaiiSocks"
    },
    {
@@ -100,7 +100,7 @@
     "title": "solo faceit | !bb"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"evelone2004\", false, \"УДИВИ ЖЮРИ И ПОЛУЧИ 1.000$💰 w/ @exileshow @dangerlyoha\", 0], [\"deepins02\", true, \"[зимний майн] | !winline !tg\", 14500], [\"nix\", true, \"Бегущий по острию 2017 (вся инфа в закрепе)\", 14725], [\"dota2_paragon_ru\", true, \"LGD Gaming [0:1] CyberHero | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @Maelstorm\", 10300], [\"bratishkinoff\", true, \"УЛЕТАЮ НА\", 15050], [\"dawgonosik\", true, \"NASRAL КИТАЙСКАЯ СПИРАЛЬ SIFU\", 7500], [\"recrent\", true, \"[1440p] БАТЛ РОЯЛЬ В CS2 | !pari !ggsel !tg !мерч\", 8600], [\"chopperinho\", true, \"Обсуждаем Мажор --> DS3 | !bb !tg !yt\", 7650], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 6375], [\"dota2_paragon_ru2\", true, \"Team Spirit [2:0] LEGION | DreamLeague S30: Group Stage | BO3 | @mortalles & @KawaiiSocks\", 2100], [\"deko\", true, \"solo faceit | !bb\", 5875]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"evelone2004\", false, \"УДИВИ ЖЮРИ И ПОЛУЧИ 1.000$💰 w/ @exileshow @dangerlyoha\", 0], [\"deepins02\", true, \"[зимний майн] | !winline !tg\", 14500], [\"nix\", true, \"Бегущий по острию 2017 (вся инфа в закрепе)\", 14725], [\"dota2_paragon_ru\", true, \"LGD Gaming [0:1] CyberHero | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @Maelstorm\", 10300], [\"bratishkinoff\", true, \"УЛЕТАЮ НА\", 15050], [\"dawgonosik\", true, \"NASRAL КИТАЙСКАЯ СПИРАЛЬ SIFU\", 7500], [\"recrent\", true, \"[1440p] БАТЛ РОЯЛЬ В CS2 | !pari !ggsel !tg !мерч\", 8600], [\"chopperinho\", true, \"Обсуждаем Мажор --> DS3 | !bb !tg !yt\", 7650], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 6375], [\"dota2_paragon_ru2\", false, \"Team Spirit [2:0] LEGION | DreamLeague S30: Group Stage | BO3 | @mortalles & @KawaiiSocks\", 0], [\"deko\", true, \"solo faceit | !bb\", 5875]]"
  },
  "clips": [
   {
