@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T07:49:39Z",
+ "updated": "2026-12-06T07:50:09Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -16,7 +16,7 @@
     "display": "twitch.tv/iltw1",
     "platform": "twitch",
     "live": true,
-    "viewers": 26046,
+    "viewers": 898,
     "title": "Ранкеды на чилле"
    },
    {
@@ -24,7 +24,7 @@
     "display": "twitch.tv/strogo",
     "platform": "twitch",
     "live": true,
-    "viewers": 30111,
+    "viewers": 31031,
     "title": "🔴Legacy 1:0 NIP | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот !скидка"
    },
    {
@@ -32,7 +32,7 @@
     "display": "twitch.tv/bysl4m",
     "platform": "twitch",
     "live": true,
-    "viewers": 11882,
+    "viewers": 12408,
     "title": "NiP [0:1] Legacy | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 5 | @FANAT_ROCKA @xryst_t"
    },
    {
@@ -40,11 +40,11 @@
     "display": "twitch.tv/cs2_paragon_ru",
     "platform": "twitch",
     "live": true,
-    "viewers": 7414,
+    "viewers": 7888,
     "title": "[RU] Ninjas in Pyjamas [1:1] Legacy | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @Lampaaa & @cybercracken"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"iltw1\", true, \"Ранкеды на чилле\", 26050], [\"strogo\", true, \"🔴Legacy 1:0 NIP | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот !скидка\", 30100], [\"bysl4m\", true, \"NiP [0:1] Legacy | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 5 | @FANAT_ROCKA @xryst_t\", 11875], [\"cs2_paragon_ru\", true, \"[RU] Ninjas in Pyjamas [1:1] Legacy | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @Lampaaa & @cybercracken\", 7425]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"iltw1\", true, \"Ранкеды на чилле\", 900], [\"strogo\", true, \"🔴Legacy 1:0 NIP | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот !скидка\", 31025], [\"bysl4m\", true, \"NiP [0:1] Legacy | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 5 | @FANAT_ROCKA @xryst_t\", 12400], [\"cs2_paragon_ru\", true, \"[RU] Ninjas in Pyjamas [1:1] Legacy | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @Lampaaa & @cybercracken\", 7900]]"
  },
  "clips": [
   {
