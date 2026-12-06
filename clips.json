@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T08:29:09Z",
+ "updated": "2026-12-06T08:31:09Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -16,7 +16,7 @@
     "display": "twitch.tv/iltw1",
     "platform": "twitch",
     "live": true,
-    "viewers": 791,
+    "viewers": 843,
     "title": "Ранкеды на чилле"
    },
    {
@@ -24,7 +24,7 @@
     "display": "twitch.tv/strogo",
     "platform": "twitch",
     "live": true,
-    "viewers": 33187,
+    "viewers": 34655,
     "title": "🔴Legacy 1:1 NIP | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот !скидка"
    },
    {
@@ -48,11 +48,11 @@
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
     "live": true,
-    "viewers": 5560,
+    "viewers": 5655,
     "title": "Какой-то день Насрала"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"iltw1\", true, \"Ранкеды на чилле\", 800], [\"strogo\", true, \"🔴Legacy 1:1 NIP | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот !скидка\", 33175], [\"bysl4m\", true, \"NiP [1:1] Legacy | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 5 | @FANAT_ROCKA @xryst_t\", 12900], [\"cs2_paragon_ru\", true, \"[RU] Ninjas in Pyjamas [1:1] Legacy | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @Lampaaa & @cybercracken\", 7900], [\"melharucos\", true, \"Какой-то день Насрала\", 5550]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"iltw1\", true, \"Ранкеды на чилле\", 850], [\"strogo\", true, \"🔴Legacy 1:1 NIP | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот !скидка\", 34650], [\"bysl4m\", true, \"NiP [1:1] Legacy | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 5 | @FANAT_ROCKA @xryst_t\", 12900], [\"cs2_paragon_ru\", true, \"[RU] Ninjas in Pyjamas [1:1] Legacy | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @Lampaaa & @cybercracken\", 7900], [\"melharucos\", true, \"Какой-то день Насрала\", 5650]]"
  },
  "clips": [
   {
