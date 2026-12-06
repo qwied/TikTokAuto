@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T06:10:17Z",
+ "updated": "2026-12-06T06:14:17Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -16,11 +16,11 @@
     "display": "twitch.tv/strogo",
     "platform": "twitch",
     "live": true,
-    "viewers": 12454,
+    "viewers": 13450,
     "title": "🔴Legacy 0:0 NIP | PGL Major Singapore 2026 Stage 3 | !бот !скидка"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴Legacy 0:0 NIP | PGL Major Singapore 2026 Stage 3 | !бот !скидка\", 12450]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴Legacy 0:0 NIP | PGL Major Singapore 2026 Stage 3 | !бот !скидка\", 13450]]"
  },
  "clips": [
   {
