@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T16:41:15Z",
+ "updated": "2026-12-06T16:41:30Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -17,7 +17,7 @@
     "platform": "twitch",
     "live": true,
     "viewers": 25005,
-    "title": "1w [1:0] OG | DreamLeague S30: Group Stage | bo3 | \\w @afoninje  !tg !win !ggsel"
+    "title": "1w [1:1] OG | DreamLeague S30: Group Stage | bo3 | \\w @afoninje  !tg !win !ggsel"
    },
    {
     "name": "recrent",
@@ -41,7 +41,7 @@
     "platform": "twitch",
     "live": true,
     "viewers": 14350,
-    "title": "OG [0:1] 1w Team | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @ArsZeeqq"
+    "title": "OG [1:1] 1w Team | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @ArsZeeqq"
    },
    {
     "name": "chopperinho",
@@ -108,7 +108,7 @@
     "title": "ПОСЛЕДНИЙ СТРИМ УРА УРА"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"1w [1:0] OG | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje  !tg !win !ggsel\", 25000], [\"recrent\", true, \"[DROPS] ПЕРВОЕ ЛИЦО В FORTNITE. НОВАЯ ГЛАВА | !pari !ggsel !tg !мерч\", 10400], [\"ravshann\", true, \"🔴ВПЕРВЫЕ В ЕВРОПЕ! ОБЗОР НА МЮНХЕН! !тг !бб !yota\", 13825], [\"dota2_paragon_ru\", true, \"OG [0:1] 1w Team | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @ArsZeeqq\", 14350], [\"chopperinho\", true, \"Обсуждаем Мажор | !bb !tg !yt\", 7325], [\"dawgonosik\", true, \"NASRAL КИТАЙСКАЯ СПИРАЛЬ SIFU\", 6800], [\"kopsteep\", true, \"игрульки игрулечки ^.^ @dangerlyoha @morphe_ya @clean_killl !tg !bot\", 5200], [\"melharucos\", true, \"Какой-то день Насрала\", 5800], [\"deepins02\", true, \"[хоррор-фильм естественно с пауками (аналитика)] | !winline !tg\", 20150], [\"mistercop\", true, \"Тестим новый патч в конфетке 2 😱 !tg\", 15450], [\"bratishkinoff\", true, \"УЛЕТАЮ НА\", 9650], [\"imdankar\", true, \"ПОСЛЕДНИЙ СТРИМ УРА УРА\", 5425]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"1w [1:1] OG | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje  !tg !win !ggsel\", 25000], [\"recrent\", true, \"[DROPS] ПЕРВОЕ ЛИЦО В FORTNITE. НОВАЯ ГЛАВА | !pari !ggsel !tg !мерч\", 10400], [\"ravshann\", true, \"🔴ВПЕРВЫЕ В ЕВРОПЕ! ОБЗОР НА МЮНХЕН! !тг !бб !yota\", 13825], [\"dota2_paragon_ru\", true, \"OG [1:1] 1w Team | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @ArsZeeqq\", 14350], [\"chopperinho\", true, \"Обсуждаем Мажор | !bb !tg !yt\", 7325], [\"dawgonosik\", true, \"NASRAL КИТАЙСКАЯ СПИРАЛЬ SIFU\", 6800], [\"kopsteep\", true, \"игрульки игрулечки ^.^ @dangerlyoha @morphe_ya @clean_killl !tg !bot\", 5200], [\"melharucos\", true, \"Какой-то день Насрала\", 5800], [\"deepins02\", true, \"[хоррор-фильм естественно с пауками (аналитика)] | !winline !tg\", 20150], [\"mistercop\", true, \"Тестим новый патч в конфетке 2 😱 !tg\", 15450], [\"bratishkinoff\", true, \"УЛЕТАЮ НА\", 9650], [\"imdankar\", true, \"ПОСЛЕДНИЙ СТРИМ УРА УРА\", 5425]]"
  },
  "clips": [
   {
