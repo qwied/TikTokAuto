@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:12:29Z",
+ "updated": "2026-12-06T19:12:42Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -103,6 +103,56 @@
   "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"evelone2004\", true, \"УДИВИ ЖЮРИ И ПОЛУЧИ 1.000$💰 w/ @exileshow @dangerlyoha\", 64125], [\"deepins02\", true, \"[хоррор-фильм естественно с пауками (аналитика)] | !winline !tg\", 19050], [\"anarabdullaev\", false, \"Ласт стрим с Азии Пхукет - мужской стак с трансформерами /w @kerimch1k @kasanofff Огр Эксити Вика\", 0], [\"nix\", true, \"Бегущий по острию 2017 (вся инфа в закрепе)\", 12700], [\"bratishkinoff\", true, \"УЛЕТАЮ НА\", 12250], [\"dota2_paragon_ru2\", true, \"Team Spirit [1:0] LEGION | DreamLeague S30: Group Stage | BO3 | @mortalles & @KawaiiSocks\", 6150], [\"recrent\", true, \"[1440p] БАТЛ РОЯЛЬ В CS2 | !pari !ggsel !tg !мерч\", 7500], [\"dawgonosik\", true, \"NASRAL КИТАЙСКАЯ СПИРАЛЬ SIFU\", 8475], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 5675], [\"chopperinho\", true, \"Обсуждаем Мажор | Демо MOUZ-SPIRIT | !bb !tg !yt\", 5450], [\"dota2_paragon_ru\", true, \"LGD Gaming [0:0] CyberHero | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @Maelstorm\", 12900]]"
  },
  "clips": [
+  {
+   "id": "2026-12-06_19-07-58_nix",
+   "file": "2026-12-06_19-07-58_nix.mp4",
+   "url": "https://github.com/qwied/TikTokAuto/releases/download/clips-2026-12-06/2026-12-06_19-07-58_nix.mp4",
+   "preview": "https://qwied.github.io/TikTokAuto/preview/2026-12-06_19-07-58_nix.mp4",
+   "raw": "https://raw.githubusercontent.com/qwied/TikTokAuto/assets/2026-12-06_19-07-58_nix.mp4",
+   "thumb": "data:image/jpeg;base64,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",
+   "size": 15278243,
+   "duration": 68.3,
+   "channel": "nix",
+   "display": "twitch.tv/nix",
+   "platform": "twitch",
+   "title": "Бегущий по острию 2017 (вся инфа в закрепе)",
+   "score": 60.0,
+   "hashtags": [
+    "#nix",
+    "#twitch",
+    "#рек",
+    "#рекомендации",
+    "#fyp",
+    "#foryou",
+    "#viral",
+    "#прикол",
+    "#смешно",
+    "#хайп",
+    "#стрим",
+    "#клипы",
+    "#стример"
+   ],
+   "caption": "«Это здорово. Но и это не если ваше воспоминание то вы чувствуете себя человеком.» — twitch.tv/nix",
+   "subs": {
+    "lang": "ru",
+    "words": 16,
+    "aligned": true,
+    "lip_gate": true,
+    "lip_speech_pct": 12,
+    "speech_pct": 38,
+    "ok": true,
+    "hook": "Это здорово. Но и это не если ваше воспоминание то вы чувствуете себя человеком.",
+    "subtitles": false,
+    "peakcut_title": true,
+    "title": "Это здорово",
+    "laugh_pct": 0,
+    "laugh_peak": 0.01
+   },
+   "src": "",
+   "start": 0,
+   "created": 1796584328,
+   "gh": true
+  },
   {
    "id": "2026-12-06_19-01-53_evelone2004",
    "file": "2026-12-06_19-01-53_evelone2004.mp4",
