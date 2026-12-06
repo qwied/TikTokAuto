@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:49:27Z",
+ "updated": "2026-12-06T17:49:42Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,57 +15,57 @@
     "name": "evelone2004",
     "display": "twitch.tv/evelone2004",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 52982,
+    "title": "УДИВИ ЖЮРИ И ПОЛУЧИ 1.000$💰 w/ @exileshow @dangerlyoha"
    },
    {
     "name": "deepins02",
     "display": "twitch.tv/deepins02",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 24742,
+    "title": "[хоррор-фильм естественно с пауками (аналитика)] | !winline !tg"
    },
    {
     "name": "ramzes",
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 21467,
+    "title": "1w [2:1] OG | DreamLeague S30: Group Stage | bo3 | \\w @afoninje  !tg !win !ggsel"
    },
    {
     "name": "anarabdullaev",
     "display": "twitch.tv/anarabdullaev",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 18482,
+    "title": "Ласт стрим с Азии Пхукет - мужской стак с трансформерами /w @kerimch1k @kasanofff Огр Эксити Вика"
    },
    {
     "name": "dota2_paragon_ru",
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 13957,
+    "title": "1w Team [2:1] OG | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @ArsZeeqq"
    },
    {
     "name": "bratishkinoff",
     "display": "twitch.tv/bratishkinoff",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 11298,
+    "title": "УЛЕТАЮ НА"
    },
    {
     "name": "recrent",
     "display": "twitch.tv/recrent",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 8471,
+    "title": "[DROPS] ПЕРВОЕ ЛИЦО В FORTNITE. НОВАЯ ГЛАВА | !pari !ggsel !tg !мерч"
    },
    {
     "name": "ravshann",
@@ -79,28 +79,28 @@
     "name": "dawgonosik",
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 6740,
+    "title": "NASRAL КИТАЙСКАЯ СПИРАЛЬ SIFU"
    },
    {
     "name": "melharucos",
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5057,
+    "title": "Какой-то день Насрала"
    },
    {
     "name": "nix",
     "display": "twitch.tv/nix",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 8451,
+    "title": "Бегущий по острию (2017)"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"evelone2004\", false, \"\", 0], [\"deepins02\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"anarabdullaev\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"recrent\", false, \"\", 0], [\"ravshann\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"nix\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"evelone2004\", true, \"УДИВИ ЖЮРИ И ПОЛУЧИ 1.000$💰 w/ @exileshow @dangerlyoha\", 52975], [\"deepins02\", true, \"[хоррор-фильм естественно с пауками (аналитика)] | !winline !tg\", 24750], [\"ramzes\", true, \"1w [2:1] OG | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje  !tg !win !ggsel\", 21475], [\"anarabdullaev\", true, \"Ласт стрим с Азии Пхукет - мужской стак с трансформерами /w @kerimch1k @kasanofff Огр Эксити Вика\", 18475], [\"dota2_paragon_ru\", true, \"1w Team [2:1] OG | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @ArsZeeqq\", 13950], [\"bratishkinoff\", true, \"УЛЕТАЮ НА\", 11300], [\"recrent\", true, \"[DROPS] ПЕРВОЕ ЛИЦО В FORTNITE. НОВАЯ ГЛАВА | !pari !ggsel !tg !мерч\", 8475], [\"ravshann\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL КИТАЙСКАЯ СПИРАЛЬ SIFU\", 6750], [\"melharucos\", true, \"Какой-то день Насрала\", 5050], [\"nix\", true, \"Бегущий по острию (2017)\", 8450]]"
  },
  "clips": [
   {
