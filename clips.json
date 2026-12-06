@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T10:11:03Z",
+ "updated": "2026-12-06T10:14:03Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -16,7 +16,7 @@
     "display": "twitch.tv/strogo",
     "platform": "twitch",
     "live": true,
-    "viewers": 49239,
+    "viewers": 51418,
     "title": "🔴NAVI 0:0 AURORA | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот !скидка"
    },
    {
@@ -32,7 +32,7 @@
     "display": "twitch.tv/cs2_paragon_ru",
     "platform": "twitch",
     "live": true,
-    "viewers": 9921,
+    "viewers": 10305,
     "title": "[RU] Natus Vincere [0:0] Aurora Gaming | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @Lampaaa & @cybercracken"
    },
    {
@@ -40,7 +40,7 @@
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
     "live": true,
-    "viewers": 6997,
+    "viewers": 7109,
     "title": "Какой-то день Насрала"
    },
    {
@@ -52,7 +52,7 @@
     "title": "🏆 NaVi [0:0] Aurora | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴NAVI 0:0 AURORA | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот !скидка\", 49250], [\"bysl4m\", true, \"NAVI [0:0] Aurora | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 5 | @bySL4M @WorldEdit\", 18575], [\"cs2_paragon_ru\", true, \"[RU] Natus Vincere [0:0] Aurora Gaming | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @Lampaaa & @cybercracken\", 9925], [\"melharucos\", true, \"Какой-то день Насрала\", 7000], [\"skywhywalker\", true, \"🏆 NaVi [0:0] Aurora | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 8625]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴NAVI 0:0 AURORA | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот !скидка\", 51425], [\"bysl4m\", true, \"NAVI [0:0] Aurora | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 5 | @bySL4M @WorldEdit\", 18575], [\"cs2_paragon_ru\", true, \"[RU] Natus Vincere [0:0] Aurora Gaming | PGL Major Singapore 2026: Stage 3 | BO3 | @yarushkin1, @Lampaaa & @cybercracken\", 10300], [\"melharucos\", true, \"Какой-то день Насрала\", 7100], [\"skywhywalker\", true, \"🏆 NaVi [0:0] Aurora | PGL Major Singapore 2026 Stage 3 | !ставка !fonbet\", 8625]]"
  },
  "clips": [
   {
