@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T09:52:11Z",
+ "updated": "2026-12-07T09:52:24Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -23,12 +23,12 @@
     "name": "gadjiev57",
     "display": "twitch.tv/gadjiev57",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 7385,
+    "title": "ВЫЖИВАЕМ НА НЕОБЕТАЕМОМ ОСТРОВЕ С ЧИВИЛЕЙ"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"melharucos\", true, \"Какой-то день Насрала\", 5300], [\"gadjiev57\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"melharucos\", true, \"Какой-то день Насрала\", 5300], [\"gadjiev57\", true, \"ВЫЖИВАЕМ НА НЕОБЕТАЕМОМ ОСТРОВЕ С ЧИВИЛЕЙ\", 7375]]"
  },
  "clips": [
   {
