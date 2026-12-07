@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T09:32:09Z",
+ "updated": "2026-12-07T09:32:24Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,12 +15,12 @@
     "name": "melharucos",
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5169,
+    "title": "Какой-то день Насрала"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"melharucos\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"melharucos\", true, \"Какой-то день Насрала\", 5175]]"
  },
  "clips": [
   {
