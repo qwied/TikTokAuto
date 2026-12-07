@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:10:08Z",
+ "updated": "2026-12-07T11:11:08Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -24,7 +24,7 @@
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
     "live": true,
-    "viewers": 5643,
+    "viewers": 5710,
     "title": "Какой-то день Насрала"
    },
    {
@@ -48,11 +48,11 @@
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
     "live": true,
-    "viewers": 5982,
+    "viewers": 7154,
     "title": "Natus Vincere [0:0] Team Liquid | DreamLeague S30: Group Stage | BO3 | @Jamclub & @Mr_Zais"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"gadjiev57\", true, \"ВЫЖИВАЕМ НА НЕОБЕТАЕМОМ ОСТРОВЕ С ЧИВИЛЕЙ\", 7900], [\"melharucos\", true, \"Какой-то день Насрала\", 5650], [\"deko\", true, \"faceit w/ @ich1zoku | !bb\", 5225], [\"shadowkekw\", true, \"Я В СИНГАПУРЕ 👉 тг !betboom !торнадо !РО !yota\", 12125], [\"dota2_paragon_ru\", true, \"Natus Vincere [0:0] Team Liquid | DreamLeague S30: Group Stage | BO3 | @Jamclub & @Mr_Zais\", 5975]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"gadjiev57\", true, \"ВЫЖИВАЕМ НА НЕОБЕТАЕМОМ ОСТРОВЕ С ЧИВИЛЕЙ\", 7900], [\"melharucos\", true, \"Какой-то день Насрала\", 5700], [\"deko\", true, \"faceit w/ @ich1zoku | !bb\", 5225], [\"shadowkekw\", true, \"Я В СИНГАПУРЕ 👉 тг !betboom !торнадо !РО !yota\", 12125], [\"dota2_paragon_ru\", true, \"Natus Vincere [0:0] Team Liquid | DreamLeague S30: Group Stage | BO3 | @Jamclub & @Mr_Zais\", 7150]]"
  },
  "clips": [
   {
