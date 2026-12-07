@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:03:27Z",
+ "updated": "2026-12-07T22:05:05Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -12,20 +12,36 @@
     "title": ""
    },
    {
-    "name": "voodoosh",
-    "display": "twitch.tv/voodoosh",
+    "name": "ramzes",
+    "display": "twitch.tv/ramzes",
     "platform": "twitch",
-    "live": true,
-    "viewers": 4847,
-    "title": "70%! Живу в 4ом АКТЕ GTA VI! Пошел лютый движ! Заходи <3"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
-    "name": "dawgonosik",
-    "display": "twitch.tv/dawgonosik",
+    "name": "deepins02",
+    "display": "twitch.tv/deepins02",
     "platform": "twitch",
-    "live": true,
-    "viewers": 5822,
-    "title": "NASRAL ОБЕСЧЕСТЧЕНЫЙ 2"
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "sasavot",
+    "display": "twitch.tv/sasavot",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "dota2_paragon_ru",
+    "display": "twitch.tv/dota2_paragon_ru",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "mistafaker",
@@ -36,6 +52,14 @@
     "title": "NASRAL 2026. День 8. ВТОРОЙ РЫВОК !cock !насрал https://t.me/fakerstream"
    },
    {
+    "name": "dawgonosik",
+    "display": "twitch.tv/dawgonosik",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 5822,
+    "title": "NASRAL ОБЕСЧЕСТЧЕНЫЙ 2"
+   },
+   {
     "name": "stray228",
     "display": "twitch.tv/stray228",
     "platform": "twitch",
@@ -44,7 +68,7 @@
     "title": "Обучаю тащить мид на любом герое в новом патче, задавай вопросы !tg !bb !wow !воппер"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"voodoosh\", true, \"70%! Живу в 4ом АКТЕ GTA VI! Пошел лютый движ! Заходи <3\", 4850], [\"dawgonosik\", true, \"NASRAL ОБЕСЧЕСТЧЕНЫЙ 2\", 5825], [\"mistafaker\", true, \"NASRAL 2026. День 8. ВТОРОЙ РЫВОК !cock !насрал https://t.me/fakerstream\", 5675], [\"stray228\", true, \"Обучаю тащить мид на любом герое в новом патче, задавай вопросы !tg !bb !wow !воппер\", 5525]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"deepins02\", false, \"\", 0], [\"sasavot\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 8. ВТОРОЙ РЫВОК !cock !насрал https://t.me/fakerstream\", 5675], [\"dawgonosik\", true, \"NASRAL ОБЕСЧЕСТЧЕНЫЙ 2\", 5825], [\"stray228\", true, \"Обучаю тащить мид на любом герое в новом патче, задавай вопросы !tg !bb !wow !воппер\", 5525]]"
  },
  "clips": [
   {
