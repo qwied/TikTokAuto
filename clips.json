@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T21:07:24Z",
+ "updated": "2026-12-07T21:08:09Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -40,7 +40,7 @@
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
     "live": true,
-    "viewers": 15883,
+    "viewers": 9826,
     "title": "PARIVISION [1:2] LGD Gaming | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @ArsZeeqq"
    },
    {
@@ -56,11 +56,11 @@
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
     "live": true,
-    "viewers": 6059,
+    "viewers": 6143,
     "title": "NASRAL ОБЕСЧЕСТЧЕНЫЙ 2"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"PARIVISION [1:2] LGD Gaming | DreamLeague S30: Group Stage | bo3 | \\\\w @vtunedota @icebergdoto !tg !win !ggsel\", 24375], [\"deepins02\", true, \"[майн с борей] | !winline !tg\", 11675], [\"sasavot\", false, \"СОННЫЙ/ЕБНYТЫИ\", 0], [\"dota2_paragon_ru\", true, \"PARIVISION [1:2] LGD Gaming | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @ArsZeeqq\", 15875], [\"mistafaker\", true, \"NASRAL 2026. День 8. ВТОРОЙ РЫВОК !cock !насрал https://t.me/fakerstream\", 5700], [\"dawgonosik\", true, \"NASRAL ОБЕСЧЕСТЧЕНЫЙ 2\", 6050]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"PARIVISION [1:2] LGD Gaming | DreamLeague S30: Group Stage | bo3 | \\\\w @vtunedota @icebergdoto !tg !win !ggsel\", 24375], [\"deepins02\", true, \"[майн с борей] | !winline !tg\", 11675], [\"sasavot\", false, \"СОННЫЙ/ЕБНYТЫИ\", 0], [\"dota2_paragon_ru\", true, \"PARIVISION [1:2] LGD Gaming | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @ArsZeeqq\", 9825], [\"mistafaker\", true, \"NASRAL 2026. День 8. ВТОРОЙ РЫВОК !cock !насрал https://t.me/fakerstream\", 5700], [\"dawgonosik\", true, \"NASRAL ОБЕСЧЕСТЧЕНЫЙ 2\", 6150]]"
  },
  "clips": [
   {
