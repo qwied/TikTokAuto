@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T18:11:35Z",
+ "updated": "2026-12-07T18:11:48Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -87,12 +87,12 @@
     "name": "dota2_paragon_ru",
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 10102,
+    "title": "LGD Gaming [0:0] PARIVISION | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @ArsZeeqq"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", true, \"[дорогая мы у**ем дет*й] | !winline !tg\", 26300], [\"sasavot\", true, \"СОННЫЙ/ЕБНYТЫИ\", 14475], [\"ramzes\", true, \"PARIVISION [0:0] LGD Gaming | DreamLeague S30: Group Stage | bo3 | \\\\w @vtunedota @icebergdoto !tg !win !ggsel\", 15400], [\"ravshann\", true, \"🔴 ПРИЕХАЛ ПОКУПАТЬ БУГГАТИ В МЮНХЕНЕ w/ @renatko !тг !бб !yota\", 12750], [\"bratishkinoff\", true, \"😱 ВЫ ЭТОГО НЕ ЗНАЛИ ПРО ГТА 6 😱 НЕ ИГРАЙ В ГТА 6 ПОКА НЕ ПОСМОТРИШЬ ЭТОТ СТРИМ 😱\", 10725], [\"skywhywalker\", false, \"анализируем \\\"астрал 6\\\" начало в 21:00 | !tg\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 8. ВТОРОЙ РЫВОК !cock !насрал https://t.me/fakerstream\", 7675], [\"recrent\", true, \"[DROPS] ПЕРВОЕ ЛИЦО В FORTNITE | !pari !ggsel !tg !мерч\", 7950], [\"gadjiev57\", true, \"ВЫЖИВАЕМ НА НЕОБЕТАЕМОМ ОСТРОВЕ С ЧИВИЛЕЙ\", 4925], [\"dota2_paragon_ru\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", true, \"[дорогая мы у**ем дет*й] | !winline !tg\", 26300], [\"sasavot\", true, \"СОННЫЙ/ЕБНYТЫИ\", 14475], [\"ramzes\", true, \"PARIVISION [0:0] LGD Gaming | DreamLeague S30: Group Stage | bo3 | \\\\w @vtunedota @icebergdoto !tg !win !ggsel\", 15400], [\"ravshann\", true, \"🔴 ПРИЕХАЛ ПОКУПАТЬ БУГГАТИ В МЮНХЕНЕ w/ @renatko !тг !бб !yota\", 12750], [\"bratishkinoff\", true, \"😱 ВЫ ЭТОГО НЕ ЗНАЛИ ПРО ГТА 6 😱 НЕ ИГРАЙ В ГТА 6 ПОКА НЕ ПОСМОТРИШЬ ЭТОТ СТРИМ 😱\", 10725], [\"skywhywalker\", false, \"анализируем \\\"астрал 6\\\" начало в 21:00 | !tg\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 8. ВТОРОЙ РЫВОК !cock !насрал https://t.me/fakerstream\", 7675], [\"recrent\", true, \"[DROPS] ПЕРВОЕ ЛИЦО В FORTNITE | !pari !ggsel !tg !мерч\", 7950], [\"gadjiev57\", true, \"ВЫЖИВАЕМ НА НЕОБЕТАЕМОМ ОСТРОВЕ С ЧИВИЛЕЙ\", 4925], [\"dota2_paragon_ru\", true, \"LGD Gaming [0:0] PARIVISION | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @ArsZeeqq\", 10100]]"
  },
  "clips": [
   {
