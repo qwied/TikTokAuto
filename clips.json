@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:53:18Z",
+ "updated": "2026-12-07T13:54:05Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -24,7 +24,7 @@
     "display": "twitch.tv/shadowkekw",
     "platform": "twitch",
     "live": true,
-    "viewers": 17311,
+    "viewers": 17485,
     "title": "Я В СИНГАПУРЕ 👉 тг !betboom !торнадо !РО !yota"
    },
    {
@@ -74,9 +74,17 @@
     "live": true,
     "viewers": 5937,
     "title": "NASRAL 2026. День 8. ВТОРОЙ РЫВОК !cock !насрал https://t.me/fakerstream"
+   },
+   {
+    "name": "recrent",
+    "display": "twitch.tv/recrent",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"OG [0:0] Team Spirit | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @icebergdoto !tg !win !ggsel\", 18625], [\"shadowkekw\", true, \"Я В СИНГАПУРЕ 👉 тг !betboom !торнадо !РО !yota\", 17300], [\"dota2_paragon_ru\", true, \"Team Liquid [2:1] Natus Vincere | DreamLeague S30: Group Stage | BO3 | @Jamclub & @Mr_Zais\", 9250], [\"gadjiev57\", true, \"ВЫЖИВАЕМ НА НЕОБЕТАЕМОМ ОСТРОВЕ С ЧИВИЛЕЙ\", 6925], [\"melharucos\", true, \"Какой-то день Насрала\", 6325], [\"renatko\", true, \"🛑ПОКУПАЕМ ЗАВОД BMW В МЮНХЕНЕ С @RavshanN !bb !tg\", 8775], [\"nkt_01\", true, \"🔴6000-8000 Pos 2 gameplay / Лысый,сходи пописай, ты болеешь?Почему лысый? + Добавил заказ шмоток! !Playerok\", 175], [\"mistafaker\", true, \"NASRAL 2026. День 8. ВТОРОЙ РЫВОК !cock !насрал https://t.me/fakerstream\", 5925]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"OG [0:0] Team Spirit | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @icebergdoto !tg !win !ggsel\", 18625], [\"shadowkekw\", true, \"Я В СИНГАПУРЕ 👉 тг !betboom !торнадо !РО !yota\", 17475], [\"dota2_paragon_ru\", true, \"Team Liquid [2:1] Natus Vincere | DreamLeague S30: Group Stage | BO3 | @Jamclub & @Mr_Zais\", 9250], [\"gadjiev57\", true, \"ВЫЖИВАЕМ НА НЕОБЕТАЕМОМ ОСТРОВЕ С ЧИВИЛЕЙ\", 6925], [\"melharucos\", true, \"Какой-то день Насрала\", 6325], [\"renatko\", true, \"🛑ПОКУПАЕМ ЗАВОД BMW В МЮНХЕНЕ С @RavshanN !bb !tg\", 8775], [\"nkt_01\", true, \"🔴6000-8000 Pos 2 gameplay / Лысый,сходи пописай, ты болеешь?Почему лысый? + Добавил заказ шмоток! !Playerok\", 175], [\"mistafaker\", true, \"NASRAL 2026. День 8. ВТОРОЙ РЫВОК !cock !насрал https://t.me/fakerstream\", 5925], [\"recrent\", false, \"\", 0]]"
  },
  "clips": [
   {
