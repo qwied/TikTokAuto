@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T02:28:39Z",
+ "updated": "2026-12-07T02:28:52Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -23,20 +23,20 @@
     "name": "gpkdota21",
     "display": "twitch.tv/gpkdota21",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 24640,
+    "title": "Night chill pubs !tg ДИНАСТИЯ"
    },
    {
     "name": "leva2k",
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 9076,
+    "title": "ИЗОЛЯЦИЯ ДЕНЬ 22 | !tg !donate !winline !ggsel"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 7. ЗАТИШЬЕ !cock !насрал https://t.me/fakerstream\", 5025], [\"gpkdota21\", false, \"\", 0], [\"leva2k\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 7. ЗАТИШЬЕ !cock !насрал https://t.me/fakerstream\", 5025], [\"gpkdota21\", true, \"Night chill pubs !tg ДИНАСТИЯ\", 24650], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 22 | !tg !donate !winline !ggsel\", 9075]]"
  },
  "clips": [
   {
