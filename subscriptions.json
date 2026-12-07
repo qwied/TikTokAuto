@@ -3,8 +3,6 @@
  "channels": [
   "https://www.twitch.tv/honeymad"
  ],
- "auto_channels": [
-  "https://www.twitch.tv/gpkdota21"
- ],
- "auto_updated": "2026-12-07T04:19:23Z"
+ "auto_channels": [],
+ "auto_updated": "2026-12-07T04:28:22Z"
 }
