@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T10:29:08Z",
+ "updated": "2026-12-07T10:33:08Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -16,7 +16,7 @@
     "display": "twitch.tv/gadjiev57",
     "platform": "twitch",
     "live": true,
-    "viewers": 8104,
+    "viewers": 8354,
     "title": "ВЫЖИВАЕМ НА НЕОБЕТАЕМОМ ОСТРОВЕ С ЧИВИЛЕЙ"
    },
    {
@@ -32,11 +32,11 @@
     "display": "twitch.tv/deko",
     "platform": "twitch",
     "live": true,
-    "viewers": 5465,
+    "viewers": 5583,
     "title": "faceit w/ @ich1zoku | !bb"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"gadjiev57\", true, \"ВЫЖИВАЕМ НА НЕОБЕТАЕМОМ ОСТРОВЕ С ЧИВИЛЕЙ\", 8100], [\"melharucos\", true, \"Какой-то день Насрала\", 5475], [\"deko\", true, \"faceit w/ @ich1zoku | !bb\", 5475]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"gadjiev57\", true, \"ВЫЖИВАЕМ НА НЕОБЕТАЕМОМ ОСТРОВЕ С ЧИВИЛЕЙ\", 8350], [\"melharucos\", true, \"Какой-то день Насрала\", 5475], [\"deko\", true, \"faceit w/ @ich1zoku | !bb\", 5575]]"
  },
  "clips": [
   {
