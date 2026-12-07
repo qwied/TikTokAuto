@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T05:35:07Z",
+ "updated": "2026-12-07T05:50:19Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,12 +15,12 @@
     "name": "dunduk",
     "display": "twitch.tv/dunduk",
     "platform": "twitch",
-    "live": true,
-    "viewers": 5384,
-    "title": "!насрал день 8 !нога"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dunduk\", true, \"!насрал день 8 !нога\", 5375]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dunduk\", false, \"\", 0]]"
  },
  "clips": [
   {
