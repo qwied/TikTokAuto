@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T10:57:08Z",
+ "updated": "2026-12-07T10:58:08Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -32,7 +32,7 @@
     "display": "twitch.tv/deko",
     "platform": "twitch",
     "live": true,
-    "viewers": 5712,
+    "viewers": 5512,
     "title": "faceit w/ @ich1zoku | !bb"
    },
    {
@@ -44,7 +44,7 @@
     "title": "9K & RANK 100 & CARRY & NEW PATCH | !vtb !tg"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"gadjiev57\", true, \"ВЫЖИВАЕМ НА НЕОБЕТАЕМОМ ОСТРОВЕ С ЧИВИЛЕЙ\", 8100], [\"melharucos\", true, \"Какой-то день Насрала\", 5725], [\"deko\", true, \"faceit w/ @ich1zoku | !bb\", 5700], [\"koma\", true, \"9K & RANK 100 & CARRY & NEW PATCH | !vtb !tg\", 5300]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"gadjiev57\", true, \"ВЫЖИВАЕМ НА НЕОБЕТАЕМОМ ОСТРОВЕ С ЧИВИЛЕЙ\", 8100], [\"melharucos\", true, \"Какой-то день Насрала\", 5725], [\"deko\", true, \"faceit w/ @ich1zoku | !bb\", 5500], [\"koma\", true, \"9K & RANK 100 & CARRY & NEW PATCH | !vtb !tg\", 5300]]"
  },
  "clips": [
   {
