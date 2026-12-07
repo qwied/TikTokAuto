@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T19:42:26Z",
+ "updated": "2026-12-07T19:42:37Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,37 +15,21 @@
     "name": "deepins02",
     "display": "twitch.tv/deepins02",
     "platform": "twitch",
-    "live": true,
-    "viewers": 18464,
-    "title": "[дорогая мы у**ем дет*й] | !winline !tg"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "ramzes",
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
-    "live": true,
-    "viewers": 23320,
-    "title": "PARIVISION [1:0] LGD Gaming | DreamLeague S30: Group Stage | bo3 | \\w @vtunedota @icebergdoto !tg !win !ggsel"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "sasavot",
     "display": "twitch.tv/sasavot",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 13314,
-    "title": "СОННЫЙ/ЕБНYТЫИ"
-   },
-   {
-    "name": "ravshann",
-    "display": "twitch.tv/ravshann",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": "🔴 ПРИЕХАЛ ПОКУПАТЬ БУГГАТИ В МЮНХЕНЕ w/ @renatko !тг !бб !yota"
-   },
-   {
-    "name": "bratishkinoff",
-    "display": "twitch.tv/bratishkinoff",
     "platform": "twitch",
     "live": false,
     "viewers": 0,
@@ -55,28 +39,28 @@
     "name": "dota2_paragon_ru",
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
-    "live": true,
-    "viewers": 14799,
-    "title": "PARIVISION [1:0] LGD Gaming | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @ArsZeeqq"
-   },
-   {
-    "name": "recrent",
-    "display": "twitch.tv/recrent",
-    "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "[DROPS] ПЕРВОЕ ЛИЦО В FORTNITE | !pari !ggsel !tg !мерч"
+    "title": ""
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": true,
-    "viewers": 6405,
-    "title": "NASRAL 2026. День 8. ВТОРОЙ РЫВОК !cock !насрал https://t.me/fakerstream"
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "egor_pekka",
+    "display": "twitch.tv/egor_pekka",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", true, \"[дорогая мы у**ем дет*й] | !winline !tg\", 18475], [\"ramzes\", true, \"PARIVISION [1:0] LGD Gaming | DreamLeague S30: Group Stage | bo3 | \\\\w @vtunedota @icebergdoto !tg !win !ggsel\", 23325], [\"sasavot\", true, \"СОННЫЙ/ЕБНYТЫИ\", 13325], [\"ravshann\", false, \"🔴 ПРИЕХАЛ ПОКУПАТЬ БУГГАТИ В МЮНХЕНЕ w/ @renatko !тг !бб !yota\", 0], [\"bratishkinoff\", false, \"\", 0], [\"dota2_paragon_ru\", true, \"PARIVISION [1:0] LGD Gaming | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @ArsZeeqq\", 14800], [\"recrent\", false, \"[DROPS] ПЕРВОЕ ЛИЦО В FORTNITE | !pari !ggsel !tg !мерч\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 8. ВТОРОЙ РЫВОК !cock !насрал https://t.me/fakerstream\", 6400]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"sasavot\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"egor_pekka\", false, \"\", 0]]"
  },
  "clips": [
   {
