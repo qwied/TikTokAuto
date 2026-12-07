@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:00:01Z",
+ "updated": "2026-12-07T16:00:34Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,100 +15,92 @@
     "name": "ramzes",
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
-    "live": true,
-    "viewers": 23967,
-    "title": "OG [0:1] Team Spirit | DreamLeague S30: Group Stage | bo3 | \\w @afoninje @icebergdoto !tg !win !ggsel"
-   },
-   {
-    "name": "by_owl",
-    "display": "twitch.tv/by_owl",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 9970,
-    "title": "🦇 МЫ В СИНГАПУРЕ | !bb !ggsel !пей !РО !коврики !tg"
-   },
-   {
-    "name": "renatko",
-    "display": "twitch.tv/renatko",
-    "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "🛑ПОКУПАЕМ ЗАВОД BMW В МЮНХЕНЕ С @RavshanN !bb !tg"
+    "title": ""
    },
    {
     "name": "dota2_paragon_ru",
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
-    "live": true,
-    "viewers": 17079,
-    "title": "OG [0:1] Team Spirit | DreamLeague S30: Group Stage | BO3 | @Maelstorm & @Blackarhangel"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
-    "name": "melharucos",
-    "display": "twitch.tv/melharucos",
+    "name": "by_owl",
+    "display": "twitch.tv/by_owl",
     "platform": "twitch",
-    "live": true,
-    "viewers": 6908,
-    "title": "Какой-то день Насрала"
-   },
-   {
-    "name": "recrent",
-    "display": "twitch.tv/recrent",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 7350,
-    "title": "[DROPS] ПЕРВОЕ ЛИЦО В FORTNITE | !pari !ggsel !tg !мерч"
-   },
-   {
-    "name": "gadjiev57",
-    "display": "twitch.tv/gadjiev57",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 6019,
-    "title": "ВЫЖИВАЕМ НА НЕОБЕТАЕМОМ ОСТРОВЕ С ЧИВИЛЕЙ"
-   },
-   {
-    "name": "mistafaker",
-    "display": "twitch.tv/mistafaker",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 6573,
-    "title": "NASRAL 2026. День 8. ВТОРОЙ РЫВОК !cock !насрал https://t.me/fakerstream"
-   },
-   {
-    "name": "alinarinrin",
-    "display": "twitch.tv/alinarinrin",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 5487,
-    "title": "Кто N.A.S.R.A.L?"
-   },
-   {
-    "name": "avice",
-    "display": "twitch.tv/avice",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 5594,
-    "title": "top 100 eu ladder/tryhard !tg !BETBOOM !плеерок !мерч"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "ravshann",
     "display": "twitch.tv/ravshann",
     "platform": "twitch",
-    "live": true,
-    "viewers": 11696,
-    "title": "🔴 ИРЛ МЮНХЕН! ФАН ШОП БАВАРИИ! w/ @renatko !тг !бб !yota"
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "recrent",
+    "display": "twitch.tv/recrent",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "melharucos",
+    "display": "twitch.tv/melharucos",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "mistafaker",
+    "display": "twitch.tv/mistafaker",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "gadjiev57",
+    "display": "twitch.tv/gadjiev57",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "avice",
+    "display": "twitch.tv/avice",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "skywhywalker",
     "display": "twitch.tv/skywhywalker",
     "platform": "twitch",
-    "live": true,
-    "viewers": 6272,
-    "title": "аук only games =)"
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "alinarinrin",
+    "display": "twitch.tv/alinarinrin",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"OG [0:1] Team Spirit | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @icebergdoto !tg !win !ggsel\", 23975], [\"by_owl\", true, \"🦇 МЫ В СИНГАПУРЕ | !bb !ggsel !пей !РО !коврики !tg\", 9975], [\"renatko\", false, \"🛑ПОКУПАЕМ ЗАВОД BMW В МЮНХЕНЕ С @RavshanN !bb !tg\", 0], [\"dota2_paragon_ru\", true, \"OG [0:1] Team Spirit | DreamLeague S30: Group Stage | BO3 | @Maelstorm & @Blackarhangel\", 17075], [\"melharucos\", true, \"Какой-то день Насрала\", 6900], [\"recrent\", true, \"[DROPS] ПЕРВОЕ ЛИЦО В FORTNITE | !pari !ggsel !tg !мерч\", 7350], [\"gadjiev57\", true, \"ВЫЖИВАЕМ НА НЕОБЕТАЕМОМ ОСТРОВЕ С ЧИВИЛЕЙ\", 6025], [\"mistafaker\", true, \"NASRAL 2026. День 8. ВТОРОЙ РЫВОК !cock !насрал https://t.me/fakerstream\", 6575], [\"alinarinrin\", true, \"Кто N.A.S.R.A.L?\", 5475], [\"avice\", true, \"top 100 eu ladder/tryhard !tg !BETBOOM !плеерок !мерч\", 5600], [\"ravshann\", true, \"🔴 ИРЛ МЮНХЕН! ФАН ШОП БАВАРИИ! w/ @renatko !тг !бб !yota\", 11700], [\"skywhywalker\", true, \"аук only games =)\", 6275]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0], [\"by_owl\", false, \"\", 0], [\"ravshann\", false, \"\", 0], [\"recrent\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"gadjiev57\", false, \"\", 0], [\"avice\", false, \"\", 0], [\"skywhywalker\", false, \"\", 0], [\"alinarinrin\", false, \"\", 0]]"
  },
  "clips": [
   {
