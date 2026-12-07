@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T19:48:37Z",
+ "updated": "2026-12-07T19:50:22Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -16,7 +16,7 @@
     "display": "twitch.tv/deepins02",
     "platform": "twitch",
     "live": true,
-    "viewers": 17025,
+    "viewers": 16666,
     "title": "[майн с борей] | !winline !tg"
    },
    {
@@ -24,7 +24,7 @@
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
     "live": true,
-    "viewers": 23704,
+    "viewers": 23993,
     "title": "PARIVISION [1:0] LGD Gaming | DreamLeague S30: Group Stage | bo3 | \\w @vtunedota @icebergdoto !tg !win !ggsel"
    },
    {
@@ -40,7 +40,7 @@
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
     "live": true,
-    "viewers": 15074,
+    "viewers": 15333,
     "title": "PARIVISION [1:0] LGD Gaming | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @ArsZeeqq"
    },
    {
@@ -60,7 +60,7 @@
     "title": "тренировка плечи. обычный стрим. новый слей кинг"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", true, \"[майн с борей] | !winline !tg\", 17025], [\"ramzes\", true, \"PARIVISION [1:0] LGD Gaming | DreamLeague S30: Group Stage | bo3 | \\\\w @vtunedota @icebergdoto !tg !win !ggsel\", 23700], [\"sasavot\", true, \"СОННЫЙ/ЕБНYТЫИ\", 12600], [\"dota2_paragon_ru\", true, \"PARIVISION [1:0] LGD Gaming | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @ArsZeeqq\", 15075], [\"mistafaker\", true, \"NASRAL 2026. День 8. ВТОРОЙ РЫВОК !cock !насрал https://t.me/fakerstream\", 6850], [\"egor_pekka\", true, \"тренировка плечи. обычный стрим. новый слей кинг\", 17475]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", true, \"[майн с борей] | !winline !tg\", 16675], [\"ramzes\", true, \"PARIVISION [1:0] LGD Gaming | DreamLeague S30: Group Stage | bo3 | \\\\w @vtunedota @icebergdoto !tg !win !ggsel\", 24000], [\"sasavot\", true, \"СОННЫЙ/ЕБНYТЫИ\", 12600], [\"dota2_paragon_ru\", true, \"PARIVISION [1:0] LGD Gaming | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @ArsZeeqq\", 15325], [\"mistafaker\", true, \"NASRAL 2026. День 8. ВТОРОЙ РЫВОК !cock !насрал https://t.me/fakerstream\", 6850], [\"egor_pekka\", true, \"тренировка плечи. обычный стрим. новый слей кинг\", 17475]]"
  },
  "clips": [
   {
