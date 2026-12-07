@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T10:47:40Z",
+ "updated": "2026-12-07T10:47:53Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -39,12 +39,12 @@
     "name": "koma",
     "display": "twitch.tv/koma",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5141,
+    "title": "9K & RANK 100 & CARRY & NEW PATCH | !vtb !tg"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"gadjiev57\", true, \"ВЫЖИВАЕМ НА НЕОБЕТАЕМОМ ОСТРОВЕ С ЧИВИЛЕЙ\", 8200], [\"melharucos\", true, \"Какой-то день Насрала\", 5575], [\"deko\", true, \"faceit w/ @ich1zoku | !bb\", 5625], [\"koma\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"gadjiev57\", true, \"ВЫЖИВАЕМ НА НЕОБЕТАЕМОМ ОСТРОВЕ С ЧИВИЛЕЙ\", 8200], [\"melharucos\", true, \"Какой-то день Насрала\", 5575], [\"deko\", true, \"faceit w/ @ich1zoku | !bb\", 5625], [\"koma\", true, \"9K & RANK 100 & CARRY & NEW PATCH | !vtb !tg\", 5150]]"
  },
  "clips": [
   {
