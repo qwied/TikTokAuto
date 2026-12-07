@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T01:13:11Z",
+ "updated": "2026-12-07T01:13:25Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,12 +15,12 @@
     "name": "leva2k",
     "display": "twitch.tv/leva2k",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 4348,
+    "title": "ИЗОЛЯЦИЯ ДЕНЬ 22 | !tg !donate !winline !ggsel"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"leva2k\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"leva2k\", true, \"ИЗОЛЯЦИЯ ДЕНЬ 22 | !tg !donate !winline !ggsel\", 4350]]"
  },
  "clips": [
   {
