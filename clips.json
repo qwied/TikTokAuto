@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T21:18:11Z",
+ "updated": "2026-12-07T21:18:24Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -39,8 +39,8 @@
     "name": "dota2_paragon_ru",
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
-    "live": true,
-    "viewers": 6823,
+    "live": false,
+    "viewers": 0,
     "title": "PARIVISION [1:2] LGD Gaming | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @ArsZeeqq"
    },
    {
@@ -63,20 +63,20 @@
     "name": "voodoosh",
     "display": "twitch.tv/voodoosh",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 8173,
+    "title": "70%! Живу в 4ом АКТЕ GTA VI! Пошел лютый движ! Заходи <3"
    },
    {
     "name": "stray228",
     "display": "twitch.tv/stray228",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5102,
+    "title": "Обучаю тащить мид на любом герое в новом патче, задавай вопросы !tg !bb !wow !воппер"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", false, \"PARIVISION [1:2] LGD Gaming | DreamLeague S30: Group Stage | bo3 | \\\\w @vtunedota @icebergdoto !tg !win !ggsel\", 0], [\"deepins02\", false, \"[майн с борей] | !winline !tg\", 0], [\"sasavot\", false, \"СОННЫЙ/ЕБНYТЫИ\", 0], [\"dota2_paragon_ru\", true, \"PARIVISION [1:2] LGD Gaming | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @ArsZeeqq\", 6825], [\"mistafaker\", true, \"NASRAL 2026. День 8. ВТОРОЙ РЫВОК !cock !насрал https://t.me/fakerstream\", 5700], [\"dawgonosik\", true, \"NASRAL ОБЕСЧЕСТЧЕНЫЙ 2\", 6300], [\"voodoosh\", false, \"\", 0], [\"stray228\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", false, \"PARIVISION [1:2] LGD Gaming | DreamLeague S30: Group Stage | bo3 | \\\\w @vtunedota @icebergdoto !tg !win !ggsel\", 0], [\"deepins02\", false, \"[майн с борей] | !winline !tg\", 0], [\"sasavot\", false, \"СОННЫЙ/ЕБНYТЫИ\", 0], [\"dota2_paragon_ru\", false, \"PARIVISION [1:2] LGD Gaming | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @ArsZeeqq\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 8. ВТОРОЙ РЫВОК !cock !насрал https://t.me/fakerstream\", 5700], [\"dawgonosik\", true, \"NASRAL ОБЕСЧЕСТЧЕНЫЙ 2\", 6300], [\"voodoosh\", true, \"70%! Живу в 4ом АКТЕ GTA VI! Пошел лютый движ! Заходи <3\", 8175], [\"stray228\", true, \"Обучаю тащить мид на любом герое в новом патче, задавай вопросы !tg !bb !wow !воппер\", 5100]]"
  },
  "clips": [
   {
