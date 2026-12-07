@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:31:50Z",
+ "updated": "2026-12-07T15:33:08Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -31,8 +31,8 @@
     "name": "renatko",
     "display": "twitch.tv/renatko",
     "platform": "twitch",
-    "live": true,
-    "viewers": 7258,
+    "live": false,
+    "viewers": 0,
     "title": "🛑ПОКУПАЕМ ЗАВОД BMW В МЮНХЕНЕ С @RavshanN !bb !tg"
    },
    {
@@ -48,7 +48,7 @@
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
     "live": true,
-    "viewers": 6084,
+    "viewers": 6167,
     "title": "Какой-то день Насрала"
    },
    {
@@ -64,7 +64,7 @@
     "display": "twitch.tv/gadjiev57",
     "platform": "twitch",
     "live": true,
-    "viewers": 6343,
+    "viewers": 5986,
     "title": "ВЫЖИВАЕМ НА НЕОБЕТАЕМОМ ОСТРОВЕ С ЧИВИЛЕЙ"
    },
    {
@@ -80,7 +80,7 @@
     "display": "twitch.tv/alinarinrin",
     "platform": "twitch",
     "live": true,
-    "viewers": 5762,
+    "viewers": 5680,
     "title": "Кто N.A.S.R.A.L?"
    },
    {
@@ -88,11 +88,11 @@
     "display": "twitch.tv/avice",
     "platform": "twitch",
     "live": true,
-    "viewers": 5387,
+    "viewers": 5481,
     "title": "top 100 eu ladder/tryhard !tg !BETBOOM !плеерок !мерч"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"OG [0:1] Team Spirit | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @icebergdoto !tg !win !ggsel\", 24250], [\"by_owl\", true, \"🦇 МЫ В СИНГАПУРЕ | !bb !ggsel !пей !РО !коврики !tg\", 11225], [\"renatko\", true, \"🛑ПОКУПАЕМ ЗАВОД BMW В МЮНХЕНЕ С @RavshanN !bb !tg\", 7250], [\"dota2_paragon_ru\", true, \"OG [0:1] Team Spirit | DreamLeague S30: Group Stage | BO3 | @Maelstorm & @Blackarhangel\", 16075], [\"melharucos\", true, \"Какой-то день Насрала\", 6075], [\"recrent\", true, \"[DROPS] ПЕРВОЕ ЛИЦО В FORTNITE | !pari !ggsel !tg !мерч\", 6675], [\"gadjiev57\", true, \"ВЫЖИВАЕМ НА НЕОБЕТАЕМОМ ОСТРОВЕ С ЧИВИЛЕЙ\", 6350], [\"mistafaker\", true, \"NASRAL 2026. День 8. ВТОРОЙ РЫВОК !cock !насрал https://t.me/fakerstream\", 6525], [\"alinarinrin\", true, \"Кто N.A.S.R.A.L?\", 5750], [\"avice\", true, \"top 100 eu ladder/tryhard !tg !BETBOOM !плеерок !мерч\", 5375]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"OG [0:1] Team Spirit | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @icebergdoto !tg !win !ggsel\", 24250], [\"by_owl\", true, \"🦇 МЫ В СИНГАПУРЕ | !bb !ggsel !пей !РО !коврики !tg\", 11225], [\"renatko\", false, \"🛑ПОКУПАЕМ ЗАВОД BMW В МЮНХЕНЕ С @RavshanN !bb !tg\", 0], [\"dota2_paragon_ru\", true, \"OG [0:1] Team Spirit | DreamLeague S30: Group Stage | BO3 | @Maelstorm & @Blackarhangel\", 16075], [\"melharucos\", true, \"Какой-то день Насрала\", 6175], [\"recrent\", true, \"[DROPS] ПЕРВОЕ ЛИЦО В FORTNITE | !pari !ggsel !tg !мерч\", 6675], [\"gadjiev57\", true, \"ВЫЖИВАЕМ НА НЕОБЕТАЕМОМ ОСТРОВЕ С ЧИВИЛЕЙ\", 5975], [\"mistafaker\", true, \"NASRAL 2026. День 8. ВТОРОЙ РЫВОК !cock !насрал https://t.me/fakerstream\", 6525], [\"alinarinrin\", true, \"Кто N.A.S.R.A.L?\", 5675], [\"avice\", true, \"top 100 eu ladder/tryhard !tg !BETBOOM !плеерок !мерч\", 5475]]"
  },
  "clips": [
   {
