@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T10:45:08Z",
+ "updated": "2026-12-07T10:47:40Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -34,9 +34,17 @@
     "live": true,
     "viewers": 5631,
     "title": "faceit w/ @ich1zoku | !bb"
+   },
+   {
+    "name": "koma",
+    "display": "twitch.tv/koma",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"gadjiev57\", true, \"ВЫЖИВАЕМ НА НЕОБЕТАЕМОМ ОСТРОВЕ С ЧИВИЛЕЙ\", 8200], [\"melharucos\", true, \"Какой-то день Насрала\", 5575], [\"deko\", true, \"faceit w/ @ich1zoku | !bb\", 5625]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"gadjiev57\", true, \"ВЫЖИВАЕМ НА НЕОБЕТАЕМОМ ОСТРОВЕ С ЧИВИЛЕЙ\", 8200], [\"melharucos\", true, \"Какой-то день Насрала\", 5575], [\"deko\", true, \"faceit w/ @ich1zoku | !bb\", 5625], [\"koma\", false, \"\", 0]]"
  },
  "clips": [
   {
