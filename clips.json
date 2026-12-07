@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:20:37Z",
+ "updated": "2026-12-07T16:20:49Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -103,12 +103,12 @@
     "name": "dunduk",
     "display": "twitch.tv/dunduk",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5221,
+    "title": "!насрал день 8 !нога"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"OG [0:1] Team Spirit | DreamLeague S30: Group Stage | bo3 | \\\\w @vtunedota @icebergdoto !tg !win !ggsel\", 27625], [\"dota2_paragon_ru\", true, \"OG [0:1] Team Spirit | DreamLeague S30: Group Stage | BO3 | @Maelstorm & @Blackarhangel\", 19400], [\"by_owl\", true, \"🦇 МЫ В СИНГАПУРЕ | !bb !ggsel !пей !РО !коврики !tg\", 9725], [\"ravshann\", true, \"🔴 ИРЛ МЮНХЕН! ФАН ШОП БАВАРИИ! w/ @renatko !тг !бб !yota\", 13725], [\"recrent\", true, \"[DROPS] ПЕРВОЕ ЛИЦО В FORTNITE | !pari !ggsel !tg !мерч\", 7125], [\"melharucos\", true, \"Какой-то день Насрала\", 5375], [\"mistafaker\", true, \"NASRAL 2026. День 8. ВТОРОЙ РЫВОК !cock !насрал https://t.me/fakerstream\", 7600], [\"gadjiev57\", true, \"ВЫЖИВАЕМ НА НЕОБЕТАЕМОМ ОСТРОВЕ С ЧИВИЛЕЙ\", 5875], [\"avice\", true, \"top 100 eu ladder/tryhard !tg !BETBOOM !плеерок !мерч\", 5500], [\"skywhywalker\", true, \"аук only games =)\", 6950], [\"alinarinrin\", true, \"Кто N.A.S.R.A.L?\", 5425], [\"dunduk\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"OG [0:1] Team Spirit | DreamLeague S30: Group Stage | bo3 | \\\\w @vtunedota @icebergdoto !tg !win !ggsel\", 27625], [\"dota2_paragon_ru\", true, \"OG [0:1] Team Spirit | DreamLeague S30: Group Stage | BO3 | @Maelstorm & @Blackarhangel\", 19400], [\"by_owl\", true, \"🦇 МЫ В СИНГАПУРЕ | !bb !ggsel !пей !РО !коврики !tg\", 9725], [\"ravshann\", true, \"🔴 ИРЛ МЮНХЕН! ФАН ШОП БАВАРИИ! w/ @renatko !тг !бб !yota\", 13725], [\"recrent\", true, \"[DROPS] ПЕРВОЕ ЛИЦО В FORTNITE | !pari !ggsel !tg !мерч\", 7125], [\"melharucos\", true, \"Какой-то день Насрала\", 5375], [\"mistafaker\", true, \"NASRAL 2026. День 8. ВТОРОЙ РЫВОК !cock !насрал https://t.me/fakerstream\", 7600], [\"gadjiev57\", true, \"ВЫЖИВАЕМ НА НЕОБЕТАЕМОМ ОСТРОВЕ С ЧИВИЛЕЙ\", 5875], [\"avice\", true, \"top 100 eu ladder/tryhard !tg !BETBOOM !плеерок !мерч\", 5500], [\"skywhywalker\", true, \"аук only games =)\", 6950], [\"alinarinrin\", true, \"Кто N.A.S.R.A.L?\", 5425], [\"dunduk\", true, \"!насрал день 8 !нога\", 5225]]"
  },
  "clips": [
   {
