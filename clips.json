@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T09:45:09Z",
+ "updated": "2026-12-07T09:52:11Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -18,9 +18,17 @@
     "live": true,
     "viewers": 5307,
     "title": "Какой-то день Насрала"
+   },
+   {
+    "name": "gadjiev57",
+    "display": "twitch.tv/gadjiev57",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"melharucos\", true, \"Какой-то день Насрала\", 5300]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"melharucos\", true, \"Какой-то день Насрала\", 5300], [\"gadjiev57\", false, \"\", 0]]"
  },
  "clips": [
   {
