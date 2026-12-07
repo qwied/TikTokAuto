@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T20:02:39Z",
+ "updated": "2026-12-07T20:02:52Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -63,12 +63,12 @@
     "name": "lenagol0vach",
     "display": "twitch.tv/lenagol0vach",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5087,
+    "title": "🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", true, \"[майн с борей] | !winline !tg\", 15775], [\"ramzes\", true, \"PARIVISION [1:1] LGD Gaming | DreamLeague S30: Group Stage | bo3 | \\\\w @vtunedota @icebergdoto !tg !win !ggsel\", 24350], [\"sasavot\", true, \"СОННЫЙ/ЕБНYТЫИ\", 12150], [\"dota2_paragon_ru\", true, \"PARIVISION [1:1] LGD Gaming | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @ArsZeeqq\", 15100], [\"mistafaker\", true, \"NASRAL 2026. День 8. ВТОРОЙ РЫВОК !cock !насрал https://t.me/fakerstream\", 6550], [\"egor_pekka\", true, \"тренировка плечи. обычный стрим. новый слей кинг\", 20750], [\"lenagol0vach\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", true, \"[майн с борей] | !winline !tg\", 15775], [\"ramzes\", true, \"PARIVISION [1:1] LGD Gaming | DreamLeague S30: Group Stage | bo3 | \\\\w @vtunedota @icebergdoto !tg !win !ggsel\", 24350], [\"sasavot\", true, \"СОННЫЙ/ЕБНYТЫИ\", 12150], [\"dota2_paragon_ru\", true, \"PARIVISION [1:1] LGD Gaming | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @ArsZeeqq\", 15100], [\"mistafaker\", true, \"NASRAL 2026. День 8. ВТОРОЙ РЫВОК !cock !насрал https://t.me/fakerstream\", 6550], [\"egor_pekka\", true, \"тренировка плечи. обычный стрим. новый слей кинг\", 20750], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 5075]]"
  },
  "clips": [
   {
