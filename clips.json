@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T04:54:52Z",
+ "updated": "2026-12-07T05:34:53Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -10,9 +10,17 @@
     "live": false,
     "viewers": 0,
     "title": ""
+   },
+   {
+    "name": "dunduk",
+    "display": "twitch.tv/dunduk",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dunduk\", false, \"\", 0]]"
  },
  "clips": [
   {
