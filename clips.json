@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T14:09:40Z",
+ "updated": "2026-12-07T14:09:54Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,9 +15,9 @@
     "name": "ramzes",
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 14022,
+    "title": "OG [0:0] Team Spirit | DreamLeague S30: Group Stage | bo3 | \\w @afoninje @icebergdoto !tg !win !ggsel"
    },
    {
     "name": "shadowkekw",
@@ -31,52 +31,52 @@
     "name": "dota2_paragon_ru",
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 8062,
+    "title": "Team Spirit [0:0] OG | DreamLeague S30: Group Stage | BO3 | @Maelstorm & @Blackarhangel"
    },
    {
     "name": "renatko",
     "display": "twitch.tv/renatko",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 8456,
+    "title": "🛑ПОКУПАЕМ ЗАВОД BMW В МЮНХЕНЕ С @RavshanN !bb !tg"
    },
    {
     "name": "gadjiev57",
     "display": "twitch.tv/gadjiev57",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 6812,
+    "title": "ВЫЖИВАЕМ НА НЕОБЕТАЕМОМ ОСТРОВЕ С ЧИВИЛЕЙ"
    },
    {
     "name": "melharucos",
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 7036,
+    "title": "Какой-то день Насрала"
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5410,
+    "title": "NASRAL 2026. День 8. ВТОРОЙ РЫВОК !cock !насрал https://t.me/fakerstream"
    },
    {
     "name": "recrent",
     "display": "twitch.tv/recrent",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5435,
+    "title": "[DROPS] ПЕРВОЕ ЛИЦО В FORTNITE | !pari !ggsel !tg !мерч"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"shadowkekw\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0], [\"renatko\", false, \"\", 0], [\"gadjiev57\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"recrent\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"OG [0:0] Team Spirit | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @icebergdoto !tg !win !ggsel\", 14025], [\"shadowkekw\", false, \"\", 0], [\"dota2_paragon_ru\", true, \"Team Spirit [0:0] OG | DreamLeague S30: Group Stage | BO3 | @Maelstorm & @Blackarhangel\", 8050], [\"renatko\", true, \"🛑ПОКУПАЕМ ЗАВОД BMW В МЮНХЕНЕ С @RavshanN !bb !tg\", 8450], [\"gadjiev57\", true, \"ВЫЖИВАЕМ НА НЕОБЕТАЕМОМ ОСТРОВЕ С ЧИВИЛЕЙ\", 6800], [\"melharucos\", true, \"Какой-то день Насрала\", 7025], [\"mistafaker\", true, \"NASRAL 2026. День 8. ВТОРОЙ РЫВОК !cock !насрал https://t.me/fakerstream\", 5400], [\"recrent\", true, \"[DROPS] ПЕРВОЕ ЛИЦО В FORTNITE | !pari !ggsel !tg !мерч\", 5425]]"
  },
  "clips": [
   {
