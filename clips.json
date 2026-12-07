@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T10:39:58Z",
+ "updated": "2026-12-07T10:40:08Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -32,11 +32,11 @@
     "display": "twitch.tv/deko",
     "platform": "twitch",
     "live": true,
-    "viewers": 5641,
+    "viewers": 5938,
     "title": "faceit w/ @ich1zoku | !bb"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"gadjiev57\", true, \"ВЫЖИВАЕМ НА НЕОБЕТАЕМОМ ОСТРОВЕ С ЧИВИЛЕЙ\", 8350], [\"melharucos\", true, \"Какой-то день Насрала\", 5475], [\"deko\", true, \"faceit w/ @ich1zoku | !bb\", 5650]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"gadjiev57\", true, \"ВЫЖИВАЕМ НА НЕОБЕТАЕМОМ ОСТРОВЕ С ЧИВИЛЕЙ\", 8350], [\"melharucos\", true, \"Какой-то день Насрала\", 5475], [\"deko\", true, \"faceit w/ @ich1zoku | !bb\", 5950]]"
  },
  "clips": [
   {
