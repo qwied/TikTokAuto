@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T14:48:43Z",
+ "updated": "2026-12-07T14:48:54Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -36,6 +36,14 @@
     "title": "OG [0:0] Team Spirit | DreamLeague S30: Group Stage | BO3 | @Maelstorm & @Blackarhangel"
    },
    {
+    "name": "renatko",
+    "display": "twitch.tv/renatko",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 9508,
+    "title": "🛑ПОКУПАЕМ ЗАВОД BMW В МЮНХЕНЕ С @RavshanN !bb !tg"
+   },
+   {
     "name": "gadjiev57",
     "display": "twitch.tv/gadjiev57",
     "platform": "twitch",
@@ -52,28 +60,12 @@
     "title": "Какой-то день Насрала"
    },
    {
-    "name": "renatko",
-    "display": "twitch.tv/renatko",
+    "name": "mistafaker",
+    "display": "twitch.tv/mistafaker",
     "platform": "twitch",
     "live": true,
-    "viewers": 9508,
-    "title": "🛑ПОКУПАЕМ ЗАВОД BMW В МЮНХЕНЕ С @RavshanN !bb !tg"
-   },
-   {
-    "name": "nkt_01",
-    "display": "twitch.tv/nkt_01",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 145,
-    "title": "🔴6000-8000 Pos 2 gameplay / Лысый,сходи пописай, ты болеешь?Почему лысый? + Добавил заказ шмоток! !Playerok"
-   },
-   {
-    "name": "by_owl",
-    "display": "twitch.tv/by_owl",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 11705,
-    "title": "🦇 МЫ В СИНГАПУРЕ | !bb !ggsel !пей !РО !коврики !tg"
+    "viewers": 6214,
+    "title": "NASRAL 2026. День 8. ВТОРОЙ РЫВОК !cock !насрал https://t.me/fakerstream"
    },
    {
     "name": "recrent",
@@ -84,12 +76,12 @@
     "title": "[DROPS] ПЕРВОЕ ЛИЦО В FORTNITE | !pari !ggsel !tg !мерч"
    },
    {
-    "name": "mistafaker",
-    "display": "twitch.tv/mistafaker",
+    "name": "by_owl",
+    "display": "twitch.tv/by_owl",
     "platform": "twitch",
     "live": true,
-    "viewers": 6214,
-    "title": "NASRAL 2026. День 8. ВТОРОЙ РЫВОК !cock !насрал https://t.me/fakerstream"
+    "viewers": 11705,
+    "title": "🦇 МЫ В СИНГАПУРЕ | !bb !ggsel !пей !РО !коврики !tg"
    },
    {
     "name": "alinarinrin",
@@ -100,7 +92,7 @@
     "title": "Кто N.A.S.R.A.L?"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"OG [0:0] Team Spirit | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @icebergdoto @vtunedota !tg !win !ggsel\", 21250], [\"shadowkekw\", false, \"\", 0], [\"dota2_paragon_ru\", true, \"OG [0:0] Team Spirit | DreamLeague S30: Group Stage | BO3 | @Maelstorm & @Blackarhangel\", 14100], [\"gadjiev57\", true, \"ВЫЖИВАЕМ НА НЕОБЕТАЕМОМ ОСТРОВЕ С ЧИВИЛЕЙ\", 6375], [\"melharucos\", true, \"Какой-то день Насрала\", 7750], [\"renatko\", true, \"🛑ПОКУПАЕМ ЗАВОД BMW В МЮНХЕНЕ С @RavshanN !bb !tg\", 9500], [\"nkt_01\", true, \"🔴6000-8000 Pos 2 gameplay / Лысый,сходи пописай, ты болеешь?Почему лысый? + Добавил заказ шмоток! !Playerok\", 150], [\"by_owl\", true, \"🦇 МЫ В СИНГАПУРЕ | !bb !ggsel !пей !РО !коврики !tg\", 11700], [\"recrent\", true, \"[DROPS] ПЕРВОЕ ЛИЦО В FORTNITE | !pari !ggsel !tg !мерч\", 7725], [\"mistafaker\", true, \"NASRAL 2026. День 8. ВТОРОЙ РЫВОК !cock !насрал https://t.me/fakerstream\", 6225], [\"alinarinrin\", true, \"Кто N.A.S.R.A.L?\", 5375]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"OG [0:0] Team Spirit | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @icebergdoto @vtunedota !tg !win !ggsel\", 21250], [\"shadowkekw\", false, \"\", 0], [\"dota2_paragon_ru\", true, \"OG [0:0] Team Spirit | DreamLeague S30: Group Stage | BO3 | @Maelstorm & @Blackarhangel\", 14100], [\"renatko\", true, \"🛑ПОКУПАЕМ ЗАВОД BMW В МЮНХЕНЕ С @RavshanN !bb !tg\", 9500], [\"gadjiev57\", true, \"ВЫЖИВАЕМ НА НЕОБЕТАЕМОМ ОСТРОВЕ С ЧИВИЛЕЙ\", 6375], [\"melharucos\", true, \"Какой-то день Насрала\", 7750], [\"mistafaker\", true, \"NASRAL 2026. День 8. ВТОРОЙ РЫВОК !cock !насрал https://t.me/fakerstream\", 6225], [\"recrent\", true, \"[DROPS] ПЕРВОЕ ЛИЦО В FORTNITE | !pari !ggsel !tg !мерч\", 7725], [\"by_owl\", true, \"🦇 МЫ В СИНГАПУРЕ | !bb !ggsel !пей !РО !коврики !tg\", 11700], [\"alinarinrin\", true, \"Кто N.A.S.R.A.L?\", 5375]]"
  },
  "clips": [
   {
