@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T10:41:08Z",
+ "updated": "2026-12-07T10:42:08Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -24,7 +24,7 @@
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
     "live": true,
-    "viewers": 5471,
+    "viewers": 5584,
     "title": "Какой-то день Насрала"
    },
    {
@@ -36,7 +36,7 @@
     "title": "faceit w/ @ich1zoku | !bb"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"gadjiev57\", true, \"ВЫЖИВАЕМ НА НЕОБЕТАЕМОМ ОСТРОВЕ С ЧИВИЛЕЙ\", 8600], [\"melharucos\", true, \"Какой-то день Насрала\", 5475], [\"deko\", true, \"faceit w/ @ich1zoku | !bb\", 5950]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"gadjiev57\", true, \"ВЫЖИВАЕМ НА НЕОБЕТАЕМОМ ОСТРОВЕ С ЧИВИЛЕЙ\", 8600], [\"melharucos\", true, \"Какой-то день Насрала\", 5575], [\"deko\", true, \"faceit w/ @ich1zoku | !bb\", 5950]]"
  },
  "clips": [
   {
