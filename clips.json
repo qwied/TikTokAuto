@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T20:18:22Z",
+ "updated": "2026-12-07T20:18:52Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -63,12 +63,12 @@
     "name": "lenagol0vach",
     "display": "twitch.tv/lenagol0vach",
     "platform": "twitch",
-    "live": true,
-    "viewers": 4851,
+    "live": false,
+    "viewers": 0,
     "title": "🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", true, \"[майн с борей] | !winline !tg\", 14550], [\"ramzes\", true, \"Xtreme Gaming [1:0] CyberHero | DreamLeague S30: Group Stage | bo3 | \\\\w @vtunedota @icebergdoto !tg !win !ggsel\", 19325], [\"sasavot\", true, \"СОННЫЙ/ЕБНYТЫИ\", 11925], [\"dota2_paragon_ru\", true, \"PARIVISION [1:1] LGD Gaming | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @ArsZeeqq\", 10500], [\"mistafaker\", true, \"NASRAL 2026. День 8. ВТОРОЙ РЫВОК !cock !насрал https://t.me/fakerstream\", 6175], [\"egor_pekka\", true, \"тренировка плечи. обычный стрим. новый слей кинг\", 425], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 4850]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", true, \"[майн с борей] | !winline !tg\", 14550], [\"ramzes\", true, \"Xtreme Gaming [1:0] CyberHero | DreamLeague S30: Group Stage | bo3 | \\\\w @vtunedota @icebergdoto !tg !win !ggsel\", 19325], [\"sasavot\", true, \"СОННЫЙ/ЕБНYТЫИ\", 11925], [\"dota2_paragon_ru\", true, \"PARIVISION [1:1] LGD Gaming | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @ArsZeeqq\", 10500], [\"mistafaker\", true, \"NASRAL 2026. День 8. ВТОРОЙ РЫВОК !cock !насрал https://t.me/fakerstream\", 6175], [\"egor_pekka\", true, \"тренировка плечи. обычный стрим. новый слей кинг\", 425], [\"lenagol0vach\", false, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 0]]"
  },
  "clips": [
   {
