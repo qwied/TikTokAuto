@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T03:59:23Z",
+ "updated": "2026-12-07T04:00:52Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,12 +15,12 @@
     "name": "gpkdota21",
     "display": "twitch.tv/gpkdota21",
     "platform": "twitch",
-    "live": false,
+    "live": true,
     "viewers": 0,
-    "title": ""
+    "title": "Night chill pubs !tg ДИНАСТИЯ"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"gpkdota21\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"gpkdota21\", true, \"Night chill pubs !tg ДИНАСТИЯ\", 0]]"
  },
  "clips": [
   {
