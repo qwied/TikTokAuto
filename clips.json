@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:17:28Z",
+ "updated": "2026-12-07T11:17:38Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -12,12 +12,28 @@
     "title": ""
    },
    {
+    "name": "gadjiev57",
+    "display": "twitch.tv/gadjiev57",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 8075,
+    "title": "ВЫЖИВАЕМ НА НЕОБЕТАЕМОМ ОСТРОВЕ С ЧИВИЛЕЙ"
+   },
+   {
     "name": "melharucos",
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
     "live": true,
     "viewers": 5590,
     "title": "Какой-то день Насрала"
+   },
+   {
+    "name": "deko",
+    "display": "twitch.tv/deko",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 4814,
+    "title": "solo faceit | !bb"
    },
    {
     "name": "shadowkekw",
@@ -34,25 +50,9 @@
     "live": true,
     "viewers": 8604,
     "title": "Natus Vincere [0:0] Team Liquid | DreamLeague S30: Group Stage | BO3 | @Jamclub & @Mr_Zais"
-   },
-   {
-    "name": "ramzes",
-    "display": "twitch.tv/ramzes",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 8533,
-    "title": "1w Team [0:0] Team Yandex | DreamLeague S30: Group Stage | bo3 | \\w @afoninje  !tg !win !ggsel"
-   },
-   {
-    "name": "gadjiev57",
-    "display": "twitch.tv/gadjiev57",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 8075,
-    "title": "ВЫЖИВАЕМ НА НЕОБЕТАЕМОМ ОСТРОВЕ С ЧИВИЛЕЙ"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"melharucos\", true, \"Какой-то день Насрала\", 5600], [\"shadowkekw\", true, \"Я В СИНГАПУРЕ 👉 тг !betboom !торнадо !РО !yota\", 13950], [\"dota2_paragon_ru\", true, \"Natus Vincere [0:0] Team Liquid | DreamLeague S30: Group Stage | BO3 | @Jamclub & @Mr_Zais\", 8600], [\"ramzes\", true, \"1w Team [0:0] Team Yandex | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje  !tg !win !ggsel\", 8525], [\"gadjiev57\", true, \"ВЫЖИВАЕМ НА НЕОБЕТАЕМОМ ОСТРОВЕ С ЧИВИЛЕЙ\", 8075]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"gadjiev57\", true, \"ВЫЖИВАЕМ НА НЕОБЕТАЕМОМ ОСТРОВЕ С ЧИВИЛЕЙ\", 8075], [\"melharucos\", true, \"Какой-то день Насрала\", 5600], [\"deko\", true, \"solo faceit | !bb\", 4825], [\"shadowkekw\", true, \"Я В СИНГАПУРЕ 👉 тг !betboom !торнадо !РО !yota\", 13950], [\"dota2_paragon_ru\", true, \"Natus Vincere [0:0] Team Liquid | DreamLeague S30: Group Stage | BO3 | @Jamclub & @Mr_Zais\", 8600]]"
  },
  "clips": [
   {
