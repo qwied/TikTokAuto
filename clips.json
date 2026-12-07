@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T12:09:32Z",
+ "updated": "2026-12-07T12:11:17Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -24,7 +24,7 @@
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
     "live": true,
-    "viewers": 8842,
+    "viewers": 8412,
     "title": "Team Liquid [0:1] Natus Vincere | DreamLeague S30: Group Stage | BO3 | @Jamclub & @Mr_Zais"
    },
    {
@@ -40,7 +40,7 @@
     "display": "twitch.tv/gadjiev57",
     "platform": "twitch",
     "live": true,
-    "viewers": 7349,
+    "viewers": 6969,
     "title": "ВЫЖИВАЕМ НА НЕОБЕТАЕМОМ ОСТРОВЕ С ЧИВИЛЕЙ"
    },
    {
@@ -56,11 +56,11 @@
     "display": "twitch.tv/deko",
     "platform": "twitch",
     "live": true,
-    "viewers": 5835,
+    "viewers": 5517,
     "title": "solo faceit | !bb"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"shadowkekw\", true, \"Я В СИНГАПУРЕ 👉 тг !betboom !торнадо !РО !yota\", 18750], [\"dota2_paragon_ru\", true, \"Team Liquid [0:1] Natus Vincere | DreamLeague S30: Group Stage | BO3 | @Jamclub & @Mr_Zais\", 8850], [\"ramzes\", true, \"1w Team [0:1] Team Yandex | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @icebergdoto !tg !win !ggsel\", 15425], [\"gadjiev57\", true, \"ВЫЖИВАЕМ НА НЕОБЕТАЕМОМ ОСТРОВЕ С ЧИВИЛЕЙ\", 7350], [\"melharucos\", true, \"Какой-то день Насрала\", 5700], [\"deko\", true, \"solo faceit | !bb\", 5825]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"shadowkekw\", true, \"Я В СИНГАПУРЕ 👉 тг !betboom !торнадо !РО !yota\", 18750], [\"dota2_paragon_ru\", true, \"Team Liquid [0:1] Natus Vincere | DreamLeague S30: Group Stage | BO3 | @Jamclub & @Mr_Zais\", 8400], [\"ramzes\", true, \"1w Team [0:1] Team Yandex | DreamLeague S30: Group Stage | bo3 | \\\\w @afoninje @icebergdoto !tg !win !ggsel\", 15425], [\"gadjiev57\", true, \"ВЫЖИВАЕМ НА НЕОБЕТАЕМОМ ОСТРОВЕ С ЧИВИЛЕЙ\", 6975], [\"melharucos\", true, \"Какой-то день Насрала\", 5700], [\"deko\", true, \"solo faceit | !bb\", 5525]]"
  },
  "clips": [
   {
