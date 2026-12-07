@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T20:00:22Z",
+ "updated": "2026-12-07T20:02:22Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -24,7 +24,7 @@
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
     "live": true,
-    "viewers": 24918,
+    "viewers": 24349,
     "title": "PARIVISION [1:0] LGD Gaming | DreamLeague S30: Group Stage | bo3 | \\w @vtunedota @icebergdoto !tg !win !ggsel"
    },
    {
@@ -40,7 +40,7 @@
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
     "live": true,
-    "viewers": 15813,
+    "viewers": 15090,
     "title": "PARIVISION [1:0] LGD Gaming | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @ArsZeeqq"
    },
    {
@@ -60,7 +60,7 @@
     "title": "тренировка плечи. обычный стрим. новый слей кинг"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", true, \"[майн с борей] | !winline !tg\", 15775], [\"ramzes\", true, \"PARIVISION [1:0] LGD Gaming | DreamLeague S30: Group Stage | bo3 | \\\\w @vtunedota @icebergdoto !tg !win !ggsel\", 24925], [\"sasavot\", true, \"СОННЫЙ/ЕБНYТЫИ\", 12150], [\"dota2_paragon_ru\", true, \"PARIVISION [1:0] LGD Gaming | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @ArsZeeqq\", 15825], [\"mistafaker\", true, \"NASRAL 2026. День 8. ВТОРОЙ РЫВОК !cock !насрал https://t.me/fakerstream\", 6550], [\"egor_pekka\", true, \"тренировка плечи. обычный стрим. новый слей кинг\", 20750]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", true, \"[майн с борей] | !winline !tg\", 15775], [\"ramzes\", true, \"PARIVISION [1:0] LGD Gaming | DreamLeague S30: Group Stage | bo3 | \\\\w @vtunedota @icebergdoto !tg !win !ggsel\", 24350], [\"sasavot\", true, \"СОННЫЙ/ЕБНYТЫИ\", 12150], [\"dota2_paragon_ru\", true, \"PARIVISION [1:0] LGD Gaming | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @ArsZeeqq\", 15100], [\"mistafaker\", true, \"NASRAL 2026. День 8. ВТОРОЙ РЫВОК !cock !насрал https://t.me/fakerstream\", 6550], [\"egor_pekka\", true, \"тренировка плечи. обычный стрим. новый слей кинг\", 20750]]"
  },
  "clips": [
   {
