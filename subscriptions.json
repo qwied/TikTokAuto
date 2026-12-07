@@ -3,8 +3,6 @@
  "channels": [
   "https://www.twitch.tv/honeymad"
  ],
- "auto_channels": [
-  "https://www.twitch.tv/dunduk"
- ],
- "auto_updated": "2026-12-07T05:34:52Z"
+ "auto_channels": [],
+ "auto_updated": "2026-12-07T07:20:21Z"
 }
