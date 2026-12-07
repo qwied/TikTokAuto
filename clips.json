@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T17:50:35Z",
+ "updated": "2026-12-07T17:51:33Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -12,103 +12,87 @@
     "title": ""
    },
    {
-    "name": "ramzes",
-    "display": "twitch.tv/ramzes",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 13609,
-    "title": "mm ->  PARIVISION [0:0] LGD Gaming | DreamLeague S30: Group Stage | bo3 | \\w @vtunedota @icebergdoto !tg !win !ggsel"
-   },
-   {
-    "name": "dota2_paragon_ru",
-    "display": "twitch.tv/dota2_paragon_ru",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 5783,
-    "title": "PARIVISION [0:0] LGD Gaming | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @ArsZeeqq"
-   },
-   {
     "name": "deepins02",
     "display": "twitch.tv/deepins02",
     "platform": "twitch",
-    "live": true,
-    "viewers": 25850,
-    "title": "[дорогая мы у**ем дет*й] | !winline !tg"
-   },
-   {
-    "name": "ravshann",
-    "display": "twitch.tv/ravshann",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 12972,
-    "title": "🔴 ИРЛ МЮНХЕН! ЕДЕМ СМОТРЕТЬ ПАГАНИ w/ @renatko !тг !бб !yota"
-   },
-   {
-    "name": "by_owl",
-    "display": "twitch.tv/by_owl",
-    "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "🦇 МЫ В СИНГАПУРЕ | !bb !ggsel !пей !РО !коврики !tg"
+    "title": ""
    },
    {
     "name": "sasavot",
     "display": "twitch.tv/sasavot",
     "platform": "twitch",
-    "live": true,
-    "viewers": 14115,
-    "title": "СОННЫЙ/ЕБНYТЫИ"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
-    "name": "mistafaker",
-    "display": "twitch.tv/mistafaker",
+    "name": "ramzes",
+    "display": "twitch.tv/ramzes",
     "platform": "twitch",
-    "live": true,
-    "viewers": 7725,
-    "title": "NASRAL 2026. День 8. ВТОРОЙ РЫВОК !cock !насрал https://t.me/fakerstream"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
-    "name": "skywhywalker",
-    "display": "twitch.tv/skywhywalker",
+    "name": "ravshann",
+    "display": "twitch.tv/ravshann",
     "platform": "twitch",
-    "live": true,
-    "viewers": 9366,
-    "title": "выбираем фильм(страшилку) =)"
-   },
-   {
-    "name": "recrent",
-    "display": "twitch.tv/recrent",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 7541,
-    "title": "[DROPS] ПЕРВОЕ ЛИЦО В FORTNITE | !pari !ggsel !tg !мерч"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "bratishkinoff",
     "display": "twitch.tv/bratishkinoff",
     "platform": "twitch",
-    "live": true,
-    "viewers": 10573,
-    "title": "😱 ВЫ ЭТОГО НЕ ЗНАЛИ ПРО ГТА 6 😱 НЕ ИГРАЙ В ГТА 6 ПОКА НЕ ПОСМОТРИШЬ ЭТОТ СТРИМ 😱"
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "skywhywalker",
+    "display": "twitch.tv/skywhywalker",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "mistafaker",
+    "display": "twitch.tv/mistafaker",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "recrent",
+    "display": "twitch.tv/recrent",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "gadjiev57",
     "display": "twitch.tv/gadjiev57",
     "platform": "twitch",
-    "live": true,
-    "viewers": 5428,
-    "title": "ВЫЖИВАЕМ НА НЕОБЕТАЕМОМ ОСТРОВЕ С ЧИВИЛЕЙ"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
-    "name": "dunduk",
-    "display": "twitch.tv/dunduk",
+    "name": "dota2_paragon_ru2",
+    "display": "twitch.tv/dota2_paragon_ru2",
     "platform": "twitch",
-    "live": true,
-    "viewers": 4990,
-    "title": "!насрал день 8 !нога"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"mm ->  PARIVISION [0:0] LGD Gaming | DreamLeague S30: Group Stage | bo3 | \\\\w @vtunedota @icebergdoto !tg !win !ggsel\", 13600], [\"dota2_paragon_ru\", true, \"PARIVISION [0:0] LGD Gaming | DreamLeague S30: Group Stage | BO3 | @CrystalMaytv & @ArsZeeqq\", 5775], [\"deepins02\", true, \"[дорогая мы у**ем дет*й] | !winline !tg\", 25850], [\"ravshann\", true, \"🔴 ИРЛ МЮНХЕН! ЕДЕМ СМОТРЕТЬ ПАГАНИ w/ @renatko !тг !бб !yota\", 12975], [\"by_owl\", false, \"🦇 МЫ В СИНГАПУРЕ | !bb !ggsel !пей !РО !коврики !tg\", 0], [\"sasavot\", true, \"СОННЫЙ/ЕБНYТЫИ\", 14125], [\"mistafaker\", true, \"NASRAL 2026. День 8. ВТОРОЙ РЫВОК !cock !насрал https://t.me/fakerstream\", 7725], [\"skywhywalker\", true, \"выбираем фильм(страшилку) =)\", 9375], [\"recrent\", true, \"[DROPS] ПЕРВОЕ ЛИЦО В FORTNITE | !pari !ggsel !tg !мерч\", 7550], [\"bratishkinoff\", true, \"😱 ВЫ ЭТОГО НЕ ЗНАЛИ ПРО ГТА 6 😱 НЕ ИГРАЙ В ГТА 6 ПОКА НЕ ПОСМОТРИШЬ ЭТОТ СТРИМ 😱\", 10575], [\"gadjiev57\", true, \"ВЫЖИВАЕМ НА НЕОБЕТАЕМОМ ОСТРОВЕ С ЧИВИЛЕЙ\", 5425], [\"dunduk\", true, \"!насрал день 8 !нога\", 5000]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", false, \"\", 0], [\"sasavot\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"ravshann\", false, \"\", 0], [\"bratishkinoff\", false, \"\", 0], [\"skywhywalker\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"recrent\", false, \"\", 0], [\"gadjiev57\", false, \"\", 0], [\"dota2_paragon_ru2\", false, \"\", 0]]"
  },
  "clips": [
   {
