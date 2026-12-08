@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:31:42Z",
+ "updated": "2026-12-08T22:31:57Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,28 +15,28 @@
     "name": "guacamolemolly",
     "display": "twitch.tv/guacamolemolly",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 14902,
+    "title": "проиграл в ауке на костюм для SLAY 2026"
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 9534,
+    "title": "NASRAL 2026. День 9. ДЕНЬ ДЕВЯТЬ !cock !насрал https://t.me/fakerstream"
    },
    {
     "name": "sasavot",
     "display": "twitch.tv/sasavot",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 7484,
+    "title": "ВТОРНИК/ДУШИ"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"guacamolemolly\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"sasavot\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"guacamolemolly\", true, \"проиграл в ауке на костюм для SLAY 2026\", 14900], [\"mistafaker\", true, \"NASRAL 2026. День 9. ДЕНЬ ДЕВЯТЬ !cock !насрал https://t.me/fakerstream\", 9525], [\"sasavot\", true, \"ВТОРНИК/ДУШИ\", 7475]]"
  },
  "clips": [
   {
