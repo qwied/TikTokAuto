@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T12:59:05Z",
+ "updated": "2026-12-08T13:01:22Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -34,9 +34,25 @@
     "live": true,
     "viewers": 5523,
     "title": "NASRAL 2026. День 9. ДЕНЬ ДЕВЯТЬ !cock !насрал https://t.me/fakerstream"
+   },
+   {
+    "name": "mokrivskyi",
+    "display": "twitch.tv/mokrivskyi",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "rostislav_999",
+    "display": "twitch.tv/rostislav_999",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL ОБЕСЧЕСТЧЕНЫЙ 2\", 6300], [\"koma\", true, \"9K & RANK 100 & CARRY & NEW PATCH | !vtb !tg\", 4400], [\"mistafaker\", true, \"NASRAL 2026. День 9. ДЕНЬ ДЕВЯТЬ !cock !насрал https://t.me/fakerstream\", 5525]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL ОБЕСЧЕСТЧЕНЫЙ 2\", 6300], [\"koma\", true, \"9K & RANK 100 & CARRY & NEW PATCH | !vtb !tg\", 4400], [\"mistafaker\", true, \"NASRAL 2026. День 9. ДЕНЬ ДЕВЯТЬ !cock !насрал https://t.me/fakerstream\", 5525], [\"mokrivskyi\", false, \"\", 0], [\"rostislav_999\", false, \"\", 0]]"
  },
  "clips": [
   {
