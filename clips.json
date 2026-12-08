@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T23:33:15Z",
+ "updated": "2026-12-08T23:33:37Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -23,12 +23,12 @@
     "name": "sasavot",
     "display": "twitch.tv/sasavot",
     "platform": "twitch",
-    "live": true,
-    "viewers": 5734,
+    "live": false,
+    "viewers": 0,
     "title": "ВТОРНИК/ДУШИ"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 9. ДЕНЬ ДЕВЯТЬ !cock !насрал https://t.me/fakerstream\", 9475], [\"sasavot\", true, \"ВТОРНИК/ДУШИ\", 5725]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 9. ДЕНЬ ДЕВЯТЬ !cock !насрал https://t.me/fakerstream\", 9475], [\"sasavot\", false, \"ВТОРНИК/ДУШИ\", 0]]"
  },
  "clips": [
   {
