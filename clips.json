@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T06:48:52Z",
+ "updated": "2026-12-08T06:52:07Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -16,11 +16,11 @@
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
     "live": true,
-    "viewers": 6289,
+    "viewers": 6160,
     "title": "NASRAL ОБЕСЧЕСТЧЕНЫЙ 2"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL ОБЕСЧЕСТЧЕНЫЙ 2\", 6300]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL ОБЕСЧЕСТЧЕНЫЙ 2\", 6150]]"
  },
  "clips": [
   {
