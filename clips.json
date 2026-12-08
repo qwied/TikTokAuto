@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:50:07Z",
+ "updated": "2026-12-08T11:55:07Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -16,7 +16,7 @@
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
     "live": true,
-    "viewers": 6748,
+    "viewers": 6634,
     "title": "NASRAL ОБЕСЧЕСТЧЕНЫЙ 2"
    },
    {
@@ -24,11 +24,11 @@
     "display": "twitch.tv/koma",
     "platform": "twitch",
     "live": true,
-    "viewers": 4826,
+    "viewers": 4772,
     "title": "9K & RANK 100 & CARRY & NEW PATCH | !vtb !tg"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL ОБЕСЧЕСТЧЕНЫЙ 2\", 6750], [\"koma\", true, \"9K & RANK 100 & CARRY & NEW PATCH | !vtb !tg\", 4825]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL ОБЕСЧЕСТЧЕНЫЙ 2\", 6625], [\"koma\", true, \"9K & RANK 100 & CARRY & NEW PATCH | !vtb !tg\", 4775]]"
  },
  "clips": [
   {
