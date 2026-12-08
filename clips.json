@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:15:05Z",
+ "updated": "2026-12-08T13:16:50Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -12,47 +12,55 @@
     "title": ""
    },
    {
-    "name": "dawgonosik",
-    "display": "twitch.tv/dawgonosik",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 6114,
-    "title": "NASRAL ОБЕСЧЕСТЧЕНЫЙ 2"
-   },
-   {
-    "name": "koma",
-    "display": "twitch.tv/koma",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 4077,
-    "title": "9K & RANK 100 & CARRY & NEW PATCH | !vtb !tg"
-   },
-   {
-    "name": "mistafaker",
-    "display": "twitch.tv/mistafaker",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 5445,
-    "title": "NASRAL 2026. День 9. ДЕНЬ ДЕВЯТЬ !cock !насрал https://t.me/fakerstream"
-   },
-   {
     "name": "mokrivskyi",
     "display": "twitch.tv/mokrivskyi",
     "platform": "twitch",
-    "live": true,
-    "viewers": 13811,
-    "title": "НОМЕР ЗА 100$ 10.000$ И 100.000$ w/ @evelone2004 @shadowkekw @stariy_bog @morphilina @gwinglade !tg"
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "dawgonosik",
+    "display": "twitch.tv/dawgonosik",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "rostislav_999",
     "display": "twitch.tv/rostislav_999",
     "platform": "twitch",
-    "live": true,
-    "viewers": 6689,
-    "title": "👹НОВАЯ ИМБААААА!👹"
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "mistafaker",
+    "display": "twitch.tv/mistafaker",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "solo",
+    "display": "twitch.tv/solo",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "renatko",
+    "display": "twitch.tv/renatko",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL ОБЕСЧЕСТЧЕНЫЙ 2\", 6125], [\"koma\", true, \"9K & RANK 100 & CARRY & NEW PATCH | !vtb !tg\", 4075], [\"mistafaker\", true, \"NASRAL 2026. День 9. ДЕНЬ ДЕВЯТЬ !cock !насрал https://t.me/fakerstream\", 5450], [\"mokrivskyi\", true, \"НОМЕР ЗА 100$ 10.000$ И 100.000$ w/ @evelone2004 @shadowkekw @stariy_bog @morphilina @gwinglade !tg\", 13800], [\"rostislav_999\", true, \"👹НОВАЯ ИМБААААА!👹\", 6700]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"mokrivskyi\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"rostislav_999\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"solo\", false, \"\", 0], [\"renatko\", false, \"\", 0]]"
  },
  "clips": [
   {
