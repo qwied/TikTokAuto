@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:23:20Z",
+ "updated": "2026-12-08T16:23:33Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -103,12 +103,12 @@
     "name": "tremadol1",
     "display": "twitch.tv/tremadol1",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 9676,
+    "title": "У скуфа и дрыща онлайн больше чем у бустера"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"t2x2\", true, \"༼ ºل͟º༼ ºل͟º( ͡° ͜ʖ ͡°)ºل͟º ༽ºل͟º ༽ | Тг: t.me/t2xtwitch\", 13675], [\"sasavot\", true, \"ВТОРНИК/ДУШИ\", 15525], [\"rostislav_999\", true, \"👹НОВАЯ ИМБААААА!👹\", 11250], [\"renatko\", true, \"🛑ПОКУПАЕМ ЗАВОД BMW В МЮНХЕНЕ С @RavshanN !bb !tg\", 7250], [\"skywhywalker\", true, \"WINTER ARC DAY 8. CR7MENTALITY ☠️\", 7700], [\"solo\", false, \"\", 0], [\"recrent\", true, \"[1440p] Лучший Battle Royale? | !pari !ggsel !tg !мерч\", 6875], [\"mistafaker\", true, \"NASRAL 2026. День 9. ДЕНЬ ДЕВЯТЬ !cock !насрал https://t.me/fakerstream\", 6250], [\"dawgonosik\", true, \"NASRAL ОБЕСЧЕСТЧЕНЫЙ 2\", 5650], [\"melharucos\", true, \"Какой-то день Насрала\", 4700], [\"zxcursed\", true, \"название стрима не содержит тик ток мемы ( 😊 )  😨 😨\", 5550], [\"tremadol1\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"t2x2\", true, \"༼ ºل͟º༼ ºل͟º( ͡° ͜ʖ ͡°)ºل͟º ༽ºل͟º ༽ | Тг: t.me/t2xtwitch\", 13675], [\"sasavot\", true, \"ВТОРНИК/ДУШИ\", 15525], [\"rostislav_999\", true, \"👹НОВАЯ ИМБААААА!👹\", 11250], [\"renatko\", true, \"🛑ПОКУПАЕМ ЗАВОД BMW В МЮНХЕНЕ С @RavshanN !bb !tg\", 7250], [\"skywhywalker\", true, \"WINTER ARC DAY 8. CR7MENTALITY ☠️\", 7700], [\"solo\", false, \"\", 0], [\"recrent\", true, \"[1440p] Лучший Battle Royale? | !pari !ggsel !tg !мерч\", 6875], [\"mistafaker\", true, \"NASRAL 2026. День 9. ДЕНЬ ДЕВЯТЬ !cock !насрал https://t.me/fakerstream\", 6250], [\"dawgonosik\", true, \"NASRAL ОБЕСЧЕСТЧЕНЫЙ 2\", 5650], [\"melharucos\", true, \"Какой-то день Насрала\", 4700], [\"zxcursed\", true, \"название стрима не содержит тик ток мемы ( 😊 )  😨 😨\", 5550], [\"tremadol1\", true, \"У скуфа и дрыща онлайн больше чем у бустера\", 9675]]"
  },
  "clips": [
   {
