@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:29:17Z",
+ "updated": "2026-12-08T17:30:41Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -12,12 +12,12 @@
     "title": ""
    },
    {
-    "name": "rostislav_999",
-    "display": "twitch.tv/rostislav_999",
+    "name": "t2x2",
+    "display": "twitch.tv/t2x2",
     "platform": "twitch",
-    "live": true,
-    "viewers": 48554,
-    "title": "👹НОВАЯ ИМБААААА!👹"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "sasavot",
@@ -28,12 +28,12 @@
     "title": "ВТОРНИК/ДУШИ"
    },
    {
-    "name": "derzko69",
-    "display": "twitch.tv/derzko69",
+    "name": "rostislav_999",
+    "display": "twitch.tv/rostislav_999",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": "Лучший день! | ТГ - gigaderzko69 | !ДонатовНет !правила !тг !бусти"
+    "live": true,
+    "viewers": 48554,
+    "title": "👹НОВАЯ ИМБААААА!👹"
    },
    {
     "name": "renatko",
@@ -41,7 +41,7 @@
     "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "🛑ПОКУПАЕМ ЗАВОД BMW В МЮНХЕНЕ С @RavshanN !bb !tg"
+    "title": ""
    },
    {
     "name": "skywhywalker",
@@ -50,6 +50,14 @@
     "live": true,
     "viewers": 6421,
     "title": "WINTER ARC DAY 8. CR7MENTALITY ☠️"
+   },
+   {
+    "name": "solo",
+    "display": "twitch.tv/solo",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "recrent",
@@ -68,20 +76,28 @@
     "title": "NASRAL 2026. День 9. ДЕНЬ ДЕВЯТЬ !cock !насрал https://t.me/fakerstream"
    },
    {
-    "name": "zxcursed",
-    "display": "twitch.tv/zxcursed",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 5470,
-    "title": "название стрима не содержит тик ток мемы ( 😊 )  😨 😨"
-   },
-   {
     "name": "dawgonosik",
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
     "live": true,
     "viewers": 6596,
     "title": "NASRAL ОБЕСЧЕСТЧЕНЫЙ 2"
+   },
+   {
+    "name": "melharucos",
+    "display": "twitch.tv/melharucos",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 3914,
+    "title": "Какой-то день Насрала"
+   },
+   {
+    "name": "zxcursed",
+    "display": "twitch.tv/zxcursed",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 5470,
+    "title": "название стрима не содержит тик ток мемы ( 😊 )  😨 😨"
    },
    {
     "name": "egorikshkred",
@@ -92,15 +108,15 @@
     "title": "Стрим завоз с @tenderlybae"
    },
    {
-    "name": "bac9ckopoctb",
-    "display": "twitch.tv/bac9ckopoctb",
+    "name": "lenagol0vach",
+    "display": "twitch.tv/lenagol0vach",
     "platform": "twitch",
     "live": true,
-    "viewers": 164,
-    "title": "38 ЛЕТНИЙ КИБОРГ  !xgod !csmoney !розыгрыш"
+    "viewers": 5043,
+    "title": "🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"rostislav_999\", true, \"👹НОВАЯ ИМБААААА!👹\", 48550], [\"sasavot\", true, \"ВТОРНИК/ДУШИ\", 15200], [\"derzko69\", false, \"Лучший день! | ТГ - gigaderzko69 | !ДонатовНет !правила !тг !бусти\", 0], [\"renatko\", false, \"🛑ПОКУПАЕМ ЗАВОД BMW В МЮНХЕНЕ С @RavshanN !bb !tg\", 0], [\"skywhywalker\", true, \"WINTER ARC DAY 8. CR7MENTALITY ☠️\", 6425], [\"recrent\", true, \"[1440p] Лучший Battle Royale? | !pari !ggsel !tg !мерч\", 5150], [\"mistafaker\", true, \"NASRAL 2026. День 9. ДЕНЬ ДЕВЯТЬ !cock !насрал https://t.me/fakerstream\", 6575], [\"zxcursed\", true, \"название стрима не содержит тик ток мемы ( 😊 )  😨 😨\", 5475], [\"dawgonosik\", true, \"NASRAL ОБЕСЧЕСТЧЕНЫЙ 2\", 6600], [\"egorikshkred\", true, \"Стрим завоз с @tenderlybae\", 13575], [\"bac9ckopoctb\", true, \"38 ЛЕТНИЙ КИБОРГ  !xgod !csmoney !розыгрыш\", 175]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"t2x2\", false, \"\", 0], [\"sasavot\", true, \"ВТОРНИК/ДУШИ\", 15200], [\"rostislav_999\", true, \"👹НОВАЯ ИМБААААА!👹\", 48550], [\"renatko\", false, \"\", 0], [\"skywhywalker\", true, \"WINTER ARC DAY 8. CR7MENTALITY ☠️\", 6425], [\"solo\", false, \"\", 0], [\"recrent\", true, \"[1440p] Лучший Battle Royale? | !pari !ggsel !tg !мерч\", 5150], [\"mistafaker\", true, \"NASRAL 2026. День 9. ДЕНЬ ДЕВЯТЬ !cock !насрал https://t.me/fakerstream\", 6575], [\"dawgonosik\", true, \"NASRAL ОБЕСЧЕСТЧЕНЫЙ 2\", 6600], [\"melharucos\", true, \"Какой-то день Насрала\", 3925], [\"zxcursed\", true, \"название стрима не содержит тик ток мемы ( 😊 )  😨 😨\", 5475], [\"egorikshkred\", true, \"Стрим завоз с @tenderlybae\", 13575], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 5050]]"
  },
  "clips": [
   {
