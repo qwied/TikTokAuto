@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:35:16Z",
+ "updated": "2026-12-08T21:36:15Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,44 +15,52 @@
     "name": "ravshann",
     "display": "twitch.tv/ravshann",
     "platform": "twitch",
-    "live": true,
-    "viewers": 11452,
-    "title": "🔴 СМОТРИМ МАТЧ БАВАРИИ С БРОВКИ НА АЛЬЯНЦ АРЕНЕ !тг !бб !yota"
-   },
-   {
-    "name": "sasavot",
-    "display": "twitch.tv/sasavot",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 8048,
-    "title": "ВТОРНИК/ДУШИ"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": true,
-    "viewers": 8819,
-    "title": "NASRAL 2026. День 9. ДЕНЬ ДЕВЯТЬ !cock !насрал https://t.me/fakerstream"
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "sasavot",
+    "display": "twitch.tv/sasavot",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "dawgonosik",
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
-    "live": true,
-    "viewers": 5966,
-    "title": "NASRAL ОБЕСЧЕСТЧЕНЫЙ 2"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "lenagol0vach",
     "display": "twitch.tv/lenagol0vach",
     "platform": "twitch",
-    "live": true,
-    "viewers": 5530,
-    "title": "🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐"
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "guacamolemolly",
+    "display": "twitch.tv/guacamolemolly",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ravshann\", true, \"🔴 СМОТРИМ МАТЧ БАВАРИИ С БРОВКИ НА АЛЬЯНЦ АРЕНЕ !тг !бб !yota\", 11450], [\"sasavot\", true, \"ВТОРНИК/ДУШИ\", 8050], [\"mistafaker\", true, \"NASRAL 2026. День 9. ДЕНЬ ДЕВЯТЬ !cock !насрал https://t.me/fakerstream\", 8825], [\"dawgonosik\", true, \"NASRAL ОБЕСЧЕСТЧЕНЫЙ 2\", 5975], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 5525]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ravshann\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"sasavot\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"lenagol0vach\", false, \"\", 0], [\"guacamolemolly\", false, \"\", 0]]"
  },
  "clips": [
   {
