@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:54:32Z",
+ "updated": "2026-12-08T17:55:02Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -31,8 +31,8 @@
     "name": "egorikshkred",
     "display": "twitch.tv/egorikshkred",
     "platform": "twitch",
-    "live": true,
-    "viewers": 15994,
+    "live": false,
+    "viewers": 0,
     "title": "Стрим завоз с @tenderlybae"
    },
    {
@@ -108,7 +108,7 @@
     "title": "просыпайся папочка вернулся | !тг !донат"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"rostislav_999\", false, \"\", 0], [\"sasavot\", true, \"ВТОРНИК/ДУШИ\", 14650], [\"egorikshkred\", true, \"Стрим завоз с @tenderlybae\", 16000], [\"dawgonosik\", true, \"NASRAL ОБЕСЧЕСТЧЕНЫЙ 2\", 6525], [\"mistafaker\", true, \"NASRAL 2026. День 9. ДЕНЬ ДЕВЯТЬ !cock !насрал https://t.me/fakerstream\", 6775], [\"skywhywalker\", true, \"WINTER ARC DAY 8. CR7MENTALITY ☠️\", 7025], [\"zxcursed\", true, \"название стрима не содержит тик ток мемы ( 😊 )  😨 😨\", 5425], [\"recrent\", true, \"[1440p] Лучший Battle Royale? | !pari !ggsel !tg !мерч\", 6300], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 6000], [\"bondarenk01\", true, \"КАРТАЦИОН ВТРОЕМ В СКОТЧЕ 9 КМ @syslov171 @technov33\", 17225], [\"bvs_official\", true, \"3,13зда - самая хайповая коллаба с @onego_uwu\", 14625], [\"leha_paws\", true, \"просыпайся папочка вернулся | !тг !донат\", 8500]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"rostislav_999\", false, \"\", 0], [\"sasavot\", true, \"ВТОРНИК/ДУШИ\", 14650], [\"egorikshkred\", false, \"Стрим завоз с @tenderlybae\", 0], [\"dawgonosik\", true, \"NASRAL ОБЕСЧЕСТЧЕНЫЙ 2\", 6525], [\"mistafaker\", true, \"NASRAL 2026. День 9. ДЕНЬ ДЕВЯТЬ !cock !насрал https://t.me/fakerstream\", 6775], [\"skywhywalker\", true, \"WINTER ARC DAY 8. CR7MENTALITY ☠️\", 7025], [\"zxcursed\", true, \"название стрима не содержит тик ток мемы ( 😊 )  😨 😨\", 5425], [\"recrent\", true, \"[1440p] Лучший Battle Royale? | !pari !ggsel !tg !мерч\", 6300], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 6000], [\"bondarenk01\", true, \"КАРТАЦИОН ВТРОЕМ В СКОТЧЕ 9 КМ @syslov171 @technov33\", 17225], [\"bvs_official\", true, \"3,13зда - самая хайповая коллаба с @onego_uwu\", 14625], [\"leha_paws\", true, \"просыпайся папочка вернулся | !тг !донат\", 8500]]"
  },
  "clips": [
   {
