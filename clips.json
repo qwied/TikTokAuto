@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:36:15Z",
+ "updated": "2026-12-08T21:36:29Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,52 +15,52 @@
     "name": "ravshann",
     "display": "twitch.tv/ravshann",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 12474,
+    "title": "🔴 СМОТРИМ МАТЧ БАВАРИИ С БРОВКИ НА АЛЬЯНЦ АРЕНЕ !тг !бб !yota"
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 8819,
+    "title": "NASRAL 2026. День 9. ДЕНЬ ДЕВЯТЬ !cock !насрал https://t.me/fakerstream"
    },
    {
     "name": "sasavot",
     "display": "twitch.tv/sasavot",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 8048,
+    "title": "ВТОРНИК/ДУШИ"
    },
    {
     "name": "dawgonosik",
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5966,
+    "title": "NASRAL ОБЕСЧЕСТЧЕНЫЙ 2"
    },
    {
     "name": "lenagol0vach",
     "display": "twitch.tv/lenagol0vach",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5530,
+    "title": "🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐"
    },
    {
     "name": "guacamolemolly",
     "display": "twitch.tv/guacamolemolly",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 16144,
+    "title": "АУК на костюм для SLAY 2026"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ravshann\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"sasavot\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"lenagol0vach\", false, \"\", 0], [\"guacamolemolly\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ravshann\", true, \"🔴 СМОТРИМ МАТЧ БАВАРИИ С БРОВКИ НА АЛЬЯНЦ АРЕНЕ !тг !бб !yota\", 12475], [\"mistafaker\", true, \"NASRAL 2026. День 9. ДЕНЬ ДЕВЯТЬ !cock !насрал https://t.me/fakerstream\", 8825], [\"sasavot\", true, \"ВТОРНИК/ДУШИ\", 8050], [\"dawgonosik\", true, \"NASRAL ОБЕСЧЕСТЧЕНЫЙ 2\", 5975], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 5525], [\"guacamolemolly\", true, \"АУК на костюм для SLAY 2026\", 16150]]"
  },
  "clips": [
   {
