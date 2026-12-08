@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:45:54Z",
+ "updated": "2026-12-08T11:46:07Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -23,12 +23,12 @@
     "name": "koma",
     "display": "twitch.tv/koma",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 4957,
+    "title": "9K & RANK 100 & CARRY & NEW PATCH | !vtb !tg"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL ОБЕСЧЕСТЧЕНЫЙ 2\", 6850], [\"koma\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL ОБЕСЧЕСТЧЕНЫЙ 2\", 6850], [\"koma\", true, \"9K & RANK 100 & CARRY & NEW PATCH | !vtb !tg\", 4950]]"
  },
  "clips": [
   {
