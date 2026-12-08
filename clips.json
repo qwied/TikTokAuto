@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T12:12:07Z",
+ "updated": "2026-12-08T12:13:02Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -18,9 +18,25 @@
     "live": true,
     "viewers": 6605,
     "title": "NASRAL ОБЕСЧЕСТЧЕНЫЙ 2"
+   },
+   {
+    "name": "koma",
+    "display": "twitch.tv/koma",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 5101,
+    "title": "9K & RANK 100 & CARRY & NEW PATCH | !vtb !tg"
+   },
+   {
+    "name": "mistafaker",
+    "display": "twitch.tv/mistafaker",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 5000,
+    "title": "NASRAL 2026. День 9. ДЕНЬ ДЕВЯТЬ !cock !насрал https://t.me/fakerstream"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL ОБЕСЧЕСТЧЕНЫЙ 2\", 6600]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL ОБЕСЧЕСТЧЕНЫЙ 2\", 6600], [\"koma\", true, \"9K & RANK 100 & CARRY & NEW PATCH | !vtb !tg\", 5100], [\"mistafaker\", true, \"NASRAL 2026. День 9. ДЕНЬ ДЕВЯТЬ !cock !насрал https://t.me/fakerstream\", 5000]]"
  },
  "clips": [
   {
