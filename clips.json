@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T03:58:26Z",
+ "updated": "2026-12-08T04:02:08Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,12 +15,12 @@
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": true,
-    "viewers": 4957,
-    "title": "NASRAL 2026. День 8. ВТОРОЙ РЫВОК !cock !насрал https://t.me/fakerstream"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 8. ВТОРОЙ РЫВОК !cock !насрал https://t.me/fakerstream\", 4950]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"mistafaker\", false, \"\", 0]]"
  },
  "clips": []
 }
