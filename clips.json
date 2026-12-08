@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:44:23Z",
+ "updated": "2026-12-08T11:45:54Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -18,9 +18,17 @@
     "live": true,
     "viewers": 6851,
     "title": "NASRAL ОБЕСЧЕСТЧЕНЫЙ 2"
+   },
+   {
+    "name": "koma",
+    "display": "twitch.tv/koma",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL ОБЕСЧЕСТЧЕНЫЙ 2\", 6850]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL ОБЕСЧЕСТЧЕНЫЙ 2\", 6850], [\"koma\", false, \"\", 0]]"
  },
  "clips": [
   {
