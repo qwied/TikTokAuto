@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T19:45:17Z",
+ "updated": "2026-12-08T19:45:31Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,52 +15,52 @@
     "name": "sasavot",
     "display": "twitch.tv/sasavot",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 15855,
+    "title": "ВТОРНИК/ДУШИ"
    },
    {
     "name": "ravshann",
     "display": "twitch.tv/ravshann",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 20063,
+    "title": "🔴 СМОТРИМ МАТЧ БАВАРИИ С БРОВКИ НА АЛЬЯНЦ АРЕНЕ !тг !бб !yota"
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 7141,
+    "title": "NASRAL 2026. День 9. ДЕНЬ ДЕВЯТЬ !cock !насрал https://t.me/fakerstream"
    },
    {
     "name": "lenagol0vach",
     "display": "twitch.tv/lenagol0vach",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 6934,
+    "title": "🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐"
    },
    {
     "name": "dawgonosik",
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 7137,
+    "title": "NASRAL ОБЕСЧЕСТЧЕНЫЙ 2"
    },
    {
     "name": "zxcursed",
     "display": "twitch.tv/zxcursed",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 4739,
+    "title": "название стрима не содержит тик ток мемы ( 😊 )  😨 😨"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"sasavot\", false, \"\", 0], [\"ravshann\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"lenagol0vach\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"zxcursed\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"sasavot\", true, \"ВТОРНИК/ДУШИ\", 15850], [\"ravshann\", true, \"🔴 СМОТРИМ МАТЧ БАВАРИИ С БРОВКИ НА АЛЬЯНЦ АРЕНЕ !тг !бб !yota\", 20075], [\"mistafaker\", true, \"NASRAL 2026. День 9. ДЕНЬ ДЕВЯТЬ !cock !насрал https://t.me/fakerstream\", 7150], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 6925], [\"dawgonosik\", true, \"NASRAL ОБЕСЧЕСТЧЕНЫЙ 2\", 7125], [\"zxcursed\", true, \"название стрима не содержит тик ток мемы ( 😊 )  😨 😨\", 4750]]"
  },
  "clips": [
   {
