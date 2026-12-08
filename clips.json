@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:39:40Z",
+ "updated": "2026-12-08T18:40:17Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -103,6 +103,54 @@
   "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"rostislav_999\", false, \"\", 0], [\"sasavot\", true, \"ВТОРНИК/ДУШИ\", 16675], [\"egorikshkred\", false, \"Стрим завоз с @tenderlybae\", 0], [\"dawgonosik\", true, \"NASRAL ОБЕСЧЕСТЧЕНЫЙ 2\", 7175], [\"mistafaker\", true, \"NASRAL 2026. День 9. ДЕНЬ ДЕВЯТЬ !cock !насрал https://t.me/fakerstream\", 7750], [\"skywhywalker\", false, \"WINTER ARC DAY 8. CR7MENTALITY ☠️\", 0], [\"zxcursed\", true, \"название стрима не содержит тик ток мемы ( 😊 )  😨 😨\", 5600], [\"recrent\", false, \"[1440p] Лучший Battle Royale? | !pari !ggsel !tg !мерч\", 0], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 7275], [\"bvs_official\", true, \"3,13зда - самая хайповая коллаба с @onego_uwu\", 7925], [\"ravshann\", true, \"🔴 СМОТРИМ МАТЧ БАВАРИИ С БРОВКИ НА АЛЬЯНЦ АРЕНЕ !тг !бб !yota\", 14850]]"
  },
  "clips": [
+  {
+   "id": "2026-12-08_18-36-05_skywhywalker",
+   "file": "2026-12-08_18-36-05_skywhywalker.mp4",
+   "url": "https://github.com/qwied/TikTokAuto/releases/download/clips-2026-12-08/2026-12-08_18-36-05_skywhywalker.mp4",
+   "preview": "https://qwied.github.io/TikTokAuto/preview/2026-12-08_18-36-05_skywhywalker.mp4",
+   "raw": "https://raw.githubusercontent.com/qwied/TikTokAuto/assets/2026-12-08_18-36-05_skywhywalker.mp4",
+   "thumb": "data:image/jpeg;base64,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",
+   "size": 11002756,
+   "duration": 35.0,
+   "channel": "skywhywalker",
+   "display": "twitch.tv/skywhywalker",
+   "platform": "twitch",
+   "title": "WINTER ARC DAY 8. CR7MENTALITY ☠️",
+   "score": 66.0,
+   "hashtags": [
+    "#skywhywalker",
+    "#twitch",
+    "#рек",
+    "#рекомендации",
+    "#fyp",
+    "#foryou",
+    "#viral",
+    "#прикол",
+    "#смешно",
+    "#хайп",
+    "#стрим",
+    "#клипы",
+    "#стример"
+   ],
+   "caption": "«Мяч отлагает, кстати, что -то. Я сейчас -то мне немного впаду смотреть фильм. Бадди.» — twitch.tv/skywhywalker",
+   "subs": {
+    "lang": "ru",
+    "words": 52,
+    "aligned": true,
+    "speech_pct": 40,
+    "ok": true,
+    "hook": "Мяч отлагает, кстати, что -то. Я сейчас -то мне немного впаду смотреть фильм. Бадди.",
+    "subtitles": false,
+    "peakcut_title": true,
+    "title": "Я сейчас -то мне немного впаду смотреть фильм",
+    "laugh_pct": 0,
+    "laugh_peak": 0.0
+   },
+   "src": "",
+   "start": 0,
+   "created": 1796755196,
+   "gh": true
+  },
   {
    "id": "2026-12-08_18-36-17_lenagol0vach",
    "file": "2026-12-08_18-36-17_lenagol0vach.mp4",
