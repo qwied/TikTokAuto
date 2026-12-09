@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:07:59Z",
+ "updated": "2026-12-09T11:08:14Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -32,7 +32,7 @@
     "display": "twitch.tv/uselessmouth",
     "platform": "twitch",
     "live": true,
-    "viewers": 6190,
+    "viewers": 6345,
     "title": "Воскрес из мёртвых после \"окончательного конца карьеры\""
    },
    {
@@ -40,11 +40,11 @@
     "display": "twitch.tv/koma",
     "platform": "twitch",
     "live": true,
-    "viewers": 5073,
+    "viewers": 4930,
     "title": "9K & RANK 100 & CARRY & NEW PATCH | !vtb !tg"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dmitry_lixxx\", true, \"КРУШИМ АСТЕРОИД РОФЛОСТАКОМ /w @Davay_po_Novoy @FIVESKILL | !tg !winline !ЯО !ВТБ !avan\", 4200], [\"melharucos\", true, \"Какой-то день Насрала\", 5300], [\"uselessmouth\", true, \"Воскрес из мёртвых после \\\"окончательного конца карьеры\\\"\", 6200], [\"koma\", true, \"9K & RANK 100 & CARRY & NEW PATCH | !vtb !tg\", 5075]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dmitry_lixxx\", true, \"КРУШИМ АСТЕРОИД РОФЛОСТАКОМ /w @Davay_po_Novoy @FIVESKILL | !tg !winline !ЯО !ВТБ !avan\", 4200], [\"melharucos\", true, \"Какой-то день Насрала\", 5300], [\"uselessmouth\", true, \"Воскрес из мёртвых после \\\"окончательного конца карьеры\\\"\", 6350], [\"koma\", true, \"9K & RANK 100 & CARRY & NEW PATCH | !vtb !tg\", 4925]]"
  },
  "clips": [
   {
