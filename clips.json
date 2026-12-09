@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:52:09Z",
+ "updated": "2026-12-09T15:53:09Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -16,7 +16,7 @@
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
     "live": true,
-    "viewers": 16443,
+    "viewers": 17001,
     "title": "Team Yandex [1:0] DO KONCA | DreamLeague S30: Playoffs | bo3 | \\w   @icebergdoto  !tg !win !ggsel"
    },
    {
@@ -24,7 +24,7 @@
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
     "live": true,
-    "viewers": 11649,
+    "viewers": 12532,
     "title": "Team Yandex [1:0] DO KONCA | DreamLeague S30: Playoffs | BO3 | @Eiritel & @BLACKARHANGEL"
    },
    {
@@ -56,7 +56,7 @@
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
     "live": true,
-    "viewers": 7408,
+    "viewers": 7674,
     "title": "NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН"
    },
    {
@@ -68,7 +68,7 @@
     "title": "тю декабрь уже | !tg !winline !мышки"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Yandex [1:0] DO KONCA | DreamLeague S30: Playoffs | bo3 | \\\\w   @icebergdoto  !tg !win !ggsel\", 16450], [\"dota2_paragon_ru\", true, \"Team Yandex [1:0] DO KONCA | DreamLeague S30: Playoffs | BO3 | @Eiritel & @BLACKARHANGEL\", 11650], [\"mistafaker\", true, \"NASRAL 2026. День 10. НОЧЬ МОШНЫ !cock !насрал https://t.me/fakerstream\", 7125], [\"melharucos\", true, \"Какой-то день Насрала\", 4375], [\"recrent\", true, \"[1440p] Калибровка 2W-0L. Новый сезон FACEIT | !pari !ggsel !tg !мерч\", 5050], [\"dawgonosik\", true, \"NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН\", 7400], [\"morphe_ya\", true, \"тю декабрь уже | !tg !winline !мышки\", 5350]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Yandex [1:0] DO KONCA | DreamLeague S30: Playoffs | bo3 | \\\\w   @icebergdoto  !tg !win !ggsel\", 17000], [\"dota2_paragon_ru\", true, \"Team Yandex [1:0] DO KONCA | DreamLeague S30: Playoffs | BO3 | @Eiritel & @BLACKARHANGEL\", 12525], [\"mistafaker\", true, \"NASRAL 2026. День 10. НОЧЬ МОШНЫ !cock !насрал https://t.me/fakerstream\", 7125], [\"melharucos\", true, \"Какой-то день Насрала\", 4375], [\"recrent\", true, \"[1440p] Калибровка 2W-0L. Новый сезон FACEIT | !pari !ggsel !tg !мерч\", 5050], [\"dawgonosik\", true, \"NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН\", 7675], [\"morphe_ya\", true, \"тю декабрь уже | !tg !winline !мышки\", 5350]]"
  },
  "clips": []
 }
