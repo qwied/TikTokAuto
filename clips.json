@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T14:15:00Z",
+ "updated": "2026-12-09T14:15:15Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,20 +15,20 @@
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 10599,
+    "title": "NASRAL 2026. День 10. НОЧЬ МОШНЫ !cock !насрал https://t.me/fakerstream"
    },
    {
     "name": "dota2_paragon_ru",
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 7856,
+    "title": "Team Yandex [0:0] DO KONCA | DreamLeague S30: Playoffs | BO3 | @Eiritel & @BLACKARHANGEL"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 10. НОЧЬ МОШНЫ !cock !насрал https://t.me/fakerstream\", 10600], [\"dota2_paragon_ru\", true, \"Team Yandex [0:0] DO KONCA | DreamLeague S30: Playoffs | BO3 | @Eiritel & @BLACKARHANGEL\", 7850]]"
  },
  "clips": [
   {
