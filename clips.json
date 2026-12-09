@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T13:17:06Z",
+ "updated": "2026-12-09T13:19:28Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -12,47 +12,39 @@
     "title": ""
    },
    {
-    "name": "ramzes",
-    "display": "twitch.tv/ramzes",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": "1w Team [2:0] Xtreme Gaming | DreamLeague S30: Playoffs | bo3 | \\w   @icebergdoto  !tg !win !ggsel"
-   },
-   {
     "name": "dota2_paragon_ru",
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
-    "live": true,
-    "viewers": 7619,
-    "title": "Team Yandex [0:0] DO KONCA | DreamLeague S30: Playoffs | BO3 | @Eiritel & @BLACKARHANGEL"
-   },
-   {
-    "name": "melharucos",
-    "display": "twitch.tv/melharucos",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 5336,
-    "title": "Какой-то день Насрала"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": true,
-    "viewers": 7691,
-    "title": "NASRAL 2026. День 10. НОЧЬ МОШНЫ !cock !насрал https://t.me/fakerstream"
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "melharucos",
+    "display": "twitch.tv/melharucos",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "icebergdoto",
     "display": "twitch.tv/icebergdoto",
     "platform": "twitch",
-    "live": true,
-    "viewers": 4886,
-    "title": "НОВЫЕ ГЕРОИ  9К   | !tg  !bc"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", false, \"1w Team [2:0] Xtreme Gaming | DreamLeague S30: Playoffs | bo3 | \\\\w   @icebergdoto  !tg !win !ggsel\", 0], [\"dota2_paragon_ru\", true, \"Team Yandex [0:0] DO KONCA | DreamLeague S30: Playoffs | BO3 | @Eiritel & @BLACKARHANGEL\", 7625], [\"melharucos\", true, \"Какой-то день Насрала\", 5325], [\"mistafaker\", true, \"NASRAL 2026. День 10. НОЧЬ МОШНЫ !cock !насрал https://t.me/fakerstream\", 7700], [\"icebergdoto\", true, \"НОВЫЕ ГЕРОИ  9К   | !tg  !bc\", 4875]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"icebergdoto\", false, \"\", 0]]"
  },
  "clips": [
   {
