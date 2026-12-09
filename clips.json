@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T04:24:14Z",
+ "updated": "2026-12-09T04:24:29Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -10,9 +10,17 @@
     "live": false,
     "viewers": 0,
     "title": ""
+   },
+   {
+    "name": "mistafaker",
+    "display": "twitch.tv/mistafaker",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 3221,
+    "title": "NASRAL 2026. День 9. ДЕНЬ ДЕВЯТЬ !cock !насрал https://t.me/fakerstream"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 9. ДЕНЬ ДЕВЯТЬ !cock !насрал https://t.me/fakerstream\", 3225]]"
  },
  "clips": [
   {
