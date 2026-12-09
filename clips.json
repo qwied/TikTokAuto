@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T17:31:20Z",
+ "updated": "2026-12-09T17:32:20Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -40,7 +40,7 @@
     "display": "twitch.tv/sasavot",
     "platform": "twitch",
     "live": true,
-    "viewers": 17926,
+    "viewers": 17712,
     "title": "КИБЕР/СРЕДА"
    },
    {
@@ -56,7 +56,7 @@
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
     "live": true,
-    "viewers": 7043,
+    "viewers": 6862,
     "title": "NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН"
    },
    {
@@ -72,7 +72,7 @@
     "display": "twitch.tv/jolygames",
     "platform": "twitch",
     "live": true,
-    "viewers": 12879,
+    "viewers": 8948,
     "title": "Все мои зрители накручены"
    },
    {
@@ -84,7 +84,7 @@
     "title": "Какой-то день Насрала"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", true, \"[видео] | !яндекс !winline !tg\", 24150], [\"ramzes\", true, \"~ 21:00 Natus Vincere [0:0] Team Spirit | DreamLeague S30: Playoffs | bo3 | \\\\w   @icebergdoto  !tg !win !ggsel\", 13600], [\"dota2_paragon_ru\", true, \"Natus Vincere [0:0] Team Spirit | DreamLeague S30: Playoffs | BO3 | @CrystalMaytv & @ArsZeeqq\", 8300], [\"sasavot\", true, \"КИБЕР/СРЕДА\", 17925], [\"mistafaker\", true, \"NASRAL 2026. День 10. НОЧЬ МОШНЫ !cock !насрал https://t.me/fakerstream\", 7175], [\"dawgonosik\", true, \"NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН\", 7050], [\"recrent\", true, \"[1440p] Калибровка 3W-1L. Новый сезон FACEIT | !pari !ggsel !tg !мерч\", 5900], [\"jolygames\", true, \"Все мои зрители накручены\", 12875], [\"melharucos\", true, \"Какой-то день Насрала\", 6075]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", true, \"[видео] | !яндекс !winline !tg\", 24150], [\"ramzes\", true, \"~ 21:00 Natus Vincere [0:0] Team Spirit | DreamLeague S30: Playoffs | bo3 | \\\\w   @icebergdoto  !tg !win !ggsel\", 13600], [\"dota2_paragon_ru\", true, \"Natus Vincere [0:0] Team Spirit | DreamLeague S30: Playoffs | BO3 | @CrystalMaytv & @ArsZeeqq\", 8300], [\"sasavot\", true, \"КИБЕР/СРЕДА\", 17700], [\"mistafaker\", true, \"NASRAL 2026. День 10. НОЧЬ МОШНЫ !cock !насрал https://t.me/fakerstream\", 7175], [\"dawgonosik\", true, \"NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН\", 6850], [\"recrent\", true, \"[1440p] Калибровка 3W-1L. Новый сезон FACEIT | !pari !ggsel !tg !мерч\", 5900], [\"jolygames\", true, \"Все мои зрители накручены\", 8950], [\"melharucos\", true, \"Какой-то день Насрала\", 6075]]"
  },
  "clips": [
   {
