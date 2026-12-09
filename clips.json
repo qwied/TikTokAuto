@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:49:39Z",
+ "updated": "2026-12-09T15:50:09Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -16,7 +16,7 @@
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
     "live": true,
-    "viewers": 16704,
+    "viewers": 16443,
     "title": "Team Yandex [1:0] DO KONCA | DreamLeague S30: Playoffs | bo3 | \\w   @icebergdoto  !tg !win !ggsel"
    },
    {
@@ -40,7 +40,7 @@
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
     "live": true,
-    "viewers": 4167,
+    "viewers": 4377,
     "title": "Какой-то день Насрала"
    },
    {
@@ -56,11 +56,11 @@
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
     "live": true,
-    "viewers": 7199,
+    "viewers": 7408,
     "title": "NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Yandex [1:0] DO KONCA | DreamLeague S30: Playoffs | bo3 | \\\\w   @icebergdoto  !tg !win !ggsel\", 16700], [\"dota2_paragon_ru\", true, \"DO KONCA [0:1] Team Yandex | DreamLeague S30: Playoffs | BO3 | @Eiritel & @BLACKARHANGEL\", 11650], [\"mistafaker\", true, \"NASRAL 2026. День 10. НОЧЬ МОШНЫ !cock !насрал https://t.me/fakerstream\", 7650], [\"melharucos\", true, \"Какой-то день Насрала\", 4175], [\"recrent\", true, \"[1440p] Калибровка 2W-0L. Новый сезон FACEIT | !pari !ggsel !tg !мерч\", 5275], [\"dawgonosik\", true, \"NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН\", 7200]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Yandex [1:0] DO KONCA | DreamLeague S30: Playoffs | bo3 | \\\\w   @icebergdoto  !tg !win !ggsel\", 16450], [\"dota2_paragon_ru\", true, \"DO KONCA [0:1] Team Yandex | DreamLeague S30: Playoffs | BO3 | @Eiritel & @BLACKARHANGEL\", 11650], [\"mistafaker\", true, \"NASRAL 2026. День 10. НОЧЬ МОШНЫ !cock !насрал https://t.me/fakerstream\", 7650], [\"melharucos\", true, \"Какой-то день Насрала\", 4375], [\"recrent\", true, \"[1440p] Калибровка 2W-0L. Новый сезон FACEIT | !pari !ggsel !tg !мерч\", 5275], [\"dawgonosik\", true, \"NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН\", 7400]]"
  },
  "clips": []
 }
