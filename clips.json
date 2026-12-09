@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:12:14Z",
+ "updated": "2026-12-09T11:13:01Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -10,14 +10,6 @@
     "live": false,
     "viewers": 0,
     "title": ""
-   },
-   {
-    "name": "dmitry_lixxx",
-    "display": "twitch.tv/dmitry_lixxx",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 4208,
-    "title": "КРУШИМ АСТЕРОИД РОФЛОСТАКОМ /w @Davay_po_Novoy @FIVESKILL | !tg !winline !ЯО !ВТБ !avan"
    },
    {
     "name": "melharucos",
@@ -36,15 +28,23 @@
     "title": "Воскрес из мёртвых после \"окончательного конца карьеры\""
    },
    {
-    "name": "koma",
-    "display": "twitch.tv/koma",
+    "name": "dota2_paragon_ru",
+    "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
-    "live": true,
-    "viewers": 4653,
-    "title": "9K & RANK 100 & CARRY & NEW PATCH | !vtb !tg"
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "ramzes",
+    "display": "twitch.tv/ramzes",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dmitry_lixxx\", true, \"КРУШИМ АСТЕРОИД РОФЛОСТАКОМ /w @Davay_po_Novoy @FIVESKILL | !tg !winline !ЯО !ВТБ !avan\", 4200], [\"melharucos\", true, \"Какой-то день Насрала\", 5300], [\"uselessmouth\", true, \"Воскрес из мёртвых после \\\"окончательного конца карьеры\\\"\", 5900], [\"koma\", true, \"9K & RANK 100 & CARRY & NEW PATCH | !vtb !tg\", 4650]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"melharucos\", true, \"Какой-то день Насрала\", 5300], [\"uselessmouth\", true, \"Воскрес из мёртвых после \\\"окончательного конца карьеры\\\"\", 5900], [\"dota2_paragon_ru\", false, \"\", 0], [\"ramzes\", false, \"\", 0]]"
  },
  "clips": [
   {
