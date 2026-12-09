@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:52:46Z",
+ "updated": "2026-12-09T18:52:50Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -12,79 +12,79 @@
     "title": ""
    },
    {
-    "name": "deepins02",
-    "display": "twitch.tv/deepins02",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 21459,
-    "title": "[видео] | !яндекс !winline !tg"
-   },
-   {
-    "name": "sasavot",
-    "display": "twitch.tv/sasavot",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 14599,
-    "title": "КИБЕР/СРЕДА | 2 ИГРА"
-   },
-   {
     "name": "ramzes",
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
-    "live": true,
-    "viewers": 35361,
-    "title": "Natus Vincere [0:0] Team Spirit | DreamLeague S30: Playoffs | bo3 | \\w @vtunedota @icebergdoto  !tg !win !ggsel"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "dota2_paragon_ru",
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
-    "live": true,
-    "viewers": 25746,
-    "title": "Natus Vincere [0:0] Team Spirit | DreamLeague S30: Playoffs | BO3 | @CrystalMaytv & @ArsZeeqq"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
-    "name": "mistafaker",
-    "display": "twitch.tv/mistafaker",
+    "name": "deepins02",
+    "display": "twitch.tv/deepins02",
     "platform": "twitch",
-    "live": true,
-    "viewers": 6706,
-    "title": "NASRAL 2026. День 10. НОЧЬ МОШНЫ !cock !насрал https://t.me/fakerstream"
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "sasavot",
+    "display": "twitch.tv/sasavot",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "mafanyaking",
     "display": "twitch.tv/mafanyaking",
     "platform": "twitch",
-    "live": true,
-    "viewers": 7045,
-    "title": "СМОТРИМ ВАШИ ВЕБМЫ / !тг !донат !предложка"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
-    "name": "dawgonosik",
-    "display": "twitch.tv/dawgonosik",
+    "name": "mistafaker",
+    "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": true,
-    "viewers": 5666,
-    "title": "NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "melharucos",
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
-    "live": true,
-    "viewers": 5838,
-    "title": "Какой-то день Насрала"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "recrent",
     "display": "twitch.tv/recrent",
     "platform": "twitch",
-    "live": true,
-    "viewers": 3882,
-    "title": "[1440p] Калибровка 4W-2L. Новый сезон FACEIT | !pari !ggsel !tg !мерч"
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "dawgonosik",
+    "display": "twitch.tv/dawgonosik",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", true, \"[видео] | !яндекс !winline !tg\", 21450], [\"sasavot\", true, \"КИБЕР/СРЕДА | 2 ИГРА\", 14600], [\"ramzes\", true, \"Natus Vincere [0:0] Team Spirit | DreamLeague S30: Playoffs | bo3 | \\\\w @vtunedota @icebergdoto  !tg !win !ggsel\", 35350], [\"dota2_paragon_ru\", true, \"Natus Vincere [0:0] Team Spirit | DreamLeague S30: Playoffs | BO3 | @CrystalMaytv & @ArsZeeqq\", 25750], [\"mistafaker\", true, \"NASRAL 2026. День 10. НОЧЬ МОШНЫ !cock !насрал https://t.me/fakerstream\", 6700], [\"mafanyaking\", true, \"СМОТРИМ ВАШИ ВЕБМЫ / !тг !донат !предложка\", 7050], [\"dawgonosik\", true, \"NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН\", 5675], [\"melharucos\", true, \"Какой-то день Насрала\", 5850], [\"recrent\", true, \"[1440p] Калибровка 4W-2L. Новый сезон FACEIT | !pari !ggsel !tg !мерч\", 3875]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0], [\"deepins02\", false, \"\", 0], [\"sasavot\", false, \"\", 0], [\"mafanyaking\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"recrent\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0]]"
  },
  "clips": [
   {
