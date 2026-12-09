@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:46:22Z",
+ "updated": "2026-12-09T16:48:07Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -48,7 +48,7 @@
     "display": "twitch.tv/morphe_ya",
     "platform": "twitch",
     "live": true,
-    "viewers": 3589,
+    "viewers": 3549,
     "title": "тю декабрь уже | !tg !winline !мышки"
    },
    {
@@ -56,7 +56,7 @@
     "display": "twitch.tv/recrent",
     "platform": "twitch",
     "live": true,
-    "viewers": 5369,
+    "viewers": 5728,
     "title": "[1440p] Калибровка 3W-0L. Новый сезон FACEIT | !pari !ggsel !tg !мерч"
    },
    {
@@ -76,7 +76,7 @@
     "title": "КИБЕР/СРЕДА"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Yandex [2:0] DO KONCA | DreamLeague S30: Playoffs | bo3 | \\\\w   @icebergdoto  !tg !win !ggsel\", 15450], [\"dota2_paragon_ru\", true, \"Team Yandex [2:0] DO KONCA | DreamLeague S30: Playoffs | BO3 | @Eiritel & @BLACKARHANGEL\", 11700], [\"mistafaker\", true, \"NASRAL 2026. День 10. НОЧЬ МОШНЫ !cock !насрал https://t.me/fakerstream\", 7900], [\"dawgonosik\", true, \"NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН\", 7525], [\"morphe_ya\", true, \"тю декабрь уже | !tg !winline !мышки\", 3600], [\"recrent\", true, \"[1440p] Калибровка 3W-0L. Новый сезон FACEIT | !pari !ggsel !tg !мерч\", 5375], [\"deepins02\", true, \"[видео] | !яндекс !winline !tg\", 18150], [\"sasavot\", true, \"КИБЕР/СРЕДА\", 10500]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Yandex [2:0] DO KONCA | DreamLeague S30: Playoffs | bo3 | \\\\w   @icebergdoto  !tg !win !ggsel\", 15450], [\"dota2_paragon_ru\", true, \"Team Yandex [2:0] DO KONCA | DreamLeague S30: Playoffs | BO3 | @Eiritel & @BLACKARHANGEL\", 11700], [\"mistafaker\", true, \"NASRAL 2026. День 10. НОЧЬ МОШНЫ !cock !насрал https://t.me/fakerstream\", 7900], [\"dawgonosik\", true, \"NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН\", 7525], [\"morphe_ya\", true, \"тю декабрь уже | !tg !winline !мышки\", 3550], [\"recrent\", true, \"[1440p] Калибровка 3W-0L. Новый сезон FACEIT | !pari !ggsel !tg !мерч\", 5725], [\"deepins02\", true, \"[видео] | !яндекс !winline !tg\", 18150], [\"sasavot\", true, \"КИБЕР/СРЕДА\", 10500]]"
  },
  "clips": [
   {
