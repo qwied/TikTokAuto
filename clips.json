@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:34:06Z",
+ "updated": "2026-12-09T22:34:46Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -12,71 +12,63 @@
     "title": ""
    },
    {
-    "name": "deepins02",
-    "display": "twitch.tv/deepins02",
+    "name": "nenormova",
+    "display": "twitch.tv/nenormova",
     "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "[видео] | !яндекс !winline !tg"
+    "title": ""
    },
    {
     "name": "sasavot",
     "display": "twitch.tv/sasavot",
     "platform": "twitch",
-    "live": true,
-    "viewers": 8098,
-    "title": "КИБЕР/СРЕДА | 7 ИГРА | ✅✅✅✅✅✅❌"
-   },
-   {
-    "name": "mistafaker",
-    "display": "twitch.tv/mistafaker",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 5896,
-    "title": "NASRAL 2026. День 10. НОЧЬ МОШНЫ !cock !насрал https://t.me/fakerstream"
-   },
-   {
-    "name": "deko",
-    "display": "twitch.tv/deko",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 5388,
-    "title": "prem w/ @lavieoubourse | !bb"
-   },
-   {
-    "name": "stray228",
-    "display": "twitch.tv/stray228",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 6547,
-    "title": "ОБЗОР НОВОГО ГЕРОЯ !tg !bb !wow !воппер"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "dawgonosik",
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
-    "live": true,
-    "viewers": 6610,
-    "title": "NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
-    "name": "nenormova",
-    "display": "twitch.tv/nenormova",
+    "name": "mistafaker",
+    "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": true,
-    "viewers": 15004,
-    "title": "NASRAL 2026. День 10!"
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "stray228",
+    "display": "twitch.tv/stray228",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "dunduk",
     "display": "twitch.tv/dunduk",
     "platform": "twitch",
-    "live": true,
-    "viewers": 5345,
-    "title": "!насрал день 10 !нога"
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "deko",
+    "display": "twitch.tv/deko",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", false, \"[видео] | !яндекс !winline !tg\", 0], [\"sasavot\", true, \"КИБЕР/СРЕДА | 7 ИГРА | ✅✅✅✅✅✅❌\", 8100], [\"mistafaker\", true, \"NASRAL 2026. День 10. НОЧЬ МОШНЫ !cock !насрал https://t.me/fakerstream\", 5900], [\"deko\", true, \"prem w/ @lavieoubourse | !bb\", 5400], [\"stray228\", true, \"ОБЗОР НОВОГО ГЕРОЯ !tg !bb !wow !воппер\", 6550], [\"dawgonosik\", true, \"NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН\", 6600], [\"nenormova\", true, \"NASRAL 2026. День 10!\", 15000], [\"dunduk\", true, \"!насрал день 10 !нога\", 5350]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"nenormova\", false, \"\", 0], [\"sasavot\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"stray228\", false, \"\", 0], [\"dunduk\", false, \"\", 0], [\"deko\", false, \"\", 0]]"
  },
  "clips": [
   {
