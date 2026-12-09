@@ -3,6 +3,8 @@
  "channels": [
   "https://www.twitch.tv/honeymad"
  ],
- "auto_channels": [],
- "auto_updated": "2026-12-09T03:49:23Z"
+ "auto_channels": [
+  "https://www.twitch.tv/onewaywater"
+ ],
+ "auto_updated": "2026-12-09T05:20:15Z"
 }
