@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T12:28:06Z",
+ "updated": "2026-12-09T12:30:06Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -32,11 +32,11 @@
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
     "live": true,
-    "viewers": 5212,
+    "viewers": 5159,
     "title": "Какой-то день Насрала"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"1w Team [1:0] Xtreme Gaming | DreamLeague S30: Playoffs | bo3 | \\\\w   @icebergdoto  !tg !win !ggsel\", 22100], [\"dota2_paragon_ru\", true, \"Xtreme Gaming [0:1] 1w Team | DreamLeague S30: Playoffs | BO3 | @Jamclub & @santadoto\", 13700], [\"melharucos\", true, \"Какой-то день Насрала\", 5200]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"1w Team [1:0] Xtreme Gaming | DreamLeague S30: Playoffs | bo3 | \\\\w   @icebergdoto  !tg !win !ggsel\", 22100], [\"dota2_paragon_ru\", true, \"Xtreme Gaming [0:1] 1w Team | DreamLeague S30: Playoffs | BO3 | @Jamclub & @santadoto\", 13700], [\"melharucos\", true, \"Какой-то день Насрала\", 5150]]"
  },
  "clips": [
   {
