@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:33:25Z",
+ "updated": "2026-12-09T18:34:25Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -64,7 +64,7 @@
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
     "live": true,
-    "viewers": 5180,
+    "viewers": 5252,
     "title": "NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН"
    },
    {
@@ -80,11 +80,11 @@
     "display": "twitch.tv/recrent",
     "platform": "twitch",
     "live": true,
-    "viewers": 5639,
+    "viewers": 5483,
     "title": "[1440p] Калибровка 4W-2L. Новый сезон FACEIT | !pari !ggsel !tg !мерч"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", true, \"[видео] | !яндекс !winline !tg\", 22050], [\"sasavot\", true, \"КИБЕР/СРЕДА | 2 ИГРА\", 14475], [\"ramzes\", true, \"Natus Vincere [0:0] Team Spirit | DreamLeague S30: Playoffs | bo3 | \\\\w @vtunedota @icebergdoto  !tg !win !ggsel\", 34200], [\"dota2_paragon_ru\", true, \"Natus Vincere [0:0] Team Spirit | DreamLeague S30: Playoffs | BO3 | @CrystalMaytv & @ArsZeeqq\", 23725], [\"mistafaker\", true, \"NASRAL 2026. День 10. НОЧЬ МОШНЫ !cock !насрал https://t.me/fakerstream\", 7375], [\"mafanyaking\", true, \"СМОТРИМ ВАШИ ВЕБМЫ / !тг !донат !предложка\", 7625], [\"dawgonosik\", true, \"NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН\", 5175], [\"melharucos\", true, \"Какой-то день Насрала\", 6325], [\"recrent\", true, \"[1440p] Калибровка 4W-2L. Новый сезон FACEIT | !pari !ggsel !tg !мерч\", 5650]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", true, \"[видео] | !яндекс !winline !tg\", 22050], [\"sasavot\", true, \"КИБЕР/СРЕДА | 2 ИГРА\", 14475], [\"ramzes\", true, \"Natus Vincere [0:0] Team Spirit | DreamLeague S30: Playoffs | bo3 | \\\\w @vtunedota @icebergdoto  !tg !win !ggsel\", 34200], [\"dota2_paragon_ru\", true, \"Natus Vincere [0:0] Team Spirit | DreamLeague S30: Playoffs | BO3 | @CrystalMaytv & @ArsZeeqq\", 23725], [\"mistafaker\", true, \"NASRAL 2026. День 10. НОЧЬ МОШНЫ !cock !насрал https://t.me/fakerstream\", 7375], [\"mafanyaking\", true, \"СМОТРИМ ВАШИ ВЕБМЫ / !тг !донат !предложка\", 7625], [\"dawgonosik\", true, \"NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН\", 5250], [\"melharucos\", true, \"Какой-то день Насрала\", 6325], [\"recrent\", true, \"[1440p] Калибровка 4W-2L. Новый сезон FACEIT | !pari !ggsel !tg !мерч\", 5475]]"
  },
  "clips": []
 }
