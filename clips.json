@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:13:14Z",
+ "updated": "2026-12-09T11:15:14Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -40,11 +40,11 @@
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
     "live": true,
-    "viewers": 5787,
+    "viewers": 9689,
     "title": "1w Team [0:0] Xtreme Gaming | DreamLeague S30: Playoffs | bo3 | \\w   !tg !win !ggsel"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"melharucos\", true, \"Какой-то день Насрала\", 5300], [\"uselessmouth\", true, \"Воскрес из мёртвых после \\\"окончательного конца карьеры\\\"\", 5900], [\"dota2_paragon_ru\", true, \"Xtreme Gaming [0:0] 1w Team | DreamLeague S30: Playoffs | BO3 | @Jamclub & @santadoto\", 9875], [\"ramzes\", true, \"1w Team [0:0] Xtreme Gaming | DreamLeague S30: Playoffs | bo3 | \\\\w   !tg !win !ggsel\", 5775]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"melharucos\", true, \"Какой-то день Насрала\", 5300], [\"uselessmouth\", true, \"Воскрес из мёртвых после \\\"окончательного конца карьеры\\\"\", 5900], [\"dota2_paragon_ru\", true, \"Xtreme Gaming [0:0] 1w Team | DreamLeague S30: Playoffs | BO3 | @Jamclub & @santadoto\", 9875], [\"ramzes\", true, \"1w Team [0:0] Xtreme Gaming | DreamLeague S30: Playoffs | bo3 | \\\\w   !tg !win !ggsel\", 9700]]"
  },
  "clips": [
   {
