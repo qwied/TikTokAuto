@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:40:07Z",
+ "updated": "2026-12-09T11:41:07Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -40,11 +40,11 @@
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
     "live": true,
-    "viewers": 5884,
+    "viewers": 5548,
     "title": "Какой-то день Насрала"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dota2_paragon_ru\", true, \"Xtreme Gaming [0:0] 1w Team | DreamLeague S30: Playoffs | BO3 | @Jamclub & @santadoto\", 12875], [\"uselessmouth\", true, \"Воскрес из мёртвых после \\\"окончательного конца карьеры\\\"\", 5150], [\"ramzes\", true, \"1w Team [0:0] Xtreme Gaming | DreamLeague S30: Playoffs | bo3 | \\\\w   @icebergdoto  !tg !win !ggsel\", 18575], [\"melharucos\", true, \"Какой-то день Насрала\", 5875]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dota2_paragon_ru\", true, \"Xtreme Gaming [0:0] 1w Team | DreamLeague S30: Playoffs | BO3 | @Jamclub & @santadoto\", 12875], [\"uselessmouth\", true, \"Воскрес из мёртвых после \\\"окончательного конца карьеры\\\"\", 5150], [\"ramzes\", true, \"1w Team [0:0] Xtreme Gaming | DreamLeague S30: Playoffs | bo3 | \\\\w   @icebergdoto  !tg !win !ggsel\", 18575], [\"melharucos\", true, \"Какой-то день Насрала\", 5550]]"
  },
  "clips": [
   {
