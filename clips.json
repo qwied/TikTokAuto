@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:38:14Z",
+ "updated": "2026-12-09T15:39:09Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -16,7 +16,7 @@
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
     "live": true,
-    "viewers": 17952,
+    "viewers": 16423,
     "title": "Team Yandex [1:0] DO KONCA | DreamLeague S30: Playoffs | bo3 | \\w   @icebergdoto  !tg !win !ggsel"
    },
    {
@@ -24,7 +24,7 @@
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
     "live": true,
-    "viewers": 13944,
+    "viewers": 12545,
     "title": "DO KONCA [0:1] Team Yandex | DreamLeague S30: Playoffs | BO3 | @Eiritel & @BLACKARHANGEL"
    },
    {
@@ -60,7 +60,7 @@
     "title": "NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Yandex [1:0] DO KONCA | DreamLeague S30: Playoffs | bo3 | \\\\w   @icebergdoto  !tg !win !ggsel\", 17950], [\"dota2_paragon_ru\", true, \"DO KONCA [0:1] Team Yandex | DreamLeague S30: Playoffs | BO3 | @Eiritel & @BLACKARHANGEL\", 13950], [\"mistafaker\", true, \"NASRAL 2026. День 10. НОЧЬ МОШНЫ !cock !насрал https://t.me/fakerstream\", 7300], [\"melharucos\", true, \"Какой-то день Насрала\", 4450], [\"recrent\", true, \"[1440p] Калибровка 0W-0L. Новый сезон FACEIT | !pari !ggsel !tg !мерч\", 4425], [\"dawgonosik\", true, \"NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН\", 6725]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Yandex [1:0] DO KONCA | DreamLeague S30: Playoffs | bo3 | \\\\w   @icebergdoto  !tg !win !ggsel\", 16425], [\"dota2_paragon_ru\", true, \"DO KONCA [0:1] Team Yandex | DreamLeague S30: Playoffs | BO3 | @Eiritel & @BLACKARHANGEL\", 12550], [\"mistafaker\", true, \"NASRAL 2026. День 10. НОЧЬ МОШНЫ !cock !насрал https://t.me/fakerstream\", 7300], [\"melharucos\", true, \"Какой-то день Насрала\", 4450], [\"recrent\", true, \"[1440p] Калибровка 0W-0L. Новый сезон FACEIT | !pari !ggsel !tg !мерч\", 4425], [\"dawgonosik\", true, \"NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН\", 6725]]"
  },
  "clips": [
   {
