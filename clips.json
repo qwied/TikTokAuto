@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:28:09Z",
+ "updated": "2026-12-09T15:30:42Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -50,9 +50,17 @@
     "live": true,
     "viewers": 5764,
     "title": "[1440p] Калибровка 0W-0L. Новый сезон FACEIT | !pari !ggsel !tg !мерч"
+   },
+   {
+    "name": "dawgonosik",
+    "display": "twitch.tv/dawgonosik",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Yandex [0:0] DO KONCA | DreamLeague S30: Playoffs | bo3 | \\\\w   @icebergdoto  !tg !win !ggsel\", 25825], [\"dota2_paragon_ru\", true, \"DO KONCA [0:0] Team Yandex | DreamLeague S30: Playoffs | BO3 | @Eiritel & @BLACKARHANGEL\", 18200], [\"mistafaker\", true, \"NASRAL 2026. День 10. НОЧЬ МОШНЫ !cock !насрал https://t.me/fakerstream\", 7350], [\"melharucos\", true, \"Какой-то день Насрала\", 4275], [\"recrent\", true, \"[1440p] Калибровка 0W-0L. Новый сезон FACEIT | !pari !ggsel !tg !мерч\", 5775]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Yandex [0:0] DO KONCA | DreamLeague S30: Playoffs | bo3 | \\\\w   @icebergdoto  !tg !win !ggsel\", 25825], [\"dota2_paragon_ru\", true, \"DO KONCA [0:0] Team Yandex | DreamLeague S30: Playoffs | BO3 | @Eiritel & @BLACKARHANGEL\", 18200], [\"mistafaker\", true, \"NASRAL 2026. День 10. НОЧЬ МОШНЫ !cock !насрал https://t.me/fakerstream\", 7350], [\"melharucos\", true, \"Какой-то день Насрала\", 4275], [\"recrent\", true, \"[1440p] Калибровка 0W-0L. Новый сезон FACEIT | !pari !ggsel !tg !мерч\", 5775], [\"dawgonosik\", false, \"\", 0]]"
  },
  "clips": [
   {
