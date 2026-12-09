@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:27:14Z",
+ "updated": "2026-12-09T11:28:22Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -12,39 +12,39 @@
     "title": ""
    },
    {
-    "name": "melharucos",
-    "display": "twitch.tv/melharucos",
+    "name": "dota2_paragon_ru",
+    "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
-    "live": true,
-    "viewers": 5465,
-    "title": "Какой-то день Насрала"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "uselessmouth",
     "display": "twitch.tv/uselessmouth",
     "platform": "twitch",
-    "live": true,
-    "viewers": 5908,
-    "title": "Воскрес из мёртвых после \"окончательного конца карьеры\""
-   },
-   {
-    "name": "dota2_paragon_ru",
-    "display": "twitch.tv/dota2_paragon_ru",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 11960,
-    "title": "Xtreme Gaming [0:0] 1w Team | DreamLeague S30: Playoffs | BO3 | @Jamclub & @santadoto"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "ramzes",
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
-    "live": true,
-    "viewers": 14703,
-    "title": "1w Team [0:0] Xtreme Gaming | DreamLeague S30: Playoffs | bo3 | \\w   @icebergdoto  !tg !win !ggsel"
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "melharucos",
+    "display": "twitch.tv/melharucos",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"melharucos\", true, \"Какой-то день Насрала\", 5475], [\"uselessmouth\", true, \"Воскрес из мёртвых после \\\"окончательного конца карьеры\\\"\", 5900], [\"dota2_paragon_ru\", true, \"Xtreme Gaming [0:0] 1w Team | DreamLeague S30: Playoffs | BO3 | @Jamclub & @santadoto\", 11950], [\"ramzes\", true, \"1w Team [0:0] Xtreme Gaming | DreamLeague S30: Playoffs | bo3 | \\\\w   @icebergdoto  !tg !win !ggsel\", 14700]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0], [\"uselessmouth\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"melharucos\", false, \"\", 0]]"
  },
  "clips": [
   {
