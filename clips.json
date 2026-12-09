@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:10:40Z",
+ "updated": "2026-12-09T15:10:54Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,44 +15,44 @@
     "name": "ramzes",
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 23130,
+    "title": "Team Yandex [0:0] DO KONCA | DreamLeague S30: Playoffs | bo3 | \\w   @icebergdoto  !tg !win !ggsel"
    },
    {
     "name": "dota2_paragon_ru",
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 17668,
+    "title": "DO KONCA [0:0] Team Yandex | DreamLeague S30: Playoffs | BO3 | @Eiritel & @BLACKARHANGEL"
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 7293,
+    "title": "NASRAL 2026. День 10. НОЧЬ МОШНЫ !cock !насрал https://t.me/fakerstream"
    },
    {
     "name": "melharucos",
     "display": "twitch.tv/melharucos",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 4745,
+    "title": "Какой-то день Насрала"
    },
    {
     "name": "recrent",
     "display": "twitch.tv/recrent",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5769,
+    "title": "[1440p] Калибровка 0W-0L. Новый сезон FACEIT | !pari !ggsel !tg !мерч"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"melharucos\", false, \"\", 0], [\"recrent\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Yandex [0:0] DO KONCA | DreamLeague S30: Playoffs | bo3 | \\\\w   @icebergdoto  !tg !win !ggsel\", 23125], [\"dota2_paragon_ru\", true, \"DO KONCA [0:0] Team Yandex | DreamLeague S30: Playoffs | BO3 | @Eiritel & @BLACKARHANGEL\", 17675], [\"mistafaker\", true, \"NASRAL 2026. День 10. НОЧЬ МОШНЫ !cock !насрал https://t.me/fakerstream\", 7300], [\"melharucos\", true, \"Какой-то день Насрала\", 4750], [\"recrent\", true, \"[1440p] Калибровка 0W-0L. Новый сезон FACEIT | !pari !ggsel !tg !мерч\", 5775]]"
  },
  "clips": [
   {
