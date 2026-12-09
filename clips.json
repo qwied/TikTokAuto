@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:29:25Z",
+ "updated": "2026-12-09T18:30:25Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -16,7 +16,7 @@
     "display": "twitch.tv/deepins02",
     "platform": "twitch",
     "live": true,
-    "viewers": 22304,
+    "viewers": 22040,
     "title": "[видео] | !яндекс !winline !tg"
    },
    {
@@ -84,7 +84,7 @@
     "title": "[1440p] Калибровка 4W-2L. Новый сезон FACEIT | !pari !ggsel !tg !мерч"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", true, \"[видео] | !яндекс !winline !tg\", 22300], [\"sasavot\", true, \"КИБЕР/СРЕДА | 2 ИГРА\", 15500], [\"ramzes\", true, \"Natus Vincere [0:0] Team Spirit | DreamLeague S30: Playoffs | bo3 | \\\\w @vtunedota @icebergdoto  !tg !win !ggsel\", 32350], [\"dota2_paragon_ru\", true, \"Natus Vincere [0:0] Team Spirit | DreamLeague S30: Playoffs | BO3 | @CrystalMaytv & @ArsZeeqq\", 22450], [\"mistafaker\", true, \"NASRAL 2026. День 10. НОЧЬ МОШНЫ !cock !насрал https://t.me/fakerstream\", 7450], [\"mafanyaking\", true, \"СМОТРИМ ВАШИ ВЕБМЫ / !тг !донат !предложка\", 7475], [\"dawgonosik\", true, \"NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН\", 4825], [\"melharucos\", true, \"Какой-то день Насрала\", 6600], [\"recrent\", true, \"[1440p] Калибровка 4W-2L. Новый сезон FACEIT | !pari !ggsel !tg !мерч\", 5650]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", true, \"[видео] | !яндекс !winline !tg\", 22050], [\"sasavot\", true, \"КИБЕР/СРЕДА | 2 ИГРА\", 15500], [\"ramzes\", true, \"Natus Vincere [0:0] Team Spirit | DreamLeague S30: Playoffs | bo3 | \\\\w @vtunedota @icebergdoto  !tg !win !ggsel\", 32350], [\"dota2_paragon_ru\", true, \"Natus Vincere [0:0] Team Spirit | DreamLeague S30: Playoffs | BO3 | @CrystalMaytv & @ArsZeeqq\", 22450], [\"mistafaker\", true, \"NASRAL 2026. День 10. НОЧЬ МОШНЫ !cock !насрал https://t.me/fakerstream\", 7450], [\"mafanyaking\", true, \"СМОТРИМ ВАШИ ВЕБМЫ / !тг !донат !предложка\", 7475], [\"dawgonosik\", true, \"NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН\", 4825], [\"melharucos\", true, \"Какой-то день Насрала\", 6600], [\"recrent\", true, \"[1440p] Калибровка 4W-2L. Новый сезон FACEIT | !pari !ggsel !tg !мерч\", 5650]]"
  },
  "clips": []
 }
