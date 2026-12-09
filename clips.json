@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:51:54Z",
+ "updated": "2026-12-09T16:52:07Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -24,7 +24,7 @@
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
     "live": true,
-    "viewers": 10909,
+    "viewers": 10413,
     "title": "Team Yandex [2:0] DO KONCA | DreamLeague S30: Playoffs | BO3 | @Eiritel & @BLACKARHANGEL"
    },
    {
@@ -48,7 +48,7 @@
     "display": "twitch.tv/morphe_ya",
     "platform": "twitch",
     "live": true,
-    "viewers": 3549,
+    "viewers": 3424,
     "title": "тю декабрь уже | !tg !winline !мышки"
    },
    {
@@ -72,11 +72,11 @@
     "display": "twitch.tv/sasavot",
     "platform": "twitch",
     "live": true,
-    "viewers": 11604,
+    "viewers": 13064,
     "title": "КИБЕР/СРЕДА"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Yandex [2:0] DO KONCA | DreamLeague S30: Playoffs | bo3 | \\\\w   @icebergdoto  !tg !win !ggsel\", 14975], [\"dota2_paragon_ru\", true, \"Team Yandex [2:0] DO KONCA | DreamLeague S30: Playoffs | BO3 | @Eiritel & @BLACKARHANGEL\", 10900], [\"mistafaker\", true, \"NASRAL 2026. День 10. НОЧЬ МОШНЫ !cock !насрал https://t.me/fakerstream\", 7600], [\"dawgonosik\", true, \"NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН\", 7725], [\"morphe_ya\", true, \"тю декабрь уже | !tg !winline !мышки\", 3550], [\"recrent\", true, \"[1440p] Калибровка 3W-0L. Новый сезон FACEIT | !pari !ggsel !tg !мерч\", 5725], [\"deepins02\", true, \"[видео] | !яндекс !winline !tg\", 19275], [\"sasavot\", true, \"КИБЕР/СРЕДА\", 11600]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Yandex [2:0] DO KONCA | DreamLeague S30: Playoffs | bo3 | \\\\w   @icebergdoto  !tg !win !ggsel\", 14975], [\"dota2_paragon_ru\", true, \"Team Yandex [2:0] DO KONCA | DreamLeague S30: Playoffs | BO3 | @Eiritel & @BLACKARHANGEL\", 10425], [\"mistafaker\", true, \"NASRAL 2026. День 10. НОЧЬ МОШНЫ !cock !насрал https://t.me/fakerstream\", 7600], [\"dawgonosik\", true, \"NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН\", 7725], [\"morphe_ya\", true, \"тю декабрь уже | !tg !winline !мышки\", 3425], [\"recrent\", true, \"[1440p] Калибровка 3W-0L. Новый сезон FACEIT | !pari !ggsel !tg !мерч\", 5725], [\"deepins02\", true, \"[видео] | !яндекс !winline !tg\", 19275], [\"sasavot\", true, \"КИБЕР/СРЕДА\", 13075]]"
  },
  "clips": [
   {
