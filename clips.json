@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:12:52Z",
+ "updated": "2026-12-09T19:13:05Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -87,12 +87,12 @@
     "name": "deko",
     "display": "twitch.tv/deko",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5769,
+    "title": "prem w/ @lavieoubourse | !bb"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Natus Vincere [1:0] Team Spirit | DreamLeague S30: Playoffs | bo3 | \\\\w @vtunedota @icebergdoto  !tg !win !ggsel\", 23100], [\"dota2_paragon_ru\", true, \"Natus Vincere [1:0] Team Spirit | DreamLeague S30: Playoffs | BO3 | @CrystalMaytv & @ArsZeeqq\", 16325], [\"deepins02\", true, \"[видео] | !яндекс !winline !tg\", 21300], [\"sasavot\", true, \"КИБЕР/СРЕДА | 2 ИГРА | ✅✅\", 13700], [\"mafanyaking\", true, \"СМОТРИМ ВАШИ ВЕБМЫ / !тг !донат !предложка\", 7075], [\"mistafaker\", true, \"NASRAL 2026. День 10. НОЧЬ МОШНЫ !cock !насрал https://t.me/fakerstream\", 6575], [\"melharucos\", true, \"Какой-то день Насрала\", 5675], [\"recrent\", true, \"[1440p] Калибровка 5W-2L. Новый сезон FACEIT | !pari !ggsel !tg !мерч\", 4200], [\"dawgonosik\", true, \"NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН\", 6025], [\"deko\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Natus Vincere [1:0] Team Spirit | DreamLeague S30: Playoffs | bo3 | \\\\w @vtunedota @icebergdoto  !tg !win !ggsel\", 23100], [\"dota2_paragon_ru\", true, \"Natus Vincere [1:0] Team Spirit | DreamLeague S30: Playoffs | BO3 | @CrystalMaytv & @ArsZeeqq\", 16325], [\"deepins02\", true, \"[видео] | !яндекс !winline !tg\", 21300], [\"sasavot\", true, \"КИБЕР/СРЕДА | 2 ИГРА | ✅✅\", 13700], [\"mafanyaking\", true, \"СМОТРИМ ВАШИ ВЕБМЫ / !тг !донат !предложка\", 7075], [\"mistafaker\", true, \"NASRAL 2026. День 10. НОЧЬ МОШНЫ !cock !насрал https://t.me/fakerstream\", 6575], [\"melharucos\", true, \"Какой-то день Насрала\", 5675], [\"recrent\", true, \"[1440p] Калибровка 5W-2L. Новый сезон FACEIT | !pari !ggsel !tg !мерч\", 4200], [\"dawgonosik\", true, \"NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН\", 6025], [\"deko\", true, \"prem w/ @lavieoubourse | !bb\", 5775]]"
  },
  "clips": [
   {
