@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:03:14Z",
+ "updated": "2026-12-09T11:03:26Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -47,6 +47,54 @@
   "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dmitry_lixxx\", true, \"КРУШИМ АСТЕРОИД РОФЛОСТАКОМ /w @Davay_po_Novoy @FIVESKILL | !tg !winline !ЯО !ВТБ !avan\", 6275], [\"melharucos\", true, \"Какой-то день Насрала\", 5200], [\"uselessmouth\", true, \"Воскрес из мёртвых после \\\"окончательного конца карьеры\\\"\", 5950], [\"koma\", true, \"9K & RANK 100 & CARRY & NEW PATCH | !vtb !tg\", 5075]]"
  },
  "clips": [
+  {
+   "id": "2026-12-09_10-57-33_melharucos",
+   "file": "2026-12-09_10-57-33_melharucos.mp4",
+   "url": "https://github.com/qwied/TikTokAuto/releases/download/clips-2026-12-09/2026-12-09_10-57-33_melharucos.mp4",
+   "preview": "https://qwied.github.io/TikTokAuto/preview/2026-12-09_10-57-33_melharucos.mp4",
+   "raw": "https://raw.githubusercontent.com/qwied/TikTokAuto/assets/2026-12-09_10-57-33_melharucos.mp4",
+   "thumb": "data:image/jpeg;base64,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",
+   "size": 39903710,
+   "duration": 62.2,
+   "channel": "melharucos",
+   "display": "twitch.tv/melharucos",
+   "platform": "twitch",
+   "title": "Какой-то день Насрала",
+   "score": 98.0,
+   "hashtags": [
+    "#melharucos",
+    "#twitch",
+    "#рек",
+    "#рекомендации",
+    "#fyp",
+    "#foryou",
+    "#viral",
+    "#прикол",
+    "#смешно",
+    "#хайп",
+    "#стрим",
+    "#клипы",
+    "#стример"
+   ],
+   "caption": "«Всё, я всё, я высоснул здесь всё до последнего конца Нет, не так я...» — twitch.tv/melharucos",
+   "subs": {
+    "lang": "ru",
+    "words": 60,
+    "aligned": true,
+    "speech_pct": 48,
+    "ok": true,
+    "hook": "Всё, я всё, я высоснул здесь всё до последнего конца Нет, не так я...",
+    "subtitles": false,
+    "peakcut_title": true,
+    "title": "Всё, я всё, я высоснул здесь всё до последнего",
+    "laugh_pct": 0,
+    "laugh_peak": 0.0
+   },
+   "src": "",
+   "start": 0,
+   "created": 1796814150,
+   "gh": true
+  },
   {
    "id": "2026-12-09_10-52-02_melharucos",
    "file": "2026-12-09_10-52-02_melharucos.mp4",
