@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:06:08Z",
+ "updated": "2026-12-09T16:06:22Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,60 +15,60 @@
     "name": "ramzes",
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 20283,
+    "title": "Team Yandex [1:0] DO KONCA | DreamLeague S30: Playoffs | bo3 | \\w   @icebergdoto  !tg !win !ggsel"
    },
    {
     "name": "dota2_paragon_ru",
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 15104,
+    "title": "Team Yandex [1:0] DO KONCA | DreamLeague S30: Playoffs | BO3 | @Eiritel & @BLACKARHANGEL"
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 8283,
+    "title": "NASRAL 2026. День 10. НОЧЬ МОШНЫ !cock !насрал https://t.me/fakerstream"
    },
    {
     "name": "dawgonosik",
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 7575,
+    "title": "NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН"
    },
    {
     "name": "morphe_ya",
     "display": "twitch.tv/morphe_ya",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 4504,
+    "title": "тю декабрь уже | !tg !winline !мышки"
    },
    {
     "name": "recrent",
     "display": "twitch.tv/recrent",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5925,
+    "title": "[1440p] Калибровка 2W-0L. Новый сезон FACEIT | !pari !ggsel !tg !мерч"
    },
    {
     "name": "kingsmanabsolute1337",
     "display": "twitch.tv/kingsmanabsolute1337",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 13087,
+    "title": "ДЕФАЕМ ОСОБНЯК ПЭЛА ПРОТИВ 150 ЧЕЛОВЕК НА HASSLE 2.0! | !тг !промо !pcode !донат | 19 SERV | /PCODE KINGSMAN - любой серв"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"morphe_ya\", false, \"\", 0], [\"recrent\", false, \"\", 0], [\"kingsmanabsolute1337\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Yandex [1:0] DO KONCA | DreamLeague S30: Playoffs | bo3 | \\\\w   @icebergdoto  !tg !win !ggsel\", 20275], [\"dota2_paragon_ru\", true, \"Team Yandex [1:0] DO KONCA | DreamLeague S30: Playoffs | BO3 | @Eiritel & @BLACKARHANGEL\", 15100], [\"mistafaker\", true, \"NASRAL 2026. День 10. НОЧЬ МОШНЫ !cock !насрал https://t.me/fakerstream\", 8275], [\"dawgonosik\", true, \"NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН\", 7575], [\"morphe_ya\", true, \"тю декабрь уже | !tg !winline !мышки\", 4500], [\"recrent\", true, \"[1440p] Калибровка 2W-0L. Новый сезон FACEIT | !pari !ggsel !tg !мерч\", 5925], [\"kingsmanabsolute1337\", true, \"ДЕФАЕМ ОСОБНЯК ПЭЛА ПРОТИВ 150 ЧЕЛОВЕК НА HASSLE 2.0! | !тг !промо !pcode !донат | 19 SERV | /PCODE KINGSMAN - любой серв\", 13075]]"
  },
  "clips": [
   {
