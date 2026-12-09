@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:44:20Z",
+ "updated": "2026-12-09T21:44:35Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -25,7 +25,7 @@
     "platform": "twitch",
     "live": true,
     "viewers": 9711,
-    "title": "КИБЕР/СРЕДА | 6 ИГРА | ✅✅✅✅✅✅"
+    "title": "КИБЕР/СРЕДА | 7 ИГРА | ✅✅✅✅✅✅"
    },
    {
     "name": "mistafaker",
@@ -60,7 +60,7 @@
     "title": "NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", false, \"[видео] | !яндекс !winline !tg\", 0], [\"sasavot\", true, \"КИБЕР/СРЕДА | 6 ИГРА | ✅✅✅✅✅✅\", 9700], [\"mistafaker\", true, \"NASRAL 2026. День 10. НОЧЬ МОШНЫ !cock !насрал https://t.me/fakerstream\", 6100], [\"deko\", true, \"prem w/ @lavieoubourse | !bb\", 5325], [\"stray228\", true, \"Смотрим EZ25 Стрей против Головача и тренируемся на миде !tg !bb !wow !воппер\", 3975], [\"dawgonosik\", true, \"NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН\", 6150]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", false, \"[видео] | !яндекс !winline !tg\", 0], [\"sasavot\", true, \"КИБЕР/СРЕДА | 7 ИГРА | ✅✅✅✅✅✅\", 9700], [\"mistafaker\", true, \"NASRAL 2026. День 10. НОЧЬ МОШНЫ !cock !насрал https://t.me/fakerstream\", 6100], [\"deko\", true, \"prem w/ @lavieoubourse | !bb\", 5325], [\"stray228\", true, \"Смотрим EZ25 Стрей против Головача и тренируемся на миде !tg !bb !wow !воппер\", 3975], [\"dawgonosik\", true, \"NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН\", 6150]]"
  },
  "clips": []
 }
