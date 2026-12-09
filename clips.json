@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:59:22Z",
+ "updated": "2026-12-09T21:59:35Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -63,20 +63,20 @@
     "name": "nenormova",
     "display": "twitch.tv/nenormova",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 11485,
+    "title": "NASRAL 2026. День 10!"
    },
    {
     "name": "dunduk",
     "display": "twitch.tv/dunduk",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5028,
+    "title": "!насрал день 10 !нога"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", false, \"[видео] | !яндекс !winline !tg\", 0], [\"sasavot\", true, \"КИБЕР/СРЕДА | 7 ИГРА | ✅✅✅✅✅✅\", 9250], [\"mistafaker\", true, \"NASRAL 2026. День 10. НОЧЬ МОШНЫ !cock !насрал https://t.me/fakerstream\", 6150], [\"deko\", true, \"prem w/ @lavieoubourse | !bb\", 5700], [\"stray228\", true, \"Смотрим EZ25 Стрей против Головача и тренируемся на миде !tg !bb !wow !воппер\", 4300], [\"dawgonosik\", true, \"NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН\", 6825], [\"nenormova\", false, \"\", 0], [\"dunduk\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"deepins02\", false, \"[видео] | !яндекс !winline !tg\", 0], [\"sasavot\", true, \"КИБЕР/СРЕДА | 7 ИГРА | ✅✅✅✅✅✅\", 9250], [\"mistafaker\", true, \"NASRAL 2026. День 10. НОЧЬ МОШНЫ !cock !насрал https://t.me/fakerstream\", 6150], [\"deko\", true, \"prem w/ @lavieoubourse | !bb\", 5700], [\"stray228\", true, \"Смотрим EZ25 Стрей против Головача и тренируемся на миде !tg !bb !wow !воппер\", 4300], [\"dawgonosik\", true, \"NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН\", 6825], [\"nenormova\", true, \"NASRAL 2026. День 10!\", 11475], [\"dunduk\", true, \"!насрал день 10 !нога\", 5025]]"
  },
  "clips": [
   {
