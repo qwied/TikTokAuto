@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T13:03:54Z",
+ "updated": "2026-12-09T13:04:06Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -47,12 +47,12 @@
     "name": "icebergdoto",
     "display": "twitch.tv/icebergdoto",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5281,
+    "title": "НОВЫЕ ГЕРОИ  9К   | !tg  !bc"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", false, \"1w Team [2:0] Xtreme Gaming | DreamLeague S30: Playoffs | bo3 | \\\\w   @icebergdoto  !tg !win !ggsel\", 0], [\"dota2_paragon_ru\", true, \"Team Yandex [0:0] DO KONCA | DreamLeague S30: Playoffs | BO3 | @Eiritel & @BLACKARHANGEL\", 9075], [\"melharucos\", true, \"Какой-то день Насрала\", 5600], [\"mistafaker\", true, \"NASRAL 2026. День 10. НОЧЬ МОШНЫ !cock !насрал https://t.me/fakerstream\", 6650], [\"icebergdoto\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", false, \"1w Team [2:0] Xtreme Gaming | DreamLeague S30: Playoffs | bo3 | \\\\w   @icebergdoto  !tg !win !ggsel\", 0], [\"dota2_paragon_ru\", true, \"Team Yandex [0:0] DO KONCA | DreamLeague S30: Playoffs | BO3 | @Eiritel & @BLACKARHANGEL\", 9075], [\"melharucos\", true, \"Какой-то день Насрала\", 5600], [\"mistafaker\", true, \"NASRAL 2026. День 10. НОЧЬ МОШНЫ !cock !насрал https://t.me/fakerstream\", 6650], [\"icebergdoto\", true, \"НОВЫЕ ГЕРОИ  9К   | !tg  !bc\", 5275]]"
  },
  "clips": [
   {
