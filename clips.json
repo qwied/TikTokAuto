@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T16:39:47Z",
+ "updated": "2026-12-10T16:40:17Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -40,7 +40,7 @@
     "display": "twitch.tv/d1pro4",
     "platform": "twitch",
     "live": true,
-    "viewers": 11254,
+    "viewers": 11136,
     "title": "Оренбург. Отдых"
    },
    {
@@ -72,11 +72,11 @@
     "display": "twitch.tv/sasavot",
     "platform": "twitch",
     "live": true,
-    "viewers": 10175,
+    "viewers": 12328,
     "title": "ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"1w Team [0:2] Team Yandex | DreamLeague S30: Playoffs | bo3 | \\\\w @afoninje @icebergdoto @vtunedota !tg !win !ggsel\", 31725], [\"anarabdullaev\", true, \"Сингапур /w @enzzai @m1xerboy\", 17025], [\"dota2_paragon_ru\", true, \"Team Yandex [2:0] 1w Team | DreamLeague S30: Playoffs | BO3 | @CrystalMaytv & @ArsZeeqq\", 21750], [\"d1pro4\", true, \"Оренбург. Отдых\", 11250], [\"mistafaker\", true, \"NASRAL 2026. День 11. ЗАТИШЬЕ ПЕРЕД ФИНАЛОМ !cock !насрал https://t.me/fakerstream\", 7300], [\"chopperinho\", true, \"2W-6L | 😎 НОВЫЙ СЕЗОН FACEIT КАЛИБРУЕМСЯ 😎 | !bb !конкурс !challenge\", 4300], [\"t2x2\", false, \"Team Yandex 2:0 W Team | DreamLeague S30: Playoffs | Тг: t.me/t2xtwitch (донаты офф)\", 0], [\"sasavot\", true, \"ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ\", 10175]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"1w Team [0:2] Team Yandex | DreamLeague S30: Playoffs | bo3 | \\\\w @afoninje @icebergdoto @vtunedota !tg !win !ggsel\", 31725], [\"anarabdullaev\", true, \"Сингапур /w @enzzai @m1xerboy\", 17025], [\"dota2_paragon_ru\", true, \"Team Yandex [2:0] 1w Team | DreamLeague S30: Playoffs | BO3 | @CrystalMaytv & @ArsZeeqq\", 21750], [\"d1pro4\", true, \"Оренбург. Отдых\", 11125], [\"mistafaker\", true, \"NASRAL 2026. День 11. ЗАТИШЬЕ ПЕРЕД ФИНАЛОМ !cock !насрал https://t.me/fakerstream\", 7300], [\"chopperinho\", true, \"2W-6L | 😎 НОВЫЙ СЕЗОН FACEIT КАЛИБРУЕМСЯ 😎 | !bb !конкурс !challenge\", 4300], [\"t2x2\", false, \"Team Yandex 2:0 W Team | DreamLeague S30: Playoffs | Тг: t.me/t2xtwitch (донаты офф)\", 0], [\"sasavot\", true, \"ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ\", 12325]]"
  },
  "clips": [
   {
