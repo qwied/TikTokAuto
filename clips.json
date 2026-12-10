@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T15:13:57Z",
+ "updated": "2026-12-10T15:14:11Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,76 +15,76 @@
     "name": "ramzes",
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 25120,
+    "title": "1w Team [0:0] Team Yandex | DreamLeague S30: Playoffs | bo3 | \\w @afoninje @icebergdoto !tg !win !ggsel"
    },
    {
     "name": "dota2_paragon_ru",
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 19716,
+    "title": "Team Yandex [0:0] 1w Team | DreamLeague S30: Playoffs | BO3 | @CrystalMaytv & @ArsZeeqq"
    },
    {
     "name": "d1pro4",
     "display": "twitch.tv/d1pro4",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 10548,
+    "title": "Оренбург. Супер Лига"
    },
    {
     "name": "germankoh",
     "display": "twitch.tv/germankoh",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 11104,
+    "title": "КАКИЕ DROPS, КАКОЙ RLCS???  | !тг !ранг !команды (RU/EN)"
    },
    {
     "name": "chopperinho",
     "display": "twitch.tv/chopperinho",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 6385,
+    "title": "Обсуждаем Мажор --> Влог Спирит --> Калибруемся 2W-6L | !bb !challenge"
    },
    {
     "name": "gensyxa",
     "display": "twitch.tv/gensyxa",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 6253,
+    "title": "стрим с Ваней Дмитриенко | !тг !записи"
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 6447,
+    "title": "NASRAL 2026. День 11. ЗАТИШЬЕ ПЕРЕД ФИНАЛОМ !cock !насрал https://t.me/fakerstream"
    },
    {
     "name": "t2x2",
     "display": "twitch.tv/t2x2",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 6110,
+    "title": "Team Yandex 0:0 W Team | DreamLeague S30: Playoffs | ༼ ºل͟º༼ ºل͟º( ͡° ͜ʖ ͡°)ºل͟º ༽ºل͟º ༽ | Тг: t.me/t2xtwitch"
    },
    {
     "name": "anarabdullaev",
     "display": "twitch.tv/anarabdullaev",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 10685,
+    "title": "Сингапур /w @enzzai @m1xerboy"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0], [\"d1pro4\", false, \"\", 0], [\"germankoh\", false, \"\", 0], [\"chopperinho\", false, \"\", 0], [\"gensyxa\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"t2x2\", false, \"\", 0], [\"anarabdullaev\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"1w Team [0:0] Team Yandex | DreamLeague S30: Playoffs | bo3 | \\\\w @afoninje @icebergdoto !tg !win !ggsel\", 25125], [\"dota2_paragon_ru\", true, \"Team Yandex [0:0] 1w Team | DreamLeague S30: Playoffs | BO3 | @CrystalMaytv & @ArsZeeqq\", 19725], [\"d1pro4\", true, \"Оренбург. Супер Лига\", 10550], [\"germankoh\", true, \"КАКИЕ DROPS, КАКОЙ RLCS???  | !тг !ранг !команды (RU/EN)\", 11100], [\"chopperinho\", true, \"Обсуждаем Мажор --> Влог Спирит --> Калибруемся 2W-6L | !bb !challenge\", 6375], [\"gensyxa\", true, \"стрим с Ваней Дмитриенко | !тг !записи\", 6250], [\"mistafaker\", true, \"NASRAL 2026. День 11. ЗАТИШЬЕ ПЕРЕД ФИНАЛОМ !cock !насрал https://t.me/fakerstream\", 6450], [\"t2x2\", true, \"Team Yandex 0:0 W Team | DreamLeague S30: Playoffs | ༼ ºل͟º༼ ºل͟º( ͡° ͜ʖ ͡°)ºل͟º ༽ºل͟º ༽ | Тг: t.me/t2xtwitch\", 6100], [\"anarabdullaev\", true, \"Сингапур /w @enzzai @m1xerboy\", 10675]]"
  },
  "clips": [
   {
