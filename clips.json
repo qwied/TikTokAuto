@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T08:39:03Z",
+ "updated": "2026-12-10T08:39:35Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -17,15 +17,7 @@
     "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "МЫ НА АРЕНЕ МАЖОРА 👉 тг !betboom !торнадо !РО !yota"
-   },
-   {
-    "name": "dawgonosik",
-    "display": "twitch.tv/dawgonosik",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 6663,
-    "title": "NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН"
+    "title": ""
    },
    {
     "name": "strogo",
@@ -34,9 +26,17 @@
     "live": true,
     "viewers": 25959,
     "title": "🔴 G2 0:0 NIP | PGL Major Singapore 2026 Playoffs | @shadowkekw @m3wsu !бот !скидка"
+   },
+   {
+    "name": "dawgonosik",
+    "display": "twitch.tv/dawgonosik",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 6663,
+    "title": "NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"shadowkekw\", false, \"МЫ НА АРЕНЕ МАЖОРА 👉 тг !betboom !торнадо !РО !yota\", 0], [\"dawgonosik\", true, \"NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН\", 6675], [\"strogo\", true, \"🔴 G2 0:0 NIP | PGL Major Singapore 2026 Playoffs | @shadowkekw @m3wsu !бот !скидка\", 25950]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"shadowkekw\", false, \"\", 0], [\"strogo\", true, \"🔴 G2 0:0 NIP | PGL Major Singapore 2026 Playoffs | @shadowkekw @m3wsu !бот !скидка\", 25950], [\"dawgonosik\", true, \"NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН\", 6675]]"
  },
  "clips": [
   {
