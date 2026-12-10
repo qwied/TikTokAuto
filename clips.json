@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T08:45:53Z",
+ "updated": "2026-12-10T08:46:08Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -16,7 +16,7 @@
     "display": "twitch.tv/strogo",
     "platform": "twitch",
     "live": true,
-    "viewers": 28320,
+    "viewers": 30423,
     "title": "🔴 G2 0:0 NIP | PGL Major Singapore 2026 Playoffs | @shadowkekw @m3wsu !бот !скидка"
    },
    {
@@ -32,11 +32,11 @@
     "display": "twitch.tv/bysl4m",
     "platform": "twitch",
     "live": true,
-    "viewers": 5464,
+    "viewers": 6451,
     "title": "G2 [0:0] NiP | PGL Major Singapore 2026 Quarterfinals | КРИВОЙ ЭФИР | Day 1 | @bySL4M @WorldEdit @jerry256cs2 @hooch"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴 G2 0:0 NIP | PGL Major Singapore 2026 Playoffs | @shadowkekw @m3wsu !бот !скидка\", 28325], [\"dawgonosik\", true, \"NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН\", 6550], [\"bysl4m\", true, \"G2 [0:0] NiP | PGL Major Singapore 2026 Quarterfinals | КРИВОЙ ЭФИР | Day 1 | @bySL4M @WorldEdit @jerry256cs2 @hooch\", 5475]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴 G2 0:0 NIP | PGL Major Singapore 2026 Playoffs | @shadowkekw @m3wsu !бот !скидка\", 30425], [\"dawgonosik\", true, \"NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН\", 6550], [\"bysl4m\", true, \"G2 [0:0] NiP | PGL Major Singapore 2026 Quarterfinals | КРИВОЙ ЭФИР | Day 1 | @bySL4M @WorldEdit @jerry256cs2 @hooch\", 6450]]"
  },
  "clips": [
   {
