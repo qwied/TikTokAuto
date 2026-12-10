@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:06:27Z",
+ "updated": "2026-12-10T00:07:27Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -32,7 +32,7 @@
     "display": "twitch.tv/deko",
     "platform": "twitch",
     "live": true,
-    "viewers": 4722,
+    "viewers": 4664,
     "title": "prem w/ @lavieoubourse | !bb"
    },
    {
@@ -40,7 +40,7 @@
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
     "live": true,
-    "viewers": 4894,
+    "viewers": 4806,
     "title": "NASRAL 2026. День 10. НОЧЬ МОШНЫ !cock !насрал https://t.me/fakerstream"
    },
    {
@@ -48,11 +48,11 @@
     "display": "twitch.tv/stray228",
     "platform": "twitch",
     "live": true,
-    "viewers": 4707,
+    "viewers": 4527,
     "title": "ОБЗОР НОВОГО ГЕРОЯ !tg !bb !wow !воппер"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"sasavot\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН\", 5075], [\"deko\", true, \"prem w/ @lavieoubourse | !bb\", 4725], [\"mistafaker\", true, \"NASRAL 2026. День 10. НОЧЬ МОШНЫ !cock !насрал https://t.me/fakerstream\", 4900], [\"stray228\", true, \"ОБЗОР НОВОГО ГЕРОЯ !tg !bb !wow !воппер\", 4700]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"sasavot\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН\", 5075], [\"deko\", true, \"prem w/ @lavieoubourse | !bb\", 4675], [\"mistafaker\", true, \"NASRAL 2026. День 10. НОЧЬ МОШНЫ !cock !насрал https://t.me/fakerstream\", 4800], [\"stray228\", true, \"ОБЗОР НОВОГО ГЕРОЯ !tg !bb !wow !воппер\", 4525]]"
  },
  "clips": [
   {
