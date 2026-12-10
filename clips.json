@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T08:30:06Z",
+ "updated": "2026-12-10T08:30:19Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -31,12 +31,12 @@
     "name": "strogo",
     "display": "twitch.tv/strogo",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 21765,
+    "title": "🔴 G2 0:0 NIP | PGL Major Singapore 2026 Playoffs | @shadowkekw @m3wsu !бот !скидка"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"shadowkekw\", false, \"МЫ НА АРЕНЕ МАЖОРА 👉 тг !betboom !торнадо !РО !yota\", 0], [\"dawgonosik\", true, \"NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН\", 6525], [\"strogo\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"shadowkekw\", false, \"МЫ НА АРЕНЕ МАЖОРА 👉 тг !betboom !торнадо !РО !yota\", 0], [\"dawgonosik\", true, \"NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН\", 6525], [\"strogo\", true, \"🔴 G2 0:0 NIP | PGL Major Singapore 2026 Playoffs | @shadowkekw @m3wsu !бот !скидка\", 21775]]"
  },
  "clips": [
   {
