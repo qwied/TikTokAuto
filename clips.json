@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:32:24Z",
+ "updated": "2026-12-10T20:34:24Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -16,7 +16,7 @@
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
     "live": true,
-    "viewers": 21448,
+    "viewers": 23619,
     "title": "Natus Vincere [1:1] Team Liquid | DreamLeague S30: Playoffs | bo3 | \\w @vtunedota @icebergdoto !tg !win !ggsel"
    },
    {
@@ -24,7 +24,7 @@
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
     "live": true,
-    "viewers": 14129,
+    "viewers": 14719,
     "title": "Natus Vincere [1:1] Team Liquid | DreamLeague S30: Playoffs | BO3 | @Maelstorm & @grayne"
    },
    {
@@ -56,11 +56,11 @@
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
     "live": true,
-    "viewers": 7021,
+    "viewers": 6945,
     "title": "NASRAL 2026. День 11. ЗАТИШЬЕ ПЕРЕД ФИНАЛОМ !cock !насрал https://t.me/fakerstream"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Natus Vincere [1:1] Team Liquid | DreamLeague S30: Playoffs | bo3 | \\\\w @vtunedota @icebergdoto !tg !win !ggsel\", 21450], [\"dota2_paragon_ru\", true, \"Natus Vincere [1:1] Team Liquid | DreamLeague S30: Playoffs | BO3 | @Maelstorm & @grayne\", 14125], [\"sasavot\", true, \"ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ\", 12450], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг\", 4025], [\"d1pro4\", true, \"Оренбург. Отдых\", 10775], [\"mistafaker\", true, \"NASRAL 2026. День 11. ЗАТИШЬЕ ПЕРЕД ФИНАЛОМ !cock !насрал https://t.me/fakerstream\", 7025]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Natus Vincere [1:1] Team Liquid | DreamLeague S30: Playoffs | bo3 | \\\\w @vtunedota @icebergdoto !tg !win !ggsel\", 23625], [\"dota2_paragon_ru\", true, \"Natus Vincere [1:1] Team Liquid | DreamLeague S30: Playoffs | BO3 | @Maelstorm & @grayne\", 14725], [\"sasavot\", true, \"ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ\", 12450], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг\", 4025], [\"d1pro4\", true, \"Оренбург. Отдых\", 10775], [\"mistafaker\", true, \"NASRAL 2026. День 11. ЗАТИШЬЕ ПЕРЕД ФИНАЛОМ !cock !насрал https://t.me/fakerstream\", 6950]]"
  },
  "clips": [
   {
