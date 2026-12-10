@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T17:01:17Z",
+ "updated": "2026-12-10T17:03:17Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -16,7 +16,7 @@
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
     "live": true,
-    "viewers": 15125,
+    "viewers": 14712,
     "title": "mm -> Natus Vincere [0:0]  | DreamLeague S30: Playoffs | bo3 | \\w  !tg !win !ggsel"
    },
    {
@@ -40,7 +40,7 @@
     "display": "twitch.tv/d1pro4",
     "platform": "twitch",
     "live": true,
-    "viewers": 11254,
+    "viewers": 11442,
     "title": "Оренбург. Отдых"
    },
    {
@@ -76,7 +76,7 @@
     "title": "ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"mm -> Natus Vincere [0:0]  | DreamLeague S30: Playoffs | bo3 | \\\\w  !tg !win !ggsel\", 15125], [\"anarabdullaev\", true, \"Сингапур /w @enzzai @m1xerboy\", 17525], [\"dota2_paragon_ru\", true, \"Natus Vincere [0:0] Team Liquid | DreamLeague S30: Playoffs | BO3 | @Maelstorm & @grayne\", 9775], [\"d1pro4\", true, \"Оренбург. Отдых\", 11250], [\"mistafaker\", true, \"NASRAL 2026. День 11. ЗАТИШЬЕ ПЕРЕД ФИНАЛОМ !cock !насрал https://t.me/fakerstream\", 7275], [\"chopperinho\", true, \"2W-6L | 😎 НОВЫЙ СЕЗОН FACEIT КАЛИБРУЕМСЯ 😎 | !bb !конкурс !challenge\", 4400], [\"t2x2\", false, \"Team Yandex 2:0 W Team | DreamLeague S30: Playoffs | Тг: t.me/t2xtwitch (донаты офф)\", 0], [\"sasavot\", true, \"ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ\", 15400]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"mm -> Natus Vincere [0:0]  | DreamLeague S30: Playoffs | bo3 | \\\\w  !tg !win !ggsel\", 14700], [\"anarabdullaev\", true, \"Сингапур /w @enzzai @m1xerboy\", 17525], [\"dota2_paragon_ru\", true, \"Natus Vincere [0:0] Team Liquid | DreamLeague S30: Playoffs | BO3 | @Maelstorm & @grayne\", 9775], [\"d1pro4\", true, \"Оренбург. Отдых\", 11450], [\"mistafaker\", true, \"NASRAL 2026. День 11. ЗАТИШЬЕ ПЕРЕД ФИНАЛОМ !cock !насрал https://t.me/fakerstream\", 7275], [\"chopperinho\", true, \"2W-6L | 😎 НОВЫЙ СЕЗОН FACEIT КАЛИБРУЕМСЯ 😎 | !bb !конкурс !challenge\", 4400], [\"t2x2\", false, \"Team Yandex 2:0 W Team | DreamLeague S30: Playoffs | Тг: t.me/t2xtwitch (донаты офф)\", 0], [\"sasavot\", true, \"ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ\", 15400]]"
  },
  "clips": [
   {
