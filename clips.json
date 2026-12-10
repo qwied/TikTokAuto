@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T21:42:26Z",
+ "updated": "2026-12-10T21:42:41Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,36 +15,36 @@
     "name": "sasavot",
     "display": "twitch.tv/sasavot",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 12347,
+    "title": "ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ"
    },
    {
     "name": "ramzes",
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 12039,
+    "title": "mm4ik chill !tg !win !ggsel"
    },
    {
     "name": "d1pro4",
     "display": "twitch.tv/d1pro4",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 11320,
+    "title": "Оренбург. Отдых"
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 6956,
+    "title": "NASRAL 2026. День 11. ЗАТИШЬЕ ПЕРЕД ФИНАЛОМ !cock !насрал https://t.me/fakerstream"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"sasavot\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"d1pro4\", false, \"\", 0], [\"mistafaker\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"sasavot\", true, \"ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ\", 12350], [\"ramzes\", true, \"mm4ik chill !tg !win !ggsel\", 12050], [\"d1pro4\", true, \"Оренбург. Отдых\", 11325], [\"mistafaker\", true, \"NASRAL 2026. День 11. ЗАТИШЬЕ ПЕРЕД ФИНАЛОМ !cock !насрал https://t.me/fakerstream\", 6950]]"
  },
  "clips": [
   {
