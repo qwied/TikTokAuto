@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:52:16Z",
+ "updated": "2026-12-10T23:54:16Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -16,7 +16,7 @@
     "display": "twitch.tv/sasavot",
     "platform": "twitch",
     "live": true,
-    "viewers": 11168,
+    "viewers": 10973,
     "title": "ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ"
    },
    {
@@ -28,7 +28,7 @@
     "title": "Оренбург. Отдых"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"sasavot\", true, \"ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ\", 11175], [\"d1pro4\", false, \"Оренбург. Отдых\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"sasavot\", true, \"ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ\", 10975], [\"d1pro4\", false, \"Оренбург. Отдых\", 0]]"
  },
  "clips": [
   {
