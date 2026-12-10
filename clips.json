@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T08:25:04Z",
+ "updated": "2026-12-10T08:30:06Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -24,11 +24,19 @@
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
     "live": true,
-    "viewers": 6404,
+    "viewers": 6517,
     "title": "NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН"
+   },
+   {
+    "name": "strogo",
+    "display": "twitch.tv/strogo",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"shadowkekw\", false, \"МЫ НА АРЕНЕ МАЖОРА 👉 тг !betboom !торнадо !РО !yota\", 0], [\"dawgonosik\", true, \"NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН\", 6400]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"shadowkekw\", false, \"МЫ НА АРЕНЕ МАЖОРА 👉 тг !betboom !торнадо !РО !yota\", 0], [\"dawgonosik\", true, \"NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН\", 6525], [\"strogo\", false, \"\", 0]]"
  },
  "clips": [
   {
