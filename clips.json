@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T08:24:04Z",
+ "updated": "2026-12-10T08:24:49Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,8 +15,8 @@
     "name": "shadowkekw",
     "display": "twitch.tv/shadowkekw",
     "platform": "twitch",
-    "live": true,
-    "viewers": 20112,
+    "live": false,
+    "viewers": 0,
     "title": "МЫ НА АРЕНЕ МАЖОРА 👉 тг !betboom !торнадо !РО !yota"
    },
    {
@@ -28,7 +28,7 @@
     "title": "NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"shadowkekw\", true, \"МЫ НА АРЕНЕ МАЖОРА 👉 тг !betboom !торнадо !РО !yota\", 20100], [\"dawgonosik\", true, \"NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН\", 6475]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"shadowkekw\", false, \"МЫ НА АРЕНЕ МАЖОРА 👉 тг !betboom !торнадо !РО !yota\", 0], [\"dawgonosik\", true, \"NASRAL ПЕСОК ВРЕМЕНИ ОПАСЕН\", 6475]]"
  },
  "clips": [
   {
