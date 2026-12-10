@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:34:13Z",
+ "updated": "2026-12-10T07:34:45Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -18,9 +18,17 @@
     "live": true,
     "viewers": 15193,
     "title": "Я В СИНГАПУРЕ 👉 тг !betboom !торнадо !РО !yota"
+   },
+   {
+    "name": "dawgonosik",
+    "display": "twitch.tv/dawgonosik",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"shadowkekw\", true, \"Я В СИНГАПУРЕ 👉 тг !betboom !торнадо !РО !yota\", 15200]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"shadowkekw\", true, \"Я В СИНГАПУРЕ 👉 тг !betboom !торнадо !РО !yota\", 15200], [\"dawgonosik\", false, \"\", 0]]"
  },
  "clips": [
   {
