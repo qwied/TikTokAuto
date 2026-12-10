@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T16:28:24Z",
+ "updated": "2026-12-10T16:29:34Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -66,9 +66,17 @@
     "live": true,
     "viewers": 5691,
     "title": "Team Yandex 1:0 W Team | DreamLeague S30: Playoffs | Тг: t.me/t2xtwitch (донаты офф)"
+   },
+   {
+    "name": "sasavot",
+    "display": "twitch.tv/sasavot",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"1w Team [0:1] Team Yandex | DreamLeague S30: Playoffs | bo3 | \\\\w @afoninje @icebergdoto @vtunedota !tg !win !ggsel\", 32725], [\"anarabdullaev\", true, \"Сингапур /w @enzzai @m1xerboy\", 15625], [\"dota2_paragon_ru\", true, \"Team Yandex [1:0] 1w Team | DreamLeague S30: Playoffs | BO3 | @CrystalMaytv & @ArsZeeqq\", 22400], [\"d1pro4\", true, \"Оренбург. Отдых\", 11250], [\"mistafaker\", true, \"NASRAL 2026. День 11. ЗАТИШЬЕ ПЕРЕД ФИНАЛОМ !cock !насрал https://t.me/fakerstream\", 7725], [\"chopperinho\", true, \"2W-6L | 😎 НОВЫЙ СЕЗОН FACEIT КАЛИБРУЕМСЯ 😎 | !bb !конкурс !challenge\", 4150], [\"t2x2\", true, \"Team Yandex 1:0 W Team | DreamLeague S30: Playoffs | Тг: t.me/t2xtwitch (донаты офф)\", 5700]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"1w Team [0:1] Team Yandex | DreamLeague S30: Playoffs | bo3 | \\\\w @afoninje @icebergdoto @vtunedota !tg !win !ggsel\", 32725], [\"anarabdullaev\", true, \"Сингапур /w @enzzai @m1xerboy\", 15625], [\"dota2_paragon_ru\", true, \"Team Yandex [1:0] 1w Team | DreamLeague S30: Playoffs | BO3 | @CrystalMaytv & @ArsZeeqq\", 22400], [\"d1pro4\", true, \"Оренбург. Отдых\", 11250], [\"mistafaker\", true, \"NASRAL 2026. День 11. ЗАТИШЬЕ ПЕРЕД ФИНАЛОМ !cock !насрал https://t.me/fakerstream\", 7725], [\"chopperinho\", true, \"2W-6L | 😎 НОВЫЙ СЕЗОН FACEIT КАЛИБРУЕМСЯ 😎 | !bb !конкурс !challenge\", 4150], [\"t2x2\", true, \"Team Yandex 1:0 W Team | DreamLeague S30: Playoffs | Тг: t.me/t2xtwitch (донаты офф)\", 5700], [\"sasavot\", false, \"\", 0]]"
  },
  "clips": [
   {
