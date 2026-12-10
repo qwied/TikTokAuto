@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:19:17Z",
+ "updated": "2026-12-10T23:21:17Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -24,7 +24,7 @@
     "display": "twitch.tv/d1pro4",
     "platform": "twitch",
     "live": true,
-    "viewers": 12204,
+    "viewers": 12338,
     "title": "Оренбург. Отдых"
    },
    {
@@ -36,7 +36,7 @@
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"sasavot\", true, \"ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ\", 12050], [\"d1pro4\", true, \"Оренбург. Отдых\", 12200], [\"mistafaker\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"sasavot\", true, \"ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ\", 12050], [\"d1pro4\", true, \"Оренбург. Отдых\", 12350], [\"mistafaker\", false, \"\", 0]]"
  },
  "clips": [
   {
