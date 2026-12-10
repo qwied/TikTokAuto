@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T17:56:19Z",
+ "updated": "2026-12-10T17:57:19Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -40,7 +40,7 @@
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
     "live": true,
-    "viewers": 8548,
+    "viewers": 9372,
     "title": "Natus Vincere [0:0] Team Liquid | DreamLeague S30: Playoffs | BO3 | @Maelstorm & @grayne"
    },
    {
@@ -64,11 +64,11 @@
     "display": "twitch.tv/5opka",
     "platform": "twitch",
     "live": true,
-    "viewers": 6941,
+    "viewers": 7397,
     "title": "ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"anarabdullaev\", false, \"Сингапур /w @enzzai @m1xerboy\", 0], [\"ramzes\", true, \"mm -> Natus Vincere [0:0] Team Liquid | DreamLeague S30: Playoffs | bo3 | \\\\w  !tg !win !ggsel\", 14075], [\"sasavot\", true, \"ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ | ✅✅✅✅✅✅❌❓❓❓\", 15475], [\"dota2_paragon_ru\", true, \"Natus Vincere [0:0] Team Liquid | DreamLeague S30: Playoffs | BO3 | @Maelstorm & @grayne\", 8550], [\"d1pro4\", true, \"Оренбург. Отдых\", 11450], [\"mistafaker\", true, \"NASRAL 2026. День 11. ЗАТИШЬЕ ПЕРЕД ФИНАЛОМ !cock !насрал https://t.me/fakerstream\", 7100], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг\", 6950]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"anarabdullaev\", false, \"Сингапур /w @enzzai @m1xerboy\", 0], [\"ramzes\", true, \"mm -> Natus Vincere [0:0] Team Liquid | DreamLeague S30: Playoffs | bo3 | \\\\w  !tg !win !ggsel\", 14075], [\"sasavot\", true, \"ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ | ✅✅✅✅✅✅❌❓❓❓\", 15475], [\"dota2_paragon_ru\", true, \"Natus Vincere [0:0] Team Liquid | DreamLeague S30: Playoffs | BO3 | @Maelstorm & @grayne\", 9375], [\"d1pro4\", true, \"Оренбург. Отдых\", 11450], [\"mistafaker\", true, \"NASRAL 2026. День 11. ЗАТИШЬЕ ПЕРЕД ФИНАЛОМ !cock !насрал https://t.me/fakerstream\", 7100], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг\", 7400]]"
  },
  "clips": [
   {
