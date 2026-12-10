@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:31:18Z",
+ "updated": "2026-12-10T18:32:18Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -32,7 +32,7 @@
     "display": "twitch.tv/d1pro4",
     "platform": "twitch",
     "live": true,
-    "viewers": 11532,
+    "viewers": 11255,
     "title": "Оренбург. Отдых"
    },
    {
@@ -68,7 +68,7 @@
     "title": "фулл пот калиброка фейсит (было 3200)"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"sasavot\", true, \"ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ\", 13850], [\"ramzes\", true, \"Natus Vincere [0:0] Team Liquid | DreamLeague S30: Playoffs | bo3 | \\\\w @vtunedota @icebergdoto !tg !win !ggsel\", 27100], [\"d1pro4\", true, \"Оренбург. Отдых\", 11525], [\"dota2_paragon_ru\", true, \"Natus Vincere [0:0] Team Liquid | DreamLeague S30: Playoffs | BO3 | @Maelstorm & @grayne\", 18950], [\"mistafaker\", true, \"NASRAL 2026. День 11. ЗАТИШЬЕ ПЕРЕД ФИНАЛОМ !cock !насрал https://t.me/fakerstream\", 6575], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг\", 7800], [\"n1kitosik66\", true, \"фулл пот калиброка фейсит (было 3200)\", 14475]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"sasavot\", true, \"ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ\", 13850], [\"ramzes\", true, \"Natus Vincere [0:0] Team Liquid | DreamLeague S30: Playoffs | bo3 | \\\\w @vtunedota @icebergdoto !tg !win !ggsel\", 27100], [\"d1pro4\", true, \"Оренбург. Отдых\", 11250], [\"dota2_paragon_ru\", true, \"Natus Vincere [0:0] Team Liquid | DreamLeague S30: Playoffs | BO3 | @Maelstorm & @grayne\", 18950], [\"mistafaker\", true, \"NASRAL 2026. День 11. ЗАТИШЬЕ ПЕРЕД ФИНАЛОМ !cock !насрал https://t.me/fakerstream\", 6575], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг\", 7800], [\"n1kitosik66\", true, \"фулл пот калиброка фейсит (было 3200)\", 14475]]"
  },
  "clips": []
 }
