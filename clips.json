@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:57:38Z",
+ "updated": "2026-12-10T22:58:42Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -39,6 +39,56 @@
   "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"sasavot\", true, \"ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ\", 12875], [\"d1pro4\", true, \"Оренбург. Отдых\", 12050], [\"mistafaker\", false, \"\", 0]]"
  },
  "clips": [
+  {
+   "id": "2026-12-10_22-55-16_d1pro4",
+   "file": "2026-12-10_22-55-16_d1pro4.mp4",
+   "url": "https://github.com/qwied/TikTokAuto/releases/download/clips-2026-12-10/2026-12-10_22-55-16_d1pro4.mp4",
+   "preview": "https://qwied.github.io/TikTokAuto/preview/2026-12-10_22-55-16_d1pro4.mp4",
+   "raw": "https://raw.githubusercontent.com/qwied/TikTokAuto/assets/2026-12-10_22-55-16_d1pro4.mp4",
+   "thumb": "data:image/jpeg;base64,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",
+   "size": 30730895,
+   "duration": 41.6,
+   "channel": "d1pro4",
+   "display": "twitch.tv/d1pro4",
+   "platform": "twitch",
+   "title": "Оренбург. Отдых",
+   "score": 65.5,
+   "hashtags": [
+    "#d1pro4",
+    "#twitch",
+    "#рек",
+    "#рекомендации",
+    "#fyp",
+    "#foryou",
+    "#viral",
+    "#прикол",
+    "#смешно",
+    "#хайп",
+    "#стрим",
+    "#клипы",
+    "#стример"
+   ],
+   "caption": "«Плетель. Хороший. при бабках, они сами башляются. А здесь, типа, они только не думают,» — twitch.tv/d1pro4",
+   "subs": {
+    "lang": "ru",
+    "words": 43,
+    "aligned": true,
+    "lip_gate": true,
+    "lip_speech_pct": 56,
+    "speech_pct": 67,
+    "ok": true,
+    "hook": "Плетель. Хороший. при бабках, они сами башляются. А здесь, типа, они только не думают,",
+    "subtitles": false,
+    "peakcut_title": true,
+    "title": "При бабках, они сами башляются",
+    "laugh_pct": 0,
+    "laugh_peak": 0.01
+   },
+   "src": "",
+   "start": 0,
+   "created": 1796943500,
+   "gh": true
+  },
   {
    "id": "2026-12-10_22-54-37_melharucos",
    "file": "2026-12-10_22-54-37_melharucos.mp4",
