@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:51:26Z",
+ "updated": "2026-12-10T18:51:33Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -25,7 +25,7 @@
     "platform": "twitch",
     "live": true,
     "viewers": 31942,
-    "title": "Natus Vincere [0:0] Team Liquid | DreamLeague S30: Playoffs | bo3 | \\w @vtunedota @icebergdoto !tg !win !ggsel"
+    "title": "Natus Vincere [1:0] Team Liquid | DreamLeague S30: Playoffs | bo3 | \\w @vtunedota @icebergdoto !tg !win !ggsel"
    },
    {
     "name": "d1pro4",
@@ -41,7 +41,7 @@
     "platform": "twitch",
     "live": true,
     "viewers": 21399,
-    "title": "Natus Vincere [0:0] Team Liquid | DreamLeague S30: Playoffs | BO3 | @Maelstorm & @grayne"
+    "title": "Natus Vincere [1:0] Team Liquid | DreamLeague S30: Playoffs | BO3 | @Maelstorm & @grayne"
    },
    {
     "name": "mistafaker",
@@ -68,7 +68,7 @@
     "title": "тест"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"sasavot\", true, \"ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ\", 13900], [\"ramzes\", true, \"Natus Vincere [0:0] Team Liquid | DreamLeague S30: Playoffs | bo3 | \\\\w @vtunedota @icebergdoto !tg !win !ggsel\", 31950], [\"d1pro4\", true, \"Оренбург. Отдых\", 10700], [\"dota2_paragon_ru\", true, \"Natus Vincere [0:0] Team Liquid | DreamLeague S30: Playoffs | BO3 | @Maelstorm & @grayne\", 21400], [\"mistafaker\", true, \"NASRAL 2026. День 11. ЗАТИШЬЕ ПЕРЕД ФИНАЛОМ !cock !насрал https://t.me/fakerstream\", 6450], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг\", 8425], [\"esqep\", true, \"тест\", 9775]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"sasavot\", true, \"ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ\", 13900], [\"ramzes\", true, \"Natus Vincere [1:0] Team Liquid | DreamLeague S30: Playoffs | bo3 | \\\\w @vtunedota @icebergdoto !tg !win !ggsel\", 31950], [\"d1pro4\", true, \"Оренбург. Отдых\", 10700], [\"dota2_paragon_ru\", true, \"Natus Vincere [1:0] Team Liquid | DreamLeague S30: Playoffs | BO3 | @Maelstorm & @grayne\", 21400], [\"mistafaker\", true, \"NASRAL 2026. День 11. ЗАТИШЬЕ ПЕРЕД ФИНАЛОМ !cock !насрал https://t.me/fakerstream\", 6450], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг\", 8425], [\"esqep\", true, \"тест\", 9775]]"
  },
  "clips": [
   {
