@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:42:50Z",
+ "updated": "2026-12-11T21:44:49Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -17,50 +17,42 @@
     "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "Natus Vincere [0:2] DO KONCA | DreamLeague S30: Playoffs | bo3 | \\w  !tg !win !ggsel"
+    "title": ""
    },
    {
     "name": "dota2_paragon_ru",
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
-    "live": true,
-    "viewers": 11945,
-    "title": "Natus Vincere [0:2] DO KONCA | DreamLeague S30: Playoffs | BO3 | @CrystalMaytv & @Grayne"
-   },
-   {
-    "name": "sasavot",
-    "display": "twitch.tv/sasavot",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 11795,
-    "title": "ОПА/ПЯТНИЦА | ✅✅✅✅✅✅❌❌✅❓"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "buster",
     "display": "twitch.tv/buster",
     "platform": "twitch",
-    "live": true,
-    "viewers": 11839,
-    "title": "Подкаст @ravshann @leva2k @guacamolemolly @dmitry_lixxx @overdrivezzz @oleg_coffi1"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
-    "name": "pathofexilebota",
-    "display": "twitch.tv/pathofexilebota",
+    "name": "sasavot",
+    "display": "twitch.tv/sasavot",
     "platform": "twitch",
-    "live": true,
-    "viewers": 10138,
-    "title": "[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - МАРАФОН НА ЛОВУШКАХ | чат /global 2281 ru !tg !exitlag !build !Вопросы !armory !розыгрыш"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
-    "name": "recrent",
-    "display": "twitch.tv/recrent",
+    "name": "mistafaker",
+    "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": true,
-    "viewers": 4809,
-    "title": "[DROPS] Релиз PoE 2. Старт за Тень. Я новичок // !pari !ggsel !tg !мерч"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", false, \"Natus Vincere [0:2] DO KONCA | DreamLeague S30: Playoffs | bo3 | \\\\w  !tg !win !ggsel\", 0], [\"dota2_paragon_ru\", true, \"Natus Vincere [0:2] DO KONCA | DreamLeague S30: Playoffs | BO3 | @CrystalMaytv & @Grayne\", 11950], [\"sasavot\", true, \"ОПА/ПЯТНИЦА | ✅✅✅✅✅✅❌❌✅❓\", 11800], [\"buster\", true, \"Подкаст @ravshann @leva2k @guacamolemolly @dmitry_lixxx @overdrivezzz @oleg_coffi1\", 11850], [\"pathofexilebota\", true, \"[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - МАРАФОН НА ЛОВУШКАХ | чат /global 2281 ru !tg !exitlag !build !Вопросы !armory !розыгрыш\", 10150], [\"recrent\", true, \"[DROPS] Релиз PoE 2. Старт за Тень. Я новичок // !pari !ggsel !tg !мерч\", 4800]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0], [\"buster\", false, \"\", 0], [\"sasavot\", false, \"\", 0], [\"mistafaker\", false, \"\", 0]]"
  },
  "clips": [
   {
