@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:38:15Z",
+ "updated": "2026-12-11T00:38:30Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -24,7 +24,7 @@
     "display": "twitch.tv/sasavot",
     "platform": "twitch",
     "live": true,
-    "viewers": 9766,
+    "viewers": 10134,
     "title": "ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ"
    },
    {
@@ -36,7 +36,7 @@
     "title": "The Game Awards 2026"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"marat_schelkovskyi\", true, \"ЕДЕМ ЗА МИЛАШКОЙ !TG\", 675], [\"sasavot\", true, \"ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ\", 9775], [\"welovegames\", true, \"The Game Awards 2026\", 6450]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"marat_schelkovskyi\", true, \"ЕДЕМ ЗА МИЛАШКОЙ !TG\", 675], [\"sasavot\", true, \"ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ\", 10125], [\"welovegames\", true, \"The Game Awards 2026\", 6450]]"
  },
  "clips": [
   {
