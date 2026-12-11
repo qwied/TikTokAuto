@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:08:15Z",
+ "updated": "2026-12-11T01:09:01Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -34,9 +34,17 @@
     "live": true,
     "viewers": 7054,
     "title": "The Game Awards 2026"
+   },
+   {
+    "name": "cutestar",
+    "display": "twitch.tv/cutestar",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"marat_schelkovskyi\", true, \"Легкий вечер !!!\", 600], [\"sasavot\", true, \"ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ\", 9350], [\"welovegames\", true, \"The Game Awards 2026\", 7050]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"marat_schelkovskyi\", true, \"Легкий вечер !!!\", 600], [\"sasavot\", true, \"ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ\", 9350], [\"welovegames\", true, \"The Game Awards 2026\", 7050], [\"cutestar\", false, \"\", 0]]"
  },
  "clips": [
   {
