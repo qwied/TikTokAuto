@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:22:58Z",
+ "updated": "2026-12-11T01:23:15Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -32,7 +32,7 @@
     "display": "twitch.tv/welovegames",
     "platform": "twitch",
     "live": true,
-    "viewers": 7135,
+    "viewers": 7190,
     "title": "The Game Awards 2026"
    },
    {
@@ -40,11 +40,11 @@
     "display": "twitch.tv/cutestar",
     "platform": "twitch",
     "live": true,
-    "viewers": 10850,
+    "viewers": 10739,
     "title": "стоны за фоллоу маленький пикми мальчик"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"marat_schelkovskyi\", false, \"Легкий вечер !!!\", 0], [\"sasavot\", true, \"ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ\", 9450], [\"welovegames\", true, \"The Game Awards 2026\", 7125], [\"cutestar\", true, \"стоны за фоллоу маленький пикми мальчик\", 10850]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"marat_schelkovskyi\", false, \"Легкий вечер !!!\", 0], [\"sasavot\", true, \"ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ\", 9450], [\"welovegames\", true, \"The Game Awards 2026\", 7200], [\"cutestar\", true, \"стоны за фоллоу маленький пикми мальчик\", 10750]]"
  },
  "clips": [
   {
