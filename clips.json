@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T20:11:16Z",
+ "updated": "2026-12-11T20:12:16Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -32,7 +32,7 @@
     "display": "twitch.tv/sasavot",
     "platform": "twitch",
     "live": true,
-    "viewers": 16076,
+    "viewers": 16331,
     "title": "ОПА/ПЯТНИЦА | ✅✅✅✅✅✅❌❌❓❓"
    },
    {
@@ -52,7 +52,7 @@
     "title": "[DROPS] Релиз PoE 2. Старт за Тень. Я новичок // !pari !ggsel !tg !мерч"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"buster\", true, \"Подкаст @ravshann @leva2k @guacamolemolly @dmitry_lixxx @overdrivezzz @oleg_coffi1\", 15325], [\"ramzes\", true, \"Natus Vincere [0:1] DO KONCA | DreamLeague S30: Playoffs | bo3 | \\\\w  !tg !win !ggsel\", 21275], [\"sasavot\", true, \"ОПА/ПЯТНИЦА | ✅✅✅✅✅✅❌❌❓❓\", 16075], [\"dota2_paragon_ru\", true, \"Natus Vincere [0:1] DO KONCA | DreamLeague S30: Playoffs | BO3 | @CrystalMaytv & @Grayne\", 16800], [\"recrent\", true, \"[DROPS] Релиз PoE 2. Старт за Тень. Я новичок // !pari !ggsel !tg !мерч\", 5650]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"buster\", true, \"Подкаст @ravshann @leva2k @guacamolemolly @dmitry_lixxx @overdrivezzz @oleg_coffi1\", 15325], [\"ramzes\", true, \"Natus Vincere [0:1] DO KONCA | DreamLeague S30: Playoffs | bo3 | \\\\w  !tg !win !ggsel\", 21275], [\"sasavot\", true, \"ОПА/ПЯТНИЦА | ✅✅✅✅✅✅❌❌❓❓\", 16325], [\"dota2_paragon_ru\", true, \"Natus Vincere [0:1] DO KONCA | DreamLeague S30: Playoffs | BO3 | @CrystalMaytv & @Grayne\", 16800], [\"recrent\", true, \"[DROPS] Релиз PoE 2. Старт за Тень. Я новичок // !pari !ggsel !tg !мерч\", 5650]]"
  },
  "clips": [
   {
