@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:09:23Z",
+ "updated": "2026-12-11T08:12:33Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -18,9 +18,17 @@
     "live": true,
     "viewers": 5583,
     "title": "NASRAL ДОБРОЕ УТРО"
+   },
+   {
+    "name": "dunduk",
+    "display": "twitch.tv/dunduk",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL ДОБРОЕ УТРО\", 5575]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL ДОБРОЕ УТРО\", 5575], [\"dunduk\", false, \"\", 0]]"
  },
  "clips": [
   {
