@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:21:16Z",
+ "updated": "2026-12-11T00:24:16Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -16,7 +16,7 @@
     "display": "twitch.tv/sasavot",
     "platform": "twitch",
     "live": true,
-    "viewers": 10362,
+    "viewers": 10237,
     "title": "ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ"
    },
    {
@@ -36,7 +36,7 @@
     "title": "ЕДЕМ ЗА МИЛАШКОЙ !TG"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"sasavot\", true, \"ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ\", 10350], [\"d1pro4\", false, \"Оренбург. Отдых\", 0], [\"marat_schelkovskyi\", true, \"ЕДЕМ ЗА МИЛАШКОЙ !TG\", 675]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"sasavot\", true, \"ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ\", 10225], [\"d1pro4\", false, \"Оренбург. Отдых\", 0], [\"marat_schelkovskyi\", true, \"ЕДЕМ ЗА МИЛАШКОЙ !TG\", 675]]"
  },
  "clips": [
   {
