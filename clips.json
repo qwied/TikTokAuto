@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:18:25Z",
+ "updated": "2026-12-11T19:18:38Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -55,20 +55,20 @@
     "name": "tupa_borov",
     "display": "twitch.tv/tupa_borov",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 11810,
+    "title": "КРАСНЫЙ РАНГ ДО НОВОГО ГОДА (pma, tryhard, full focus, no tilt, mmr grind, locked in, anti-ghoul, carry mode, no mercy, cybersport)"
    },
    {
     "name": "pathofexilebota",
     "display": "twitch.tv/pathofexilebota",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 11058,
+    "title": "[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - МАРАФОН НА ЛОВУШКАХ !tg !exitlag !build !Вопросы !armory !розыгрыш"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Natus Vincere [0:0] DO KONCA | DreamLeague S30: Playoffs | bo3 | \\\\w  !tg !win !ggsel\", 28575], [\"buster\", true, \"Подкаст @ravshann @leva2k @guacamolemolly @dmitry_lixxx @overdrivezzz @oleg_coffi1\", 15600], [\"dota2_paragon_ru\", true, \"DO KONCA [0:0] Natus Vincere | DreamLeague S30: Playoffs | BO3 | @CrystalMaytv & @Grayne\", 19475], [\"sasavot\", true, \"ОПА/ПЯТНИЦА | ✅✅✅✅✅✅❌❌❓❓\", 13775], [\"technov33\", true, \"Копим на Ёлку І Играем\", 9875], [\"tupa_borov\", false, \"\", 0], [\"pathofexilebota\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Natus Vincere [0:0] DO KONCA | DreamLeague S30: Playoffs | bo3 | \\\\w  !tg !win !ggsel\", 28575], [\"buster\", true, \"Подкаст @ravshann @leva2k @guacamolemolly @dmitry_lixxx @overdrivezzz @oleg_coffi1\", 15600], [\"dota2_paragon_ru\", true, \"DO KONCA [0:0] Natus Vincere | DreamLeague S30: Playoffs | BO3 | @CrystalMaytv & @Grayne\", 19475], [\"sasavot\", true, \"ОПА/ПЯТНИЦА | ✅✅✅✅✅✅❌❌❓❓\", 13775], [\"technov33\", true, \"Копим на Ёлку І Играем\", 9875], [\"tupa_borov\", true, \"КРАСНЫЙ РАНГ ДО НОВОГО ГОДА (pma, tryhard, full focus, no tilt, mmr grind, locked in, anti-ghoul, carry mode, no mercy, cybersport)\", 11800], [\"pathofexilebota\", true, \"[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - МАРАФОН НА ЛОВУШКАХ !tg !exitlag !build !Вопросы !armory !розыгрыш\", 11050]]"
  },
  "clips": [
   {
