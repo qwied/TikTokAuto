@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:13:46Z",
+ "updated": "2026-12-11T00:17:16Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -32,11 +32,11 @@
     "display": "twitch.tv/marat_schelkovskyi",
     "platform": "twitch",
     "live": true,
-    "viewers": 11391,
+    "viewers": 3708,
     "title": "ЕДЕМ ЗА МИЛАШКОЙ !TG"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"sasavot\", true, \"ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ\", 10350], [\"d1pro4\", false, \"Оренбург. Отдых\", 0], [\"marat_schelkovskyi\", true, \"ЕДЕМ ЗА МИЛАШКОЙ !TG\", 11400]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"sasavot\", true, \"ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ\", 10350], [\"d1pro4\", false, \"Оренбург. Отдых\", 0], [\"marat_schelkovskyi\", true, \"ЕДЕМ ЗА МИЛАШКОЙ !TG\", 3700]]"
  },
  "clips": [
   {
