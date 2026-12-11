@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T17:07:28Z",
+ "updated": "2026-12-11T17:07:43Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,92 +15,92 @@
     "name": "ramzes",
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 18109,
+    "title": "Team Spirit [1:1] LGD Gaming | DreamLeague S30: Playoffs | bo3 | \\w  @icebergdoto !tg !win !ggsel"
    },
    {
     "name": "dota2_paragon_ru",
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 16031,
+    "title": "LGD Gaming [1:1] Team Spirit | DreamLeague S30: Playoffs | BO3 | @Eiritel & @Blackarhangel"
    },
    {
     "name": "nix",
     "display": "twitch.tv/nix",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 7579,
+    "title": "Новый герой + сложности Балагана"
    },
    {
     "name": "gaechkatm",
     "display": "twitch.tv/gaechkatm",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5093,
+    "title": "УЛЕТЕЛИ В СИНГАПУР 👉 !тг !гаечкабет"
    },
    {
     "name": "vinment",
     "display": "twitch.tv/vinment",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 8894,
+    "title": "КОПАЮ ЯМУ ПО ТАЙМЕРУ ☠️ !tg !Вип"
    },
    {
     "name": "chopperinho",
     "display": "twitch.tv/chopperinho",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 6428,
+    "title": "ОБСУЖДАЕМ МАЖОР | !bb !tg !yt"
    },
    {
     "name": "recrent",
     "display": "twitch.tv/recrent",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 6998,
+    "title": "[1440p] Новые трейлеры с TGA | !pari !ggsel !tg !мерч"
    },
    {
     "name": "5opka",
     "display": "twitch.tv/5opka",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5631,
+    "title": "ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг"
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5079,
+    "title": "NASRAL 2026. День 12. ШАЛЬНАЯ ПЯТНИЦА !cock !насрал https://t.me/fakerstream"
    },
    {
     "name": "technov33",
     "display": "twitch.tv/technov33",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 12614,
+    "title": "Копим на Ёлку І Варим зеленый суп"
    },
    {
     "name": "gadjiev57",
     "display": "twitch.tv/gadjiev57",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 7223,
+    "title": "Свидание с девушкой ЧИВИЛЯ В ШОКЕ"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0], [\"nix\", false, \"\", 0], [\"gaechkatm\", false, \"\", 0], [\"vinment\", false, \"\", 0], [\"chopperinho\", false, \"\", 0], [\"recrent\", false, \"\", 0], [\"5opka\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"technov33\", false, \"\", 0], [\"gadjiev57\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Spirit [1:1] LGD Gaming | DreamLeague S30: Playoffs | bo3 | \\\\w  @icebergdoto !tg !win !ggsel\", 18100], [\"dota2_paragon_ru\", true, \"LGD Gaming [1:1] Team Spirit | DreamLeague S30: Playoffs | BO3 | @Eiritel & @Blackarhangel\", 16025], [\"nix\", true, \"Новый герой + сложности Балагана\", 7575], [\"gaechkatm\", true, \"УЛЕТЕЛИ В СИНГАПУР 👉 !тг !гаечкабет\", 5100], [\"vinment\", true, \"КОПАЮ ЯМУ ПО ТАЙМЕРУ ☠️ !tg !Вип\", 8900], [\"chopperinho\", true, \"ОБСУЖДАЕМ МАЖОР | !bb !tg !yt\", 6425], [\"recrent\", true, \"[1440p] Новые трейлеры с TGA | !pari !ggsel !tg !мерч\", 7000], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг\", 5625], [\"mistafaker\", true, \"NASRAL 2026. День 12. ШАЛЬНАЯ ПЯТНИЦА !cock !насрал https://t.me/fakerstream\", 5075], [\"technov33\", true, \"Копим на Ёлку І Варим зеленый суп\", 12625], [\"gadjiev57\", true, \"Свидание с девушкой ЧИВИЛЯ В ШОКЕ\", 7225]]"
  },
  "clips": [
   {
