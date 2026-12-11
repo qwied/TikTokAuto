@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:01:13Z",
+ "updated": "2026-12-11T18:02:55Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,100 +15,60 @@
     "name": "ramzes",
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
-    "live": true,
-    "viewers": 32066,
-    "title": "Team Spirit [1:1] LGD Gaming | DreamLeague S30: Playoffs | bo3 | \\w @vovapain !tg !win !ggsel"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "dota2_paragon_ru",
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
-    "live": true,
-    "viewers": 27470,
-    "title": "LGD Gaming [1:1] Team Spirit | DreamLeague S30: Playoffs | BO3 | @Eiritel & @Blackarhangel"
-   },
-   {
-    "name": "nix",
-    "display": "twitch.tv/nix",
-    "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "Новый герой + сложности Балагана"
-   },
-   {
-    "name": "gaechkatm",
-    "display": "twitch.tv/gaechkatm",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 3251,
-    "title": "КОШМАРИМ СИНГАПУР @irbitka 👉 !тг !гаечкабет"
-   },
-   {
-    "name": "vinment",
-    "display": "twitch.tv/vinment",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": "КОПАЮ ЯМУ ПО ТАЙМЕРУ ☠️ !tg !Вип"
-   },
-   {
-    "name": "chopperinho",
-    "display": "twitch.tv/chopperinho",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 4344,
-    "title": "ОБСУЖДАЕМ МАЖОР | !bb !tg !yt"
-   },
-   {
-    "name": "recrent",
-    "display": "twitch.tv/recrent",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 4442,
-    "title": "[1440p] СОЛО ПРОТИВ СКВАДОВ. В 22:00 мск PoE 2 | !pari !ggsel !tg !мерч"
-   },
-   {
-    "name": "5opka",
-    "display": "twitch.tv/5opka",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 3943,
-    "title": "ЛУЧШИЙ СТРИМ ПО ГТА 6 // !донат !приватка !правила !funpay !тг"
-   },
-   {
-    "name": "mistafaker",
-    "display": "twitch.tv/mistafaker",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 3666,
-    "title": "NASRAL 2026. День 12. ШАЛЬНАЯ ПЯТНИЦА !cock !насрал https://t.me/fakerstream"
-   },
-   {
-    "name": "gadjiev57",
-    "display": "twitch.tv/gadjiev57",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 6774,
-    "title": "Свидание с девушкой ЧИВИЛЯ В ШОКЕ"
+    "title": ""
    },
    {
     "name": "buster",
     "display": "twitch.tv/buster",
     "platform": "twitch",
-    "live": true,
-    "viewers": 16941,
-    "title": "Подкаст @ravshann @leva2k @guacamolemolly @dmitry_lixxx @overdrivezzz @oleg_coffi1"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "sasavot",
     "display": "twitch.tv/sasavot",
     "platform": "twitch",
-    "live": true,
-    "viewers": 12893,
-    "title": "ОПА/ПЯТНИЦА | ✅✅✅✅✅✅❌❌❓❓"
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "gadjiev57",
+    "display": "twitch.tv/gadjiev57",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "mistafaker",
+    "display": "twitch.tv/mistafaker",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "chopperinho",
+    "display": "twitch.tv/chopperinho",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Spirit [1:1] LGD Gaming | DreamLeague S30: Playoffs | bo3 | \\\\w @vovapain !tg !win !ggsel\", 32075], [\"dota2_paragon_ru\", true, \"LGD Gaming [1:1] Team Spirit | DreamLeague S30: Playoffs | BO3 | @Eiritel & @Blackarhangel\", 27475], [\"nix\", false, \"Новый герой + сложности Балагана\", 0], [\"gaechkatm\", true, \"КОШМАРИМ СИНГАПУР @irbitka 👉 !тг !гаечкабет\", 3250], [\"vinment\", false, \"КОПАЮ ЯМУ ПО ТАЙМЕРУ ☠️ !tg !Вип\", 0], [\"chopperinho\", true, \"ОБСУЖДАЕМ МАЖОР | !bb !tg !yt\", 4350], [\"recrent\", true, \"[1440p] СОЛО ПРОТИВ СКВАДОВ. В 22:00 мск PoE 2 | !pari !ggsel !tg !мерч\", 4450], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ ПО ГТА 6 // !донат !приватка !правила !funpay !тг\", 3950], [\"mistafaker\", true, \"NASRAL 2026. День 12. ШАЛЬНАЯ ПЯТНИЦА !cock !насрал https://t.me/fakerstream\", 3675], [\"gadjiev57\", true, \"Свидание с девушкой ЧИВИЛЯ В ШОКЕ\", 6775], [\"buster\", true, \"Подкаст @ravshann @leva2k @guacamolemolly @dmitry_lixxx @overdrivezzz @oleg_coffi1\", 16950], [\"sasavot\", true, \"ОПА/ПЯТНИЦА | ✅✅✅✅✅✅❌❌❓❓\", 12900]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0], [\"buster\", false, \"\", 0], [\"sasavot\", false, \"\", 0], [\"gadjiev57\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"chopperinho\", false, \"\", 0]]"
  },
  "clips": [
   {
