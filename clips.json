@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:40:20Z",
+ "updated": "2026-12-11T21:41:20Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -32,7 +32,7 @@
     "display": "twitch.tv/sasavot",
     "platform": "twitch",
     "live": true,
-    "viewers": 12220,
+    "viewers": 11795,
     "title": "ОПА/ПЯТНИЦА | ✅✅✅✅✅✅❌❌✅❓"
    },
    {
@@ -48,7 +48,7 @@
     "display": "twitch.tv/pathofexilebota",
     "platform": "twitch",
     "live": true,
-    "viewers": 10307,
+    "viewers": 10138,
     "title": "[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - МАРАФОН НА ЛОВУШКАХ | чат /global 2281 ru !tg !exitlag !build !Вопросы !armory !розыгрыш"
    },
    {
@@ -56,11 +56,11 @@
     "display": "twitch.tv/recrent",
     "platform": "twitch",
     "live": true,
-    "viewers": 4712,
+    "viewers": 4809,
     "title": "[DROPS] Релиз PoE 2. Старт за Тень. Я новичок // !pari !ggsel !tg !мерч"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Natus Vincere [0:2] DO KONCA | DreamLeague S30: Playoffs | bo3 | \\\\w  !tg !win !ggsel\", 21650], [\"dota2_paragon_ru\", true, \"Natus Vincere [0:2] DO KONCA | DreamLeague S30: Playoffs | BO3 | @CrystalMaytv & @Grayne\", 21075], [\"sasavot\", true, \"ОПА/ПЯТНИЦА | ✅✅✅✅✅✅❌❌✅❓\", 12225], [\"buster\", true, \"Подкаст @ravshann @leva2k @guacamolemolly @dmitry_lixxx @overdrivezzz @oleg_coffi1\", 11850], [\"pathofexilebota\", true, \"[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - МАРАФОН НА ЛОВУШКАХ | чат /global 2281 ru !tg !exitlag !build !Вопросы !armory !розыгрыш\", 10300], [\"recrent\", true, \"[DROPS] Релиз PoE 2. Старт за Тень. Я новичок // !pari !ggsel !tg !мерч\", 4700]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Natus Vincere [0:2] DO KONCA | DreamLeague S30: Playoffs | bo3 | \\\\w  !tg !win !ggsel\", 21650], [\"dota2_paragon_ru\", true, \"Natus Vincere [0:2] DO KONCA | DreamLeague S30: Playoffs | BO3 | @CrystalMaytv & @Grayne\", 21075], [\"sasavot\", true, \"ОПА/ПЯТНИЦА | ✅✅✅✅✅✅❌❌✅❓\", 11800], [\"buster\", true, \"Подкаст @ravshann @leva2k @guacamolemolly @dmitry_lixxx @overdrivezzz @oleg_coffi1\", 11850], [\"pathofexilebota\", true, \"[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - МАРАФОН НА ЛОВУШКАХ | чат /global 2281 ru !tg !exitlag !build !Вопросы !armory !розыгрыш\", 10150], [\"recrent\", true, \"[DROPS] Релиз PoE 2. Старт за Тень. Я новичок // !pari !ggsel !tg !мерч\", 4800]]"
  },
  "clips": [
   {
