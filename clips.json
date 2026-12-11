@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T17:27:13Z",
+ "updated": "2026-12-11T17:27:30Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -84,23 +84,47 @@
     "title": "NASRAL 2026. День 12. ШАЛЬНАЯ ПЯТНИЦА !cock !насрал https://t.me/fakerstream"
    },
    {
-    "name": "technov33",
-    "display": "twitch.tv/technov33",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 3386,
-    "title": "Копим на Ёлку І Варим зеленый суп"
-   },
-   {
     "name": "gadjiev57",
     "display": "twitch.tv/gadjiev57",
     "platform": "twitch",
     "live": true,
     "viewers": 6645,
     "title": "Свидание с девушкой ЧИВИЛЯ В ШОКЕ"
+   },
+   {
+    "name": "buster",
+    "display": "twitch.tv/buster",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "ajiuratopo_0",
+    "display": "twitch.tv/ajiuratopo_0",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "esqep",
+    "display": "twitch.tv/esqep",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "sasavot",
+    "display": "twitch.tv/sasavot",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Spirit [1:1] LGD Gaming | DreamLeague S30: Playoffs | bo3 | \\\\w  @icebergdoto !tg !win !ggsel\", 25525], [\"dota2_paragon_ru\", true, \"LGD Gaming [1:1] Team Spirit | DreamLeague S30: Playoffs | BO3 | @Eiritel & @Blackarhangel\", 22725], [\"nix\", false, \"Новый герой + сложности Балагана\", 0], [\"gaechkatm\", true, \"КОШМАРИМ СИНГАПУР @irbitka 👉 !тг !гаечкабет\", 4350], [\"vinment\", true, \"КОПАЮ ЯМУ ПО ТАЙМЕРУ ☠️ !tg !Вип\", 8700], [\"chopperinho\", true, \"ОБСУЖДАЕМ МАЖОР | !bb !tg !yt\", 6125], [\"recrent\", true, \"[1440p] СОЛО ПРОТИВ СКВАДОВ. В 22:00 мск PoE 2 | !pari !ggsel !tg !мерч\", 5575], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг\", 5500], [\"mistafaker\", true, \"NASRAL 2026. День 12. ШАЛЬНАЯ ПЯТНИЦА !cock !насрал https://t.me/fakerstream\", 5075], [\"technov33\", true, \"Копим на Ёлку І Варим зеленый суп\", 3375], [\"gadjiev57\", true, \"Свидание с девушкой ЧИВИЛЯ В ШОКЕ\", 6650]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Spirit [1:1] LGD Gaming | DreamLeague S30: Playoffs | bo3 | \\\\w  @icebergdoto !tg !win !ggsel\", 25525], [\"dota2_paragon_ru\", true, \"LGD Gaming [1:1] Team Spirit | DreamLeague S30: Playoffs | BO3 | @Eiritel & @Blackarhangel\", 22725], [\"nix\", false, \"Новый герой + сложности Балагана\", 0], [\"gaechkatm\", true, \"КОШМАРИМ СИНГАПУР @irbitka 👉 !тг !гаечкабет\", 4350], [\"vinment\", true, \"КОПАЮ ЯМУ ПО ТАЙМЕРУ ☠️ !tg !Вип\", 8700], [\"chopperinho\", true, \"ОБСУЖДАЕМ МАЖОР | !bb !tg !yt\", 6125], [\"recrent\", true, \"[1440p] СОЛО ПРОТИВ СКВАДОВ. В 22:00 мск PoE 2 | !pari !ggsel !tg !мерч\", 5575], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг\", 5500], [\"mistafaker\", true, \"NASRAL 2026. День 12. ШАЛЬНАЯ ПЯТНИЦА !cock !насрал https://t.me/fakerstream\", 5075], [\"gadjiev57\", true, \"Свидание с девушкой ЧИВИЛЯ В ШОКЕ\", 6650], [\"buster\", false, \"\", 0], [\"ajiuratopo_0\", false, \"\", 0], [\"esqep\", false, \"\", 0], [\"sasavot\", false, \"\", 0]]"
  },
  "clips": [
   {
