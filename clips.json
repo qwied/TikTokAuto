@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T17:22:13Z",
+ "updated": "2026-12-11T17:22:29Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -103,6 +103,56 @@
   "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Spirit [1:1] LGD Gaming | DreamLeague S30: Playoffs | bo3 | \\\\w  @icebergdoto !tg !win !ggsel\", 21925], [\"dota2_paragon_ru\", true, \"LGD Gaming [1:1] Team Spirit | DreamLeague S30: Playoffs | BO3 | @Eiritel & @Blackarhangel\", 20325], [\"nix\", false, \"Новый герой + сложности Балагана\", 0], [\"gaechkatm\", true, \"КОШМАРИМ СИНГАПУР @irbitka 👉 !тг !гаечкабет\", 4625], [\"vinment\", true, \"КОПАЮ ЯМУ ПО ТАЙМЕРУ ☠️ !tg !Вип\", 8700], [\"chopperinho\", true, \"ОБСУЖДАЕМ МАЖОР | !bb !tg !yt\", 5925], [\"recrent\", true, \"[1440p] СОЛО ПРОТИВ СКВАДОВ. В 22:00 мск PoE 2 | !pari !ggsel !tg !мерч\", 6400], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг\", 5400], [\"mistafaker\", true, \"NASRAL 2026. День 12. ШАЛЬНАЯ ПЯТНИЦА !cock !насрал https://t.me/fakerstream\", 5150], [\"technov33\", true, \"Копим на Ёлку І Варим зеленый суп\", 3475], [\"gadjiev57\", true, \"Свидание с девушкой ЧИВИЛЯ В ШОКЕ\", 6650]]"
  },
  "clips": [
+  {
+   "id": "2026-12-11_17-17-20_vinment",
+   "file": "2026-12-11_17-17-20_vinment.mp4",
+   "url": "https://github.com/qwied/TikTokAuto/releases/download/clips-2026-12-11/2026-12-11_17-17-20_vinment.mp4",
+   "preview": "https://qwied.github.io/TikTokAuto/preview/2026-12-11_17-17-20_vinment.mp4",
+   "raw": "https://raw.githubusercontent.com/qwied/TikTokAuto/assets/2026-12-11_17-17-20_vinment.mp4",
+   "thumb": "data:image/jpeg;base64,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",
+   "size": 19077038,
+   "duration": 31.3,
+   "channel": "vinment",
+   "display": "twitch.tv/vinment",
+   "platform": "twitch",
+   "title": "КОПАЮ ЯМУ ПО ТАЙМЕРУ ☠️ !tg !Вип",
+   "score": 73.2,
+   "hashtags": [
+    "#vinment",
+    "#twitch",
+    "#рек",
+    "#рекомендации",
+    "#fyp",
+    "#foryou",
+    "#viral",
+    "#прикол",
+    "#смешно",
+    "#хайп",
+    "#стрим",
+    "#клипы",
+    "#стример"
+   ],
+   "caption": "«ВКК только что по поводу оформления Санкт размещения, *** вообще -то парылы блять, вы» — twitch.tv/vinment",
+   "subs": {
+    "lang": "ru",
+    "words": 18,
+    "aligned": true,
+    "lip_gate": true,
+    "lip_speech_pct": 53,
+    "speech_pct": 100,
+    "ok": true,
+    "hook": "ВКК только что по поводу оформления Санкт размещения, *** вообще -то парылы блять, вы",
+    "subtitles": false,
+    "peakcut_title": true,
+    "title": "ВКК только что по поводу оформления Санкт",
+    "laugh_pct": 0,
+    "laugh_peak": 0.0
+   },
+   "src": "",
+   "start": 0,
+   "created": 1797009723,
+   "gh": true
+  },
   {
    "id": "2026-12-11_17-12-42_vinment",
    "file": "2026-12-11_17-12-42_vinment.mp4",
