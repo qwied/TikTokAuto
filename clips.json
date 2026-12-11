@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:04:51Z",
+ "updated": "2026-12-11T22:05:04Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -55,12 +55,12 @@
     "name": "stray228",
     "display": "twitch.tv/stray228",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 7920,
+    "title": "ОБЗОР НОВОГО ГЕРОЯ, БЕРЕМ ЕГО И РАЗДАЕМ  !tg !bb !wow !воппер"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"Natus Vincere [0:2] DO KONCA | DreamLeague S30: Playoffs | BO3 | @CrystalMaytv & @Grayne\", 0], [\"buster\", true, \"Подкаст @ravshann @leva2k @guacamolemolly @dmitry_lixxx @overdrivezzz @oleg_coffi1\", 11975], [\"sasavot\", true, \"ОПА/ПЯТНИЦА | ✅✅✅✅✅✅❌❌✅❓\", 11475], [\"mistafaker\", true, \"NASRAL 2026. День 12. ШАЛЬНАЯ ПЯТНИЦА !cock !насрал https://t.me/fakerstream\", 5400], [\"stray228\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"Natus Vincere [0:2] DO KONCA | DreamLeague S30: Playoffs | BO3 | @CrystalMaytv & @Grayne\", 0], [\"buster\", true, \"Подкаст @ravshann @leva2k @guacamolemolly @dmitry_lixxx @overdrivezzz @oleg_coffi1\", 11975], [\"sasavot\", true, \"ОПА/ПЯТНИЦА | ✅✅✅✅✅✅❌❌✅❓\", 11475], [\"mistafaker\", true, \"NASRAL 2026. День 12. ШАЛЬНАЯ ПЯТНИЦА !cock !насрал https://t.me/fakerstream\", 5400], [\"stray228\", true, \"ОБЗОР НОВОГО ГЕРОЯ, БЕРЕМ ЕГО И РАЗДАЕМ  !tg !bb !wow !воппер\", 7925]]"
  },
  "clips": [
   {
