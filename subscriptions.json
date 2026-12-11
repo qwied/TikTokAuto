@@ -4,11 +4,13 @@
   "https://www.twitch.tv/honeymad"
  ],
  "auto_channels": [
-  "https://www.twitch.tv/buster",
   "https://www.twitch.tv/ramzes",
-  "https://www.twitch.tv/sasavot",
   "https://www.twitch.tv/dota2_paragon_ru",
-  "https://www.twitch.tv/recrent"
+  "https://www.twitch.tv/sasavot",
+  "https://www.twitch.tv/buster",
+  "https://www.twitch.tv/pathofexilebota",
+  "https://www.twitch.tv/recrent",
+  "https://www.twitch.tv/lenagol0vach"
  ],
- "auto_updated": "2026-12-11T19:53:17Z"
+ "auto_updated": "2026-12-11T20:13:47Z"
 }
