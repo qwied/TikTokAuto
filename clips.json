@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:39:19Z",
+ "updated": "2026-12-11T22:40:16Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -12,63 +12,47 @@
     "title": ""
    },
    {
-    "name": "ramzes",
-    "display": "twitch.tv/ramzes",
+    "name": "buster",
+    "display": "twitch.tv/buster",
     "platform": "twitch",
     "live": false,
     "viewers": 0,
     "title": ""
    },
    {
-    "name": "dota2_paragon_ru",
-    "display": "twitch.tv/dota2_paragon_ru",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": "Natus Vincere [0:2] DO KONCA | DreamLeague S30: Playoffs | BO3 | @CrystalMaytv & @Grayne"
-   },
-   {
-    "name": "buster",
-    "display": "twitch.tv/buster",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 10391,
-    "title": "Подкаст @ravshann @leva2k @guacamolemolly @dmitry_lixxx @overdrivezzz @oleg_coffi1"
-   },
-   {
     "name": "sasavot",
     "display": "twitch.tv/sasavot",
     "platform": "twitch",
-    "live": true,
-    "viewers": 11803,
-    "title": "ОПА/ПЯТНИЦА | ✅✅✅✅✅✅❌❌✅❓"
-   },
-   {
-    "name": "mistafaker",
-    "display": "twitch.tv/mistafaker",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 5538,
-    "title": "NASRAL 2026. День 12. ШАЛЬНАЯ ПЯТНИЦА !cock !насрал https://t.me/fakerstream"
-   },
-   {
-    "name": "stray228",
-    "display": "twitch.tv/stray228",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 7117,
-    "title": "ОБЗОР НОВОГО ГЕРОЯ, БЕРЕМ ЕГО И РАЗДАЕМ  !tg !bb !wow !воппер"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "pathofexilebota",
     "display": "twitch.tv/pathofexilebota",
     "platform": "twitch",
-    "live": true,
-    "viewers": 10063,
-    "title": "[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - МАРАФОН НА ЛОВУШКАХ | чат /global 2281 ru !tg !exitlag !build !Вопросы !armory !розыгрыш"
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "stray228",
+    "display": "twitch.tv/stray228",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "mistafaker",
+    "display": "twitch.tv/mistafaker",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"Natus Vincere [0:2] DO KONCA | DreamLeague S30: Playoffs | BO3 | @CrystalMaytv & @Grayne\", 0], [\"buster\", true, \"Подкаст @ravshann @leva2k @guacamolemolly @dmitry_lixxx @overdrivezzz @oleg_coffi1\", 10400], [\"sasavot\", true, \"ОПА/ПЯТНИЦА | ✅✅✅✅✅✅❌❌✅❓\", 11800], [\"mistafaker\", true, \"NASRAL 2026. День 12. ШАЛЬНАЯ ПЯТНИЦА !cock !насрал https://t.me/fakerstream\", 5550], [\"stray228\", true, \"ОБЗОР НОВОГО ГЕРОЯ, БЕРЕМ ЕГО И РАЗДАЕМ  !tg !bb !wow !воппер\", 7125], [\"pathofexilebota\", true, \"[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - МАРАФОН НА ЛОВУШКАХ | чат /global 2281 ru !tg !exitlag !build !Вопросы !armory !розыгрыш\", 10075]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"buster\", false, \"\", 0], [\"sasavot\", false, \"\", 0], [\"pathofexilebota\", false, \"\", 0], [\"stray228\", false, \"\", 0], [\"mistafaker\", false, \"\", 0]]"
  },
  "clips": [
   {
