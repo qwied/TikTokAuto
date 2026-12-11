@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:58:15Z",
+ "updated": "2026-12-11T00:58:30Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -17,7 +17,7 @@
     "platform": "twitch",
     "live": true,
     "viewers": 689,
-    "title": "ЕДЕМ ЗА МИЛАШКОЙ !TG"
+    "title": "Легкий вечер !!!"
    },
    {
     "name": "sasavot",
@@ -36,7 +36,7 @@
     "title": "The Game Awards 2026"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"marat_schelkovskyi\", true, \"ЕДЕМ ЗА МИЛАШКОЙ !TG\", 700], [\"sasavot\", true, \"ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ\", 10025], [\"welovegames\", true, \"The Game Awards 2026\", 6725]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"marat_schelkovskyi\", true, \"Легкий вечер !!!\", 700], [\"sasavot\", true, \"ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ\", 10025], [\"welovegames\", true, \"The Game Awards 2026\", 6725]]"
  },
  "clips": [
   {
