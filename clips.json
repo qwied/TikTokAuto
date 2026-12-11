@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:32:01Z",
+ "updated": "2026-12-11T08:32:33Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -26,9 +26,17 @@
     "live": true,
     "viewers": 5246,
     "title": "!насрал день 12 !нога"
+   },
+   {
+    "name": "dmitry_lixxx",
+    "display": "twitch.tv/dmitry_lixxx",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL ДОБРОЕ УТРО\", 6825], [\"dunduk\", true, \"!насрал день 12 !нога\", 5250]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL ДОБРОЕ УТРО\", 6825], [\"dunduk\", true, \"!насрал день 12 !нога\", 5250], [\"dmitry_lixxx\", false, \"\", 0]]"
  },
  "clips": [
   {
