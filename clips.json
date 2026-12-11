@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T03:00:23Z",
+ "updated": "2026-12-11T03:01:23Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -24,11 +24,11 @@
     "display": "twitch.tv/welovegames",
     "platform": "twitch",
     "live": true,
-    "viewers": 7293,
+    "viewers": 7286,
     "title": "The Game Awards 2026"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"sasavot\", false, \"ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ\", 0], [\"welovegames\", true, \"The Game Awards 2026\", 7300]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"sasavot\", false, \"ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ\", 0], [\"welovegames\", true, \"The Game Awards 2026\", 7275]]"
  },
  "clips": [
   {
