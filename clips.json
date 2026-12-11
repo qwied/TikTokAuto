@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:16:02Z",
+ "updated": "2026-12-11T10:16:16Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -87,6 +87,56 @@
   "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴 Vitality 0:1 1w | PGL Major Singapore 2026 Playoffs | @shadowkekw @m3wsu !бот !скидка\", 97700], [\"bysl4m\", true, \"Vitality [0:1] The One | PGL Major Singapore 2026 Quarterfinals | КРИВОЙ ЭФИР | Day 2 | @bySL4M @WorldEdit @jerry256cs2 @hooch\", 29225], [\"cs2_paragon_ru\", true, \"[RU] Team Vitality [0:1] The One | PGL Major Singapore 2026: Playoffs | BO3 | @yarushkin1, @Lampaaa & @cybercracken\", 10100], [\"d1pro4\", true, \"Оренбург. Супер Лига\", 11325], [\"skywhywalker\", true, \"🏆 Vitality [0:1] 1win | PGL Major Singapore 2026 Quarterfinal | !ставка !fonbet\", 11075], [\"melharucos\", true, \"Какой-то день Насрала\", 5875], [\"bratishkinoff\", true, \"PGL Major Singapore • Vitality 0×1 1W • 35s delay • @forz9r\", 6000], [\"dunduk\", true, \"!насрал день 12 !нога\", 5300], [\"syphon_bullets\", true, \"доказываю, что не казуал\", 50]]"
  },
  "clips": [
+  {
+   "id": "2026-12-11_10-10-26_dunduk",
+   "file": "2026-12-11_10-10-26_dunduk.mp4",
+   "url": "https://github.com/qwied/TikTokAuto/releases/download/clips-2026-12-11/2026-12-11_10-10-26_dunduk.mp4",
+   "preview": "https://qwied.github.io/TikTokAuto/preview/2026-12-11_10-10-26_dunduk.mp4",
+   "raw": "https://raw.githubusercontent.com/qwied/TikTokAuto/assets/2026-12-11_10-10-26_dunduk.mp4",
+   "thumb": "data:image/jpeg;base64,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",
+   "size": 25166040,
+   "duration": 36.1,
+   "channel": "dunduk",
+   "display": "twitch.tv/dunduk",
+   "platform": "twitch",
+   "title": "!насрал день 12 !нога",
+   "score": 75.0,
+   "hashtags": [
+    "#dunduk",
+    "#twitch",
+    "#рек",
+    "#рекомендации",
+    "#fyp",
+    "#foryou",
+    "#viral",
+    "#прикол",
+    "#смешно",
+    "#хайп",
+    "#стрим",
+    "#клипы",
+    "#стример"
+   ],
+   "caption": "«только выбери место, то свой что можно уже ничего и не сделать блять, всё,» — twitch.tv/dunduk",
+   "subs": {
+    "lang": "ru",
+    "words": 48,
+    "aligned": true,
+    "lip_gate": true,
+    "lip_speech_pct": 54,
+    "speech_pct": 94,
+    "ok": true,
+    "hook": "только выбери место, то свой что можно уже ничего и не сделать блять, всё,",
+    "subtitles": false,
+    "peakcut_title": true,
+    "title": "Шаверму, ты так страдаешь",
+    "laugh_pct": 0,
+    "laugh_peak": 0.0
+   },
+   "src": "",
+   "start": 0,
+   "created": 1796984137,
+   "gh": true
+  },
   {
    "id": "2026-12-11_10-02-20_melharucos",
    "file": "2026-12-11_10-02-20_melharucos.mp4",
