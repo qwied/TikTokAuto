@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:30:16Z",
+ "updated": "2026-12-11T16:30:31Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -31,8 +31,8 @@
     "name": "cs2_paragon_ru",
     "display": "twitch.tv/cs2_paragon_ru",
     "platform": "twitch",
-    "live": true,
-    "viewers": 1511,
+    "live": false,
+    "viewers": 0,
     "title": "[RU] FURIA [2:1] Team Spirit | PGL Major Singapore 2026: Playoffs | BO3 |  @liTTle_cs, @siberiancaster & @Roma_roo"
    },
    {
@@ -108,7 +108,7 @@
     "title": "Свидание с девушкой ЧИВИЛЯ В ШОКЕ"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", false, \"🔴 Spirit 1:1 FURIA | PGL Major Singapore 2026 Playoffs | @shadowkekw @m3wsu !бот !скидка\", 0], [\"bysl4m\", true, \"FURIA [1:1] Spirit | PGL Major Singapore 2026 Quarterfinals | КРИВОЙ ЭФИР | Day 2 | @bySL4M @WorldEdit @jerry256cs2 @hooch\", 20075], [\"cs2_paragon_ru\", true, \"[RU] FURIA [2:1] Team Spirit | PGL Major Singapore 2026: Playoffs | BO3 |  @liTTle_cs, @siberiancaster & @Roma_roo\", 1500], [\"skywhywalker\", true, \"🏆 FURIA [2:1] Spirit | PGL Major Singapore 2026 Quarterfinal | !ставка !fonbet\", 11525], [\"ramzes\", true, \"Team Spirit [0:1] LGD Gaming | DreamLeague S30: Playoffs | bo3 | \\\\w  @icebergdoto !tg !win !ggsel\", 24050], [\"nix\", true, \"Новый герой + сложности Балагана w/ Alagon Sportik Hellscream\", 13450], [\"dota2_paragon_ru\", true, \"LGD Gaming [1:0] Team Spirit | DreamLeague S30: Playoffs | BO3 | @Eiritel & @Blackarhangel\", 20800], [\"bratishkinoff\", true, \"PGL Major Singapore • Spirit 1×2 Furry • 35s delay • @forz9r\", 3600], [\"vinment\", true, \"КОПАЮ ЯМУ ПО ТАЙМЕРУ ☠️ !tg !Вип\", 8675], [\"t2x2\", true, \"FURIA 2:1 Team Spirit | PGL Major Singapore | Тг: t.me/t2xtwitch (донаты офф)\", 5400], [\"dmitry_lixxx\", false, \"[MAJOR] FURIA [1:1] Spirit | BO3 | PGL Major Singapore 2026 Quarter-final /w @Aunkere @overdrivezzz | !tg !winline !ЯО\", 0], [\"gadjiev57\", true, \"Свидание с девушкой ЧИВИЛЯ В ШОКЕ\", 7675]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", false, \"🔴 Spirit 1:1 FURIA | PGL Major Singapore 2026 Playoffs | @shadowkekw @m3wsu !бот !скидка\", 0], [\"bysl4m\", true, \"FURIA [1:1] Spirit | PGL Major Singapore 2026 Quarterfinals | КРИВОЙ ЭФИР | Day 2 | @bySL4M @WorldEdit @jerry256cs2 @hooch\", 20075], [\"cs2_paragon_ru\", false, \"[RU] FURIA [2:1] Team Spirit | PGL Major Singapore 2026: Playoffs | BO3 |  @liTTle_cs, @siberiancaster & @Roma_roo\", 0], [\"skywhywalker\", true, \"🏆 FURIA [2:1] Spirit | PGL Major Singapore 2026 Quarterfinal | !ставка !fonbet\", 11525], [\"ramzes\", true, \"Team Spirit [0:1] LGD Gaming | DreamLeague S30: Playoffs | bo3 | \\\\w  @icebergdoto !tg !win !ggsel\", 24050], [\"nix\", true, \"Новый герой + сложности Балагана w/ Alagon Sportik Hellscream\", 13450], [\"dota2_paragon_ru\", true, \"LGD Gaming [1:0] Team Spirit | DreamLeague S30: Playoffs | BO3 | @Eiritel & @Blackarhangel\", 20800], [\"bratishkinoff\", true, \"PGL Major Singapore • Spirit 1×2 Furry • 35s delay • @forz9r\", 3600], [\"vinment\", true, \"КОПАЮ ЯМУ ПО ТАЙМЕРУ ☠️ !tg !Вип\", 8675], [\"t2x2\", true, \"FURIA 2:1 Team Spirit | PGL Major Singapore | Тг: t.me/t2xtwitch (донаты офф)\", 5400], [\"dmitry_lixxx\", false, \"[MAJOR] FURIA [1:1] Spirit | BO3 | PGL Major Singapore 2026 Quarter-final /w @Aunkere @overdrivezzz | !tg !winline !ЯО\", 0], [\"gadjiev57\", true, \"Свидание с девушкой ЧИВИЛЯ В ШОКЕ\", 7675]]"
  },
  "clips": [
   {
