@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:00:18Z",
+ "updated": "2026-12-11T23:00:30Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -23,8 +23,8 @@
     "name": "sasavot",
     "display": "twitch.tv/sasavot",
     "platform": "twitch",
-    "live": true,
-    "viewers": 9160,
+    "live": false,
+    "viewers": 0,
     "title": "ОПА/ПЯТНИЦА | ✅✅✅✅✅✅❌❌✅✅"
    },
    {
@@ -52,7 +52,7 @@
     "title": "NASRAL 2026. День 12. ШАЛЬНАЯ ПЯТНИЦА !cock !насрал https://t.me/fakerstream"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"buster\", false, \"Подкаст @ravshann @leva2k @guacamolemolly @dmitry_lixxx @overdrivezzz @oleg_coffi1\", 0], [\"sasavot\", true, \"ОПА/ПЯТНИЦА | ✅✅✅✅✅✅❌❌✅✅\", 9150], [\"pathofexilebota\", true, \"[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - МАРАФОН НА ЛОВУШКАХ | чат /global 2281 ru !tg !exitlag !build !Вопросы !armory !розыгрыш\", 7800], [\"stray228\", true, \"ОБЗОР НОВОГО ГЕРОЯ, БЕРЕМ ЕГО И РАЗДАЕМ  !tg !bb !wow !воппер\", 6600], [\"mistafaker\", false, \"NASRAL 2026. День 12. ШАЛЬНАЯ ПЯТНИЦА !cock !насрал https://t.me/fakerstream\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"buster\", false, \"Подкаст @ravshann @leva2k @guacamolemolly @dmitry_lixxx @overdrivezzz @oleg_coffi1\", 0], [\"sasavot\", false, \"ОПА/ПЯТНИЦА | ✅✅✅✅✅✅❌❌✅✅\", 0], [\"pathofexilebota\", true, \"[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - МАРАФОН НА ЛОВУШКАХ | чат /global 2281 ru !tg !exitlag !build !Вопросы !armory !розыгрыш\", 7800], [\"stray228\", true, \"ОБЗОР НОВОГО ГЕРОЯ, БЕРЕМ ЕГО И РАЗДАЕМ  !tg !bb !wow !воппер\", 6600], [\"mistafaker\", false, \"NASRAL 2026. День 12. ШАЛЬНАЯ ПЯТНИЦА !cock !насрал https://t.me/fakerstream\", 0]]"
  },
  "clips": [
   {
