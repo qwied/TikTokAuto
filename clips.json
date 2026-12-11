@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:04:20Z",
+ "updated": "2026-12-11T21:05:20Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -40,7 +40,7 @@
     "display": "twitch.tv/buster",
     "platform": "twitch",
     "live": true,
-    "viewers": 12949,
+    "viewers": 12768,
     "title": "Подкаст @ravshann @leva2k @guacamolemolly @dmitry_lixxx @overdrivezzz @oleg_coffi1"
    },
    {
@@ -60,7 +60,7 @@
     "title": "[DROPS] Релиз PoE 2. Старт за Тень. Я новичок // !pari !ggsel !tg !мерч"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Natus Vincere [0:1] DO KONCA | DreamLeague S30: Playoffs | bo3 | \\\\w  !tg !win !ggsel\", 29500], [\"dota2_paragon_ru\", true, \"Natus Vincere [0:1] DO KONCA | DreamLeague S30: Playoffs | BO3 | @CrystalMaytv & @Grayne\", 20775], [\"sasavot\", true, \"ОПА/ПЯТНИЦА | ✅✅✅✅✅✅❌❌❓❓\", 12600], [\"buster\", true, \"Подкаст @ravshann @leva2k @guacamolemolly @dmitry_lixxx @overdrivezzz @oleg_coffi1\", 12950], [\"pathofexilebota\", true, \"[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - МАРАФОН НА ЛОВУШКАХ | чат /global 2281 ru !tg !exitlag !build !Вопросы !armory !розыгрыш\", 10575], [\"recrent\", true, \"[DROPS] Релиз PoE 2. Старт за Тень. Я новичок // !pari !ggsel !tg !мерч\", 5050]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Natus Vincere [0:1] DO KONCA | DreamLeague S30: Playoffs | bo3 | \\\\w  !tg !win !ggsel\", 29500], [\"dota2_paragon_ru\", true, \"Natus Vincere [0:1] DO KONCA | DreamLeague S30: Playoffs | BO3 | @CrystalMaytv & @Grayne\", 20775], [\"sasavot\", true, \"ОПА/ПЯТНИЦА | ✅✅✅✅✅✅❌❌❓❓\", 12600], [\"buster\", true, \"Подкаст @ravshann @leva2k @guacamolemolly @dmitry_lixxx @overdrivezzz @oleg_coffi1\", 12775], [\"pathofexilebota\", true, \"[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - МАРАФОН НА ЛОВУШКАХ | чат /global 2281 ru !tg !exitlag !build !Вопросы !armory !розыгрыш\", 10575], [\"recrent\", true, \"[DROPS] Релиз PoE 2. Старт за Тень. Я новичок // !pari !ggsel !tg !мерч\", 5050]]"
  },
  "clips": [
   {
