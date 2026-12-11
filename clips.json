@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:42:12Z",
+ "updated": "2026-12-11T18:43:12Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -24,7 +24,7 @@
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
     "live": true,
-    "viewers": 14286,
+    "viewers": 15553,
     "title": "DO KONCA [0:0] Natus Vincere | DreamLeague S30: Playoffs | BO3 | @CrystalMaytv & @Grayne"
    },
    {
@@ -32,7 +32,7 @@
     "display": "twitch.tv/buster",
     "platform": "twitch",
     "live": true,
-    "viewers": 17450,
+    "viewers": 17207,
     "title": "Подкаст @ravshann @leva2k @guacamolemolly @dmitry_lixxx @overdrivezzz @oleg_coffi1"
    },
    {
@@ -64,19 +64,19 @@
     "display": "twitch.tv/chopperinho",
     "platform": "twitch",
     "live": true,
-    "viewers": 3455,
+    "viewers": 3494,
     "title": "ОБСУЖДАЕМ МАЖОР | !bb !tg !yt"
    },
    {
-    "name": "lenagol0vach",
-    "display": "twitch.tv/lenagol0vach",
+    "name": "technov33",
+    "display": "twitch.tv/technov33",
     "platform": "twitch",
-    "live": true,
-    "viewers": 4806,
-    "title": "🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Natus Vincere [0:0] DO KONCA | DreamLeague S30: Playoffs | bo3 | \\\\w  @vovapain !tg !win !ggsel\", 19200], [\"dota2_paragon_ru\", true, \"DO KONCA [0:0] Natus Vincere | DreamLeague S30: Playoffs | BO3 | @CrystalMaytv & @Grayne\", 14275], [\"buster\", true, \"Подкаст @ravshann @leva2k @guacamolemolly @dmitry_lixxx @overdrivezzz @oleg_coffi1\", 17450], [\"sasavot\", true, \"ОПА/ПЯТНИЦА | ✅✅✅✅✅✅❌❌❓❓\", 14425], [\"gadjiev57\", false, \"Свидание с девушкой ЧИВИЛЯ В ШОКЕ\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 12. ШАЛЬНАЯ ПЯТНИЦА !cock !насрал https://t.me/fakerstream\", 4425], [\"chopperinho\", true, \"ОБСУЖДАЕМ МАЖОР | !bb !tg !yt\", 3450], [\"lenagol0vach\", true, \"🏆 НОВЫЙ ПАТЧ 7.42 🏆 ПУТЬ В ТОП 100 🏆 ЖЕСТКИЙ АП ММР 🍔 БЫЛО 15к ММР 🍆 ТЕСТИМ НОВЫЙ ПАТЧ ⭐ НАШЕЛ ИМБУ ПАТЧА ⭐🧀🏆⭐\", 4800]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Natus Vincere [0:0] DO KONCA | DreamLeague S30: Playoffs | bo3 | \\\\w  @vovapain !tg !win !ggsel\", 19200], [\"dota2_paragon_ru\", true, \"DO KONCA [0:0] Natus Vincere | DreamLeague S30: Playoffs | BO3 | @CrystalMaytv & @Grayne\", 15550], [\"buster\", true, \"Подкаст @ravshann @leva2k @guacamolemolly @dmitry_lixxx @overdrivezzz @oleg_coffi1\", 17200], [\"sasavot\", true, \"ОПА/ПЯТНИЦА | ✅✅✅✅✅✅❌❌❓❓\", 14425], [\"gadjiev57\", false, \"Свидание с девушкой ЧИВИЛЯ В ШОКЕ\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 12. ШАЛЬНАЯ ПЯТНИЦА !cock !насрал https://t.me/fakerstream\", 4425], [\"chopperinho\", true, \"ОБСУЖДАЕМ МАЖОР | !bb !tg !yt\", 3500], [\"technov33\", false, \"\", 0]]"
  },
  "clips": [
   {
