@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:57:25Z",
+ "updated": "2026-12-11T18:58:23Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,68 +15,44 @@
     "name": "ramzes",
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
-    "live": true,
-    "viewers": 25045,
-    "title": "Natus Vincere [0:0] DO KONCA | DreamLeague S30: Playoffs | bo3 | \\w  @vovapain !tg !win !ggsel"
-   },
-   {
-    "name": "dota2_paragon_ru",
-    "display": "twitch.tv/dota2_paragon_ru",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 17967,
-    "title": "DO KONCA [0:0] Natus Vincere | DreamLeague S30: Playoffs | BO3 | @CrystalMaytv & @Grayne"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "buster",
     "display": "twitch.tv/buster",
     "platform": "twitch",
-    "live": true,
-    "viewers": 16913,
-    "title": "Подкаст @ravshann @leva2k @guacamolemolly @dmitry_lixxx @overdrivezzz @oleg_coffi1"
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "dota2_paragon_ru",
+    "display": "twitch.tv/dota2_paragon_ru",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "sasavot",
     "display": "twitch.tv/sasavot",
     "platform": "twitch",
-    "live": true,
-    "viewers": 14484,
-    "title": "ОПА/ПЯТНИЦА | ✅✅✅✅✅✅❌❌❓❓"
-   },
-   {
-    "name": "gadjiev57",
-    "display": "twitch.tv/gadjiev57",
-    "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "Свидание с девушкой ЧИВИЛЯ В ШОКЕ"
-   },
-   {
-    "name": "mistafaker",
-    "display": "twitch.tv/mistafaker",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 4280,
-    "title": "NASRAL 2026. День 12. ШАЛЬНАЯ ПЯТНИЦА !cock !насрал https://t.me/fakerstream"
-   },
-   {
-    "name": "chopperinho",
-    "display": "twitch.tv/chopperinho",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 3508,
-    "title": "ОБСУЖДАЕМ МАЖОР | !bb !tg !yt"
+    "title": ""
    },
    {
     "name": "technov33",
     "display": "twitch.tv/technov33",
     "platform": "twitch",
-    "live": true,
-    "viewers": 10094,
-    "title": "Копим на Ёлку І Играем"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Natus Vincere [0:0] DO KONCA | DreamLeague S30: Playoffs | bo3 | \\\\w  @vovapain !tg !win !ggsel\", 25050], [\"dota2_paragon_ru\", true, \"DO KONCA [0:0] Natus Vincere | DreamLeague S30: Playoffs | BO3 | @CrystalMaytv & @Grayne\", 17975], [\"buster\", true, \"Подкаст @ravshann @leva2k @guacamolemolly @dmitry_lixxx @overdrivezzz @oleg_coffi1\", 16925], [\"sasavot\", true, \"ОПА/ПЯТНИЦА | ✅✅✅✅✅✅❌❌❓❓\", 14475], [\"gadjiev57\", false, \"Свидание с девушкой ЧИВИЛЯ В ШОКЕ\", 0], [\"mistafaker\", true, \"NASRAL 2026. День 12. ШАЛЬНАЯ ПЯТНИЦА !cock !насрал https://t.me/fakerstream\", 4275], [\"chopperinho\", true, \"ОБСУЖДАЕМ МАЖОР | !bb !tg !yt\", 3500], [\"technov33\", true, \"Копим на Ёлку І Играем\", 10100]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"buster\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0], [\"sasavot\", false, \"\", 0], [\"technov33\", false, \"\", 0]]"
  },
  "clips": [
   {
