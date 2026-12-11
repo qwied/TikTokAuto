@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:13:16Z",
+ "updated": "2026-12-11T00:13:33Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -26,9 +26,17 @@
     "live": false,
     "viewers": 0,
     "title": "Оренбург. Отдых"
+   },
+   {
+    "name": "marat_schelkovskyi",
+    "display": "twitch.tv/marat_schelkovskyi",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"sasavot\", true, \"ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ\", 10350], [\"d1pro4\", false, \"Оренбург. Отдых\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"sasavot\", true, \"ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ\", 10350], [\"d1pro4\", false, \"Оренбург. Отдых\", 0], [\"marat_schelkovskyi\", false, \"\", 0]]"
  },
  "clips": [
   {
