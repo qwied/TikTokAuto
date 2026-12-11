@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:47:59Z",
+ "updated": "2026-12-11T08:48:14Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,28 +15,28 @@
     "name": "dawgonosik",
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 6857,
+    "title": "NASRAL ДОБРОЕ УТРО"
    },
    {
     "name": "dmitry_lixxx",
     "display": "twitch.tv/dmitry_lixxx",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5028,
+    "title": "[MAJOR] Vitality [0:0] 1W | BO3 | PGL Major Singapore 2026 Quarter-final | !tg !winline !ЯО"
    },
    {
     "name": "dunduk",
     "display": "twitch.tv/dunduk",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5223,
+    "title": "!насрал день 12 !нога"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dawgonosik\", false, \"\", 0], [\"dmitry_lixxx\", false, \"\", 0], [\"dunduk\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL ДОБРОЕ УТРО\", 6850], [\"dmitry_lixxx\", true, \"[MAJOR] Vitality [0:0] 1W | BO3 | PGL Major Singapore 2026 Quarter-final | !tg !winline !ЯО\", 5025], [\"dunduk\", true, \"!насрал день 12 !нога\", 5225]]"
  },
  "clips": [
   {
