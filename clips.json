@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T17:11:13Z",
+ "updated": "2026-12-11T17:12:08Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -103,6 +103,55 @@
   "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Spirit [1:1] LGD Gaming | DreamLeague S30: Playoffs | bo3 | \\\\w  @icebergdoto !tg !win !ggsel\", 18900], [\"dota2_paragon_ru\", true, \"LGD Gaming [1:1] Team Spirit | DreamLeague S30: Playoffs | BO3 | @Eiritel & @Blackarhangel\", 16525], [\"nix\", false, \"Новый герой + сложности Балагана\", 0], [\"gaechkatm\", true, \"УЛЕТЕЛИ В СИНГАПУР 👉 !тг !гаечкабет\", 4625], [\"vinment\", true, \"КОПАЮ ЯМУ ПО ТАЙМЕРУ ☠️ !tg !Вип\", 8900], [\"chopperinho\", true, \"ОБСУЖДАЕМ МАЖОР | !bb !tg !yt\", 6300], [\"recrent\", true, \"[1440p] Новые трейлеры с TGA | !pari !ggsel !tg !мерч\", 7125], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг\", 5425], [\"mistafaker\", true, \"NASRAL 2026. День 12. ШАЛЬНАЯ ПЯТНИЦА !cock !насрал https://t.me/fakerstream\", 5150], [\"technov33\", true, \"Копим на Ёлку І Варим зеленый суп\", 3475], [\"gadjiev57\", true, \"Свидание с девушкой ЧИВИЛЯ В ШОКЕ\", 7075]]"
  },
  "clips": [
+  {
+   "id": "2026-12-11_17-07-51_vinment",
+   "file": "2026-12-11_17-07-51_vinment.mp4",
+   "url": "https://github.com/qwied/TikTokAuto/releases/download/clips-2026-12-11/2026-12-11_17-07-51_vinment.mp4",
+   "preview": "https://qwied.github.io/TikTokAuto/preview/2026-12-11_17-07-51_vinment.mp4",
+   "raw": "https://raw.githubusercontent.com/qwied/TikTokAuto/assets/2026-12-11_17-07-51_vinment.mp4",
+   "thumb": "data:image/jpeg;base64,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",
+   "size": 17183255,
+   "duration": 30.3,
+   "channel": "vinment",
+   "display": "twitch.tv/vinment",
+   "platform": "twitch",
+   "title": "КОПАЮ ЯМУ ПО ТАЙМЕРУ ☠️ !tg !Вип",
+   "score": 72.0,
+   "hashtags": [
+    "#vinment",
+    "#twitch",
+    "#рек",
+    "#рекомендации",
+    "#fyp",
+    "#foryou",
+    "#viral",
+    "#прикол",
+    "#смешно",
+    "#хайп",
+    "#стрим",
+    "#клипы",
+    "#стример"
+   ],
+   "caption": "Лучший момент со стрима twitch.tv/vinment",
+   "subs": {
+    "lang": "ru",
+    "words": 0,
+    "aligned": true,
+    "lip_gate": true,
+    "lip_speech_pct": 37,
+    "speech_pct": 26,
+    "ok": false,
+    "subtitles": false,
+    "peakcut_title": true,
+    "title": "Он не ожидал ТАКОГО от неё",
+    "laugh_pct": 0,
+    "laugh_peak": 0.0
+   },
+   "src": "",
+   "start": 0,
+   "created": 1797009097,
+   "gh": true
+  },
   {
    "id": "2026-12-11_17-00-45_ramzes",
    "file": "2026-12-11_17-00-45_ramzes.mp4",
