@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:12:33Z",
+ "updated": "2026-12-11T08:12:46Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -23,12 +23,12 @@
     "name": "dunduk",
     "display": "twitch.tv/dunduk",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5159,
+    "title": "!насрал день 12 !нога"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL ДОБРОЕ УТРО\", 5575], [\"dunduk\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL ДОБРОЕ УТРО\", 5575], [\"dunduk\", true, \"!насрал день 12 !нога\", 5150]]"
  },
  "clips": [
   {
