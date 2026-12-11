@@ -1,43 +1,11 @@
 {
- "updated": "2026-12-11T23:49:57Z",
+ "updated": "2026-12-11T23:50:02Z",
  "meta": {
   "mode": "github",
   "channels": [
    {
     "name": "honeymad",
     "display": "twitch.tv/honeymad",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "dota2_paragon_ru",
-    "display": "twitch.tv/dota2_paragon_ru",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "sasavot",
-    "display": "twitch.tv/sasavot",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "buster",
-    "display": "twitch.tv/buster",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
-   },
-   {
-    "name": "mistafaker",
-    "display": "twitch.tv/mistafaker",
     "platform": "twitch",
     "live": false,
     "viewers": 0,
@@ -52,7 +20,7 @@
     "title": "ОБЗОР НОВОГО ГЕРОЯ, БЕРЕМ ЕГО И РАЗДАЕМ  !tg !bb !wow !воппер"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0], [\"sasavot\", false, \"\", 0], [\"buster\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"stray228\", true, \"ОБЗОР НОВОГО ГЕРОЯ, БЕРЕМ ЕГО И РАЗДАЕМ  !tg !bb !wow !воппер\", 5850]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"stray228\", true, \"ОБЗОР НОВОГО ГЕРОЯ, БЕРЕМ ЕГО И РАЗДАЕМ  !tg !bb !wow !воппер\", 5850]]"
  },
  "clips": [
   {
