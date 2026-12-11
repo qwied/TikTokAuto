@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:09:23Z",
+ "updated": "2026-12-11T19:09:38Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -17,7 +17,7 @@
     "platform": "twitch",
     "live": true,
     "viewers": 26918,
-    "title": "Natus Vincere [0:0] DO KONCA | DreamLeague S30: Playoffs | bo3 | \\w  @vovapain !tg !win !ggsel"
+    "title": "Natus Vincere [0:0] DO KONCA | DreamLeague S30: Playoffs | bo3 | \\w  !tg !win !ggsel"
    },
    {
     "name": "buster",
@@ -52,7 +52,7 @@
     "title": "Копим на Ёлку І Играем"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Natus Vincere [0:0] DO KONCA | DreamLeague S30: Playoffs | bo3 | \\\\w  @vovapain !tg !win !ggsel\", 26925], [\"buster\", true, \"Подкаст @ravshann @leva2k @guacamolemolly @dmitry_lixxx @overdrivezzz @oleg_coffi1\", 16125], [\"dota2_paragon_ru\", true, \"DO KONCA [0:0] Natus Vincere | DreamLeague S30: Playoffs | BO3 | @CrystalMaytv & @Grayne\", 18850], [\"sasavot\", true, \"ОПА/ПЯТНИЦА | ✅✅✅✅✅✅❌❌❓❓\", 14000], [\"technov33\", true, \"Копим на Ёлку І Играем\", 10000]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Natus Vincere [0:0] DO KONCA | DreamLeague S30: Playoffs | bo3 | \\\\w  !tg !win !ggsel\", 26925], [\"buster\", true, \"Подкаст @ravshann @leva2k @guacamolemolly @dmitry_lixxx @overdrivezzz @oleg_coffi1\", 16125], [\"dota2_paragon_ru\", true, \"DO KONCA [0:0] Natus Vincere | DreamLeague S30: Playoffs | BO3 | @CrystalMaytv & @Grayne\", 18850], [\"sasavot\", true, \"ОПА/ПЯТНИЦА | ✅✅✅✅✅✅❌❌❓❓\", 14000], [\"technov33\", true, \"Копим на Ёлку І Играем\", 10000]]"
  },
  "clips": [
   {
