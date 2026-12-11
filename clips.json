@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:05:15Z",
+ "updated": "2026-12-11T01:05:24Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -12,20 +12,28 @@
     "title": ""
    },
    {
-    "name": "marat_schelkovskyi",
-    "display": "twitch.tv/marat_schelkovskyi",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 612,
-    "title": "Легкий вечер !!!"
-   },
-   {
     "name": "sasavot",
     "display": "twitch.tv/sasavot",
     "platform": "twitch",
     "live": true,
     "viewers": 10140,
     "title": "ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ"
+   },
+   {
+    "name": "d1pro4",
+    "display": "twitch.tv/d1pro4",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "cutestar",
+    "display": "twitch.tv/cutestar",
+    "platform": "twitch",
+    "live": true,
+    "viewers": 11028,
+    "title": "стоны за фоллоу маленький пикми мальчик"
    },
    {
     "name": "welovegames",
@@ -36,7 +44,7 @@
     "title": "The Game Awards 2026"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"marat_schelkovskyi\", true, \"Легкий вечер !!!\", 600], [\"sasavot\", true, \"ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ\", 10150], [\"welovegames\", true, \"The Game Awards 2026\", 6925]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"sasavot\", true, \"ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ\", 10150], [\"d1pro4\", false, \"\", 0], [\"cutestar\", true, \"стоны за фоллоу маленький пикми мальчик\", 11025], [\"welovegames\", true, \"The Game Awards 2026\", 6925]]"
  },
  "clips": [
   {
