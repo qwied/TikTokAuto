@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T02:19:53Z",
+ "updated": "2026-12-11T02:20:08Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,20 +15,20 @@
     "name": "sasavot",
     "display": "twitch.tv/sasavot",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 7918,
+    "title": "ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ"
    },
    {
     "name": "welovegames",
     "display": "twitch.tv/welovegames",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 7146,
+    "title": "The Game Awards 2026"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"sasavot\", false, \"\", 0], [\"welovegames\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"sasavot\", true, \"ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ\", 7925], [\"welovegames\", true, \"The Game Awards 2026\", 7150]]"
  },
  "clips": [
   {
