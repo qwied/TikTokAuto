@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:32:46Z",
+ "updated": "2026-12-11T08:34:01Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -32,11 +32,11 @@
     "display": "twitch.tv/dmitry_lixxx",
     "platform": "twitch",
     "live": true,
-    "viewers": 5924,
+    "viewers": 5766,
     "title": "[MAJOR] Vitality [0:0] 1W | BO3 | PGL Major Singapore 2026 Quarter-final | !tg !winline !ЯО"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL ДОБРОЕ УТРО\", 6825], [\"dunduk\", true, \"!насрал день 12 !нога\", 5250], [\"dmitry_lixxx\", true, \"[MAJOR] Vitality [0:0] 1W | BO3 | PGL Major Singapore 2026 Quarter-final | !tg !winline !ЯО\", 5925]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL ДОБРОЕ УТРО\", 6825], [\"dunduk\", true, \"!насрал день 12 !нога\", 5250], [\"dmitry_lixxx\", true, \"[MAJOR] Vitality [0:0] 1W | BO3 | PGL Major Singapore 2026 Quarter-final | !tg !winline !ЯО\", 5775]]"
  },
  "clips": [
   {
