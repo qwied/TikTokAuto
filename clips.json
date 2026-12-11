@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:18:19Z",
+ "updated": "2026-12-11T22:20:19Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -32,7 +32,7 @@
     "display": "twitch.tv/buster",
     "platform": "twitch",
     "live": true,
-    "viewers": 12359,
+    "viewers": 12104,
     "title": "Подкаст @ravshann @leva2k @guacamolemolly @dmitry_lixxx @overdrivezzz @oleg_coffi1"
    },
    {
@@ -40,7 +40,7 @@
     "display": "twitch.tv/sasavot",
     "platform": "twitch",
     "live": true,
-    "viewers": 11214,
+    "viewers": 11071,
     "title": "ОПА/ПЯТНИЦА | ✅✅✅✅✅✅❌❌✅❓"
    },
    {
@@ -48,7 +48,7 @@
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
     "live": true,
-    "viewers": 5379,
+    "viewers": 5306,
     "title": "NASRAL 2026. День 12. ШАЛЬНАЯ ПЯТНИЦА !cock !насрал https://t.me/fakerstream"
    },
    {
@@ -60,7 +60,7 @@
     "title": "ОБЗОР НОВОГО ГЕРОЯ, БЕРЕМ ЕГО И РАЗДАЕМ  !tg !bb !wow !воппер"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"Natus Vincere [0:2] DO KONCA | DreamLeague S30: Playoffs | BO3 | @CrystalMaytv & @Grayne\", 0], [\"buster\", true, \"Подкаст @ravshann @leva2k @guacamolemolly @dmitry_lixxx @overdrivezzz @oleg_coffi1\", 12350], [\"sasavot\", true, \"ОПА/ПЯТНИЦА | ✅✅✅✅✅✅❌❌✅❓\", 11225], [\"mistafaker\", true, \"NASRAL 2026. День 12. ШАЛЬНАЯ ПЯТНИЦА !cock !насрал https://t.me/fakerstream\", 5375], [\"stray228\", true, \"ОБЗОР НОВОГО ГЕРОЯ, БЕРЕМ ЕГО И РАЗДАЕМ  !tg !bb !wow !воппер\", 7225]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"Natus Vincere [0:2] DO KONCA | DreamLeague S30: Playoffs | BO3 | @CrystalMaytv & @Grayne\", 0], [\"buster\", true, \"Подкаст @ravshann @leva2k @guacamolemolly @dmitry_lixxx @overdrivezzz @oleg_coffi1\", 12100], [\"sasavot\", true, \"ОПА/ПЯТНИЦА | ✅✅✅✅✅✅❌❌✅❓\", 11075], [\"mistafaker\", true, \"NASRAL 2026. День 12. ШАЛЬНАЯ ПЯТНИЦА !cock !насрал https://t.me/fakerstream\", 5300], [\"stray228\", true, \"ОБЗОР НОВОГО ГЕРОЯ, БЕРЕМ ЕГО И РАЗДАЕМ  !tg !bb !wow !воппер\", 7225]]"
  },
  "clips": [
   {
