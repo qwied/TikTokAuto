@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:24:16Z",
+ "updated": "2026-12-11T00:29:00Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -12,31 +12,31 @@
     "title": ""
    },
    {
-    "name": "sasavot",
-    "display": "twitch.tv/sasavot",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 10237,
-    "title": "ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ"
-   },
-   {
-    "name": "d1pro4",
-    "display": "twitch.tv/d1pro4",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": "Оренбург. Отдых"
-   },
-   {
     "name": "marat_schelkovskyi",
     "display": "twitch.tv/marat_schelkovskyi",
     "platform": "twitch",
-    "live": true,
-    "viewers": 687,
-    "title": "ЕДЕМ ЗА МИЛАШКОЙ !TG"
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "sasavot",
+    "display": "twitch.tv/sasavot",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "welovegames",
+    "display": "twitch.tv/welovegames",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"sasavot\", true, \"ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ\", 10225], [\"d1pro4\", false, \"Оренбург. Отдых\", 0], [\"marat_schelkovskyi\", true, \"ЕДЕМ ЗА МИЛАШКОЙ !TG\", 675]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"marat_schelkovskyi\", false, \"\", 0], [\"sasavot\", false, \"\", 0], [\"welovegames\", false, \"\", 0]]"
  },
  "clips": [
   {
