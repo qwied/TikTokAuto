@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:21:19Z",
+ "updated": "2026-12-11T19:21:23Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -16,7 +16,7 @@
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
     "live": true,
-    "viewers": 28570,
+    "viewers": 27920,
     "title": "Natus Vincere [0:0] DO KONCA | DreamLeague S30: Playoffs | bo3 | \\w  !tg !win !ggsel"
    },
    {
@@ -68,7 +68,7 @@
     "title": "[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - МАРАФОН НА ЛОВУШКАХ !tg !exitlag !build !Вопросы !armory !розыгрыш"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Natus Vincere [0:0] DO KONCA | DreamLeague S30: Playoffs | bo3 | \\\\w  !tg !win !ggsel\", 28575], [\"buster\", true, \"Подкаст @ravshann @leva2k @guacamolemolly @dmitry_lixxx @overdrivezzz @oleg_coffi1\", 15850], [\"dota2_paragon_ru\", true, \"DO KONCA [0:0] Natus Vincere | DreamLeague S30: Playoffs | BO3 | @CrystalMaytv & @Grayne\", 19475], [\"sasavot\", true, \"ОПА/ПЯТНИЦА | ✅✅✅✅✅✅❌❌❓❓\", 13175], [\"technov33\", true, \"Копим на Ёлку І Играем\", 9875], [\"tupa_borov\", true, \"КРАСНЫЙ РАНГ ДО НОВОГО ГОДА (pma, tryhard, full focus, no tilt, mmr grind, locked in, anti-ghoul, carry mode, no mercy, cybersport)\", 19000], [\"pathofexilebota\", true, \"[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - МАРАФОН НА ЛОВУШКАХ !tg !exitlag !build !Вопросы !armory !розыгрыш\", 11050]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Natus Vincere [0:0] DO KONCA | DreamLeague S30: Playoffs | bo3 | \\\\w  !tg !win !ggsel\", 27925], [\"buster\", true, \"Подкаст @ravshann @leva2k @guacamolemolly @dmitry_lixxx @overdrivezzz @oleg_coffi1\", 15850], [\"dota2_paragon_ru\", true, \"DO KONCA [0:0] Natus Vincere | DreamLeague S30: Playoffs | BO3 | @CrystalMaytv & @Grayne\", 19475], [\"sasavot\", true, \"ОПА/ПЯТНИЦА | ✅✅✅✅✅✅❌❌❓❓\", 13175], [\"technov33\", true, \"Копим на Ёлку І Играем\", 9875], [\"tupa_borov\", true, \"КРАСНЫЙ РАНГ ДО НОВОГО ГОДА (pma, tryhard, full focus, no tilt, mmr grind, locked in, anti-ghoul, carry mode, no mercy, cybersport)\", 19000], [\"pathofexilebota\", true, \"[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - МАРАФОН НА ЛОВУШКАХ !tg !exitlag !build !Вопросы !armory !розыгрыш\", 11050]]"
  },
  "clips": [
   {
