@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:24:27Z",
+ "updated": "2026-12-11T01:24:41Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,28 +15,28 @@
     "name": "cutestar",
     "display": "twitch.tv/cutestar",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 10739,
+    "title": "стоны за фоллоу маленький пикми мальчик"
    },
    {
     "name": "sasavot",
     "display": "twitch.tv/sasavot",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 9441,
+    "title": "ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ"
    },
    {
     "name": "welovegames",
     "display": "twitch.tv/welovegames",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 7273,
+    "title": "The Game Awards 2026"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"cutestar\", false, \"\", 0], [\"sasavot\", false, \"\", 0], [\"welovegames\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"cutestar\", true, \"стоны за фоллоу маленький пикми мальчик\", 10750], [\"sasavot\", true, \"ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ\", 9450], [\"welovegames\", true, \"The Game Awards 2026\", 7275]]"
  },
  "clips": [
   {
