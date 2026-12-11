@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T17:28:21Z",
+ "updated": "2026-12-11T17:29:13Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -112,7 +112,7 @@
     "display": "twitch.tv/esqep",
     "platform": "twitch",
     "live": true,
-    "viewers": 10293,
+    "viewers": 471,
     "title": "тест"
    },
    {
@@ -120,11 +120,11 @@
     "display": "twitch.tv/sasavot",
     "platform": "twitch",
     "live": true,
-    "viewers": 8951,
+    "viewers": 10271,
     "title": "ОПА/ПЯТНИЦА"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Spirit [1:1] LGD Gaming | DreamLeague S30: Playoffs | bo3 | \\\\w  @icebergdoto !tg !win !ggsel\", 25525], [\"dota2_paragon_ru\", true, \"LGD Gaming [1:1] Team Spirit | DreamLeague S30: Playoffs | BO3 | @Eiritel & @Blackarhangel\", 22725], [\"nix\", false, \"Новый герой + сложности Балагана\", 0], [\"gaechkatm\", true, \"КОШМАРИМ СИНГАПУР @irbitka 👉 !тг !гаечкабет\", 4350], [\"vinment\", true, \"КОПАЮ ЯМУ ПО ТАЙМЕРУ ☠️ !tg !Вип\", 8700], [\"chopperinho\", true, \"ОБСУЖДАЕМ МАЖОР | !bb !tg !yt\", 6125], [\"recrent\", true, \"[1440p] СОЛО ПРОТИВ СКВАДОВ. В 22:00 мск PoE 2 | !pari !ggsel !tg !мерч\", 5025], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг\", 5500], [\"mistafaker\", true, \"NASRAL 2026. День 12. ШАЛЬНАЯ ПЯТНИЦА !cock !насрал https://t.me/fakerstream\", 5150], [\"gadjiev57\", true, \"Свидание с девушкой ЧИВИЛЯ В ШОКЕ\", 6650], [\"buster\", true, \"Подкаст @ravshann @leva2k @guacamolemolly @dmitry_lixxx @overdrivezzz @oleg_coffi1\", 12675], [\"ajiuratopo_0\", true, \"mu.bless.gs daily grind\", 10675], [\"esqep\", true, \"тест\", 10300], [\"sasavot\", true, \"ОПА/ПЯТНИЦА\", 8950]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Spirit [1:1] LGD Gaming | DreamLeague S30: Playoffs | bo3 | \\\\w  @icebergdoto !tg !win !ggsel\", 25525], [\"dota2_paragon_ru\", true, \"LGD Gaming [1:1] Team Spirit | DreamLeague S30: Playoffs | BO3 | @Eiritel & @Blackarhangel\", 22725], [\"nix\", false, \"Новый герой + сложности Балагана\", 0], [\"gaechkatm\", true, \"КОШМАРИМ СИНГАПУР @irbitka 👉 !тг !гаечкабет\", 4350], [\"vinment\", true, \"КОПАЮ ЯМУ ПО ТАЙМЕРУ ☠️ !tg !Вип\", 8700], [\"chopperinho\", true, \"ОБСУЖДАЕМ МАЖОР | !bb !tg !yt\", 6125], [\"recrent\", true, \"[1440p] СОЛО ПРОТИВ СКВАДОВ. В 22:00 мск PoE 2 | !pari !ggsel !tg !мерч\", 5025], [\"5opka\", true, \"ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг\", 5500], [\"mistafaker\", true, \"NASRAL 2026. День 12. ШАЛЬНАЯ ПЯТНИЦА !cock !насрал https://t.me/fakerstream\", 5150], [\"gadjiev57\", true, \"Свидание с девушкой ЧИВИЛЯ В ШОКЕ\", 6650], [\"buster\", true, \"Подкаст @ravshann @leva2k @guacamolemolly @dmitry_lixxx @overdrivezzz @oleg_coffi1\", 12675], [\"ajiuratopo_0\", true, \"mu.bless.gs daily grind\", 10675], [\"esqep\", true, \"тест\", 475], [\"sasavot\", true, \"ОПА/ПЯТНИЦА\", 10275]]"
  },
  "clips": [
   {
