@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:31:16Z",
+ "updated": "2026-12-11T08:32:01Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -16,7 +16,7 @@
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
     "live": true,
-    "viewers": 6602,
+    "viewers": 6827,
     "title": "NASRAL ДОБРОЕ УТРО"
    },
    {
@@ -28,7 +28,7 @@
     "title": "!насрал день 12 !нога"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL ДОБРОЕ УТРО\", 6600], [\"dunduk\", true, \"!насрал день 12 !нога\", 5250]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dawgonosik\", true, \"NASRAL ДОБРОЕ УТРО\", 6825], [\"dunduk\", true, \"!насрал день 12 !нога\", 5250]]"
  },
  "clips": [
   {
