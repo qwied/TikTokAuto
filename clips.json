@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:01:15Z",
+ "updated": "2026-12-11T01:01:30Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -16,7 +16,7 @@
     "display": "twitch.tv/marat_schelkovskyi",
     "platform": "twitch",
     "live": true,
-    "viewers": 689,
+    "viewers": 645,
     "title": "Легкий вечер !!!"
    },
    {
@@ -32,11 +32,11 @@
     "display": "twitch.tv/welovegames",
     "platform": "twitch",
     "live": true,
-    "viewers": 6780,
+    "viewers": 6790,
     "title": "The Game Awards 2026"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"marat_schelkovskyi\", true, \"Легкий вечер !!!\", 700], [\"sasavot\", true, \"ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ\", 10025], [\"welovegames\", true, \"The Game Awards 2026\", 6775]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"marat_schelkovskyi\", true, \"Легкий вечер !!!\", 650], [\"sasavot\", true, \"ОПТИМАЛЬНЫЕ/ЧЕТВЕРГ\", 10025], [\"welovegames\", true, \"The Game Awards 2026\", 6800]]"
  },
  "clips": [
   {
