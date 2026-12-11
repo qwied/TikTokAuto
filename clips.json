@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T09:22:59Z",
+ "updated": "2026-12-11T09:23:14Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -24,7 +24,7 @@
     "display": "twitch.tv/dmitry_lixxx",
     "platform": "twitch",
     "live": true,
-    "viewers": 4069,
+    "viewers": 3930,
     "title": "[MAJOR] Vitality [0:0] 1W | BO3 | PGL Major Singapore 2026 Quarter-final | !tg !winline !ЯО"
    },
    {
@@ -56,7 +56,7 @@
     "display": "twitch.tv/cs2_paragon_ru",
     "platform": "twitch",
     "live": true,
-    "viewers": 9934,
+    "viewers": 10517,
     "title": "[RU] Team Vitality [0:0] The One | PGL Major Singapore 2026: Playoffs | BO3 | @yarushkin1, @Lampaaa & @cybercracken"
    },
    {
@@ -76,7 +76,7 @@
     "title": "Какой-то день Насрала"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dawgonosik\", false, \"NASRAL ДОБРОЕ УТРО\", 0], [\"dmitry_lixxx\", true, \"[MAJOR] Vitality [0:0] 1W | BO3 | PGL Major Singapore 2026 Quarter-final | !tg !winline !ЯО\", 4075], [\"dunduk\", true, \"!насрал день 12 !нога\", 5450], [\"strogo\", true, \"🔴 Vitality 0:0 1w | PGL Major Singapore 2026 Playoffs | @shadowkekw @m3wsu !бот !скидка\", 64225], [\"bysl4m\", true, \"Vitality [0:0] The One | PGL Major Singapore 2026 Quarterfinals | КРИВОЙ ЭФИР | Day 2 | @bySL4M @WorldEdit @jerry256cs2 @hooch\", 23775], [\"cs2_paragon_ru\", true, \"[RU] Team Vitality [0:0] The One | PGL Major Singapore 2026: Playoffs | BO3 | @yarushkin1, @Lampaaa & @cybercracken\", 9925], [\"skywhywalker\", true, \"🏆 Vitality [0:0] 1win | PGL Major Singapore 2026 Quarterfinal | !ставка !fonbet\", 8375], [\"melharucos\", true, \"Какой-то день Насрала\", 6325]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"dawgonosik\", false, \"NASRAL ДОБРОЕ УТРО\", 0], [\"dmitry_lixxx\", true, \"[MAJOR] Vitality [0:0] 1W | BO3 | PGL Major Singapore 2026 Quarter-final | !tg !winline !ЯО\", 3925], [\"dunduk\", true, \"!насрал день 12 !нога\", 5450], [\"strogo\", true, \"🔴 Vitality 0:0 1w | PGL Major Singapore 2026 Playoffs | @shadowkekw @m3wsu !бот !скидка\", 64225], [\"bysl4m\", true, \"Vitality [0:0] The One | PGL Major Singapore 2026 Quarterfinals | КРИВОЙ ЭФИР | Day 2 | @bySL4M @WorldEdit @jerry256cs2 @hooch\", 23775], [\"cs2_paragon_ru\", true, \"[RU] Team Vitality [0:0] The One | PGL Major Singapore 2026: Playoffs | BO3 | @yarushkin1, @Lampaaa & @cybercracken\", 10525], [\"skywhywalker\", true, \"🏆 Vitality [0:0] 1win | PGL Major Singapore 2026 Quarterfinal | !ставка !fonbet\", 8375], [\"melharucos\", true, \"Какой-то день Насрала\", 6325]]"
  },
  "clips": [
   {
