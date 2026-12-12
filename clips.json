@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T15:03:46Z",
+ "updated": "2026-12-12T15:04:12Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -72,7 +72,7 @@
     "display": "twitch.tv/pathofexilebota",
     "platform": "twitch",
     "live": true,
-    "viewers": 7147,
+    "viewers": 7039,
     "title": "[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - ЛОВУШКИ - КАЛ, респек в супер монка | чат /global 2281 ru !tg !exitlag !build !Вопросы !armory !розыгрыш"
    },
    {
@@ -88,7 +88,7 @@
     "display": "twitch.tv/tpabomah",
     "platform": "twitch",
     "live": true,
-    "viewers": 5166,
+    "viewers": 5113,
     "title": "ТУРНИР People's Cup 🔥 !розыгрыш !руинер !тг"
    },
    {
@@ -96,7 +96,7 @@
     "display": "twitch.tv/gaechkatm",
     "platform": "twitch",
     "live": true,
-    "viewers": 8655,
+    "viewers": 8425,
     "title": "ГУЛЯЕМ С @by_owl 👉 !тг !гаечкабет"
    },
    {
@@ -116,7 +116,7 @@
     "title": "🔴 МЕНЯ ОГРАБИЛИ ВО ФРАНЦИИ! ПОТОМ ХАЙП РЕАЛИТИ! !тг !бб !yota"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", false, \"🔴 1w 0:1 FURIA | PGL Major Singapore 2026 Semi-final | @shadowkekw @m3wsu !бот !скидка\", 0], [\"bysl4m\", false, \"The One [0:1] FURIA | PGL Major Singapore 2026 Semifinals | КРИВОЙ ЭФИР | Day 3 | @bySL4M @WorldEdit @jerry256cs2 @hooch\", 0], [\"ramzes\", true, \"Team Yandex  [0:0] Team Liquid | DreamLeague S30: Playoffs | bo3 | w/ @vtunedota @afoninje @icebergdoto  !tg !win !ggsel\", 20600], [\"dota2_paragon_ru\", true, \"Team Yandex [0:0] Team Liquid | DreamLeague S30: Playoffs | BO3 | @Maelstorm & @Mr_Zais\", 13550], [\"skywhywalker\", false, \"🏆 FURIA [2:0] 1win | PGL Major Singapore 2026 Semifinal | !ставка !fonbet\", 0], [\"cs2_paragon_ru\", false, \"[RU] The One [0:2] FURIA | PGL Major Singapore 2026: Playoffs | BO3 | @little_cs, @siberiancaster, @Roma_roo & @Solaar_06\", 0], [\"bratishkinoff\", false, \"PGL Major Singapore • THE ONE 0×2 FURIA • 35s delay • @forz9r\", 0], [\"pathofexilebota\", true, \"[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - ЛОВУШКИ - КАЛ, респек в супер монка | чат /global 2281 ru !tg !exitlag !build !Вопросы !armory !розыгрыш\", 7150], [\"dawgonosik\", true, \"NASRAL ДОБРЫЙ ВЕЧЕР Я НЕ СПАЛ\", 5350], [\"tpabomah\", true, \"ТУРНИР People's Cup 🔥 !розыгрыш !руинер !тг\", 5175], [\"gaechkatm\", true, \"ГУЛЯЕМ С @by_owl 👉 !тг !гаечкабет\", 8650], [\"chopperinho\", true, \"ОБСУЖДАЕМ МАЖОР | !bb !tg !yt\", 6250], [\"ravshann\", true, \"🔴 МЕНЯ ОГРАБИЛИ ВО ФРАНЦИИ! ПОТОМ ХАЙП РЕАЛИТИ! !тг !бб !yota\", 9775]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", false, \"🔴 1w 0:1 FURIA | PGL Major Singapore 2026 Semi-final | @shadowkekw @m3wsu !бот !скидка\", 0], [\"bysl4m\", false, \"The One [0:1] FURIA | PGL Major Singapore 2026 Semifinals | КРИВОЙ ЭФИР | Day 3 | @bySL4M @WorldEdit @jerry256cs2 @hooch\", 0], [\"ramzes\", true, \"Team Yandex  [0:0] Team Liquid | DreamLeague S30: Playoffs | bo3 | w/ @vtunedota @afoninje @icebergdoto  !tg !win !ggsel\", 20600], [\"dota2_paragon_ru\", true, \"Team Yandex [0:0] Team Liquid | DreamLeague S30: Playoffs | BO3 | @Maelstorm & @Mr_Zais\", 13550], [\"skywhywalker\", false, \"🏆 FURIA [2:0] 1win | PGL Major Singapore 2026 Semifinal | !ставка !fonbet\", 0], [\"cs2_paragon_ru\", false, \"[RU] The One [0:2] FURIA | PGL Major Singapore 2026: Playoffs | BO3 | @little_cs, @siberiancaster, @Roma_roo & @Solaar_06\", 0], [\"bratishkinoff\", false, \"PGL Major Singapore • THE ONE 0×2 FURIA • 35s delay • @forz9r\", 0], [\"pathofexilebota\", true, \"[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - ЛОВУШКИ - КАЛ, респек в супер монка | чат /global 2281 ru !tg !exitlag !build !Вопросы !armory !розыгрыш\", 7050], [\"dawgonosik\", true, \"NASRAL ДОБРЫЙ ВЕЧЕР Я НЕ СПАЛ\", 5350], [\"tpabomah\", true, \"ТУРНИР People's Cup 🔥 !розыгрыш !руинер !тг\", 5125], [\"gaechkatm\", true, \"ГУЛЯЕМ С @by_owl 👉 !тг !гаечкабет\", 8425], [\"chopperinho\", true, \"ОБСУЖДАЕМ МАЖОР | !bb !tg !yt\", 6250], [\"ravshann\", true, \"🔴 МЕНЯ ОГРАБИЛИ ВО ФРАНЦИИ! ПОТОМ ХАЙП РЕАЛИТИ! !тг !бб !yota\", 9775]]"
  },
  "clips": [
   {
