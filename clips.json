@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T05:14:55Z",
+ "updated": "2026-12-12T05:16:20Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -16,7 +16,7 @@
     "display": "twitch.tv/pathofexilebota",
     "platform": "twitch",
     "live": true,
-    "viewers": 6287,
+    "viewers": 6367,
     "title": "[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - МАРАФОН НА ЛОВУШКАХ | чат /global 2281 ru !tg !exitlag !build !Вопросы !armory !розыгрыш"
    },
    {
@@ -24,11 +24,11 @@
     "display": "twitch.tv/arrowwoods",
     "platform": "twitch",
     "live": true,
-    "viewers": 4978,
+    "viewers": 4848,
     "title": "NASRAL День 12  Ночной вайб. Стримим до утра!!!"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"pathofexilebota\", true, \"[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - МАРАФОН НА ЛОВУШКАХ | чат /global 2281 ru !tg !exitlag !build !Вопросы !armory !розыгрыш\", 6275], [\"arrowwoods\", true, \"NASRAL День 12  Ночной вайб. Стримим до утра!!!\", 4975]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"pathofexilebota\", true, \"[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - МАРАФОН НА ЛОВУШКАХ | чат /global 2281 ru !tg !exitlag !build !Вопросы !armory !розыгрыш\", 6375], [\"arrowwoods\", true, \"NASRAL День 12  Ночной вайб. Стримим до утра!!!\", 4850]]"
  },
  "clips": [
   {
