@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T04:10:17Z",
+ "updated": "2026-12-12T04:13:17Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,12 +15,12 @@
     "name": "pathofexilebota",
     "display": "twitch.tv/pathofexilebota",
     "platform": "twitch",
-    "live": true,
-    "viewers": 6078,
-    "title": "[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - МАРАФОН НА ЛОВУШКАХ | чат /global 2281 ru !tg !exitlag !build !Вопросы !armory !розыгрыш"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"pathofexilebota\", true, \"[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - МАРАФОН НА ЛОВУШКАХ | чат /global 2281 ru !tg !exitlag !build !Вопросы !armory !розыгрыш\", 6075]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"pathofexilebota\", false, \"\", 0]]"
  },
  "clips": [
   {
