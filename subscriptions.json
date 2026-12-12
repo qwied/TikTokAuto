@@ -3,6 +3,8 @@
  "channels": [
   "https://www.twitch.tv/honeymad"
  ],
- "auto_channels": [],
- "auto_updated": "2026-12-12T01:35:35Z"
+ "auto_channels": [
+  "https://www.twitch.tv/pathofexilebota"
+ ],
+ "auto_updated": "2026-12-12T02:06:49Z"
 }
