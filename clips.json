@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T01:18:44Z",
+ "updated": "2026-12-12T01:26:49Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -12,15 +12,15 @@
     "title": ""
    },
    {
-    "name": "stray228",
-    "display": "twitch.tv/stray228",
+    "name": "pathofexilebota",
+    "display": "twitch.tv/pathofexilebota",
     "platform": "twitch",
     "live": false,
     "viewers": 0,
     "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"stray228\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"pathofexilebota\", false, \"\", 0]]"
  },
  "clips": [
   {
