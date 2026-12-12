@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:34:03Z",
+ "updated": "2026-12-12T12:35:18Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -32,7 +32,7 @@
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
     "live": true,
-    "viewers": 12226,
+    "viewers": 13150,
     "title": "Team Spirit [1:0] 1w Team | DreamLeague S30: Playoffs | BO3 | @Eiritel & @BLACKARHANGEL"
    },
    {
@@ -40,7 +40,7 @@
     "display": "twitch.tv/bysl4m",
     "platform": "twitch",
     "live": true,
-    "viewers": 31226,
+    "viewers": 30843,
     "title": "The One [0:0] FURIA | PGL Major Singapore 2026 Semifinals | КРИВОЙ ЭФИР | Day 3 | @bySL4M @WorldEdit @jerry256cs2 @hooch"
    },
    {
@@ -56,7 +56,7 @@
     "display": "twitch.tv/cs2_paragon_ru",
     "platform": "twitch",
     "live": true,
-    "viewers": 13553,
+    "viewers": 13406,
     "title": "[RU] The One [0:0] FURIA | PGL Major Singapore 2026: Playoffs | BO3 | @little_cs, @siberiancaster, @Roma_roo & @Solaar_06"
    },
    {
@@ -64,11 +64,11 @@
     "display": "twitch.tv/bratishkinoff",
     "platform": "twitch",
     "live": true,
-    "viewers": 7603,
+    "viewers": 7567,
     "title": "PGL Major Singapore • THE ONE 0×0 FURIA • 35s delay • @forz9r"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴 1w 0:0 FURIA | PGL Major Singapore 2026 Semi-final | @shadowkekw @m3wsu !бот !скидка\", 97325], [\"ramzes\", true, \"1w Team  [0:1] Team Spirit | DreamLeague S30: Playoffs | bo3 | w/ @vtunedota @afoninje @icebergdoto  !tg !win !ggsel\", 15175], [\"dota2_paragon_ru\", true, \"Team Spirit [1:0] 1w Team | DreamLeague S30: Playoffs | BO3 | @Eiritel & @BLACKARHANGEL\", 12225], [\"bysl4m\", true, \"The One [0:0] FURIA | PGL Major Singapore 2026 Semifinals | КРИВОЙ ЭФИР | Day 3 | @bySL4M @WorldEdit @jerry256cs2 @hooch\", 31225], [\"skywhywalker\", true, \"🏆 FURIA [0:0] 1win | PGL Major Singapore 2026 Semifinal | !ставка !fonbet\", 15425], [\"cs2_paragon_ru\", true, \"[RU] The One [0:0] FURIA | PGL Major Singapore 2026: Playoffs | BO3 | @little_cs, @siberiancaster, @Roma_roo & @Solaar_06\", 13550], [\"bratishkinoff\", true, \"PGL Major Singapore • THE ONE 0×0 FURIA • 35s delay • @forz9r\", 7600]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"strogo\", true, \"🔴 1w 0:0 FURIA | PGL Major Singapore 2026 Semi-final | @shadowkekw @m3wsu !бот !скидка\", 97325], [\"ramzes\", true, \"1w Team  [0:1] Team Spirit | DreamLeague S30: Playoffs | bo3 | w/ @vtunedota @afoninje @icebergdoto  !tg !win !ggsel\", 15175], [\"dota2_paragon_ru\", true, \"Team Spirit [1:0] 1w Team | DreamLeague S30: Playoffs | BO3 | @Eiritel & @BLACKARHANGEL\", 13150], [\"bysl4m\", true, \"The One [0:0] FURIA | PGL Major Singapore 2026 Semifinals | КРИВОЙ ЭФИР | Day 3 | @bySL4M @WorldEdit @jerry256cs2 @hooch\", 30850], [\"skywhywalker\", true, \"🏆 FURIA [0:0] 1win | PGL Major Singapore 2026 Semifinal | !ставка !fonbet\", 15425], [\"cs2_paragon_ru\", true, \"[RU] The One [0:0] FURIA | PGL Major Singapore 2026: Playoffs | BO3 | @little_cs, @siberiancaster, @Roma_roo & @Solaar_06\", 13400], [\"bratishkinoff\", true, \"PGL Major Singapore • THE ONE 0×0 FURIA • 35s delay • @forz9r\", 7575]]"
  },
  "clips": [
   {
