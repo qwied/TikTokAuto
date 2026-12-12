@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T16:13:24Z",
+ "updated": "2026-12-12T16:14:05Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,92 +15,76 @@
     "name": "ramzes",
     "display": "twitch.tv/ramzes",
     "platform": "twitch",
-    "live": true,
-    "viewers": 36623,
-    "title": "Team Yandex  [0:0] Team Liquid | DreamLeague S30: Playoffs | bo3 | w/ @vtunedota @afoninje @icebergdoto  !tg !win !ggsel"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "dota2_paragon_ru",
     "display": "twitch.tv/dota2_paragon_ru",
     "platform": "twitch",
-    "live": true,
-    "viewers": 22734,
-    "title": "Team Yandex [0:0] Team Liquid | DreamLeague S30: Playoffs | BO3 | @Jamclub & @Mr_Zais"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "ravshann",
     "display": "twitch.tv/ravshann",
     "platform": "twitch",
-    "live": true,
-    "viewers": 13087,
-    "title": "🔴 СМОТРИМ НОВЫЙ СЕЗОН ХАЙП РЕАЛИТИ! !тг !бб !yota"
-   },
-   {
-    "name": "gaechkatm",
-    "display": "twitch.tv/gaechkatm",
-    "platform": "twitch",
     "live": false,
     "viewers": 0,
-    "title": "ГУЛЯЕМ С @by_owl 👉 !тг !гаечкабет"
-   },
-   {
-    "name": "pathofexilebota",
-    "display": "twitch.tv/pathofexilebota",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 6747,
-    "title": "[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - ЛОВУШКИ - КАЛ, респек в супер монка | чат /global 2281 ru !tg !exitlag !build !Вопросы !armory !розыгрыш"
-   },
-   {
-    "name": "chopperinho",
-    "display": "twitch.tv/chopperinho",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 4861,
-    "title": "ОБСУЖДАЕМ МАЖОР | !bb !tg !yt !конкурс"
-   },
-   {
-    "name": "dawgonosik",
-    "display": "twitch.tv/dawgonosik",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": "NASRAL ДОБРЫЙ ВЕЧЕР Я НЕ СПАЛ"
-   },
-   {
-    "name": "tpabomah",
-    "display": "twitch.tv/tpabomah",
-    "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": "ТУРНИР People's Cup 🔥 !розыгрыш !руинер !тг"
-   },
-   {
-    "name": "nix",
-    "display": "twitch.tv/nix",
-    "platform": "twitch",
-    "live": true,
-    "viewers": 5943,
-    "title": "Лучшая экшен-игра года, сложность \"Идущий сквозь Ад\""
+    "title": ""
    },
    {
     "name": "edison",
     "display": "twitch.tv/edison",
     "platform": "twitch",
-    "live": true,
-    "viewers": 7976,
-    "title": "Я ВЕРНУЛСЯ С КОРЕИ!!!"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "mistafaker",
     "display": "twitch.tv/mistafaker",
     "platform": "twitch",
-    "live": true,
-    "viewers": 6688,
-    "title": "NASRAL 2026. День 13. ПРЕДЛАСТ !cock !насрал https://t.me/fakerstream"
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "pathofexilebota",
+    "display": "twitch.tv/pathofexilebota",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "nix",
+    "display": "twitch.tv/nix",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "chopperinho",
+    "display": "twitch.tv/chopperinho",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
+   },
+   {
+    "name": "recrent",
+    "display": "twitch.tv/recrent",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Yandex  [0:0] Team Liquid | DreamLeague S30: Playoffs | bo3 | w/ @vtunedota @afoninje @icebergdoto  !tg !win !ggsel\", 36625], [\"dota2_paragon_ru\", true, \"Team Yandex [0:0] Team Liquid | DreamLeague S30: Playoffs | BO3 | @Jamclub & @Mr_Zais\", 22725], [\"ravshann\", true, \"🔴 СМОТРИМ НОВЫЙ СЕЗОН ХАЙП РЕАЛИТИ! !тг !бб !yota\", 13075], [\"gaechkatm\", false, \"ГУЛЯЕМ С @by_owl 👉 !тг !гаечкабет\", 0], [\"pathofexilebota\", true, \"[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - ЛОВУШКИ - КАЛ, респек в супер монка | чат /global 2281 ru !tg !exitlag !build !Вопросы !armory !розыгрыш\", 6750], [\"chopperinho\", true, \"ОБСУЖДАЕМ МАЖОР | !bb !tg !yt !конкурс\", 4850], [\"dawgonosik\", false, \"NASRAL ДОБРЫЙ ВЕЧЕР Я НЕ СПАЛ\", 0], [\"tpabomah\", false, \"ТУРНИР People's Cup 🔥 !розыгрыш !руинер !тг\", 0], [\"nix\", true, \"Лучшая экшен-игра года, сложность \\\"Идущий сквозь Ад\\\"\", 5950], [\"edison\", true, \"Я ВЕРНУЛСЯ С КОРЕИ!!!\", 7975], [\"mistafaker\", true, \"NASRAL 2026. День 13. ПРЕДЛАСТ !cock !насрал https://t.me/fakerstream\", 6700]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", false, \"\", 0], [\"dota2_paragon_ru\", false, \"\", 0], [\"ravshann\", false, \"\", 0], [\"edison\", false, \"\", 0], [\"mistafaker\", false, \"\", 0], [\"pathofexilebota\", false, \"\", 0], [\"nix\", false, \"\", 0], [\"chopperinho\", false, \"\", 0], [\"recrent\", false, \"\", 0]]"
  },
  "clips": [
   {
