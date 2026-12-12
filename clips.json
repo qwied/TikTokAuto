@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T05:11:20Z",
+ "updated": "2026-12-12T05:12:20Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -24,11 +24,11 @@
     "display": "twitch.tv/arrowwoods",
     "platform": "twitch",
     "live": true,
-    "viewers": 5286,
+    "viewers": 4978,
     "title": "NASRAL День 12  Ночной вайб. Стримим до утра!!!"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"pathofexilebota\", true, \"[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - МАРАФОН НА ЛОВУШКАХ | чат /global 2281 ru !tg !exitlag !build !Вопросы !armory !розыгрыш\", 6275], [\"arrowwoods\", true, \"NASRAL День 12  Ночной вайб. Стримим до утра!!!\", 5275]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"pathofexilebota\", true, \"[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - МАРАФОН НА ЛОВУШКАХ | чат /global 2281 ru !tg !exitlag !build !Вопросы !armory !розыгрыш\", 6275], [\"arrowwoods\", true, \"NASRAL День 12  Ночной вайб. Стримим до утра!!!\", 4975]]"
  },
  "clips": [
   {
