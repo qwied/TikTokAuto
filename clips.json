@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T16:18:20Z",
+ "updated": "2026-12-12T16:18:35Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -17,7 +17,7 @@
     "platform": "twitch",
     "live": true,
     "viewers": 35061,
-    "title": "Team Yandex  [0:0] Team Liquid | DreamLeague S30: Playoffs | bo3 | w/ @vtunedota @afoninje @icebergdoto  !tg !win !ggsel"
+    "title": "Team Yandex  [1:0] Team Liquid | DreamLeague S30: Playoffs | bo3 | w/ @vtunedota @afoninje @icebergdoto  !tg !win !ggsel"
    },
    {
     "name": "dota2_paragon_ru",
@@ -25,7 +25,7 @@
     "platform": "twitch",
     "live": true,
     "viewers": 21838,
-    "title": "Team Yandex [0:0] Team Liquid | DreamLeague S30: Playoffs | BO3 | @Jamclub & @Mr_Zais"
+    "title": "Team Yandex [1:0] Team Liquid | DreamLeague S30: Playoffs | BO3 | @Jamclub & @Mr_Zais"
    },
    {
     "name": "ravshann",
@@ -84,7 +84,7 @@
     "title": "[1440p] 1v2 ranked // !pari !ggsel !tg !мерч"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Yandex  [0:0] Team Liquid | DreamLeague S30: Playoffs | bo3 | w/ @vtunedota @afoninje @icebergdoto  !tg !win !ggsel\", 35050], [\"dota2_paragon_ru\", true, \"Team Yandex [0:0] Team Liquid | DreamLeague S30: Playoffs | BO3 | @Jamclub & @Mr_Zais\", 21850], [\"ravshann\", true, \"🔴 СМОТРИМ НОВЫЙ СЕЗОН ХАЙП РЕАЛИТИ! !тг !бб !yota\", 12775], [\"edison\", true, \"Я ВЕРНУЛСЯ С КОРЕИ!!!\", 7825], [\"mistafaker\", true, \"NASRAL 2026. День 13. ПРЕДЛАСТ !cock !насрал https://t.me/fakerstream\", 6725], [\"pathofexilebota\", true, \"[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - ЛОВУШКИ - КАЛ, респек в супер монка | чат /global 2281 ru !tg !exitlag !build !Вопросы !armory !розыгрыш\", 6625], [\"nix\", true, \"Лучшая экшен-игра года, сложность \\\"Идущий сквозь Ад\\\"\", 5625], [\"chopperinho\", true, \"ОБСУЖДАЕМ МАЖОР | !bb !tg !yt !конкурс\", 4850], [\"recrent\", true, \"[1440p] 1v2 ranked // !pari !ggsel !tg !мерч\", 5775]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Yandex  [1:0] Team Liquid | DreamLeague S30: Playoffs | bo3 | w/ @vtunedota @afoninje @icebergdoto  !tg !win !ggsel\", 35050], [\"dota2_paragon_ru\", true, \"Team Yandex [1:0] Team Liquid | DreamLeague S30: Playoffs | BO3 | @Jamclub & @Mr_Zais\", 21850], [\"ravshann\", true, \"🔴 СМОТРИМ НОВЫЙ СЕЗОН ХАЙП РЕАЛИТИ! !тг !бб !yota\", 12775], [\"edison\", true, \"Я ВЕРНУЛСЯ С КОРЕИ!!!\", 7825], [\"mistafaker\", true, \"NASRAL 2026. День 13. ПРЕДЛАСТ !cock !насрал https://t.me/fakerstream\", 6725], [\"pathofexilebota\", true, \"[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - ЛОВУШКИ - КАЛ, респек в супер монка | чат /global 2281 ru !tg !exitlag !build !Вопросы !armory !розыгрыш\", 6625], [\"nix\", true, \"Лучшая экшен-игра года, сложность \\\"Идущий сквозь Ад\\\"\", 5625], [\"chopperinho\", true, \"ОБСУЖДАЕМ МАЖОР | !bb !tg !yt !конкурс\", 4850], [\"recrent\", true, \"[1440p] 1v2 ranked // !pari !ggsel !tg !мерч\", 5775]]"
  },
  "clips": [
   {
