@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:30:56Z",
+ "updated": "2026-12-12T09:31:09Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -40,7 +40,7 @@
     "display": "twitch.tv/strogo",
     "platform": "twitch",
     "live": true,
-    "viewers": 67610,
+    "viewers": 68499,
     "title": "🔴 G2 0:0 NaVi | PGL Major Singapore 2026 Semi-final | @shadowkekw @m3wsu !бот !скидка"
    },
    {
@@ -71,12 +71,12 @@
     "name": "bratishkinoff",
     "display": "twitch.tv/bratishkinoff",
     "platform": "twitch",
-    "live": false,
-    "viewers": 0,
-    "title": ""
+    "live": true,
+    "viewers": 5547,
+    "title": "PGL Major Singapore • NAVI 0×0 G2 • 35s delay • @forz9r"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"pathofexilebota\", true, \"[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - ЛОВУШКИ - КАЛ, респек в супер монка | чат /global 2281 ru !tg !exitlag !build !Вопросы !armory !розыгрыш\", 7825], [\"blackdesert_ru\", false, \"\", 0], [\"by_owl\", true, \"🦇 МЫ В СИНГАПУРЕ /w @leva2k @fruktozka @leron_baron | !bb !ggsel !пей !РО !коврики !tg\", 5350], [\"strogo\", true, \"🔴 G2 0:0 NaVi | PGL Major Singapore 2026 Semi-final | @shadowkekw @m3wsu !бот !скидка\", 67600], [\"bysl4m\", true, \"G2 [0:0] NAVI | PGL Major Singapore 2026 Semifinals | КРИВОЙ ЭФИР | Day 3 | @bySL4M @WorldEdit @jerry256cs2 @hooch\", 24025], [\"cs2_paragon_ru\", true, \"[RU] G2 Esports [0:0] Natus Vincere | PGL Major Singapore 2026: Playoffs | BO3 | @yarushkin1, @Lampaaa & @cybercracken\", 11150], [\"skywhywalker\", true, \"🏆 G2 [0:0] NaVi | PGL Major Singapore 2026 Semifinal | !ставка !fonbet\", 9975], [\"bratishkinoff\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"pathofexilebota\", true, \"[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - ЛОВУШКИ - КАЛ, респек в супер монка | чат /global 2281 ru !tg !exitlag !build !Вопросы !armory !розыгрыш\", 7825], [\"blackdesert_ru\", false, \"\", 0], [\"by_owl\", true, \"🦇 МЫ В СИНГАПУРЕ /w @leva2k @fruktozka @leron_baron | !bb !ggsel !пей !РО !коврики !tg\", 5350], [\"strogo\", true, \"🔴 G2 0:0 NaVi | PGL Major Singapore 2026 Semi-final | @shadowkekw @m3wsu !бот !скидка\", 68500], [\"bysl4m\", true, \"G2 [0:0] NAVI | PGL Major Singapore 2026 Semifinals | КРИВОЙ ЭФИР | Day 3 | @bySL4M @WorldEdit @jerry256cs2 @hooch\", 24025], [\"cs2_paragon_ru\", true, \"[RU] G2 Esports [0:0] Natus Vincere | PGL Major Singapore 2026: Playoffs | BO3 | @yarushkin1, @Lampaaa & @cybercracken\", 11150], [\"skywhywalker\", true, \"🏆 G2 [0:0] NaVi | PGL Major Singapore 2026 Semifinal | !ставка !fonbet\", 9975], [\"bratishkinoff\", true, \"PGL Major Singapore • NAVI 0×0 G2 • 35s delay • @forz9r\", 5550]]"
  },
  "clips": [
   {
