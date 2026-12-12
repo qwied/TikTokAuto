@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T03:17:47Z",
+ "updated": "2026-12-12T03:58:04Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -10,9 +10,17 @@
     "live": false,
     "viewers": 0,
     "title": ""
+   },
+   {
+    "name": "pathofexilebota",
+    "display": "twitch.tv/pathofexilebota",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"pathofexilebota\", false, \"\", 0]]"
  },
  "clips": [
   {
