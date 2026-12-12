@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:15:14Z",
+ "updated": "2026-12-12T07:19:46Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -26,9 +26,17 @@
     "live": true,
     "viewers": 5799,
     "title": "[Black Desert] Кальфеонский прием 2026 в Сувоне"
+   },
+   {
+    "name": "by_owl",
+    "display": "twitch.tv/by_owl",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"pathofexilebota\", true, \"[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - МАРАФОН НА ЛОВУШКАХ | чат /global 2281 ru !tg !exitlag !build !Вопросы !armory !розыгрыш\", 7225], [\"blackdesert_ru\", true, \"[Black Desert] Кальфеонский прием 2026 в Сувоне\", 5800]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"pathofexilebota\", true, \"[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - МАРАФОН НА ЛОВУШКАХ | чат /global 2281 ru !tg !exitlag !build !Вопросы !armory !розыгрыш\", 7225], [\"blackdesert_ru\", true, \"[Black Desert] Кальфеонский прием 2026 в Сувоне\", 5800], [\"by_owl\", false, \"\", 0]]"
  },
  "clips": [
   {
