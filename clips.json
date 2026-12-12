@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:03:09Z",
+ "updated": "2026-12-12T09:03:16Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -47,6 +47,56 @@
   "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"pathofexilebota\", true, \"[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - ЛОВУШКИ - КАЛ, респек в супер монка | чат /global 2281 ru !tg !exitlag !build !Вопросы !armory !розыгрыш\", 8000], [\"blackdesert_ru\", false, \"\", 0], [\"by_owl\", true, \"🦇 МЫ В СИНГАПУРЕ /w @leva2k @fruktozka @leron_baron | !bb !ggsel !пей !РО !коврики !tg\", 6800], [\"strogo\", true, \"🔴 G2 0:0 NaVi | PGL Major Singapore 2026 Semi-final | @shadowkekw @m3wsu !бот !скидка\", 35475]]"
  },
  "clips": [
+  {
+   "id": "2026-12-12_08-57-42_strogo",
+   "file": "2026-12-12_08-57-42_strogo.mp4",
+   "url": "https://github.com/qwied/TikTokAuto/releases/download/clips-2026-12-12/2026-12-12_08-57-42_strogo.mp4",
+   "preview": "https://qwied.github.io/TikTokAuto/preview/2026-12-12_08-57-42_strogo.mp4",
+   "raw": "https://raw.githubusercontent.com/qwied/TikTokAuto/assets/2026-12-12_08-57-42_strogo.mp4",
+   "thumb": "data:image/jpeg;base64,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",
+   "size": 23153623,
+   "duration": 37.6,
+   "channel": "strogo",
+   "display": "twitch.tv/strogo",
+   "platform": "twitch",
+   "title": "🔴 G2 0:0 NaVi | PGL Major Singapore 2026 Playoffs | @shadowkekw @m3wsu !бот !скидка",
+   "score": 58.0,
+   "hashtags": [
+    "#strogo",
+    "#twitch",
+    "#рек",
+    "#рекомендации",
+    "#fyp",
+    "#foryou",
+    "#viral",
+    "#прикол",
+    "#смешно",
+    "#хайп",
+    "#стрим",
+    "#клипы",
+    "#стример"
+   ],
+   "caption": "«Not the best it's everything mental from they play all seven maps were they» — twitch.tv/strogo",
+   "subs": {
+    "lang": "en",
+    "words": 31,
+    "aligned": true,
+    "lip_gate": true,
+    "lip_speech_pct": 53,
+    "speech_pct": 73,
+    "ok": true,
+    "hook": "Not the best it's everything mental from they play all seven maps were they",
+    "subtitles": false,
+    "peakcut_title": true,
+    "title": "Это надо было видеть вживую",
+    "laugh_pct": 0,
+    "laugh_peak": 0.0
+   },
+   "src": "",
+   "start": 0,
+   "created": 1797066169,
+   "gh": true
+  },
   {
    "id": "2026-12-12_08-39-16_melharucos",
    "file": "2026-12-12_08-39-16_melharucos.mp4",
