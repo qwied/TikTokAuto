@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T15:22:09Z",
+ "updated": "2026-12-12T15:23:24Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -63,8 +63,8 @@
     "name": "dawgonosik",
     "display": "twitch.tv/dawgonosik",
     "platform": "twitch",
-    "live": true,
-    "viewers": 5438,
+    "live": false,
+    "viewers": 0,
     "title": "NASRAL ДОБРЫЙ ВЕЧЕР Я НЕ СПАЛ"
    },
    {
@@ -84,7 +84,7 @@
     "title": "Лучшая экшен-игра года"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Yandex  [0:0] Team Liquid | DreamLeague S30: Playoffs | bo3 | w/ @vtunedota @afoninje @icebergdoto  !tg !win !ggsel\", 22625], [\"dota2_paragon_ru\", true, \"Team Yandex [0:0] Team Liquid | DreamLeague S30: Playoffs | BO3 | @Jamclub & @Mr_Zais\", 15375], [\"ravshann\", true, \"🔴 МЕНЯ ОГРАБИЛИ ВО ФРАНЦИИ! ПОТОМ ХАЙП РЕАЛИТИ! !тг !бб !yota\", 15000], [\"gaechkatm\", true, \"ГУЛЯЕМ С @by_owl 👉 !тг !гаечкабет\", 7375], [\"pathofexilebota\", true, \"[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - ЛОВУШКИ - КАЛ, респек в супер монка | чат /global 2281 ru !tg !exitlag !build !Вопросы !armory !розыгрыш\", 6800], [\"chopperinho\", true, \"ОБСУЖДАЕМ МАЖОР | !bb !tg !yt !конкурс\", 5650], [\"dawgonosik\", true, \"NASRAL ДОБРЫЙ ВЕЧЕР Я НЕ СПАЛ\", 5450], [\"tpabomah\", true, \"ТУРНИР People's Cup 🔥 !розыгрыш !руинер !тг\", 4750], [\"nix\", true, \"Лучшая экшен-игра года\", 6950]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Yandex  [0:0] Team Liquid | DreamLeague S30: Playoffs | bo3 | w/ @vtunedota @afoninje @icebergdoto  !tg !win !ggsel\", 22625], [\"dota2_paragon_ru\", true, \"Team Yandex [0:0] Team Liquid | DreamLeague S30: Playoffs | BO3 | @Jamclub & @Mr_Zais\", 15375], [\"ravshann\", true, \"🔴 МЕНЯ ОГРАБИЛИ ВО ФРАНЦИИ! ПОТОМ ХАЙП РЕАЛИТИ! !тг !бб !yota\", 15000], [\"gaechkatm\", true, \"ГУЛЯЕМ С @by_owl 👉 !тг !гаечкабет\", 7375], [\"pathofexilebota\", true, \"[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - ЛОВУШКИ - КАЛ, респек в супер монка | чат /global 2281 ru !tg !exitlag !build !Вопросы !armory !розыгрыш\", 6800], [\"chopperinho\", true, \"ОБСУЖДАЕМ МАЖОР | !bb !tg !yt !конкурс\", 5650], [\"dawgonosik\", false, \"NASRAL ДОБРЫЙ ВЕЧЕР Я НЕ СПАЛ\", 0], [\"tpabomah\", true, \"ТУРНИР People's Cup 🔥 !розыгрыш !руинер !тг\", 4750], [\"nix\", true, \"Лучшая экшен-игра года\", 6950]]"
  },
  "clips": [
   {
