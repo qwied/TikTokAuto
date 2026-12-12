@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T06:41:28Z",
+ "updated": "2026-12-12T06:44:20Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -18,9 +18,17 @@
     "live": true,
     "viewers": 6896,
     "title": "[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - МАРАФОН НА ЛОВУШКАХ | чат /global 2281 ru !tg !exitlag !build !Вопросы !armory !розыгрыш"
+   },
+   {
+    "name": "blackdesert_ru",
+    "display": "twitch.tv/blackdesert_ru",
+    "platform": "twitch",
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"pathofexilebota\", true, \"[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - МАРАФОН НА ЛОВУШКАХ | чат /global 2281 ru !tg !exitlag !build !Вопросы !armory !розыгрыш\", 6900]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"pathofexilebota\", true, \"[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - МАРАФОН НА ЛОВУШКАХ | чат /global 2281 ru !tg !exitlag !build !Вопросы !armory !розыгрыш\", 6900], [\"blackdesert_ru\", false, \"\", 0]]"
  },
  "clips": [
   {
