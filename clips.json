@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T15:29:18Z",
+ "updated": "2026-12-12T15:29:24Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -80,11 +80,11 @@
     "display": "twitch.tv/nix",
     "platform": "twitch",
     "live": true,
-    "viewers": 6721,
+    "viewers": 6444,
     "title": "Лучшая экшен-игра года"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Yandex  [0:0] Team Liquid | DreamLeague S30: Playoffs | bo3 | w/ @vtunedota @afoninje @icebergdoto  !tg !win !ggsel\", 25875], [\"dota2_paragon_ru\", true, \"Team Yandex [0:0] Team Liquid | DreamLeague S30: Playoffs | BO3 | @Jamclub & @Mr_Zais\", 17600], [\"ravshann\", true, \"🔴 МЕНЯ ОГРАБИЛИ ВО ФРАНЦИИ! ПОТОМ ХАЙП РЕАЛИТИ! !тг !бб !yota\", 14475], [\"gaechkatm\", true, \"ГУЛЯЕМ С @by_owl 👉 !тг !гаечкабет\", 6825], [\"pathofexilebota\", true, \"[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - ЛОВУШКИ - КАЛ, респек в супер монка | чат /global 2281 ru !tg !exitlag !build !Вопросы !armory !розыгрыш\", 6800], [\"chopperinho\", true, \"ОБСУЖДАЕМ МАЖОР | !bb !tg !yt !конкурс\", 5275], [\"dawgonosik\", false, \"NASRAL ДОБРЫЙ ВЕЧЕР Я НЕ СПАЛ\", 0], [\"tpabomah\", false, \"ТУРНИР People's Cup 🔥 !розыгрыш !руинер !тг\", 0], [\"nix\", true, \"Лучшая экшен-игра года\", 6725]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"ramzes\", true, \"Team Yandex  [0:0] Team Liquid | DreamLeague S30: Playoffs | bo3 | w/ @vtunedota @afoninje @icebergdoto  !tg !win !ggsel\", 25875], [\"dota2_paragon_ru\", true, \"Team Yandex [0:0] Team Liquid | DreamLeague S30: Playoffs | BO3 | @Jamclub & @Mr_Zais\", 17600], [\"ravshann\", true, \"🔴 МЕНЯ ОГРАБИЛИ ВО ФРАНЦИИ! ПОТОМ ХАЙП РЕАЛИТИ! !тг !бб !yota\", 14475], [\"gaechkatm\", true, \"ГУЛЯЕМ С @by_owl 👉 !тг !гаечкабет\", 6825], [\"pathofexilebota\", true, \"[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - ЛОВУШКИ - КАЛ, респек в супер монка | чат /global 2281 ru !tg !exitlag !build !Вопросы !armory !розыгрыш\", 6800], [\"chopperinho\", true, \"ОБСУЖДАЕМ МАЖОР | !bb !tg !yt !конкурс\", 5275], [\"dawgonosik\", false, \"NASRAL ДОБРЫЙ ВЕЧЕР Я НЕ СПАЛ\", 0], [\"tpabomah\", false, \"ТУРНИР People's Cup 🔥 !розыгрыш !руинер !тг\", 0], [\"nix\", true, \"Лучшая экшен-игра года\", 6450]]"
  },
  "clips": [
   {
