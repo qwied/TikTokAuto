@@ -4,9 +4,12 @@
   "https://www.twitch.tv/honeymad"
  ],
  "auto_channels": [
-  "https://www.twitch.tv/by_owl",
+  "https://www.twitch.tv/strogo",
+  "https://www.twitch.tv/bysl4m",
+  "https://www.twitch.tv/cs2_paragon_ru",
   "https://www.twitch.tv/pathofexilebota",
-  "https://www.twitch.tv/strogo"
+  "https://www.twitch.tv/skywhywalker",
+  "https://www.twitch.tv/by_owl"
  ],
- "auto_updated": "2026-12-12T08:50:38Z"
+ "auto_updated": "2026-12-12T09:10:40Z"
 }
