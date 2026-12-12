@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:46:14Z",
+ "updated": "2026-12-12T07:49:14Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -32,11 +32,11 @@
     "display": "twitch.tv/by_owl",
     "platform": "twitch",
     "live": true,
-    "viewers": 6906,
+    "viewers": 6720,
     "title": "🦇 МЫ В СИНГАПУРЕ | !bb !ggsel !пей !РО !коврики !tg"
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"pathofexilebota\", true, \"[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - МАРАФОН НА ЛОВУШКАХ | чат /global 2281 ru !tg !exitlag !build !Вопросы !armory !розыгрыш\", 7375], [\"blackdesert_ru\", true, \"[Black Desert] Кальфеонский прием 2026 в Сувоне\", 5975], [\"by_owl\", true, \"🦇 МЫ В СИНГАПУРЕ | !bb !ggsel !пей !РО !коврики !tg\", 6900]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"pathofexilebota\", true, \"[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - МАРАФОН НА ЛОВУШКАХ | чат /global 2281 ru !tg !exitlag !build !Вопросы !armory !розыгрыш\", 7375], [\"blackdesert_ru\", true, \"[Black Desert] Кальфеонский прием 2026 в Сувоне\", 5975], [\"by_owl\", true, \"🦇 МЫ В СИНГАПУРЕ | !bb !ggsel !пей !РО !коврики !tg\", 6725]]"
  },
  "clips": [
   {
