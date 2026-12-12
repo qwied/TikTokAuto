@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T06:58:21Z",
+ "updated": "2026-12-12T06:59:44Z",
  "meta": {
   "mode": "github",
   "channels": [
@@ -15,20 +15,20 @@
     "name": "pathofexilebota",
     "display": "twitch.tv/pathofexilebota",
     "platform": "twitch",
-    "live": true,
-    "viewers": 6994,
-    "title": "[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - МАРАФОН НА ЛОВУШКАХ | чат /global 2281 ru !tg !exitlag !build !Вопросы !armory !розыгрыш"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    },
    {
     "name": "blackdesert_ru",
     "display": "twitch.tv/blackdesert_ru",
     "platform": "twitch",
-    "live": true,
-    "viewers": 5625,
-    "title": "[Black Desert] Кальфеонский прием 2026 в Сувоне"
+    "live": false,
+    "viewers": 0,
+    "title": ""
    }
   ],
-  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"pathofexilebota\", true, \"[DROPS] НАКОНЕЦ-ТО РЕЛИЗ POE 2 - МАРАФОН НА ЛОВУШКАХ | чат /global 2281 ru !tg !exitlag !build !Вопросы !armory !розыгрыш\", 7000], [\"blackdesert_ru\", true, \"[Black Desert] Кальфеонский прием 2026 в Сувоне\", 5625]]"
+  "_live_sig": "[[\"honeymad\", false, \"\", 0], [\"pathofexilebota\", false, \"\", 0], [\"blackdesert_ru\", false, \"\", 0]]"
  },
  "clips": [
   {
